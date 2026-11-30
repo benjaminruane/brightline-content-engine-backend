@@ -414,6 +414,31 @@ describe("B620 mark as final", () => {
     delete process.env.AUTH_MODE;
   });
 
+  test("a mark needs a review of the current wording, and an old unreviewed final stays as recorded", () => {
+    const plain = stateWith([version("v1", "The fund raised 12 million.")]);
+    const refused = planMark(plain, [], "v1");
+    assert.equal(refused.ok, false);
+    assert.equal(refused.error, "not_reviewed");
+    const edited = stateWith([
+      version("v1", "The fund raised 12 million.", reviewOf(0), 1),
+      version("v2", "The fund raised 14 million.", null, 2),
+    ]);
+    assert.equal(planMark(edited, [], "v2").error, "edited_since");
+    const reds = stateWith([version("v1", "The fund raised 12 million.", reviewOf(2))]);
+    const marked = planMark(reds, [], "v1");
+    assert.equal(marked.ok, true);
+    assert.equal(marked.event.reviewCode, "reviewed_red");
+    const events = appendStatusEvent([], {
+      action: "mark_final",
+      versionId: "v1",
+      reviewCode: "not_reviewed",
+      redCount: 0,
+      createdAt: WHEN,
+    }).events;
+    assert.equal(textStatusView(plain, events).badge, "Final, not reviewed");
+    assert.equal(JSON.stringify(events[0]), JSON.stringify(events[0]));
+  });
+
   test("a source change on a final text is rejected and allowed after reopen", async () => {
     const sources = [{ id: "s1", name: "Memo.pdf", text: "Extracted memo.", role: "facts", description: "The memo." }];
     const db = memoryDb();

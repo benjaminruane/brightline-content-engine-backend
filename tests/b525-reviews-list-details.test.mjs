@@ -22,11 +22,16 @@ test("the excerpt keeps a whole word and stops at 160 characters", () => {
   assert.equal(/\s/.test(excerpt.slice(0, -3).slice(-1)), false);
   assert.equal(excerpt.slice(0, -3).length <= 160, true);
   assert.equal(words.startsWith(excerpt.slice(0, -3)), true);
+  const hours = `${"a".repeat(154)}hours. and then more`;
+  assert.equal(hours.slice(0, 160).endsWith("hours."), true);
+  const cut = draftExcerpt(hours);
+  assert.equal(cut.includes("hours...."), false);
+  assert.equal(cut.endsWith("hours..."), true);
 });
 
 test("the list query reads the new fields without loading the snapshot", async () => {
   assert.equal(/\bselect\s+state\b/i.test(LIST_REVIEWS_SQL), false);
-  for (const piece of ["160", "'...'", "selectedTypes", "jsonb_array_length", "lastAnalysedAt", "state->>'scenario'"]) {
+  for (const piece of ["160", "'...'", "'.!?…'", "selectedTypes", "jsonb_array_length", "lastAnalysedAt", "state->>'scenario'"]) {
     assert.equal(LIST_REVIEWS_SQL.includes(piece), true, piece);
   }
 
