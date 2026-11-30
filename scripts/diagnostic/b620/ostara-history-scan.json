@@ -1,0 +1,106 @@
+{
+  "withQuestionCount": 0,
+  "results": [
+    {
+      "review_id": "8879b02f-5f44-463f-9c3b-a60ac11f07f5",
+      "ref": "R-39F7",
+      "first_name": "Shanthi",
+      "updated_at": "2026-11-30T12:19:09.093Z",
+      "analysed": "2026-11-30T12:17:14.080Z",
+      "isTarget": true,
+      "hasAsk": false,
+      "hasPair": false,
+      "hasDisagreePassages": false,
+      "hadQuestionStamp": false,
+      "redAmberMulti": [
+        {
+          "s": 1,
+          "state": "conflicts",
+          "ask": null,
+          "pair": false,
+          "passages": 0,
+          "multi": null,
+          "reasonHead": "The fund fact sheet gives net IRR since inception of 11.2% as at 31 March 2025, while the quarterly performance report gives 12.4% for the s",
+          "statementHead": "Ostara European Mid-Market Fund II reported a net IRR since inception of 11.2% as at 31 March 2025."
+        }
+      ]
+    },
+    {
+      "review_id": "bd315f61-f0aa-4f96-b0f4-148074824b72",
+      "ref": null,
+      "first_name": "",
+      "updated_at": "2026-11-20T05:04:32.717Z",
+      "analysed": "2026-11-20T05:02:13.785Z",
+      "isTarget": false,
+      "hasAsk": false,
+      "hasPair": false,
+      "hasDisagreePassages": false,
+      "hadQuestionStamp": false,
+      "redAmberMulti": [
+        {
+          "s": 2,
+          "state": "conflicts",
+          "ask": null,
+          "pair": false,
+          "passages": 0,
+          "multi": null,
+          "reasonHead": "",
+          "statementHead": "Net IRR since inception stood at 11.2 percent as at 31 March 2025."
+        },
+        {
+          "s": 3,
+          "state": "conflicts",
+          "ask": null,
+          "pair": false,
+          "passages": 0,
+          "multi": null,
+          "reasonHead": "",
+          "statementHead": "The fund held 36 portfolio companies at quarter end."
+        },
+        {
+          "s": 4,
+          "state": "conflicts",
+          "ask": null,
+          "pair": false,
+          "passages": 0,
+          "multi": null,
+          "reasonHead": "",
+          "statementHead": "Total commitments were EUR 1.3 billion."
+        }
+      ]
+    },
+    {
+      "review_id": "b9f03518-6e93-47e5-86de-af49bf6238f9",
+      "ref": null,
+      "first_name": "",
+      "updated_at": "2026-11-18T10:21:24.251Z",
+      "note": "no statements"
+    },
+    {
+      "review_id": "841736c2-40d9-4198-aede-6fbd96a10b91",
+      "ref": null,
+      "first_name": "Benjamin",
+      "updated_at": "2026-11-18T02:40:33.149Z",
+      "analysed": "2026-09-13T13:21:39.487Z",
+      "isTarget": false,
+      "hasAsk": false,
+      "hasPair": false,
+      "hasDisagreePassages": false,
+      "hadQuestionStamp": false,
+      "redAmberMulti": []
+    },
+    {
+      "review_id": "b07dc1a9-8147-4e0c-a6b1-2669ac97a155",
+      "ref": null,
+      "first_name": "Benjamin",
+      "updated_at": "2026-09-13T14:22:37.044Z",
+      "analysed": "2026-09-13T14:12:09.182Z",
+      "isTarget": false,
+      "hasAsk": false,
+      "hasPair": false,
+      "hasDisagreePassages": false,
+      "hadQuestionStamp": false,
+      "redAmberMulti": []
+    }
+  ]
+}

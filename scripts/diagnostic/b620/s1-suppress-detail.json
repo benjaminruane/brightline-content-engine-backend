@@ -1,0 +1,129 @@
+{
+  "statement": "Ostara European Mid-Market Fund II reported a net IRR since inception of 11.2% as at 31 March 2025.",
+  "excerpt": "Net IRR since inception 11.2%",
+  "pairingId": 0,
+  "agreements": [
+    {
+      "draftRaw": "11.2%",
+      "sourceRaw": "11.2%",
+      "draft": {
+        "raw": "11.2%",
+        "value": 11.2,
+        "kind": "percentage",
+        "scale": null,
+        "currency": null,
+        "month": null,
+        "year": null,
+        "day": null,
+        "start": 73,
+        "end": 78,
+        "fragment": "Ostara European Mid-Market Fund II reported a net IRR since inception of 11.2% as at 31 March 2025",
+        "fragmentStart": 0,
+        "fragmentEnd": 98,
+        "names": {
+          "abbrevs": {},
+          "content": {}
+        },
+        "measurePhrase": "",
+        "qualifierText": "Ostara European Mid-Market Fund II reported a net IRR since inception of   as at 31 March 2025",
+        "component": false,
+        "total": false,
+        "rangeRole": null
+      },
+      "source": {
+        "raw": "11.2%",
+        "value": 11.2,
+        "kind": "percentage",
+        "scale": null,
+        "currency": null,
+        "month": null,
+        "year": null,
+        "day": null,
+        "start": 24,
+        "end": 29,
+        "fragment": "Net IRR since inception 11.2%",
+        "fragmentStart": 0,
+        "fragmentEnd": 29,
+        "names": {
+          "abbrevs": {},
+          "content": {}
+        },
+        "measurePhrase": "",
+        "qualifierText": "Net IRR since inception  ",
+        "component": false,
+        "total": false,
+        "rangeRole": null
+      }
+    }
+  ],
+  "pairs": [],
+  "draftTokens": [
+    {
+      "raw": "11.2%",
+      "kind": "percentage",
+      "value": 11.2
+    },
+    {
+      "raw": "31 March 2025",
+      "kind": "date",
+      "value": 31
+    }
+  ],
+  "excerptTokens": [
+    {
+      "raw": "11.2%",
+      "kind": "percentage",
+      "value": 11.2
+    }
+  ],
+  "spanDebug": [
+    {
+      "sourceRefId": 0,
+      "passage": "Net IRR since inception                              11.2%",
+      "tokens": [
+        {
+          "raw": "11.2%",
+          "value": 11.2,
+          "kind": "percentage",
+          "scale": null,
+          "currency": null,
+          "month": null,
+          "year": null,
+          "day": null,
+          "start": 53,
+          "end": 58
+        }
+      ]
+    },
+    {
+      "sourceRefId": 1,
+      "passage": "Net IRR since inception was 12.4%.",
+      "tokens": [
+        {
+          "raw": "12.4%",
+          "value": 12.4,
+          "kind": "percentage",
+          "scale": null,
+          "currency": null,
+          "month": null,
+          "year": null,
+          "day": null,
+          "start": 28,
+          "end": 33
+        }
+      ]
+    }
+  ],
+  "detectedEmpty": null,
+  "detectedWithPairs": null,
+  "manual": [
+    {
+      "from": "11.2%",
+      "kind": "percentage",
+      "value": 11.2,
+      "hit": null
+    }
+  ],
+  "outcomeCode": "conflict_suppressed_figure_agrees",
+  "outcomeStatus": "unaddressed"
+}

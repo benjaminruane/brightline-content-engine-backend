@@ -1,0 +1,37 @@
+{
+  "sortedCount": 1,
+  "summary": [
+    {
+      "id": "S0:evidence:conflicting:0",
+      "statementId": "0",
+      "kind": "evidence",
+      "rule": "conflicting",
+      "disposition": "ACTION",
+      "contradicted": true,
+      "pairingId": 0,
+      "spanCount": 2,
+      "spanHeads": [
+        {
+          "sourceRefId": 0,
+          "head": "Net IRR since inception                              11.2%"
+        },
+        {
+          "sourceRefId": 1,
+          "head": "Net IRR since inception was 12.4%."
+        }
+      ],
+      "excerptLen": 29,
+      "excerptHead": "Net IRR since inception 11.2%",
+      "detected": null,
+      "outcomeStatus": "unaddressed",
+      "outcomeExplainCode": "conflict_suppressed_figure_agrees",
+      "outcomeGovernancePair": null,
+      "outcomeHasDisagreementPassages": false,
+      "filledExplainCode": "conflict_suppressed_figure_agrees",
+      "filledGovernancePair": null,
+      "filledDisposition": "ACKNOWLEDGE",
+      "fillErr": null,
+      "statement": "Ostara European Mid-Market Fund II reported a net IRR since inception of 11.2% as at 31 March 2025."
+    }
+  ]
+}

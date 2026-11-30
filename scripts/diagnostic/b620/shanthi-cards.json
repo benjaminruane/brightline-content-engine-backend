@@ -1,0 +1,198 @@
+{
+  "review_id": "8879b02f-5f44-463f-9c3b-a60ac11f07f5",
+  "updated_at": "2026-11-30T12:19:09.093Z",
+  "ref": "R-39F7",
+  "statement_count": 4,
+  "analysis_keys": [
+    "ok",
+    "meta",
+    "reading",
+    "sources",
+    "draftMarks",
+    "references",
+    "statements",
+    "bannedWordHits",
+    "recencySummary",
+    "excludedSources",
+    "provenanceFlags"
+  ],
+  "state_keys": [
+    "sources",
+    "maxWords",
+    "scenario",
+    "versions",
+    "draftText",
+    "dealStatus",
+    "versionType",
+    "analysisRunId",
+    "qcSessionMeta",
+    "selectedTypes",
+    "sourceRulings",
+    "statementRows",
+    "analysisResult",
+    "lastAnalysedAt",
+    "assessLastRunAt",
+    "draftUploadName",
+    "methodologyNote",
+    "reviewReference",
+    "appliedDecisions",
+    "selectedVersionId",
+    "reviewerAssessment",
+    "reviewReferenceRunId",
+    "authoringOrganisation",
+    "lastAssessedDraftText",
+    "analysedDraftTextByRunId"
+  ],
+  "action_list_len": 0,
+  "action_list_sample_keys": [],
+  "cards": [
+    {
+      "s": 1,
+      "tone": "red",
+      "state": "conflicts",
+      "label": "Conflicts with the source",
+      "sourceCount": 2,
+      "statement": "Ostara European Mid-Market Fund II reported a net IRR since inception of 11.2% as at 31 March 2025.",
+      "hasDisagreementPassages": false,
+      "disagreementPassagesLen": 0,
+      "hasGovernancePair": false,
+      "askGoverningSource": false,
+      "multiSourceFigures": null,
+      "setBy": {
+        "role": "facts",
+        "branch": "statementVerdict",
+        "sourceName": "Ostara European Mid-Market Fund II quarterly performance report"
+      },
+      "shownReason": "The fund fact sheet gives net IRR since inception of 11.2% as at 31 March 2025, while the quarterly performance report gives 12.4% for the same date. The sentence uses the 11.2% figure; check which is final.",
+      "primaryExcerpt": "Net IRR since inception 11.2%",
+      "matchClasses": [
+        {
+          "cls": "confirmed",
+          "sourceId": 0,
+          "expl": "The sentence states the net IRR since inception as 11.2% as at 31 March 2025, which matches the source exactly."
+        },
+        {
+          "cls": "conflicting",
+          "sourceId": 1,
+          "expl": "The sentence reports a net IRR of 11.2%, while the source states a net IRR of 12.4% for the same period. This is a magnitude conflict beyond rounding."
+        }
+      ],
+      "actionExplainCode": null,
+      "actionKeys": null,
+      "alsoAppearsAt": 0,
+      "stampAuthority": "b596"
+    },
+    {
+      "s": 2,
+      "tone": "green",
+      "state": "nothing_raised",
+      "label": "Nothing raised",
+      "sourceCount": 2,
+      "statement": "Total commitments were EUR 1.3 billion.",
+      "hasDisagreementPassages": false,
+      "disagreementPassagesLen": 0,
+      "hasGovernancePair": false,
+      "askGoverningSource": false,
+      "multiSourceFigures": [
+        {
+          "fig": "EUR 1.25 billion",
+          "name": "quarterly report"
+        },
+        {
+          "fig": "EUR 1.2 billion",
+          "name": "fact sheet"
+        }
+      ],
+      "setBy": {
+        "branch": "b602",
+        "source": "rounding"
+      },
+      "shownReason": "EUR 1.25 billion in the quarterly report, rounded to EUR 1.3 billion.",
+      "primaryExcerpt": "Total commitments stood at EUR 1.25 billion. Total commitments EUR 1.2 billion",
+      "matchClasses": [
+        {
+          "cls": "conflicting",
+          "sourceId": 0,
+          "expl": "The sentence states total commitments as EUR 1.3 billion, while the source states them as EUR 1.2 billion. This is a magnitude conflict beyond rounding."
+        },
+        {
+          "cls": "conflicting",
+          "sourceId": 1,
+          "expl": "The sentence states total commitments as EUR 1.3 billion, while the source reports them as EUR 1.25 billion. This is a magnitude conflict beyond rounding."
+        }
+      ],
+      "actionExplainCode": null,
+      "actionKeys": null,
+      "alsoAppearsAt": 0,
+      "stampAuthority": "b596"
+    },
+    {
+      "s": 3,
+      "tone": "green",
+      "state": "nothing_raised",
+      "label": "Nothing raised",
+      "sourceCount": 2,
+      "statement": "The fund is a 2019 vintage.",
+      "hasDisagreementPassages": false,
+      "disagreementPassagesLen": 0,
+      "hasGovernancePair": false,
+      "askGoverningSource": false,
+      "multiSourceFigures": null,
+      "setBy": {
+        "branch": "statementVerdict"
+      },
+      "shownReason": "Both the fact sheet and quarterly report describe Ostara European Mid-Market Fund II as a 2019 vintage fund, in line with the sentence.",
+      "primaryExcerpt": "Ostara European Mid-Market Fund II is a 2019 vintage European mid-market buyout fund.",
+      "matchClasses": [
+        {
+          "cls": "confirmed",
+          "sourceId": 0,
+          "expl": "The sentence states that the fund is a 2019 vintage, which is directly confirmed by the source."
+        },
+        {
+          "cls": "confirmed",
+          "sourceId": 1,
+          "expl": "The sentence states that the fund is a 2019 vintage, which is directly confirmed by the source passage."
+        }
+      ],
+      "actionExplainCode": null,
+      "actionKeys": null,
+      "alsoAppearsAt": 0,
+      "stampAuthority": "b596"
+    },
+    {
+      "s": 4,
+      "tone": "green",
+      "state": "nothing_raised",
+      "label": "Nothing raised",
+      "sourceCount": 2,
+      "statement": "Realised proceeds in the quarter were EUR 48 million, driven by the partial exit of Helvetic Components.",
+      "hasDisagreementPassages": false,
+      "disagreementPassagesLen": 0,
+      "hasGovernancePair": false,
+      "askGoverningSource": false,
+      "multiSourceFigures": null,
+      "setBy": {
+        "branch": "statementVerdict"
+      },
+      "shownReason": "The quarterly performance report gives realised proceeds in the quarter of EUR 48 million, driven by the partial exit of Helvetic Components AG, which supports the sentence.",
+      "primaryExcerpt": "Realised proceeds in the quarter were EUR 48 million, driven by the partial exit of Helvetic Components AG.",
+      "matchClasses": [
+        {
+          "cls": "no_support",
+          "sourceId": 0,
+          "expl": "The source does not address realised proceeds or any exits, including Helvetic Components, for the quarter ended 31 March 2025."
+        },
+        {
+          "cls": "confirmed",
+          "sourceId": 1,
+          "expl": "The sentence states the same realised proceeds figure and driver as the source for the same period, confirming the statement."
+        }
+      ],
+      "actionExplainCode": null,
+      "actionKeys": null,
+      "alsoAppearsAt": 0,
+      "stampAuthority": "b596"
+    }
+  ]
+}

@@ -1,0 +1,1059 @@
+{
+  "meta": {
+    "build": {
+      "ref": "release",
+      "commit": "a8c0300",
+      "source": "vercel-env"
+    },
+    "traceId": "38b66cee601bb350ee89c549269d7c42",
+    "llmSpend": {
+      "calls": 36,
+      "byModel": {
+        "openai/gpt-4o-2024-08-06": {
+          "calls": 31,
+          "costUsd": 0.13744499999999998,
+          "inputTokens": 86070,
+          "outputTokens": 1907,
+          "unpricedCalls": 0,
+          "cachedInputTokens": 77440
+        },
+        "anthropic/claude-opus-4-7": {
+          "calls": 5,
+          "costUsd": 0.095272,
+          "inputTokens": 24151,
+          "outputTokens": 1388,
+          "unpricedCalls": 0,
+          "cachedInputTokens": 13374
+        }
+      },
+      "costUsd": 0.23271699999999998,
+      "inputTokens": 110221,
+      "outputTokens": 3295,
+      "unpricedCalls": 0,
+      "unpricedModels": [],
+      "cachedInputTokens": 90814
+    },
+    "modelConfig": {
+      "ranAt": "2026-11-30T12:16:46.826Z",
+      "stageModels": {
+        "style-review": {
+          "model": "gpt-4o-2024-08-06",
+          "provider": "openai"
+        },
+        "stage2-matching": {
+          "model": "gpt-4o-2024-08-06",
+          "provider": "openai"
+        },
+        "editorial-review": {
+          "model": "gpt-4o-2024-08-06",
+          "provider": "openai"
+        },
+        "stage1-splitting": {
+          "model": "gpt-4o-2024-08-06",
+          "provider": "openai"
+        },
+        "compliance-review": {
+          "model": "gpt-4o-2024-08-06",
+          "provider": "openai"
+        },
+        "stage5-commentary": {
+          "model": "gpt-4o-2024-08-06",
+          "provider": "openai"
+        },
+        "stage1b-claim-spans": {
+          "model": "gpt-4o-2024-08-06",
+          "provider": "openai"
+        },
+        "editorial-style-review": {
+          "model": "gpt-4o-2024-08-06",
+          "provider": "openai"
+        }
+      },
+      "stage2Fingerprints": [
+        "fp_cb2f6fd107"
+      ]
+    },
+    "capacityWait": {
+      "waitMs": 0,
+      "prelaunchCount": 0
+    },
+    "analysisRunId": "38b66cee601bb350ee89c549269d7c42",
+    "draftCoverage": {
+      "dropped": [],
+      "uncovered": [],
+      "draftChars": 275,
+      "droppedCount": 0,
+      "uncoveredChars": 0,
+      "uncoveredCount": 0
+    },
+    "reviewOptions": {
+      "evidenceEnabled": true,
+      "editorialEnabled": true,
+      "complianceEnabled": true
+    },
+    "reviewSummary": {
+      "version": 1,
+      "evidence": {
+        "partial": 0,
+        "unbadged": 0,
+        "confirmed": 0,
+        "conflicting": 1,
+        "notSupported": 0,
+        "nothingRaised": 3
+      },
+      "editorial": {
+        "concerns": 0,
+        "notChecked": 0,
+        "hardConcerns": 0
+      },
+      "readiness": "Needs significant work",
+      "compliance": {
+        "concerns": 0,
+        "notChecked": 0,
+        "hardConcerns": 0
+      },
+      "notChecked": 0,
+      "statements": 4,
+      "needsAttention": 1,
+      "signalConcerns": 0,
+      "readinessReason": "The sources disagree on 1 sentence.",
+      "rateLimitBoundHits": {
+        "other": 0,
+        "editorial": 0,
+        "commentary": 0,
+        "compliance": 0,
+        "statements": 0
+      }
+    },
+    "stageSchedules": [
+      {
+        "why": "fits_remaining_one_wave",
+        "stage": "stage6",
+        "waves": 1,
+        "tpmLimit": 30000000,
+        "concurrency": 4,
+        "totalTokens": 51928,
+        "statementCount": 4,
+        "remainingSource": "header",
+        "remainingTokens": 29995204,
+        "tokensPerStatement": 12982
+      },
+      {
+        "why": "fits_remaining_one_wave",
+        "stage": "stage5",
+        "waves": 1,
+        "tpmLimit": 30000000,
+        "concurrency": 4,
+        "totalTokens": 7200,
+        "statementCount": 4,
+        "remainingSource": "header",
+        "remainingTokens": 29988996,
+        "tokensPerStatement": 1800
+      }
+    ],
+    "stagesComplete": 7,
+    "pipelineVersion": "v4",
+    "providerRefusal": null,
+    "reviewReference": "R-C6D3",
+    "rateLimitLastWait": null,
+    "rateLimitBoundHits": {
+      "other": 0,
+      "editorial": 0,
+      "commentary": 0,
+      "compliance": 0,
+      "statements": 0
+    }
+  },
+  "sources": [
+    {
+      "id": "example-ostara-factsheet",
+      "name": "Ostara European Mid-Market Fund II fund fact sheet",
+      "role": "facts"
+    },
+    {
+      "id": "example-ostara-performance",
+      "name": "Ostara European Mid-Market Fund II quarterly performance report",
+      "role": "facts"
+    }
+  ],
+  "reading": {
+    "model": "claude-opus-4-7",
+    "spend": {
+      "calls": 5,
+      "costUsd": 0.095272,
+      "listUsd": 0.155455,
+      "inputTokens": 24151,
+      "outputTokens": 1388,
+      "cachedInputTokens": 13374
+    },
+    "header": {
+      "line": "Figures all check out, but 2 statements conflict with the source.",
+      "stamp": "Source-checked",
+      "numbers": "12 of 12 facts matched · 2 to look at",
+      "footnote": "Every figure, date and name is checked against your sources. Everything else is an assessment of what those sources support."
+    },
+    "sentences": [
+      {
+        "note": {
+          "text": "The fund fact sheet gives net IRR since inception of 11.2% as at 31 March 2025, while the quarterly performance report gives 12.4% for the same date. The sentence uses the 11.2% figure; check which is final.",
+          "bucket": "conflicts",
+          "completion": "none",
+          "documentValues": [
+            {
+              "value": "11.2%",
+              "document": "Ostara European Mid-Market Fund II fund fact sheet"
+            },
+            {
+              "value": "12.4%",
+              "document": "Ostara European Mid-Market Fund II quarterly performance report"
+            }
+          ],
+          "disputedIndices": [
+            3
+          ],
+          "disputedElements": [
+            "11.2%"
+          ]
+        },
+        "text": "Ostara European Mid-Market Fund II reported a net IRR since inception of 11.2% as at 31 March 2025.",
+        "tier": "demands",
+        "facts": [
+          {
+            "end": 19,
+            "kind": "name",
+            "shown": {
+              "more": "and 3 more",
+              "shown": [
+                {
+                  "lineId": "L1",
+                  "extract": "Document: Ostara European Mid-Market Fund II fund fact sheet",
+                  "lineAfterId": "L2"
+                },
+                {
+                  "lineId": "L4",
+                  "extract": "OSTARA EUROPEAN MID-MARKET FUND II",
+                  "lineAfterId": "L5",
+                  "lineBeforeId": "L3"
+                },
+                {
+                  "lineId": "L11",
+                  "extract": "Ostara European Mid-Market Fund II (\"Ostara II\" or \"the Fund\") is a 2019 vintage buyout fund investing in control and significant-minority positions in European mid-market companies. The strategy concentrates on business services, healthcare, and specialised industrials, typically with enterprise values between EUR 75 million and EUR 400 million at entry.",
+                  "lineAfterId": "L12",
+                  "lineBeforeId": "L10"
+                }
+              ],
+              "countOnly": false,
+              "occurrenceCount": 6
+            },
+            "start": 0,
+            "lineId": "L1",
+            "status": "matched",
+            "extract": "Document: Ostara European Mid-Market Fund II fund fact sheet",
+            "lineGap": false,
+            "surface": "Ostara European Mid",
+            "lineAfterId": "L2",
+            "occurrences": [
+              {
+                "lineId": "L1",
+                "extract": "Document: Ostara European Mid-Market Fund II fund fact sheet",
+                "lineAfterId": "L2"
+              },
+              {
+                "lineId": "L4",
+                "extract": "OSTARA EUROPEAN MID-MARKET FUND II",
+                "lineAfterId": "L5",
+                "lineBeforeId": "L3"
+              },
+              {
+                "lineId": "L11",
+                "extract": "Ostara European Mid-Market Fund II (\"Ostara II\" or \"the Fund\") is a 2019 vintage buyout fund investing in control and significant-minority positions in European mid-market companies. The strategy concentrates on business services, healthcare, and specialised industrials, typically with enterprise values between EUR 75 million and EUR 400 million at entry.",
+                "lineAfterId": "L12",
+                "lineBeforeId": "L10"
+              },
+              {
+                "lineId": "L37",
+                "extract": "Document: Ostara European Mid-Market Fund II quarterly performance report",
+                "lineAfterId": "L38",
+                "lineBeforeId": "L36"
+              },
+              {
+                "lineId": "L40",
+                "extract": "OSTARA EUROPEAN MID-MARKET FUND II",
+                "lineAfterId": "L41",
+                "lineBeforeId": "L39"
+              },
+              {
+                "lineId": "L48",
+                "extract": "This report sets out the Fund's performance for the quarter ended 31 March 2025. Ostara European Mid-Market Fund II is a 2019 vintage European mid-market buyout fund. Figures below are as at the period end unless stated otherwise.",
+                "lineAfterId": "L49",
+                "lineBeforeId": "L47"
+              }
+            ],
+            "benchmarkCard": null,
+            "occurrenceCount": 6
+          },
+          {
+            "end": 34,
+            "kind": "name",
+            "shown": {
+              "more": "and 3 more",
+              "shown": [
+                {
+                  "lineId": "L1",
+                  "extract": "Document: Ostara European Mid-Market Fund II fund fact sheet",
+                  "lineAfterId": "L2"
+                },
+                {
+                  "lineId": "L4",
+                  "extract": "OSTARA EUROPEAN MID-MARKET FUND II",
+                  "lineAfterId": "L5",
+                  "lineBeforeId": "L3"
+                },
+                {
+                  "lineId": "L11",
+                  "extract": "Ostara European Mid-Market Fund II (\"Ostara II\" or \"the Fund\") is a 2019 vintage buyout fund investing in control and significant-minority positions in European mid-market companies. The strategy concentrates on business services, healthcare, and specialised industrials, typically with enterprise values between EUR 75 million and EUR 400 million at entry.",
+                  "lineAfterId": "L12",
+                  "lineBeforeId": "L10"
+                }
+              ],
+              "countOnly": false,
+              "occurrenceCount": 6
+            },
+            "start": 20,
+            "lineId": "L1",
+            "status": "matched",
+            "extract": "Document: Ostara European Mid-Market Fund II fund fact sheet",
+            "lineGap": false,
+            "surface": "Market Fund II",
+            "lineAfterId": "L2",
+            "occurrences": [
+              {
+                "lineId": "L1",
+                "extract": "Document: Ostara European Mid-Market Fund II fund fact sheet",
+                "lineAfterId": "L2"
+              },
+              {
+                "lineId": "L4",
+                "extract": "OSTARA EUROPEAN MID-MARKET FUND II",
+                "lineAfterId": "L5",
+                "lineBeforeId": "L3"
+              },
+              {
+                "lineId": "L11",
+                "extract": "Ostara European Mid-Market Fund II (\"Ostara II\" or \"the Fund\") is a 2019 vintage buyout fund investing in control and significant-minority positions in European mid-market companies. The strategy concentrates on business services, healthcare, and specialised industrials, typically with enterprise values between EUR 75 million and EUR 400 million at entry.",
+                "lineAfterId": "L12",
+                "lineBeforeId": "L10"
+              },
+              {
+                "lineId": "L37",
+                "extract": "Document: Ostara European Mid-Market Fund II quarterly performance report",
+                "lineAfterId": "L38",
+                "lineBeforeId": "L36"
+              },
+              {
+                "lineId": "L40",
+                "extract": "OSTARA EUROPEAN MID-MARKET FUND II",
+                "lineAfterId": "L41",
+                "lineBeforeId": "L39"
+              },
+              {
+                "lineId": "L48",
+                "extract": "This report sets out the Fund's performance for the quarter ended 31 March 2025. Ostara European Mid-Market Fund II is a 2019 vintage European mid-market buyout fund. Figures below are as at the period end unless stated otherwise.",
+                "lineAfterId": "L49",
+                "lineBeforeId": "L47"
+              }
+            ],
+            "benchmarkCard": null,
+            "occurrenceCount": 6
+          },
+          {
+            "end": 53,
+            "kind": "name",
+            "shown": {
+              "more": "and 1 more",
+              "shown": [
+                {
+                  "lineId": "L23",
+                  "extract": "Net IRR since inception                              11.2%",
+                  "lineAfterId": "L24",
+                  "lineBeforeId": "L22"
+                },
+                {
+                  "lineId": "L24",
+                  "extract": "Gross IRR since inception                            14.1%",
+                  "lineAfterId": "L25",
+                  "lineBeforeId": "L23"
+                },
+                {
+                  "lineId": "L28",
+                  "extract": "Returns are presented net of management fees, carried interest, and Fund-level expenses, in euro. Gross IRR is shown before those items. Past performance is not a guide to future results.",
+                  "lineAfterId": "L29",
+                  "lineBeforeId": "L27"
+                }
+              ],
+              "countOnly": false,
+              "occurrenceCount": 4
+            },
+            "start": 50,
+            "lineId": "L23",
+            "status": "matched",
+            "extract": "Net IRR since inception                              11.2%",
+            "lineGap": false,
+            "surface": "IRR",
+            "lineAfterId": "L24",
+            "occurrences": [
+              {
+                "lineId": "L23",
+                "extract": "Net IRR since inception                              11.2%",
+                "lineAfterId": "L24",
+                "lineBeforeId": "L22"
+              },
+              {
+                "lineId": "L24",
+                "extract": "Gross IRR since inception                            14.1%",
+                "lineAfterId": "L25",
+                "lineBeforeId": "L23"
+              },
+              {
+                "lineId": "L28",
+                "extract": "Returns are presented net of management fees, carried interest, and Fund-level expenses, in euro. Gross IRR is shown before those items. Past performance is not a guide to future results.",
+                "lineAfterId": "L29",
+                "lineBeforeId": "L27"
+              },
+              {
+                "lineId": "L51",
+                "extract": "Net IRR since inception was 12.4%. Gross IRR since inception was 15.0%. TVPI was 1.51x and DPI was 0.43x. Returns are presented in euro, net of Fund-level fees and carry unless labelled gross.",
+                "lineAfterId": "L52",
+                "lineBeforeId": "L50"
+              }
+            ],
+            "lineBeforeId": "L22",
+            "benchmarkCard": null,
+            "occurrenceCount": 4
+          },
+          {
+            "end": 78,
+            "kind": "figure",
+            "shown": {
+              "more": null,
+              "shown": [
+                {
+                  "lineId": "L23",
+                  "extract": "Net IRR since inception                              11.2%",
+                  "lineAfterId": "L24",
+                  "lineBeforeId": "L22"
+                }
+              ],
+              "countOnly": false,
+              "occurrenceCount": 1
+            },
+            "start": 73,
+            "lineId": "L23",
+            "status": "matched_disputed",
+            "extract": "Net IRR since inception                              11.2%",
+            "lineGap": false,
+            "surface": "11.2%",
+            "lineAfterId": "L24",
+            "occurrences": [
+              {
+                "lineId": "L23",
+                "extract": "Net IRR since inception                              11.2%",
+                "lineAfterId": "L24",
+                "lineBeforeId": "L22"
+              }
+            ],
+            "lineBeforeId": "L22",
+            "benchmarkCard": null,
+            "occurrenceCount": 1
+          },
+          {
+            "end": 98,
+            "kind": "date",
+            "shown": {
+              "more": null,
+              "shown": [],
+              "countOnly": true,
+              "occurrenceCount": 9
+            },
+            "start": 85,
+            "lineId": "L3",
+            "status": "matched",
+            "extract": "Date: 31 March 2025",
+            "lineGap": false,
+            "surface": "31 March 2025",
+            "lineAfterId": "L4",
+            "occurrences": [
+              {
+                "lineId": "L3",
+                "extract": "Date: 31 March 2025",
+                "lineAfterId": "L4",
+                "lineBeforeId": "L2"
+              },
+              {
+                "lineId": "L6",
+                "extract": "As at 31 March 2025",
+                "lineAfterId": "L7",
+                "lineBeforeId": "L5"
+              },
+              {
+                "lineId": "L7",
+                "extract": "Period: quarter ended 31 March 2025",
+                "lineAfterId": "L8",
+                "lineBeforeId": "L6"
+              },
+              {
+                "lineId": "L30",
+                "extract": "The Fund held 34 portfolio companies as at 31 March 2025. Sector mix by NAV is approximately 38% business services, 31% healthcare, and 31% specialised industrials. The five largest positions together represent 42% of NAV.",
+                "lineAfterId": "L31",
+                "lineBeforeId": "L29"
+              },
+              {
+                "lineId": "L36",
+                "extract": "This document is a summary of Fund terms and performance as at 31 March 2025. It does not constitute an offer to sell, or a solicitation of an offer to buy, any interest in the Fund.",
+                "lineAfterId": "L37",
+                "lineBeforeId": "L35"
+              },
+              {
+                "lineId": "L39",
+                "extract": "Date: 31 March 2025",
+                "lineAfterId": "L40",
+                "lineBeforeId": "L38"
+              },
+              {
+                "lineId": "L42",
+                "extract": "As at 31 March 2025",
+                "lineAfterId": "L43",
+                "lineBeforeId": "L41"
+              },
+              {
+                "lineId": "L43",
+                "extract": "Period: quarter ended 31 March 2025",
+                "lineAfterId": "L44",
+                "lineBeforeId": "L42"
+              },
+              {
+                "lineId": "L48",
+                "extract": "This report sets out the Fund's performance for the quarter ended 31 March 2025. Ostara European Mid-Market Fund II is a 2019 vintage European mid-market buyout fund. Figures below are as at the period end unless stated otherwise.",
+                "lineAfterId": "L49",
+                "lineBeforeId": "L47"
+              }
+            ],
+            "lineBeforeId": "L2",
+            "benchmarkCard": null,
+            "occurrenceCount": 9
+          }
+        ],
+        "index": 0,
+        "wordingLine": null,
+        "sentenceLabel": "Conflicts with the source",
+        "sentenceState": "conflicts",
+        "displayVerdict": "conflict"
+      },
+      {
+        "note": {
+          "text": "The fact sheet gives total commitments as EUR 1.2 billion and the quarterly performance report gives EUR 1.25 billion; the sentence says EUR 1.3 billion, which matches neither. Check which figure is final.",
+          "bucket": "conflicts",
+          "completion": "none",
+          "documentValues": [
+            {
+              "value": "EUR 1.2 billion",
+              "document": "Ostara European Mid-Market Fund II fund fact sheet"
+            },
+            {
+              "value": "EUR 1.25 billion",
+              "document": "Ostara European Mid-Market Fund II quarterly performance report"
+            }
+          ],
+          "disputedIndices": [
+            1
+          ],
+          "disputedElements": [
+            "EUR 1.3 billion"
+          ]
+        },
+        "text": "Total commitments were EUR 1.3 billion.",
+        "tier": "demands",
+        "facts": [
+          {
+            "end": 5,
+            "kind": "name",
+            "shown": {
+              "more": null,
+              "shown": [
+                {
+                  "lineId": "L14",
+                  "extract": "Total commitments                                    EUR 1.2 billion",
+                  "lineAfterId": "L15",
+                  "lineBeforeId": "L13"
+                },
+                {
+                  "lineId": "L50",
+                  "extract": "Total commitments stood at EUR 1.25 billion. Fund NAV was EUR 812 million. The Fund held 36 portfolio companies at quarter end, spanning business services, healthcare, and specialised industrials.",
+                  "lineAfterId": "L51",
+                  "lineBeforeId": "L49"
+                }
+              ],
+              "countOnly": false,
+              "occurrenceCount": 2
+            },
+            "start": 0,
+            "lineId": "L14",
+            "status": "matched",
+            "extract": "Total commitments                                    EUR 1.2 billion",
+            "lineGap": false,
+            "surface": "Total",
+            "lineAfterId": "L15",
+            "occurrences": [
+              {
+                "lineId": "L14",
+                "extract": "Total commitments                                    EUR 1.2 billion",
+                "lineAfterId": "L15",
+                "lineBeforeId": "L13"
+              },
+              {
+                "lineId": "L50",
+                "extract": "Total commitments stood at EUR 1.25 billion. Fund NAV was EUR 812 million. The Fund held 36 portfolio companies at quarter end, spanning business services, healthcare, and specialised industrials.",
+                "lineAfterId": "L51",
+                "lineBeforeId": "L49"
+              }
+            ],
+            "lineBeforeId": "L13",
+            "benchmarkCard": null,
+            "occurrenceCount": 2
+          },
+          {
+            "end": 38,
+            "kind": "figure",
+            "shown": {
+              "more": null,
+              "shown": [
+                {
+                  "lineId": "L50",
+                  "extract": "Total commitments stood at EUR 1.25 billion. Fund NAV was EUR 812 million. The Fund held 36 portfolio companies at quarter end, spanning business services, healthcare, and specialised industrials.",
+                  "lineAfterId": "L51",
+                  "lineBeforeId": "L49"
+                }
+              ],
+              "countOnly": false,
+              "occurrenceCount": 1
+            },
+            "start": 23,
+            "lineId": "L50",
+            "status": "matched_disputed",
+            "extract": "Total commitments stood at EUR 1.25 billion. Fund NAV was EUR 812 million. The Fund held 36 portfolio companies at quarter end, spanning business services, healthcare, and specialised industrials.",
+            "lineGap": false,
+            "surface": "EUR 1.3 billion",
+            "lineAfterId": "L51",
+            "occurrences": [
+              {
+                "lineId": "L50",
+                "extract": "Total commitments stood at EUR 1.25 billion. Fund NAV was EUR 812 million. The Fund held 36 portfolio companies at quarter end, spanning business services, healthcare, and specialised industrials.",
+                "lineAfterId": "L51",
+                "lineBeforeId": "L49"
+              }
+            ],
+            "lineBeforeId": "L49",
+            "benchmarkCard": null,
+            "occurrenceCount": 1
+          }
+        ],
+        "index": 1,
+        "wordingLine": null,
+        "sentenceLabel": "Conflicts with the source",
+        "sentenceState": "conflicts",
+        "displayVerdict": "conflict"
+      },
+      {
+        "note": {
+          "text": "Both the fact sheet and quarterly report describe Ostara European Mid-Market Fund II as a 2019 vintage fund, in line with the sentence.",
+          "bucket": "none",
+          "completion": "none",
+          "documentValues": [
+            {
+              "value": "2019 vintage",
+              "document": "Ostara European Mid-Market Fund II fund fact sheet"
+            },
+            {
+              "value": "2019 vintage",
+              "document": "Ostara European Mid-Market Fund II quarterly performance report"
+            }
+          ],
+          "disputedIndices": [],
+          "disputedElements": []
+        },
+        "text": "The fund is a 2019 vintage.",
+        "tier": "quiet",
+        "facts": [
+          {
+            "end": 3,
+            "kind": "name",
+            "shown": {
+              "more": "and 14 more",
+              "shown": [
+                {
+                  "lineId": "L11",
+                  "extract": "Ostara European Mid-Market Fund II (\"Ostara II\" or \"the Fund\") is a 2019 vintage buyout fund investing in control and significant-minority positions in European mid-market companies. The strategy concentrates on business services, healthcare, and specialised industrials, typically with enterprise values between EUR 75 million and EUR 400 million at entry.",
+                  "lineAfterId": "L12",
+                  "lineBeforeId": "L10"
+                },
+                {
+                  "lineId": "L12",
+                  "extract": "The Fund is advised by Ostara Capital Partners. The investment team is led by Managing Partner Clara Voss and Partner Henrik Dahl.",
+                  "lineAfterId": "L13",
+                  "lineBeforeId": "L11"
+                },
+                {
+                  "lineId": "L17",
+                  "extract": "Geographic focus                                     Western and Northern Europe",
+                  "lineAfterId": "L18",
+                  "lineBeforeId": "L16"
+                }
+              ],
+              "countOnly": false,
+              "occurrenceCount": 17
+            },
+            "start": 0,
+            "lineId": "L11",
+            "status": "matched",
+            "extract": "Ostara European Mid-Market Fund II (\"Ostara II\" or \"the Fund\") is a 2019 vintage buyout fund investing in control and significant-minority positions in European mid-market companies. The strategy concentrates on business services, healthcare, and specialised industrials, typically with enterprise values between EUR 75 million and EUR 400 million at entry.",
+            "lineGap": false,
+            "surface": "The",
+            "lineAfterId": "L12",
+            "occurrences": [
+              {
+                "lineId": "L11",
+                "extract": "Ostara European Mid-Market Fund II (\"Ostara II\" or \"the Fund\") is a 2019 vintage buyout fund investing in control and significant-minority positions in European mid-market companies. The strategy concentrates on business services, healthcare, and specialised industrials, typically with enterprise values between EUR 75 million and EUR 400 million at entry.",
+                "lineAfterId": "L12",
+                "lineBeforeId": "L10"
+              },
+              {
+                "lineId": "L12",
+                "extract": "The Fund is advised by Ostara Capital Partners. The investment team is led by Managing Partner Clara Voss and Partner Henrik Dahl.",
+                "lineAfterId": "L13",
+                "lineBeforeId": "L11"
+              },
+              {
+                "lineId": "L17",
+                "extract": "Geographic focus                                     Western and Northern Europe",
+                "lineAfterId": "L18",
+                "lineBeforeId": "L16"
+              },
+              {
+                "lineId": "L19",
+                "extract": "Management fee                                       1.75% on committed capital during the investment period; 1.50% on invested capital thereafter",
+                "lineAfterId": "L20",
+                "lineBeforeId": "L18"
+              },
+              {
+                "lineId": "L30",
+                "extract": "The Fund held 34 portfolio companies as at 31 March 2025. Sector mix by NAV is approximately 38% business services, 31% healthcare, and 31% specialised industrials. The five largest positions together represent 42% of NAV.",
+                "lineAfterId": "L31",
+                "lineBeforeId": "L29"
+              },
+              {
+                "lineId": "L31",
+                "extract": "Remaining value is concentrated in companies that have completed the first phase of operational work and are now compounding earnings.",
+                "lineAfterId": "L32",
+                "lineBeforeId": "L30"
+              },
+              {
+                "lineId": "L33",
+                "extract": "The Fund reports to the Limited Partner Advisory Committee each quarter. Valuation is prepared by the manager and reviewed by an independent valuation agent. The next LPAC meeting is scheduled for May 2025.",
+                "lineAfterId": "L34",
+                "lineBeforeId": "L32"
+              },
+              {
+                "lineId": "L36",
+                "extract": "This document is a summary of Fund terms and performance as at 31 March 2025. It does not constitute an offer to sell, or a solicitation of an offer to buy, any interest in the Fund.",
+                "lineAfterId": "L37",
+                "lineBeforeId": "L35"
+              },
+              {
+                "lineId": "L48",
+                "extract": "This report sets out the Fund's performance for the quarter ended 31 March 2025. Ostara European Mid-Market Fund II is a 2019 vintage European mid-market buyout fund. Figures below are as at the period end unless stated otherwise.",
+                "lineAfterId": "L49",
+                "lineBeforeId": "L47"
+              },
+              {
+                "lineId": "L50",
+                "extract": "Total commitments stood at EUR 1.25 billion. Fund NAV was EUR 812 million. The Fund held 36 portfolio companies at quarter end, spanning business services, healthcare, and specialised industrials.",
+                "lineAfterId": "L51",
+                "lineBeforeId": "L49"
+              },
+              {
+                "lineId": "L52",
+                "extract": "CASH FLOWS IN THE QUARTER",
+                "lineAfterId": "L53",
+                "lineBeforeId": "L51"
+              },
+              {
+                "lineId": "L53",
+                "extract": "Realised proceeds in the quarter were EUR 48 million, driven by the partial exit of Helvetic Components AG. Distributions to limited partners in the quarter were EUR 41 million. No new platform investment was completed in the period. Follow-on capital of EUR 9 million was deployed across two existing holdings.",
+                "lineAfterId": "L54",
+                "lineBeforeId": "L52"
+              },
+              {
+                "lineId": "L55",
+                "extract": "Earnings across the portfolio were mixed. Healthcare holdings continued to contribute the largest share of NAV. Two industrial positions reported softer order books in the first weeks of the year, which the operating partners are addressing through cost and mix. No portfolio company was written down to nil in the quarter.",
+                "lineAfterId": "L56",
+                "lineBeforeId": "L54"
+              },
+              {
+                "lineId": "L56",
+                "extract": "Helvetic Components remains a core holding after the partial exit. The remaining stake is carried at a valuation consistent with the transaction multiple on the sold slice, after a liquidity discount.",
+                "lineAfterId": "L57",
+                "lineBeforeId": "L55"
+              },
+              {
+                "lineId": "L58",
+                "extract": "NAV of EUR 812 million was prepared by the manager and reviewed by the independent valuation agent. Unrealised investments are held at fair value in accordance with IPEV guidelines. Foreign-exchange translation into euro used period-end rates.",
+                "lineAfterId": "L59",
+                "lineBeforeId": "L57"
+              },
+              {
+                "lineId": "L60",
+                "extract": "The investment period has ended. The team is focused on supporting remaining holdings through the next phase of earnings growth and on orderly realisations where exit conditions are constructive. The next report will cover the quarter ending 30 June 2025.",
+                "lineAfterId": "L61",
+                "lineBeforeId": "L59"
+              },
+              {
+                "lineId": "L62",
+                "extract": "Questions on this report should be directed to ir@ostaracapital.example. This document is for the Fund's limited partners and their advisers only.",
+                "lineBeforeId": "L61"
+              }
+            ],
+            "lineBeforeId": "L10",
+            "benchmarkCard": null,
+            "occurrenceCount": 17
+          },
+          {
+            "end": 18,
+            "kind": "date",
+            "shown": {
+              "more": "and 1 more",
+              "shown": [
+                {
+                  "lineId": "L11",
+                  "extract": "Ostara European Mid-Market Fund II (\"Ostara II\" or \"the Fund\") is a 2019 vintage buyout fund investing in control and significant-minority positions in European mid-market companies. The strategy concentrates on business services, healthcare, and specialised industrials, typically with enterprise values between EUR 75 million and EUR 400 million at entry.",
+                  "lineAfterId": "L12",
+                  "lineBeforeId": "L10"
+                },
+                {
+                  "lineId": "L15",
+                  "extract": "Fund vintage                                         2019",
+                  "lineAfterId": "L16",
+                  "lineBeforeId": "L14"
+                },
+                {
+                  "lineId": "L16",
+                  "extract": "Investment period                                    2019–2024",
+                  "lineAfterId": "L17",
+                  "lineBeforeId": "L15"
+                }
+              ],
+              "countOnly": false,
+              "occurrenceCount": 4
+            },
+            "start": 14,
+            "lineId": "L11",
+            "status": "matched",
+            "extract": "Ostara European Mid-Market Fund II (\"Ostara II\" or \"the Fund\") is a 2019 vintage buyout fund investing in control and significant-minority positions in European mid-market companies. The strategy concentrates on business services, healthcare, and specialised industrials, typically with enterprise values between EUR 75 million and EUR 400 million at entry.",
+            "lineGap": false,
+            "surface": "2019",
+            "lineAfterId": "L12",
+            "occurrences": [
+              {
+                "lineId": "L11",
+                "extract": "Ostara European Mid-Market Fund II (\"Ostara II\" or \"the Fund\") is a 2019 vintage buyout fund investing in control and significant-minority positions in European mid-market companies. The strategy concentrates on business services, healthcare, and specialised industrials, typically with enterprise values between EUR 75 million and EUR 400 million at entry.",
+                "lineAfterId": "L12",
+                "lineBeforeId": "L10"
+              },
+              {
+                "lineId": "L15",
+                "extract": "Fund vintage                                         2019",
+                "lineAfterId": "L16",
+                "lineBeforeId": "L14"
+              },
+              {
+                "lineId": "L16",
+                "extract": "Investment period                                    2019–2024",
+                "lineAfterId": "L17",
+                "lineBeforeId": "L15"
+              },
+              {
+                "lineId": "L48",
+                "extract": "This report sets out the Fund's performance for the quarter ended 31 March 2025. Ostara European Mid-Market Fund II is a 2019 vintage European mid-market buyout fund. Figures below are as at the period end unless stated otherwise.",
+                "lineAfterId": "L49",
+                "lineBeforeId": "L47"
+              }
+            ],
+            "lineBeforeId": "L10",
+            "benchmarkCard": null,
+            "occurrenceCount": 4
+          }
+        ],
+        "index": 2,
+        "wordingLine": null,
+        "sentenceLabel": "Nothing raised",
+        "sentenceState": "nothing_raised",
+        "displayVerdict": "supported_full"
+      },
+      {
+        "note": {
+          "text": "The quarterly performance report gives realised proceeds in the quarter of EUR 48 million, driven by the partial exit of Helvetic Components AG, which supports the sentence.",
+          "bucket": "none",
+          "completion": "none",
+          "documentValues": [
+            {
+              "value": "Realised proceeds in the quarter were EUR 48 million, driven by the partial exit of Helvetic Components AG.",
+              "document": "Ostara European Mid-Market Fund II quarterly performance report"
+            }
+          ],
+          "disputedIndices": [],
+          "disputedElements": []
+        },
+        "text": "Realised proceeds in the quarter were EUR 48 million, driven by the partial exit of Helvetic Components.",
+        "tier": "quiet",
+        "facts": [
+          {
+            "end": 8,
+            "kind": "name",
+            "shown": {
+              "more": null,
+              "shown": [
+                {
+                  "lineId": "L53",
+                  "extract": "Realised proceeds in the quarter were EUR 48 million, driven by the partial exit of Helvetic Components AG. Distributions to limited partners in the quarter were EUR 41 million. No new platform investment was completed in the period. Follow-on capital of EUR 9 million was deployed across two existing holdings.",
+                  "lineAfterId": "L54",
+                  "lineBeforeId": "L52"
+                },
+                {
+                  "lineId": "L58",
+                  "extract": "NAV of EUR 812 million was prepared by the manager and reviewed by the independent valuation agent. Unrealised investments are held at fair value in accordance with IPEV guidelines. Foreign-exchange translation into euro used period-end rates.",
+                  "lineAfterId": "L59",
+                  "lineBeforeId": "L57"
+                }
+              ],
+              "countOnly": false,
+              "occurrenceCount": 2
+            },
+            "start": 0,
+            "lineId": "L53",
+            "status": "matched",
+            "extract": "Realised proceeds in the quarter were EUR 48 million, driven by the partial exit of Helvetic Components AG. Distributions to limited partners in the quarter were EUR 41 million. No new platform investment was completed in the period. Follow-on capital of EUR 9 million was deployed across two existing holdings.",
+            "lineGap": false,
+            "surface": "Realised",
+            "lineAfterId": "L54",
+            "occurrences": [
+              {
+                "lineId": "L53",
+                "extract": "Realised proceeds in the quarter were EUR 48 million, driven by the partial exit of Helvetic Components AG. Distributions to limited partners in the quarter were EUR 41 million. No new platform investment was completed in the period. Follow-on capital of EUR 9 million was deployed across two existing holdings.",
+                "lineAfterId": "L54",
+                "lineBeforeId": "L52"
+              },
+              {
+                "lineId": "L58",
+                "extract": "NAV of EUR 812 million was prepared by the manager and reviewed by the independent valuation agent. Unrealised investments are held at fair value in accordance with IPEV guidelines. Foreign-exchange translation into euro used period-end rates.",
+                "lineAfterId": "L59",
+                "lineBeforeId": "L57"
+              }
+            ],
+            "lineBeforeId": "L52",
+            "benchmarkCard": null,
+            "occurrenceCount": 2
+          },
+          {
+            "end": 52,
+            "kind": "figure",
+            "shown": {
+              "more": null,
+              "shown": [
+                {
+                  "lineId": "L53",
+                  "extract": "Realised proceeds in the quarter were EUR 48 million, driven by the partial exit of Helvetic Components AG. Distributions to limited partners in the quarter were EUR 41 million. No new platform investment was completed in the period. Follow-on capital of EUR 9 million was deployed across two existing holdings.",
+                  "lineAfterId": "L54",
+                  "lineBeforeId": "L52"
+                }
+              ],
+              "countOnly": false,
+              "occurrenceCount": 1
+            },
+            "start": 38,
+            "lineId": "L53",
+            "status": "matched",
+            "extract": "Realised proceeds in the quarter were EUR 48 million, driven by the partial exit of Helvetic Components AG. Distributions to limited partners in the quarter were EUR 41 million. No new platform investment was completed in the period. Follow-on capital of EUR 9 million was deployed across two existing holdings.",
+            "lineGap": false,
+            "surface": "EUR 48 million",
+            "lineAfterId": "L54",
+            "occurrences": [
+              {
+                "lineId": "L53",
+                "extract": "Realised proceeds in the quarter were EUR 48 million, driven by the partial exit of Helvetic Components AG. Distributions to limited partners in the quarter were EUR 41 million. No new platform investment was completed in the period. Follow-on capital of EUR 9 million was deployed across two existing holdings.",
+                "lineAfterId": "L54",
+                "lineBeforeId": "L52"
+              }
+            ],
+            "lineBeforeId": "L52",
+            "benchmarkCard": null,
+            "occurrenceCount": 1
+          },
+          {
+            "end": 104,
+            "kind": "name",
+            "shown": {
+              "more": null,
+              "shown": [
+                {
+                  "lineId": "L53",
+                  "extract": "Realised proceeds in the quarter were EUR 48 million, driven by the partial exit of Helvetic Components AG. Distributions to limited partners in the quarter were EUR 41 million. No new platform investment was completed in the period. Follow-on capital of EUR 9 million was deployed across two existing holdings.",
+                  "lineAfterId": "L54",
+                  "lineBeforeId": "L52"
+                },
+                {
+                  "lineId": "L56",
+                  "extract": "Helvetic Components remains a core holding after the partial exit. The remaining stake is carried at a valuation consistent with the transaction multiple on the sold slice, after a liquidity discount.",
+                  "lineAfterId": "L57",
+                  "lineBeforeId": "L55"
+                }
+              ],
+              "countOnly": false,
+              "occurrenceCount": 2
+            },
+            "start": 84,
+            "lineId": "L53",
+            "status": "matched",
+            "extract": "Realised proceeds in the quarter were EUR 48 million, driven by the partial exit of Helvetic Components AG. Distributions to limited partners in the quarter were EUR 41 million. No new platform investment was completed in the period. Follow-on capital of EUR 9 million was deployed across two existing holdings.",
+            "lineGap": false,
+            "surface": "Helvetic Components",
+            "lineAfterId": "L54",
+            "occurrences": [
+              {
+                "lineId": "L53",
+                "extract": "Realised proceeds in the quarter were EUR 48 million, driven by the partial exit of Helvetic Components AG. Distributions to limited partners in the quarter were EUR 41 million. No new platform investment was completed in the period. Follow-on capital of EUR 9 million was deployed across two existing holdings.",
+                "lineAfterId": "L54",
+                "lineBeforeId": "L52"
+              },
+              {
+                "lineId": "L56",
+                "extract": "Helvetic Components remains a core holding after the partial exit. The remaining stake is carried at a valuation consistent with the transaction multiple on the sold slice, after a liquidity discount.",
+                "lineAfterId": "L57",
+                "lineBeforeId": "L55"
+              }
+            ],
+            "lineBeforeId": "L52",
+            "benchmarkCard": null,
+            "occurrenceCount": 2
+          }
+        ],
+        "index": 3,
+        "wordingLine": null,
+        "sentenceLabel": "Nothing raised",
+        "sentenceState": "nothing_raised",
+        "displayVerdict": "supported_full"
+      }
+    ],
+    "writerFeedback": "The vintage and the quarterly realization point are supported, which leaves the headline performance and fund size as the gating items. To fix: 'Ostara European Mid-Market Fund II reported a net IRR' uses 11.2%, while the quarterly performance report gives 12.4% at the same date; select the final figure and align the sentence to it. 'Total commitments were' gives EUR 1.3 billion, which matches neither the fact sheet at EUR 1.2 billion nor the quarterly report at EUR 1.25 billion; replace with the figure confirmed as final.",
+    "wordingNotesWithheld": 0,
+    "writerFeedbackStatus": "shown"
+  }
+}

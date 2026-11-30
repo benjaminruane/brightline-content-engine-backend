@@ -1,0 +1,70 @@
+{
+  "review": {
+    "review_id": "8879b02f-5f44-463f-9c3b-a60ac11f07f5",
+    "ref": "R-39F7",
+    "updated_at": "2026-11-30T12:19:09.093Z",
+    "lastAnalysedAt": "2026-11-30T12:17:14.080Z",
+    "accountFirstName": "Shanthi"
+  },
+  "s1_stored": {
+    "sentenceState": "conflicts",
+    "disagreementPassages": null,
+    "governancePair": null,
+    "askGoverningSource": null,
+    "actionListLen": 0,
+    "shownReason": "The fund fact sheet gives net IRR since inception of 11.2% as at 31 March 2025, while the quarterly performance report gives 12.4% for the same date. The sentence uses the 11.2% figure; check which is final.",
+    "matchExplanations": [
+      {
+        "classification": "confirmed",
+        "explanation": "The sentence states the net IRR since inception as 11.2% as at 31 March 2025, which matches the source exactly."
+      },
+      {
+        "classification": "conflicting",
+        "explanation": "The sentence reports a net IRR of 11.2%, while the source states a net IRR of 12.4% for the same period. This is a magnitude conflict beyond rounding."
+      }
+    ],
+    "supportSpans": [
+      {
+        "sourceRefId": 0,
+        "classification": "confirmed",
+        "passage": "Net IRR since inception                              11.2%"
+      },
+      {
+        "sourceRefId": 1,
+        "classification": "conflicting",
+        "passage": "Net IRR since inception was 12.4%."
+      }
+    ],
+    "primaryExcerpt": "Net IRR since inception 11.2%"
+  },
+  "s1_replay_pure": {
+    "excerpt": "Net IRR since inception 11.2%",
+    "explainCode": "conflict_suppressed_figure_agrees",
+    "explainValues": {
+      "draftRaw": "11.2%",
+      "sourceRaw": "11.2%"
+    },
+    "status": "unaddressed",
+    "governancePair": null,
+    "disagreementPassages": null
+  },
+  "s2_note": {
+    "sentenceState": "nothing_raised",
+    "askGoverningSource": false,
+    "multiSourceFigures": [
+      {
+        "fig": "EUR 1.25 billion",
+        "name": "quarterly report"
+      },
+      {
+        "fig": "EUR 1.2 billion",
+        "name": "fact sheet"
+      }
+    ],
+    "setBy": {
+      "branch": "b602",
+      "source": "rounding"
+    },
+    "note": "green after B602 rounding — not in red/amber list for step 2"
+  }
+}
