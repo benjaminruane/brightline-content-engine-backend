@@ -61,6 +61,7 @@ function createStore() {
         reviews.set(row.review_id, row);
         return [{ review_id: row.review_id, updated_at: row.updated_at }];
       }
+      if (sql.includes("text_status_events")) return [];
       if (sql.startsWith("delete from review_state")) {
         const row = reviews.get(params[0]);
         if (!row) return [];

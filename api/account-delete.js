@@ -3,7 +3,7 @@ import { applyCors } from "../lib/http/frontend-origins.mjs";
 import { emailIsAdmin, rememberAccount, requireAccount } from "../lib/auth/require-account.mjs";
 import { getSql, respondIfDbFailure } from "../lib/db/client.mjs";
 
-const DELETE_SQL = `
+export const DELETE_SQL = `
 with doomed as (
   select review_id from review_state where account_id = $1
 ),
@@ -22,6 +22,10 @@ gone_feedback as (
 ),
 gone_problems as (
   delete from problem_events where account_id = $1
+  returning id
+),
+gone_status as (
+  delete from text_status_events where account_id = $1
   returning id
 ),
 nulled_spend as (

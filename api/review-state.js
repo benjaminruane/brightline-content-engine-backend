@@ -12,6 +12,8 @@ import {
   validateReviewId,
 } from "../lib/db/review-state.mjs";
 import { stateWithStoredSourceText } from "../lib/persist-source-text.mjs";
+import { listTextStatusEvents, deleteTextStatusEventsForReview } from "../lib/db/text-status-events.mjs";
+import { prepareIncomingSave, textStatusView } from "../lib/text-status.mjs";
 
 function readJsonBody(req) {
   if (req.body && typeof req.body === "object") return req.body;
@@ -34,6 +36,12 @@ function toIso(value) {
   if (value instanceof Date) return value.toISOString();
   if (typeof value === "string") return value;
   return null;
+}
+
+function missingStatusTable(err) {
+  const code = err?.code || err?.cause?.code;
+  const message = String(err?.message || "");
+  return code === "42P01" || (/text_status_events/i.test(message) && /does not exist/i.test(message));
 }
 
 function headerOwnerKey(req) {
@@ -92,15 +100,42 @@ async function handler(req, res) {
       if (result.ok === false && result.reason === "owner_mismatch") {
         return res.status(403).json({ error: "owner_mismatch" });
       }
+      let events = [];
+      try {
+        events = await listTextStatusEvents(sql, { reviewId, ownerKey, accountId: scopedAccountId });
+      } catch (err) {
+        console.error("[text-status] the status log was not read", err?.message || err);
+      }
       return res.status(200).json({
         reviewId: result.reviewId,
         state: result.state,
         updatedAt: toIso(result.updatedAt),
+        textStatus: textStatusView(result.state, events),
       });
     }
 
     if (req.method === "POST") {
-      const state = await stateWithStoredSourceText(body.state);
+      const loaded = await loadReviewState(sql, { reviewId, ownerKey, accountId: scopedAccountId });
+      if (loaded && loaded.ok === false && loaded.reason === "not_found") {
+        return res.status(404).json({ error: "not_found" });
+      }
+      if (loaded && loaded.ok === false && loaded.reason === "owner_mismatch") {
+        return res.status(403).json({ error: "owner_mismatch" });
+      }
+      let events = [];
+      if (loaded && loaded.ok !== false && loaded.state) {
+        try {
+          events = await listTextStatusEvents(sql, { reviewId, ownerKey, accountId: scopedAccountId });
+        } catch (err) {
+          console.error("[text-status] the status log was not read", err?.message || err);
+          if (!missingStatusTable(err)) return res.status(500).json({ error: "text_status_unreadable" });
+        }
+      }
+      const prepared = prepareIncomingSave(loaded?.state, await stateWithStoredSourceText(body.state), events);
+      if (!prepared.ok) {
+        return res.status(409).json({ error: prepared.error, fields: prepared.fields || [] });
+      }
+      const state = prepared.state;
       const result = await saveReviewState(sql, {
         reviewId,
         ownerKey,
@@ -141,6 +176,14 @@ async function handler(req, res) {
     }
 
     const result = await deleteReviewState(sql, { reviewId, ownerKey, accountId: scopedAccountId });
+    if (result.ok !== false) {
+      try {
+        await deleteTextStatusEventsForReview(sql, reviewId);
+      } catch (err) {
+        console.error("[text-status] events for the deleted text were not removed", err?.message || err);
+        if (!missingStatusTable(err)) return res.status(500).json({ error: "text_status_failed" });
+      }
+    }
     if (result.ok === false && result.reason === "not_found") {
       return res.status(404).json({ error: "not_found" });
     }
