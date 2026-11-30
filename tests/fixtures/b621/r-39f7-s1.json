@@ -1,0 +1,99 @@
+{
+  "reviewRef": "R-39F7",
+  "statementIndex": 0,
+  "note": "Ostara example S1 only. Draft matches fact sheet 11.2%; quarterly report gives 12.4%.",
+  "statement": "Ostara European Mid-Market Fund II reported a net IRR since inception of 11.2% as at 31 March 2025.",
+  "sources": [
+    {
+      "index": 0,
+      "name": "Ostara European Mid-Market Fund II fund fact sheet"
+    },
+    {
+      "index": 1,
+      "name": "Ostara European Mid-Market Fund II quarterly performance report"
+    }
+  ],
+  "actionListEntry": {
+    "id": "S0:evidence:conflicting:0",
+    "disposition": "ACTION",
+    "statementId": "0",
+    "statement": "Ostara European Mid-Market Fund II reported a net IRR since inception of 11.2% as at 31 March 2025.",
+    "kind": "evidence",
+    "rule": "conflicting",
+    "thing1": null,
+    "thing1State": "NONE",
+    "thing2": "",
+    "primaryExcerpt": "Net IRR since inception 11.2%",
+    "card": {
+      "stage2SourceFingerprints": [
+        {
+          "sourceIndex": 0,
+          "sourceLabel": "Ostara European Mid-Market Fund II fund fact sheet",
+          "classification": "confirmed",
+          "passage": "Net IRR since inception 11.2%"
+        },
+        {
+          "sourceIndex": 1,
+          "sourceLabel": "Ostara European Mid-Market Fund II quarterly performance report",
+          "classification": "conflicting",
+          "passage": "Net IRR since inception was 12.4%."
+        }
+      ],
+      "supportSpans": [
+        {
+          "sourceRefId": 0,
+          "classification": "confirmed",
+          "passage": "Net IRR since inception                              11.2%"
+        },
+        {
+          "sourceRefId": 1,
+          "classification": "conflicting",
+          "passage": "Net IRR since inception was 12.4%."
+        }
+      ],
+      "primaryExcerpt": "Net IRR since inception 11.2%"
+    },
+    "sort": {
+      "policyPermit": true,
+      "silenceOnCard": false,
+      "rule": "conflicting",
+      "reasonCode": "permitted"
+    }
+  },
+  "singleSourceAgreeing": {
+    "id": "single:evidence:conflicting:0",
+    "disposition": "ACTION",
+    "statementId": "0",
+    "statement": "Ostara European Mid-Market Fund II reported a net IRR since inception of 11.2% as at 31 March 2025.",
+    "kind": "evidence",
+    "rule": "conflicting",
+    "thing1": null,
+    "thing1State": "NONE",
+    "thing2": "",
+    "primaryExcerpt": "Net IRR since inception 11.2%",
+    "card": {
+      "stage2SourceFingerprints": [
+        {
+          "sourceIndex": 0,
+          "sourceLabel": "Ostara European Mid-Market Fund II fund fact sheet",
+          "classification": "confirmed",
+          "passage": "Net IRR since inception 11.2%"
+        }
+      ],
+      "supportSpans": [
+        {
+          "sourceRefId": 0,
+          "classification": "confirmed",
+          "passage": "Net IRR since inception                              11.2%"
+        }
+      ],
+      "primaryExcerpt": "Net IRR since inception 11.2%"
+    },
+    "sort": {
+      "policyPermit": true,
+      "silenceOnCard": false,
+      "rule": "conflicting",
+      "reasonCode": "permitted"
+    }
+  }
+}
