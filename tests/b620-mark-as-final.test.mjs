@@ -234,7 +234,11 @@ describe("B620 mark as final", () => {
     assert.equal(JSON.stringify(db.events[0]), first);
     assert.equal(used.original.textStatus.status, "Final");
     assert.equal(used.state.origin.reviewId, "review_b620_text");
-    assert.equal(used.state.versions[0].meta.actionLabel, 'Started from "The fund raised 12 million", version 1');
+    assert.equal(
+      used.state.versions[0].meta.actionLabel,
+      'Copied from the final text "The fund raised 12 million" (version 1, marked final 1 Dec 2026)'
+    );
+    assert.equal(used.state.origin.markedAt, "2026-12-01T02:00:00.000Z");
     assert.equal(JSON.stringify(state.versions[0].review), reviewJson);
     const moduleText = readFileSync(new URL("../lib/db/text-status-events.mjs", import.meta.url), "utf8");
     assert.equal(/\bupdate\b/i.test(moduleText), false);
@@ -512,19 +516,23 @@ describe("B620 mark as final", () => {
 
   test("the origin line quotes the title, drops end punctuation, and shortens a long title", () => {
     const titled = "The fund held nine assets at the half year.";
+    const marked = WHEN;
     assert.equal(
-      originHistoryLine(titled, 5),
-      'Started from "The fund held nine assets at the half year", version 5'
+      originHistoryLine(titled, 5, marked),
+      'Copied from the final text "The fund held nine assets at the half year" (version 5, marked final 30 Nov 2026)'
     );
     assert.equal(
-      originHistoryLine("The fund held nine assets at the half year", 5),
-      'Started from "The fund held nine assets at the half year", version 5'
+      originHistoryLine("The fund held nine assets at the half year", 5, marked),
+      'Copied from the final text "The fund held nine assets at the half year" (version 5, marked final 30 Nov 2026)'
     );
-    assert.equal(originHistoryLine("Ready?", 2), 'Started from "Ready", version 2');
+    assert.equal(
+      originHistoryLine("Ready?", 2, marked),
+      'Copied from the final text "Ready" (version 2, marked final 30 Nov 2026)'
+    );
     const long = "The fund held nine assets at the half year and reported a further gain after costs.";
-    const line = originHistoryLine(long, 5);
-    assert.equal(line.startsWith('Started from "The fund held nine assets'), true);
-    assert.equal(line.endsWith('...", version 5'), true);
+    const line = originHistoryLine(long, 5, marked);
+    assert.equal(line.startsWith('Copied from the final text "The fund held nine assets'), true);
+    assert.equal(line.endsWith('..." (version 5, marked final 30 Nov 2026)'), true);
     assert.equal(line.includes("after costs"), false);
     const plan = planUseAsNew(
       stateWith([version("v5", titled, reviewOf(0), 5)]),
@@ -541,7 +549,8 @@ describe("B620 mark as final", () => {
         originReviewId: "review_b620_text",
       }
     );
-    assert.equal(plan.created.versions[0].meta.actionLabel, originHistoryLine(titled, 5));
+    assert.equal(plan.created.versions[0].meta.actionLabel, originHistoryLine(titled, 5, WHEN));
+    assert.equal(plan.created.origin.markedAt, WHEN);
   });
 
   test("deleting a text removes its status events, and a failed removal is reported", async () => {
