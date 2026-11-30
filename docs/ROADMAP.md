@@ -1504,16 +1504,19 @@ R3.3 wired `prepareUploadedSourcesForPipeline` into `api/analyse-statements.js`,
 - Org document embeddings: private corpus grounding for long-term projects
 - Knowledge memory retrieval: persistent source library across sessions
 - **Pr13 — Approved-text library** — **unblocked-but-not-built (2026-08-21).** A store exists, but it holds one in-progress review (`review_state`), not a library of past approved texts. Restore shipped without list, picker, or history UI.
+- Persistent library: see claude/idea-approved-text-library.md (project doc). Depends on Mark as final and investment tagging.
 
 ### Analytics & Dashboards (Pre-Enterprise)
 - Writer-facing dashboard: personal QC history, recurring flags, common evidence gaps, quality trends over time
 - Management-facing dashboard: team output volume, QC pass/fail rates, common compliance and editorial issues across the team, coverage by output type
-- Both views still need a session/document store beyond the current one-row autosave buffer. The in-progress review snapshot is persisted (`persist-review-state` / `v8.71.0-review-state-restore`); dashboards and libraries are not.
+- Prerequisites met: Neon persistence (owner_key, created_at, updated_at on every row) and Clerk accounts with Your texts history. Writer dashboard is the next step after Mark as final: Your texts becomes a dashboard with one row per text (title, text type, output type, Writing for, investment, created and updated dates, latest version, Assessment label, word count, cost, status), with search, filter and sort. Management dashboard needs team accounts.
+- Status model: one status field with an append-only change log (actor, time, version). Build Draft, Reviewed, Final now. Reserve Assigned, In review, Approved, Published. A status change is an event, never an overwrite.
 
 ### Quality Score Visualisation (Pre-Enterprise)
 - Radar/web chart displaying quality score across defined axes (e.g. evidence strength, editorial clarity, compliance risk, structural integrity)
 - Requires Quality Scores to be defined and implemented first (currently parked in backlog)
 - Intended as a writer-facing tool for understanding draft quality at a glance
+- Interim: the Assessment label (agreed 2026-11-27) serves as the per-text quality column in the dashboard until scores are defined.
 
 ### Enterprise
 - Multi-user accounts: reviewer comments, approvals, link-share
@@ -1522,6 +1525,7 @@ R3.3 wired `prepareUploadedSourcesForPipeline` into `api/analyse-statements.js`,
 - No-public-domain safety setting (compliance mode, non-web search option)
 - Customer tenant deployment / managed hosting
 - Workflow automation: job triggers, job queuing, assignment to writers, post-approval upload to Content Management Systems (CMS connectors will be client-specific; Export Packager is the prerequisite)
+  - Sequence: Mark as final and status log, writer dashboard, reviewer decisions as events, library, Export Packager, teams and approvals, triggers and assignment, push to CMS, connectors and tenant hosting. Constraint: raw source files are never stored server-side; triggers that arrive with sources need blob storage (scoped, deferred) and a deliberate decision. Constraint: the first real client draft reopens the three jurisdiction questions (storage location, reviewer identities, retention).
 
 ---
 
