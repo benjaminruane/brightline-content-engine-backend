@@ -181,6 +181,7 @@ async function handler(req, res) {
         await deleteTextStatusEventsForReview(sql, reviewId);
       } catch (err) {
         console.error("[text-status] events for the deleted text were not removed", err?.message || err);
+        if (!missingStatusTable(err)) return res.status(500).json({ error: "text_status_failed" });
       }
     }
     if (result.ok === false && result.reason === "not_found") {

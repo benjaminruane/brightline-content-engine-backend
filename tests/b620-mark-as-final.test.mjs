@@ -21,6 +21,7 @@ import {
   formatStatusDay,
   guardFinalSave,
   listStatusForRow,
+  originHistoryLine,
   planMark,
   planReopen,
   planUseAsNew,
@@ -77,9 +78,11 @@ function memoryDb() {
   const reviews = new Map();
   const events = [];
   let seq = 1;
-  return {
+  const flags = { failEventDelete: null };
+  const db = {
     reviews,
     events,
+    flags,
     async query(text, params) {
       const sql = text.replace(/\s+/g, " ").trim().toLowerCase();
       if (sql.startsWith("update text_status_events")) throw new Error("events are append-only");
@@ -139,9 +142,25 @@ function memoryDb() {
         events.push(row);
         return [{ id: row.id, created_at: row.created_at }];
       }
+      if (sql.startsWith("delete from review_state")) {
+        reviews.delete(params[0]);
+        return [];
+      }
+      if (sql.startsWith("delete from text_status_events")) {
+        if (flags.failEventDelete) {
+          const err = new Error("status events were not removed");
+          err.code = flags.failEventDelete;
+          throw err;
+        }
+        for (let i = events.length - 1; i >= 0; i -= 1) {
+          if (events[i].review_id === params[0]) events.splice(i, 1);
+        }
+        return [];
+      }
       throw new Error(sql);
     },
   };
+  return db;
 }
 
 function seedReview(db, state, reviewId = "review_b620_text") {
@@ -215,7 +234,7 @@ describe("B620 mark as final", () => {
     assert.equal(JSON.stringify(db.events[0]), first);
     assert.equal(used.original.textStatus.status, "Final");
     assert.equal(used.state.origin.reviewId, "review_b620_text");
-    assert.equal(used.state.versions[0].meta.actionLabel, "Started from The fund raised 12 million., version 1");
+    assert.equal(used.state.versions[0].meta.actionLabel, 'Started from "The fund raised 12 million", version 1');
     assert.equal(JSON.stringify(state.versions[0].review), reviewJson);
     const moduleText = readFileSync(new URL("../lib/db/text-status-events.mjs", import.meta.url), "utf8");
     assert.equal(/\bupdate\b/i.test(moduleText), false);
@@ -392,6 +411,176 @@ describe("B620 mark as final", () => {
     assert.equal(res.statusCode, 409);
     assert.equal(res.body.error, "final_locked");
     assert.equal(JSON.stringify(db.reviews.get("review_b620_text").state.versions[0].review), stored);
+    delete process.env.AUTH_MODE;
+  });
+
+  test("a source change on a final text is rejected and allowed after reopen", async () => {
+    const sources = [{ id: "s1", name: "Memo.pdf", text: "Extracted memo.", role: "facts", description: "The memo." }];
+    const db = memoryDb();
+    const state = stateWith([version("v1", "The fund raised 12 million.", reviewOf(0))], { sources });
+    seedReview(db, state);
+    const args = {
+      reviewId: "review_b620_text",
+      ownerKey: "owner_key_b620",
+      accountId: "user_b620",
+      actorId: "user_b620",
+    };
+    await markTextFinal(db, { ...args, versionId: "v1", createdAt: WHEN });
+    const markedEvents = appendStatusEvent([], {
+      action: "mark_final",
+      versionId: "v1",
+      reviewCode: "reviewed_clear",
+      redCount: 0,
+      createdAt: WHEN,
+    }).events;
+    assert.equal(guardFinalSave(state, { ...state, sources: [{ ...sources[0], description: "A different memo." }] }, markedEvents).ok, false);
+    assert.equal(guardFinalSave(state, { ...state, sources: [] }, markedEvents).fields.includes("sources"), true);
+    assert.equal(guardFinalSave(state, {
+      ...state,
+      sources: [...sources, { id: "s2", name: "Other.pdf", text: "More.", role: "context" }],
+    }, markedEvents).ok, false);
+    assert.equal(guardFinalSave(state, { ...state, sources: [{ ...sources[0], text: "Different extract." }] }, markedEvents).ok, false);
+    setSqlOverrideForTests(db);
+    setSessionReaderForTests(() => ({ accountId: "user_b620", email: "b@example.com", name: "Bea" }));
+    process.env.AUTH_MODE = "on";
+    const changedRole = {
+      ...state,
+      sources: [{ ...sources[0], role: "context" }],
+    };
+    const locked = {
+      statusCode: 200,
+      body: null,
+      setHeader() {},
+      status(code) { this.statusCode = code; return this; },
+      json(body) { this.body = body; return this; },
+      end() { return this; },
+    };
+    await reviewHandler({
+      method: "POST",
+      headers: { authorization: "Bearer t", "x-owner-key": "owner_key_b620", origin: "http://localhost:5173" },
+      body: { reviewId: "review_b620_text", state: changedRole },
+    }, locked);
+    assert.equal(locked.statusCode, 409);
+    assert.equal(locked.body.error, "final_locked");
+    assert.equal(locked.body.fields.includes("sources"), true);
+    assert.equal(db.reviews.get("review_b620_text").state.sources[0].role, "facts");
+    const extraFile = { ...state, sources: [{ ...sources[0], contentBase64: "AAAA" }] };
+    assert.equal(guardFinalSave(state, extraFile, markedEvents).ok, true);
+    await reopenText(db, { ...args, createdAt: LATER });
+    const opened = {
+      statusCode: 200,
+      body: null,
+      setHeader() {},
+      status(code) { this.statusCode = code; return this; },
+      json(body) { this.body = body; return this; },
+      end() { return this; },
+    };
+    await reviewHandler({
+      method: "POST",
+      headers: { authorization: "Bearer t", "x-owner-key": "owner_key_b620", origin: "http://localhost:5173" },
+      body: { reviewId: "review_b620_text", state: changedRole },
+    }, opened);
+    assert.equal(opened.statusCode, 200);
+    assert.equal(db.reviews.get("review_b620_text").state.sources[0].role, "context");
+    delete process.env.AUTH_MODE;
+  });
+
+  test("the origin line quotes the title, drops end punctuation, and shortens a long title", () => {
+    const titled = "The fund held nine assets at the half year.";
+    assert.equal(
+      originHistoryLine(titled, 5),
+      'Started from "The fund held nine assets at the half year", version 5'
+    );
+    assert.equal(
+      originHistoryLine("The fund held nine assets at the half year", 5),
+      'Started from "The fund held nine assets at the half year", version 5'
+    );
+    assert.equal(originHistoryLine("Ready?", 2), 'Started from "Ready", version 2');
+    const long = "The fund held nine assets at the half year and reported a further gain after costs.";
+    const line = originHistoryLine(long, 5);
+    assert.equal(line.startsWith('Started from "The fund held nine assets'), true);
+    assert.equal(line.endsWith('...", version 5'), true);
+    assert.equal(line.includes("after costs"), false);
+    const plan = planUseAsNew(
+      stateWith([version("v5", titled, reviewOf(0), 5)]),
+      appendStatusEvent([], {
+        action: "mark_final",
+        versionId: "v5",
+        reviewCode: "reviewed_clear",
+        redCount: 0,
+        createdAt: WHEN,
+      }).events,
+      {
+        newReviewId: "nt0123456789abcdef0123456789abcdef",
+        createdAt: LATER,
+        originReviewId: "review_b620_text",
+      }
+    );
+    assert.equal(plan.created.versions[0].meta.actionLabel, originHistoryLine(titled, 5));
+  });
+
+  test("deleting a text removes its status events, and a failed removal is reported", async () => {
+    const db = memoryDb();
+    const state = stateWith([version("v1", "The fund raised 12 million.", reviewOf(0))]);
+    seedReview(db, state);
+    await markTextFinal(db, {
+      reviewId: "review_b620_text",
+      ownerKey: "owner_key_b620",
+      accountId: "user_b620",
+      actorId: "user_b620",
+      versionId: "v1",
+      createdAt: WHEN,
+    });
+    setSqlOverrideForTests(db);
+    setSessionReaderForTests(() => ({ accountId: "user_b620", email: "b@example.com", name: "Bea" }));
+    process.env.AUTH_MODE = "on";
+    const res = () => ({
+      statusCode: 200,
+      body: null,
+      setHeader() {},
+      status(code) { this.statusCode = code; return this; },
+      json(body) { this.body = body; return this; },
+      end() { return this; },
+    });
+    const gone = res();
+    await reviewHandler({
+      method: "DELETE",
+      headers: { authorization: "Bearer t", "x-owner-key": "owner_key_b620", origin: "http://localhost:5173" },
+      query: { reviewId: "review_b620_text" },
+    }, gone);
+    assert.equal(gone.statusCode, 204);
+    assert.equal(db.reviews.has("review_b620_text"), false);
+    assert.equal(db.events.length, 0);
+
+    seedReview(db, state);
+    await markTextFinal(db, {
+      reviewId: "review_b620_text",
+      ownerKey: "owner_key_b620",
+      accountId: "user_b620",
+      actorId: "user_b620",
+      versionId: "v1",
+      createdAt: WHEN,
+    });
+    db.flags.failEventDelete = "42P01";
+    const missing = res();
+    await reviewHandler({
+      method: "DELETE",
+      headers: { authorization: "Bearer t", "x-owner-key": "owner_key_b620", origin: "http://localhost:5173" },
+      query: { reviewId: "review_b620_text" },
+    }, missing);
+    assert.equal(missing.statusCode, 204);
+    db.flags.failEventDelete = "XX000";
+    seedReview(db, state);
+    const failed = res();
+    await reviewHandler({
+      method: "DELETE",
+      headers: { authorization: "Bearer t", "x-owner-key": "owner_key_b620", origin: "http://localhost:5173" },
+      query: { reviewId: "review_b620_text" },
+    }, failed);
+    assert.equal(failed.statusCode, 500);
+    assert.equal(failed.body.error, "text_status_failed");
+    assert.equal(db.reviews.has("review_b620_text"), false);
+    assert.equal(db.events.length > 0, true);
     delete process.env.AUTH_MODE;
   });
 });
