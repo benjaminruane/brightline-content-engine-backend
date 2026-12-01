@@ -33,6 +33,7 @@ import {
   getEventTypeLabel,
 } from "../lib/event-type.js";
 import { buildBasePrompt } from "../lib/prompt-library/index.js";
+import { fullDate } from "../lib/style-guide/principles.mjs";
 import { lengthAllowanceWords, lengthFloorWords, outputTypeWordCeiling, sourcesCannotSupportLength } from "../lib/prompt-library/outputTypeGuidance.js";
 import { omitDatelineWhenSourceHasBoth } from "../lib/press-dateline.mjs";
 import { draftHouseStyleReport } from "../lib/qc/draft-house-style.mjs";
@@ -678,13 +679,15 @@ async function handler(req, res) {
       : "";
     const systemContent = [ceilingLine, basePromptText].filter(Boolean).join("\n\n");
 
+    const dayLabel = fullDate(safeTransactionDate);
+    const dayInput = dayLabel ? `\nTransaction date: ${dayLabel.day} ${dayLabel.monthName} ${dayLabel.year}` : "";
     const userPrompt = `
 You are generating a draft. Follow the style guide.
 
 Inputs:
 Title: ${safeTitle || "(none)"}
 Notes: ${safeNotes || "(none)"}
-Scenario: ${safeScenario || "(none)"}
+Scenario: ${safeScenario || "(none)"}${dayInput}
 Output type: ${outputType}
 Visibility: ${visibility}
 Version type: ${safeVersionType || "(none)"}

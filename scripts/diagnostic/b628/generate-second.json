@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "ok": true,
+  "error": "",
+  "transactionDate": "12 November 2026",
+  "opening": "In November 2026, the firm agreed a new direct investment of USD 10 million in Ostara.",
+  "draftText": "In November 2026, the firm agreed a new direct investment of USD 10 million in Ostara. The commitment adds a new portfolio company and reflects the firm's strategy of deploying capital through direct investments alongside fund commitments.",
+  "llmSpend": {
+    "calls": 1,
+    "inputTokens": 5145,
+    "cachedInputTokens": 1408,
+    "outputTokens": 172,
+    "costUsd": 0.00656725,
+    "unpricedCalls": 0,
+    "unpricedModels": [],
+    "byModel": {
+      "openai/gpt-5.1-2025-11-13": {
+        "calls": 1,
+        "inputTokens": 5145,
+        "cachedInputTokens": 1408,
+        "outputTokens": 172,
+        "costUsd": 0.00656725,
+        "unpricedCalls": 0
+      }
+    }
+  },
+  "estimateUsd": 0.011359
+}
