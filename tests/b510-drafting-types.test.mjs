@@ -6,6 +6,7 @@ import { test } from "vitest";
 import { CONTEXT_SOURCE_LINE, composeLayers } from "../lib/prompt-library/compose.mjs";
 import { HOUSE_RULES_PARAGRAPHS, houseRulesForEvent } from "../lib/prompt-library/house-rules.mjs";
 import { TEXT_TYPE_MODULES } from "../lib/prompt-library/text-types/index.mjs";
+import { fullDate, opensWithDate } from "../lib/style-guide/principles.mjs";
 import { parseSummarizeResponse, textTypeForSummary } from "../lib/source-summary.mjs";
 
 const OLD_SOURCE_ROLES_LINE =
@@ -134,9 +135,21 @@ test("house rules and the new source-roles line are in the composed prompt", () 
     const prompt = promptFor(fixture);
     const amountMayStay = fixture.textType === "NEW_DIRECT_INVESTMENT" || fixture.textType === "ADD_ON_DIRECT_INVESTMENT";
     const paragraphs = amountMayStay
-      ? houseRulesForEvent(fixture.textType).split("\n\n")
+      ? houseRulesForEvent(fixture.textType).split("\n- ").slice(1)
       : HOUSE_RULES_PARAGRAPHS;
+    const day = fullDate(fixture.transactionDate);
+    const dayShown = day && opensWithDate(fixture.textType, fixture.outputType)
+      ? `${day.day} ${day.monthName} ${day.year}`
+      : "";
     for (const paragraph of paragraphs) {
+      if (dayShown && paragraph.includes("Open with the month and year from the transaction date field")) {
+        assert.equal(
+          prompt.includes(`The transaction date is ${dayShown}. Open with that day where it reads naturally, as in On ${dayShown}, we agreed.`),
+          true,
+          fixture.textType,
+        );
+        continue;
+      }
       assert.equal(prompt.includes(paragraph), true, fixture.textType);
     }
     assert.equal(prompt.includes("or the size of the firm's own investment"), !amountMayStay, fixture.textType);
