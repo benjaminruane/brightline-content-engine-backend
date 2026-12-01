@@ -215,6 +215,8 @@ async function main() {
   if (estimate.twoPasses.usd > CEILING_USD) {
     throw new Error(`Estimate USD ${estimate.twoPasses.usd} is above ${CEILING_USD}. Not spending.`);
   }
+  const { armSpendCap } = await import("../lib/cost-guard.mjs");
+  armSpendCap(CEILING_USD);
 
   const { runPipelineV4 } = await import("../../../lib/qc/pipeline-v4/index.mjs");
   const { isLlmCacheEnabled } = await import("../../../lib/qc/llm-cache.mjs");

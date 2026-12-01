@@ -24,6 +24,8 @@ const ANSWERS = path.join(__dirname, "second-look.json");
 const NOTES = path.join(__dirname, "NOTES.md");
 const MODEL = "claude-opus-4-7";
 const CEILING = 5;
+const { armSpendCap } = await import("../lib/cost-guard.mjs");
+armSpendCap(CEILING);
 const ANSWERS_ALLOWED = new Set(["conflicts", "beyond", "none"]);
 
 const QUESTION = `A note filed as a wording difference is below. It describes a difference between a draft sentence and the source.

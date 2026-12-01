@@ -1,6 +1,7 @@
 /**
  * B629. Save one review for each example that has a draft.
- * Stops if the estimate is over USD 1.00. Never runs the long 3i PDF.
+ * Estimates about USD 0.37 per 100 draft words. Stops if that is over the ceiling
+ * (USD 1.00 unless B629_SPEND_CAP is set). Never runs the long 3i PDF.
  *
  *   node scripts/diagnostic/b629/save-example-reviews.mjs
  */
@@ -12,7 +13,7 @@ import { loadLocalEnvFiles } from "../lib/env.mjs";
 loadLocalEnvFiles({ liveMeasurement: true });
 process.env.AUTH_MODE = "off";
 
-const { estimateReviewCostUsd } = await import("../../../lib/qc/review-cost-warning.mjs");
+const { measuredReviewCostUsd } = await import("../../../lib/qc/review-cost-baseline.mjs");
 const { reviewContentStamp } = await import("../../../lib/examples/review-stamp.mjs");
 const { armSpendCap, disarmSpendCap } = await import("../lib/cost-guard.mjs");
 
@@ -93,10 +94,8 @@ const examples = [
 ];
 
 function estimateOne(example) {
-  const chars = example.sources.reduce((sum, row) => sum + row.text.length, 0) + example.draft.length;
   const words = example.draft.trim().split(/\s+/).filter(Boolean).length;
-  const statementCount = Math.max(1, Math.round(words / 20));
-  return estimateReviewCostUsd({ sourceChars: chars, statementCount });
+  return measuredReviewCostUsd({ draftWords: words });
 }
 
 const estimates = examples.map((example) => ({ id: example.id, usd: estimateOne(example) }));

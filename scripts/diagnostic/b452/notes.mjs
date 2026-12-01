@@ -19,6 +19,8 @@ const RESULT_OUT = path.join(__dirname, "RESULT.md");
 const PAGE_OUT = path.join(__dirname, "../../../docs/design/craft-note-readability.html");
 const PRIOR = path.join(__dirname, "../b450/notes.json");
 const CEILING_USD = 2;
+const { armSpendCap } = await import("../lib/cost-guard.mjs");
+armSpendCap(CEILING_USD);
 const QUOTE_INLINE_MAX = 80;
 const NOTE_MEASURE_CH = 72;
 

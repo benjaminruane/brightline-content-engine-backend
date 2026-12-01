@@ -22,6 +22,8 @@ const { WRITER_FEEDBACK_PROMPT } = await import("../../../lib/qc/reading-contrac
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const OUT = path.join(__dirname, "PROBE.md");
 const CEILING_USD = 1;
+const { armSpendCap } = await import("../lib/cost-guard.mjs");
+armSpendCap(CEILING_USD);
 const IDS = [
   { id: "01", b446: "withheld" },
   { id: "02", b446: "withheld" },

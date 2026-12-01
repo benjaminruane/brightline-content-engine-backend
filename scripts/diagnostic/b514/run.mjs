@@ -229,6 +229,8 @@ async function main() {
     drafts: [],
   };
 
+  const { armSpendCap } = await import("../lib/cost-guard.mjs");
+  armSpendCap(CEILING_USD);
   const generate = (await import("../../../api/generate.js")).default;
   const analyse = (await import("../../../api/analyse-statements.js")).default;
   const { getLlmSpend, resetLlmSpend } = await import("../../../lib/observability.js");

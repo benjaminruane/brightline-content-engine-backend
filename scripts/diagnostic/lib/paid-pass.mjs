@@ -348,6 +348,8 @@ export async function runPaidPass({ dir, label, ceilingUsd = 40, full = false, i
   if (one.usd > ceilingUsd) {
     throw new Error(`Estimate USD ${one.usd} is above ${ceilingUsd}. Not spending.`);
   }
+  const { armSpendCap } = await import("./cost-guard.mjs");
+  armSpendCap(ceilingUsd);
 
   const { runPipelineV4 } = await import("../../../lib/qc/pipeline-v4/index.mjs");
   const { isLlmCacheEnabled } = await import("../../../lib/qc/llm-cache.mjs");

@@ -313,6 +313,8 @@ async function main() {
     process.exit(0);
   }
 
+  const { armSpendCap } = await import("../lib/cost-guard.mjs");
+  armSpendCap(CEILING_USD);
   const generate = (await import("../../../api/generate.js")).default;
   const analyse = (await import("../../../api/analyse-statements.js")).default;
   const summarize = (await import("../../../api/summarize-source.js")).default;

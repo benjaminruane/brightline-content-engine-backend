@@ -19,6 +19,8 @@ const RESULT_OUT = path.join(__dirname, "RESULT.md");
 const PRIOR_NOTES = path.join(__dirname, "../b448/notes.json");
 const PASS = path.join(__dirname, "../b446/pass-1.json");
 const CEILING_USD = 2;
+const { armSpendCap } = await import("../lib/cost-guard.mjs");
+armSpendCap(CEILING_USD);
 
 function show(text) {
   return String(text ?? "").replaceAll("\u2014", "[em dash]").replaceAll("\u2013", "[en dash]");

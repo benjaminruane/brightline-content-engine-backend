@@ -26,6 +26,8 @@ const RESULT_OUT = path.join(__dirname, "RESULT.md");
 const PRIOR = path.join(__dirname, "../b449/notes.json");
 const EARLIER = path.join(__dirname, "../b448/notes.json");
 const CEILING_USD = 2;
+const { armSpendCap } = await import("../lib/cost-guard.mjs");
+armSpendCap(CEILING_USD);
 
 const BRITISH = [
   /\b\w*ise\b/gi,

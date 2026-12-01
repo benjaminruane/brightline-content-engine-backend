@@ -307,6 +307,8 @@ async function main() {
   if (!(remaining > 0)) {
     throw new Error(`No remaining budget (ACCURACY_COST_REMAINING=${remaining}). Stopping.`);
   }
+  const { armSpendCap } = await import("../lib/cost-guard.mjs");
+  armSpendCap(remaining);
 
   const statementsPath = args.statements
     ? path.resolve(args.statements)

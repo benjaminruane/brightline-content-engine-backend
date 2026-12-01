@@ -6,7 +6,8 @@
 
 import { countWords, estimateStatementCount } from "../../../lib/qc/token-estimate.mjs";
 import { estimateReviewCostUsd, tokensSentForReview } from "../../../lib/qc/review-cost-warning.mjs";
-import { setSpendListener } from "../../../lib/observability.js";
+import { measuredReviewCostUsd } from "../../../lib/qc/review-cost-baseline.mjs";
+import { resetGuardSpend, setSpendListener } from "../../../lib/observability.js";
 
 export const DIAGNOSTIC_COST_CAP_USD = 3;
 export const REVIEW_SOURCE_WORD_CAP = 6000;
@@ -116,7 +117,9 @@ export async function guardDiagnosticRequest({
   });
   const chars = resolveChars(list);
   const sent = tokensSentForReview({ sourceChars: chars, statementCount: statements });
-  const costUsd = estimateReviewCostUsd({ sourceChars: chars, statementCount: statements });
+  const costUsd = resolvedKind === "review"
+    ? measuredReviewCostUsd({ statementCount: statements, draftWords: countWords(draft) })
+    : estimateReviewCostUsd({ sourceChars: chars, statementCount: statements });
   const statementWord = statements === 1 ? "statement" : "statements";
   const line = `Estimated cost USD ${costUsd.toFixed(2)} (${sent.tokensSent.toLocaleString("en-GB")} tokens sent, ${statements} ${statementWord}).`;
   console.log(line);
@@ -150,12 +153,19 @@ function resolveChars(list) {
  */
 export function armSpendCap(capUsd) {
   if (!Number.isFinite(capUsd) || capUsd <= 0) throw new Error("cost guard: the cap is missing");
-  setSpendListener((spend) => {
-    const cost = Number(spend?.costUsd) || 0;
-    if (cost <= capUsd) return;
-    const err = new Error(`cost guard: spend USD ${cost.toFixed(2)} passed the cap of USD ${capUsd.toFixed(2)}`);
+  resetGuardSpend();
+  setSpendListener((spent, nextCallUsd = 0) => {
+    const cost = Number(spent?.costUsd) || 0;
+    const next = Number(nextCallUsd) || 0;
+    if (cost + next <= capUsd) return;
+    const nextLine = next > 0
+      ? ` The next call was estimated at USD ${next.toFixed(2)}, which would pass the ceiling of USD ${capUsd.toFixed(2)}. That call was not started.`
+      : ` That is over the ceiling of USD ${capUsd.toFixed(2)}. The next call was not started.`;
+    const message = `Spending guard stopped the run. Spent USD ${cost.toFixed(2)}.${nextLine}`;
+    console.error(message);
+    const err = new Error(message);
     err.code = "cost_cap";
-    err.spend = spend;
+    err.spend = spent;
     throw err;
   });
 }

@@ -19,6 +19,8 @@ const { READING_MODEL, writerJsonSchemaForSpan, writerNote } = await import("../
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const OUT = path.join(__dirname, "notes.json");
 const CEILING_USD = 2;
+const { armSpendCap } = await import("../lib/cost-guard.mjs");
+armSpendCap(CEILING_USD);
 
 function toolBlock(raw) {
   const blocks = Array.isArray(raw?.content) ? raw.content : [];

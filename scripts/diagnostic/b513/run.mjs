@@ -247,6 +247,8 @@ async function main() {
     roles: [],
     drafts: [],
   };
+  const { armSpendCap } = await import("../lib/cost-guard.mjs");
+  armSpendCap(CEILING_USD);
   const suggest = (await import("../../../api/suggest-roles.js")).default;
   const generate = (await import("../../../api/generate.js")).default;
   const analyse = (await import("../../../api/analyse-statements.js")).default;

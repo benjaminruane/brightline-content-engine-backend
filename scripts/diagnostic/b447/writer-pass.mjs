@@ -18,6 +18,8 @@ const { READING_MODEL, writerJsonSchemaForSpan, writerNote } = await import("../
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const OUT = path.join(__dirname, "RESULT.md");
 const CEILING_USD = 5;
+const { armSpendCap } = await import("../lib/cost-guard.mjs");
+armSpendCap(CEILING_USD);
 
 function show(text) {
   return String(text ?? "").replaceAll("\u2014", "[em dash]").replaceAll("\u2013", "[en dash]");
