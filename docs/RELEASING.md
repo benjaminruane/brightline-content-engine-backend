@@ -28,6 +28,7 @@ The first `0.9.0` notes are a draft. Edit them before the first release. Do not 
 ## Before a release
 
 - `npm run verify:ship` in both repos. The release command runs it again.
+- When Review has changed, regenerate the saved example reviews and commit them before the release: `node scripts/diagnostic/b629/save-example-reviews.mjs`. The script stops before any call when its estimate is over USD 1.00, and it stops before the next example when the measured total passes that ceiling. The 1 Dec 2026 run estimated USD 0.79 and measured USD 1.76, so a full regenerate sets `B629_SPEND_CAP` above the last measured total. An admin then sees those reviews. If the stamp no longer matches, the examples start fresh.
 - The end-to-end test set, when it exists. There is not one yet.
 - A five-minute click-through on the preview: Generate, Review, House style, Feedback.
 

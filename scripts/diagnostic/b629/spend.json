@@ -1,0 +1,166 @@
+{
+  "note": "costUsd is meta.llmSpend on each analyse response. The process counter stayed at 0 because spend is kept on the request. List prices every input token at the published input rate.",
+  "stamp": "d5c96470fa39a186",
+  "savedOn": "2026-12-01",
+  "estimates": [
+    {
+      "id": "ostara-quarterly-check",
+      "usd": 0.15
+    },
+    {
+      "id": "harbourline-investor-letter",
+      "usd": 0.49
+    },
+    {
+      "id": "lumio-press-release",
+      "usd": 0.09
+    },
+    {
+      "id": "northwharf-update",
+      "usd": 0.06
+    }
+  ],
+  "estimateTotalUsd": 0.79,
+  "ceilingUsd": 1,
+  "spend": [
+    {
+      "id": "ostara-quarterly-check",
+      "statements": 6,
+      "calls": 50,
+      "inputTokens": 164143,
+      "cachedInputTokens": 87698,
+      "outputTokens": 5101,
+      "listUsd": 0.57758145,
+      "costUsd": 0.39551645,
+      "byModel": {
+        "openai/gpt-4o-2024-08-06": {
+          "calls": 42,
+          "inputTokens": 129143,
+          "cachedInputTokens": 65408,
+          "outputTokens": 3057,
+          "costUsd": 0.2716675,
+          "unpricedCalls": 0
+        },
+        "openai/gpt-4o-mini-2024-07-18": {
+          "calls": 1,
+          "inputTokens": 361,
+          "cachedInputTokens": 0,
+          "outputTokens": 8,
+          "costUsd": 0.000058949999999999996,
+          "unpricedCalls": 0
+        },
+        "anthropic/claude-opus-4-7": {
+          "calls": 7,
+          "inputTokens": 34639,
+          "cachedInputTokens": 22290,
+          "outputTokens": 2036,
+          "costUsd": 0.12378999999999998,
+          "unpricedCalls": 0
+        }
+      }
+    },
+    {
+      "id": "harbourline-investor-letter",
+      "statements": 13,
+      "calls": 121,
+      "inputTokens": 420966,
+      "cachedInputTokens": 217776,
+      "outputTokens": 12519,
+      "listUsd": 1.43726025,
+      "costUsd": 0.95771625,
+      "byModel": {
+        "openai/gpt-4o-2024-08-06": {
+          "calls": 106,
+          "inputTokens": 337485,
+          "cachedInputTokens": 153984,
+          "outputTokens": 8995,
+          "costUsd": 0.7411825000000001,
+          "unpricedCalls": 0
+        },
+        "openai/gpt-4o-mini-2024-07-18": {
+          "calls": 1,
+          "inputTokens": 353,
+          "cachedInputTokens": 0,
+          "outputTokens": 8,
+          "costUsd": 0.00005775,
+          "unpricedCalls": 0
+        },
+        "anthropic/claude-opus-4-7": {
+          "calls": 14,
+          "inputTokens": 83128,
+          "cachedInputTokens": 63792,
+          "outputTokens": 3516,
+          "costUsd": 0.216476,
+          "unpricedCalls": 0
+        }
+      }
+    },
+    {
+      "id": "lumio-press-release",
+      "statements": 6,
+      "calls": 40,
+      "inputTokens": 111648,
+      "cachedInputTokens": 49820,
+      "outputTokens": 3321,
+      "listUsd": 0.40769715,
+      "costUsd": 0.29125115,
+      "byModel": {
+        "openai/gpt-4o-2024-08-06": {
+          "calls": 31,
+          "inputTokens": 83091,
+          "cachedInputTokens": 33152,
+          "outputTokens": 1580,
+          "costUsd": 0.18208749999999999,
+          "unpricedCalls": 0
+        },
+        "openai/gpt-4o-mini-2024-07-18": {
+          "calls": 1,
+          "inputTokens": 391,
+          "cachedInputTokens": 0,
+          "outputTokens": 10,
+          "costUsd": 0.00006465,
+          "unpricedCalls": 0
+        },
+        "anthropic/claude-opus-4-7": {
+          "calls": 8,
+          "inputTokens": 28166,
+          "cachedInputTokens": 16668,
+          "outputTokens": 1731,
+          "costUsd": 0.109099,
+          "unpricedCalls": 0
+        }
+      }
+    },
+    {
+      "id": "northwharf-update",
+      "statements": 2,
+      "calls": 13,
+      "inputTokens": 35684,
+      "cachedInputTokens": 13004,
+      "outputTokens": 1449,
+      "listUsd": 0.1376225,
+      "costUsd": 0.1123845,
+      "byModel": {
+        "openai/gpt-4o-2024-08-06": {
+          "calls": 10,
+          "inputTokens": 25997,
+          "cachedInputTokens": 10240,
+          "outputTokens": 802,
+          "costUsd": 0.0602125,
+          "unpricedCalls": 0
+        },
+        "anthropic/claude-opus-4-7": {
+          "calls": 3,
+          "inputTokens": 9687,
+          "cachedInputTokens": 2764,
+          "outputTokens": 647,
+          "costUsd": 0.052171999999999996,
+          "unpricedCalls": 0
+        }
+      }
+    }
+  ],
+  "calls": 224,
+  "listUsd": 2.56016135,
+  "discountedUsd": 1.75686835
+}
