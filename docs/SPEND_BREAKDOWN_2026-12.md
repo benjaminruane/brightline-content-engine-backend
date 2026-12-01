@@ -197,6 +197,67 @@ Four saved investor-letter reviews on 13 and 14 Nov have the same shape: 380 dra
 
 `b404-note` at 3,920 calls is one finding per statement, plus a retry when the finding is refused (201 calls). It is large because reviews and reruns each pay it per sentence, not because one script was launched 3,920 times on its own.
 
+## 18 Nov spike
+
+The USD 320 was not a provider bill, and it was not a long document. It was two local runs of the v4 review, two minutes apart, with the model stub switched on (`STUB_LLM_USD`). The draft was 49 characters and the source count was 0. Eight of the calls recorded 0 input tokens, 0 cached tokens, and 4,000,000 output tokens. At the gpt-4o output price of USD 10 per million, that is USD 40 a call, which is the stub amount. Six more calls on the second run recorded zeros, which is what the stub does after the first charge inside one request. Langfuse stored the invented usage, so the dollars sit in the month total. No provider was called.
+
+The account id on those traces is not in the accounts table in the live database or the preview database. Both sign-in instances (production, and the development instance used by preview) could not be queried from this machine: no Clerk secret is stored here, and the Vercel token in `.env.local` is expired. The id is not matched to any known account.
+
+The generation list returned 14 of the account's 16 observations for the month. Those 14 hold the entire USD 320. The other two cost nothing and were not in the generation list. Every generation is trace name `qc-run`, model `gpt-4o-2024-08-06`, pipeline v4, output type reporting commentary, statement index 0, and `stub: true`. The service name is `unknown_service:node`, and the account's environment aggregate is `default`, which is what the SDK uses when `LANGFUSE_TRACING_ENVIRONMENT` is unset. The current local env file sets that variable to `developmemnt`, and the live server uses `production`, so this process had neither. Cached tokens were not on the usage object. The stub writes cached tokens as 0.
+
+| Time (UTC) | Step | Attempt | Input | Cached | Output | USD |
+|---|---|---:|---:|---:|---:|---:|
+| 03:04:41.421 | stage1-extract-statements |  | 0 | 0 | 4,000,000 | 40.00 |
+| 03:04:41.424 | stage1-extract-statements |  | 0 | 0 | 4,000,000 | 40.00 |
+| 03:04:41.441 | editorial-style-review | 1 | 0 | 0 | 4,000,000 | 40.00 |
+| 03:04:41.441 | compliance |  | 0 | 0 | 4,000,000 | 40.00 |
+| 03:04:41.442 | editorial-style-review | 2 | 0 | 0 | 4,000,000 | 40.00 |
+| 03:04:41.449 | stage5-generate-commentary | 1 | 0 | 0 | 4,000,000 | 40.00 |
+| 03:04:41.449 | stage5-generate-commentary | 2 | 0 | 0 | 4,000,000 | 40.00 |
+| 03:06:42.509 | stage1-extract-statements |  | 0 | 0 | 4,000,000 | 40.00 |
+| 03:06:42.511 | stage1-extract-statements |  | 0 | 0 | 0 | 0.00 |
+| 03:06:42.524 | editorial-style-review | 1 | 0 | 0 | 0 | 0.00 |
+| 03:06:42.525 | compliance |  | 0 | 0 | 0 | 0.00 |
+| 03:06:42.526 | editorial-style-review | 2 | 0 | 0 | 0 | 0.00 |
+| 03:06:42.533 | stage5-generate-commentary | 1 | 0 | 0 | 0 | 0.00 |
+| 03:06:42.533 | stage5-generate-commentary | 2 | 0 | 0 | 0 | 0.00 |
+
+The first run charged every call because each call looked like the first charge. The second run charged once and then recorded zeros. The month rollup calls the compliance step `qc-compliance-review`. The step names above are the `stage` value on each generation. Neither run wrote a `spend_events` row in the live database or the preview database. The ledger's 18 Nov rows are two small local reviews, not this stub.
+
+This was not a live user action and not a preview deployment. It was a local process with the stub on. A very long source was not involved. The 4,000,000 output tokens are the arithmetic in `usageForFixedUsd`: stub dollars divided by the model's output price.
+
+### Would the spending guard have stopped it
+
+No. The guard throws only after a diagnostic script calls `armSpendCap`. The live app does not arm it, and this run was not the live app. The stub does call the guard check, and then records the invented usage anyway when nothing is armed. Evidence the guard was not armed: the first run recorded seven charged calls, and a ceiling under USD 40 would have stopped the second one.
+
+What would stop a repeat of this false bill is to not send stub usage to Langfuse, or to record USD 0 when `stub` is true. What would stop a real USD 20 call on the live app, where no ceiling applies, is a limit on tokens per call or on source length. Review today only warns at about 20,000 source tokens. Generate and Rewrite refuse a file source past about 200,000 estimated tokens. Neither of those fired here, because there was no source.
+
+### Why the earlier note showed USD 0 for admin accounts
+
+Those calls are not missing an account id. The earlier split labeled an account as Ben only when its email was on the admin list. That list is not in the local environment, so nobody was labeled Ben, and every stored account was called a friend. The traces for Ben's signed-in use do carry the account id.
+
+The spend with no account id is a different bucket: USD 294.01, of which USD 24.46 is on the `production` environment and the rest is `default` or `developmemnt`. That is a run that never called `rememberAccount`. Local scripts and any request with auth off land there. It cannot be split into Ben versus anyone else.
+
+### Accounts, corrected
+
+An account is treated as Ben's own when the email is benruanenz@gmail.com, when `created_environment` is preview, or when the email contains his name. That last rule is what picks up the live sign-in the earlier note had called a friend. Two production accounts match none of those rules. They have no costed review in the window and no Langfuse observations, so real friend use in this period is USD 0. Emails were used only to classify. None are printed here.
+
+Generate and Rewrite counts are Langfuse writing calls (generate, rewrite, adapt). One product run is usually one of those calls.
+
+| Account | Who | Live Langfuse USD | Other Langfuse USD | Saved reviews, live | Saved reviews, preview | Writing calls |
+|---|---|---:|---:|---:|---:|---:|
+| 1 | Ben, preview sign-in (created 22 Nov) | 0.00 | 48.32 on `default` | 0 | 37 | 44 |
+| 2 | Ben, name in the address, created 18 Nov, environment not stored | 21.52 | 0.00 | 16 | 10, the same reviews | 24 |
+| 3 | Ben's alternate, benruanenz@gmail.com, created 18 Nov | 2.54 | 0.00 | 2 | 2, the same reviews | 0 |
+| 4 | Ben, name in the address, created on production 1 Dec | 1.06 | 0.00 | 1 | 0 | 0 |
+| 5 | Ben, name in the address, created on production 30 Nov | 0.67 | 0.00 | 1 | 0 | 2 |
+| 6 | Ben, name in the address, created 29 Nov | 0.00 | 0.00 | 0 | 0 | 0 |
+
+Ben's own use under these accounts is USD 74.10 in Langfuse. Real friend use is USD 0.
+
+Four more Clerk-shaped ids are not in either accounts table. They are not in the table above. Their Langfuse totals are USD 1.39, USD 1.37, USD 1.32, and USD 1.19, all environment `default`, with real token counts (about 460,000 to 490,000 input tokens each). The first matches the ledger's b532 discounted cost to the cent, and the second matches b533. They are local reviews, not the stub, and not a known account.
+
 ## This pass
 
-No model call. USD 0.
+No model call. USD 0. The 18 Nov section added no model call either. USD 0.
+
