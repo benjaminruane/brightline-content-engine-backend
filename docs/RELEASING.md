@@ -11,6 +11,10 @@ There is one version number for both repos. The backend reads it from `VERSION`.
 
 Do not point production at `main`.
 
+## What goes in a release
+
+Improvements are bundled into one release at a time, not one release per change. Keep them in the Unreleased section of the frontend `CHANGELOG.md` until that release. That section is not shown in the app. A hotfix release is only for something broken or blocking users.
+
 ## The release command
 
 From a clean `main` that is already pushed, in each repo:
