@@ -102,9 +102,11 @@ test("F63 Generate keeps one version of the terms and names it in Methodology", 
   assert.match(prompt.basePromptText, /one version|Do not combine figures|Methodology Note names/i);
 });
 
-test("Ostara S4 rounding note is green after exit gate", () => {
+test("Ostara S4 stays a conflict that asks which source governs", () => {
   const out = gate(load("fixtures/b602/ostara.json"));
   const s4 = out.statements[3].qcCard;
-  assert.equal(s4.sentenceState, "nothing_raised");
-  assert.match(s4.shownReason, /1\.25.*rounded to.*1\.3/i);
+  assert.equal(s4.sentenceState, "conflicts");
+  assert.equal(s4.askGoverningSource, true);
+  assert.match(s4.shownReason, /1\.2 billion/);
+  assert.match(s4.shownReason, /1\.25 billion/);
 });

@@ -19,7 +19,7 @@ const sourceCorpus = (fixture.sources || [])
   .filter(Boolean)
   .join("\n\n");
 
-test("Ostara S4 cites only fact sheet but rounding still greens from quarterly 1.25", () => {
+test("Ostara S4 cites only the fact sheet but two disagreeing sources ask instead of going green", () => {
   const card = {
     statement: "Total commitments were EUR 1.3 billion.",
     sentenceState: "conflicts",
@@ -35,8 +35,9 @@ test("Ostara S4 cites only fact sheet but rounding still greens from quarterly 1
     evidenceSuggestedDirection: "Replace 'EUR 1.3 billion' with 'EUR 1.2 billion'.",
   };
   const out = applyMultiSourceFigures(card);
-  assert.equal(out.sentenceState, "nothing_raised");
-  assert.match(out.shownReason || "", /1\.25 billion.*rounded to EUR 1\.3 billion/i);
+  assert.equal(out.sentenceState, "conflicts");
+  assert.equal(out.askGoverningSource, true);
+  assert.match(out.shownReason || "", /1\.25 billion/);
   assert.equal(out.conflictProposal, null);
   assert.equal(out.suggestedImprovement, null);
   assert.equal(out.evidenceSuggestedDirection, null);
@@ -56,7 +57,8 @@ test("when one source supports by rounding, never propose the other source figur
     },
   };
   const out = applyMultiSourceFigures(card);
-  assert.equal(out.sentenceState, "nothing_raised");
+  assert.equal(out.sentenceState, "conflicts");
+  assert.equal(out.askGoverningSource, true);
   assert.doesNotMatch(String(out.suggestedImprovement || ""), /1\.2 billion/);
   assert.equal(out.conflictProposal, null);
 });
