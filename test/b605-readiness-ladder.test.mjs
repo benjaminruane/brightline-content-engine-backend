@@ -41,10 +41,26 @@ test("sources that disagree are significant work, even for one sentence", () => 
   assert.equal(s.readinessReason, "The sources disagree on 1 sentence.");
 });
 
-test("an unsupported opening claim is significant work", () => {
+test("an unsupported opening claim is one claim to reword", () => {
   const s = summariseReview([card(0, "beyond"), quiet(1)], ON);
-  assert.equal(s.readiness, "Needs significant work");
+  assert.equal(s.readiness, "Needs work");
   assert.match(s.readinessReason, /opening claim/);
+});
+
+test("a conflict with the governing source is not counted as the sources disagreeing", () => {
+  const governing = card(1, "conflicts", {
+    primaryRefTitle: "Quarterly report",
+    conflictExcerpt: { sourceLabel: "Fact sheet" },
+    readingFacts: [{ kind: "figure", surface: "36", status: "matched" }],
+    governingChoice: { kind: "governs", cleared: false },
+  });
+  const s = summariseReview([card(0, "beyond"), governing], ON);
+  assert.equal(s.readiness, "Needs work");
+  assert.equal(
+    s.readinessReason,
+    "1 sentence conflicts with the source you chose as governing and the opening claim is not supported by the sources.",
+  );
+  assert.equal(s.readinessReason.includes("sources disagree"), false);
 });
 
 test("a figure plus a claim to cut (Lumio, Northwharf) is Needs work", () => {
