@@ -48,9 +48,15 @@ The upload is the second cause. Sending those 42 bundles takes 2 minutes 11 seco
 
 ## Before and after
 
-Before, created to ready: 4m 30s, 4m 23s, 5m 13s.
+Before, created to ready: 4m 30s (590dfd0), 4m 23s (76696d4), 5m 13s (bb24c0b).
 
-After: filled in once the preview deployment of this change is ready. The expected effect of dropping `tests/` (11 MB on a 286 MB install) is a few seconds, not minutes. The measurement is the check.
+After is deployment qmbgpr70a, commit 0c46a69, state READY. Cache hit again (89.41 MB, 13779 files, restored from the 590dfd0 build). Install still `up to date in 841ms` with 45 funding packages, so devDependencies are still in the tree. 42 functions.
+
+| Queue | Clone | Install | Function bundle | Upload and deploy | Created to ready |
+|---|---|---|---|---|---|
+| 1.2s | 2.362s | 841ms | 167.4s (log says 3m) | 128.3s | 5m 2s |
+
+That is not shorter. 5m 2s sits inside the previous range of 4m 23s to 5m 13s. Dropping `tests/**` (11 MB beside a 286 MB install) did not move the two long phases. The main preview alias health answered `ok: true`, commit `0c46a69`, ref `main`, version `0.9.13`.
 
 ## Options not taken
 
@@ -72,4 +78,6 @@ No model calls. USD 0. Vercel build meters above are seconds of build machine, n
 | Deployment list, backend and frontend | 2.8s |
 | Six deployment records and build logs | 8.5s |
 | `npm ci --omit=dev` size check | 2.4s |
-| Current preview health read | 3.6s |
+| Current preview health read, before the change | 3.6s |
+| Preview deployment of 0c46a69, created to ready | 5m 2s |
+| Health read after that deployment | 3.9s |
