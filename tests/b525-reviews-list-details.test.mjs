@@ -53,16 +53,28 @@ test("the list query reads the new fields without loading the snapshot", async (
           review_id: "unreviewed",
           draft_head: "",
           excerpt: null,
-          word_count: 0,
+          word_count: 1,
           text_type: "",
           output_type: "",
           source_count: null,
           last_reviewed_at: null,
           updated_at: "2026-11-17T03:00:00.000Z",
         },
+        {
+          review_id: "empty",
+          draft_head: "",
+          excerpt: null,
+          word_count: 0,
+          text_type: "",
+          output_type: "",
+          source_count: 0,
+          last_reviewed_at: null,
+          updated_at: "2026-11-16T03:00:00.000Z",
+        },
       ];
     },
   }, "acc");
+  assert.equal(reviews.some((row) => row.reviewId === "empty"), false);
   assert.equal(reviews[0].excerpt, "Hello there");
   assert.equal(reviews[0].outputType, "investor_letter");
   assert.equal(reviews[0].textType, "FUND_CAPITAL_CALL");
@@ -74,5 +86,5 @@ test("the list query reads the new fields without loading the snapshot", async (
   assert.equal(reviews[1].textType, null);
   assert.equal(reviews[1].sourceCount, null);
   assert.equal(reviews[1].lastReviewedAt, null);
-  assert.equal(reviews[1].wordCount, 0);
+  assert.equal(reviews[1].wordCount, 1);
 });

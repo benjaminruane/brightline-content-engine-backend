@@ -61,8 +61,8 @@ function row(fields) {
 
 test("the query is one account, newest first, and does not select source text", () => {
   assert.match(TEXTS_LIST_SQL, /from review_state/);
-  assert.match(TEXTS_LIST_SQL, /where account_id = \$1/);
-  assert.match(TEXTS_LIST_SQL, /order by updated_at desc/);
+  assert.match(TEXTS_LIST_SQL, /where r\.account_id = \$1/);
+  assert.match(TEXTS_LIST_SQL, /order by r\.updated_at desc/);
   assert.equal(TEXTS_LIST_SQL.includes("state->'sources'"), false);
   assert.equal(TEXTS_LIST_SQL.includes("as draft_text"), false);
 });

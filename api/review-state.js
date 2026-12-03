@@ -14,6 +14,7 @@ import {
 import { stateWithStoredSourceText } from "../lib/persist-source-text.mjs";
 import { listTextStatusEvents, deleteTextStatusEventsForReview } from "../lib/db/text-status-events.mjs";
 import { prepareIncomingSave, textStatusView } from "../lib/text-status.mjs";
+import { recordTextList } from "../lib/text-list-meta.mjs";
 
 function readJsonBody(req) {
   if (req.body && typeof req.body === "object") return req.body;
@@ -154,6 +155,16 @@ async function handler(req, res) {
       }
       if (result.ok === false && result.reason === "owner_mismatch") {
         return res.status(403).json({ error: "owner_mismatch" });
+      }
+      if (result.skipped === true) {
+        return res.status(200).json({ reviewId: result.reviewId, skipped: true });
+      }
+      if (scopedAccountId) {
+        try {
+          await recordTextList(sql, { reviewId, accountId: scopedAccountId, state, events });
+        } catch (err) {
+          console.error("[texts] the list row was not stored", err?.message || err);
+        }
       }
       // B619. First completed review for this account emails Ben once.
       if (scopedAccountId && result.ok !== false) {
