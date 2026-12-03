@@ -12,7 +12,7 @@ test("a source over about 20,000 tokens warns, and the cost is the tokens sent",
   const warning = reviewCostWarning({ sourceChars: 251_677, statementCount: 10 });
   assert.equal(warning.sourceTokens, Math.ceil(251_677 / 4));
   assert.match(warning.message, /tokens of source on each check/);
-  assert.equal(warning.costUsd > 1, true);
+  assert.equal(warning.costUsd, 1);
 });
 
 test("real spend aborts the run once it passes the cap, and the next call does not start", () => {

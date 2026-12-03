@@ -34,6 +34,29 @@ export function schemaCheckExitCode({ unknownMigration = false } = {}) {
   return unknownMigration ? 1 : 0;
 }
 
+/**
+ * The non-additive note is printed only when a database is missing that
+ * migration's columns. A present column, or a database that was not read,
+ * does not print it.
+ */
+export function schemaNotesForNonAdditive(files, statuses) {
+  const missingIds = new Set();
+  for (const status of Array.isArray(statuses) ? statuses : []) {
+    if (!status || status.state !== "missing") continue;
+    for (const item of status.missing || []) {
+      const id = String(item).trim().slice(0, 3);
+      if (/^\d{3}$/.test(id)) missingIds.add(id);
+    }
+  }
+  const lines = [];
+  for (const file of Array.isArray(files) ? files : []) {
+    if (file?.additive !== false) continue;
+    if (!missingIds.has(file.id)) continue;
+    lines.push(`SCHEMA NOTE  ${file.name} is not additive, so health will report it and will not apply it`);
+  }
+  return lines;
+}
+
 function databaseUrlFromLocalFile(key) {
   const filePath = path.join(ROOT, ".env.local");
   if (!existsSync(filePath)) return "";
@@ -77,6 +100,7 @@ async function main() {
   const files = readdirSync(MIGRATIONS_DIR).filter((name) => name.endsWith(".sql")).sort();
   const known = new Set(migrationIds());
   let unknownMigration = false;
+  const noted = [];
   for (const name of files) {
     const id = name.slice(0, 3);
     if (!known.has(id)) {
@@ -85,9 +109,7 @@ async function main() {
       continue;
     }
     const text = readFileSync(path.join(MIGRATIONS_DIR, name), "utf8");
-    if (!isAdditiveMigration(text)) {
-      process.stdout.write(`SCHEMA NOTE  ${name} is not additive, so health will report it and will not apply it\n`);
-    }
+    noted.push({ id, name, additive: isAdditiveMigration(text) });
   }
   if (unknownMigration) process.exit(schemaCheckExitCode({ unknownMigration: true }));
 
@@ -95,6 +117,9 @@ async function main() {
   const previewUrl = urlFor("PREVIEW_DATABASE_URL_UNPOOLED", "PREVIEW_DATABASE_URL_UNPOOLED");
   const productionStatus = await statusFor(productionUrl);
   const previewStatus = await statusFor(previewUrl);
+  for (const line of schemaNotesForNonAdditive(noted, [productionStatus, previewStatus])) {
+    process.stdout.write(`${line}\n`);
+  }
   process.stdout.write(`${lineFor("production", productionStatus, Boolean(productionUrl))}\n`);
   process.stdout.write(`${lineFor("preview", previewStatus, Boolean(previewUrl))}\n`);
   process.exit(schemaCheckExitCode({ unknownMigration: false }));
