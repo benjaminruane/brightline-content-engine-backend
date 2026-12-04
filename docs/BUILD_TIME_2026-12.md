@@ -233,7 +233,22 @@ The canvas lookup was from the temp copy, not from this repo. Restoring the incl
 | web-search | 10.40 | 699 |
 | Total | 1583.0 | 42 functions |
 
-1583.0 MB is the B645 total of 1298.1 MB plus the canvas library on the 11 PDF routes. Preview created-to-ready times are filled after the two preview builds.
+1583.0 MB is the B645 total of 1298.1 MB plus the canvas library on the 11 PDF routes.
+
+### Preview times
+
+Same log method as the B645 table. Queue is `createdAt` to the first "Running build" line. Bundle seconds are from the last install line to `Build Completed`. Upload is `Deploying outputs` to `Deployment completed`. Both restored the build cache. Install was `up to date` with 45 funding packages. The first restored the cache saved by the revert (`a91b091`). The second restored the cache saved by `242533b`.
+
+| Deployment | Commit | Queue | Clone | Install | Function bundle | Upload and deploy | Created to ready |
+|---|---|---|---|---|---|---|---|
+| jSURCfMuQwFAdSkUbKR5ovfRnXsH | 242533b | 0.9s | 2.170s | 555ms | 91.0s (log says 2m) | 16.1s | 1m 53s |
+| 5Qr955WhMAce8kxMgA9SiMRh4Pf7 | 041415b | 0.8s | 2.061s | 564ms | 92.9s (log says 2m) | 16.9s | 1m 55s |
+
+`242533b` is the narrow packages plus canvas. `041415b` changes one comment in a library file, so every function bundle differs and nothing else runs differently. Its upload is 16.9s, next to 16.1s, not the 4.9s of the revert. Preview health named each commit, and the smoke check printed `SMOKE OK 42 routes` both times. Production was not deployed.
+
+### The 4.9s upload
+
+Yes. The revert `a91b091` uploaded in 4.881s. That tree is the same as `298b1a5` (`git diff` is empty), and `298b1a5` had already uploaded those outputs in 122.2s. The packaged total was 11564 MB. Sending that in 4.9s would be about 2.4 GB/s. The build log splits this from the build-cache upload, which was 1.8s and 89.41 MB. The 4.9s step is Vercel accepting outputs it already had. The comment-only push did not get that shortcut, because the library file inside every function had changed.
 
 ## Spend
 
