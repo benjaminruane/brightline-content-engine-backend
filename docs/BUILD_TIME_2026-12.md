@@ -66,6 +66,84 @@ That is not shorter. 5m 2s sits inside the previous range of 4m 23s to 5m 13s. D
 
 3. Remove or move lint, tests, or the schema check. They are not in the backend build log. Taking them off `verify:ship` would not shorten preview, and it would drop a check. Not done.
 
+## B645. Functions carry traced files plus named dynamic loads
+
+Same measurement as the before sizes above: local `vercel build`, then the union of files in each `.func` directory and the `filePathMap` in `.vc-config.json`. That map is what deploy copies in. `includeFiles` are not copied during the local build, which is why a local build stayed near 50 seconds while the preview spent minutes packaging the map.
+
+`includeFiles` is capped at 256 characters. A long `node_modules/<pkg>/**` list does not fit. Each route uses one brace glob under that cap. `node_modules/**` is gone. `lib/**` stays on every function: stage prompts are `readFile` of a path under `lib/qc/pipeline-v4/prompts`, example reviews read `lib/examples/saved/<id>.json` by id, and the example stamp `readdir`s `lib/qc`. Those reads are not fully traced. `VERSION` is named beside `lib/**` because health and problem reports read it.
+
+Tesseract is not named. `officeparser` imports it only when creating an OCR worker. Extract sets `ocr` off, and `terminateOcr` does not import it. There is no traineddata file in the repo. `excludeFiles` still drops `tesseract.js` and `tesseract.js-core` if a trace picks them up.
+
+What each group names, and why:
+
+| Routes | Named beyond `lib/**` and `VERSION` | Why |
+|---|---|---|
+| Every function, including the cron | `@clerk/backend` | `import("@clerk/backend")` inside account checks |
+| Account, feedback, query, recheck, suggestions, summaries, synthesize | OpenAI, Anthropic, `node-fetch`, `formdata-node`, `form-data-encoder`, `abort-controller`, `agentkeepalive`, `json-schema-to-ts` | Static SDK imports, plus the node shim's `require("formdata-node/file-from-path")` and `tr46` `mappingTable.json`, which tracing left out |
+| Fetch URL | `jsdom`, `lru-cache`, `entities`, `mime-db`, `tr46`, `whatwg-encoding` | HTML extract. Partial traces of `lru-cache` and `entities` do not load (`type: module` with only the CommonJS file). `mime-db/db.json` and the encoding tables were missing |
+| Extract only (draft text, source relevance, review state) | The fetch-url set, plus `officeparser`, `pdfjs-dist`, `file-type` and its tokenizer packages | `import("officeparser")`, `import("file-type")` behind `String()`, and `pdfjs-dist/legacy/build/pdf.mjs` plus `pdf.worker.mjs` |
+| Draft, review, rewrite, adapt, source summary, revise actions | The LLM set and the extract set | Those routes reach both |
+| Health | That combined set, plus `db/migrations/**` | Health reads migration files with `readdir` when it applies an additive migration |
+| Export | `pdfkit` | AFM fonts and the sRGB profile are `readFileSync` under `pdfkit/js/data`. Tracing copied the code and not those files |
+
+`scripts/check-function-bundles.mjs` (`npm run check:bundles`) rebuilds, prints each function, imports the entry with env cleared, and imports or resolves each of those loads. `scripts/smoke-preview-endpoints.mjs` (`npm run smoke:preview`) waits until preview health shows local HEAD, then sends one unauthenticated request per route. OPTIONS for handlers that answer the preflight before any work. GET for health and the retention cron. No route is skipped: preview `AUTH_MODE` is on, and these methods return before a model call.
+
+### Before and after sizes
+
+Before, commit with `includeFiles` `{node_modules/**,lib/**}`. Every function was 275.33 to 275.37 MB and 14084 files, except health at 275.34 MB and 14102 files. Total 11564.0 MB.
+
+After:
+
+| Function | MB | Files |
+|---|---|---|
+| account-claim | 10.40 | 699 |
+| account-delete | 10.40 | 699 |
+| account | 24.17 | 3719 |
+| adapt | 77.78 | 5304 |
+| admin-accounts | 10.40 | 699 |
+| analyse-statements-restamp-edit | 10.40 | 699 |
+| analyse-statements-restamp-status | 10.40 | 699 |
+| analyse-statements | 77.79 | 5304 |
+| constructive-feedback | 24.17 | 3719 |
+| cron/langfuse-retention | 12.88 | 992 |
+| debug-node | 10.40 | 699 |
+| example-review | 14.81 | 1395 |
+| export | 20.16 | 784 |
+| extract-draft-text | 64.09 | 2320 |
+| feedback | 10.40 | 699 |
+| fetch-url | 17.30 | 1591 |
+| generate-minimal | 10.40 | 699 |
+| generate | 77.80 | 5304 |
+| health | 77.77 | 5318 |
+| house-style | 10.40 | 699 |
+| import-web-helper-test | 10.40 | 699 |
+| problem-event | 10.40 | 699 |
+| query-sources | 24.17 | 3719 |
+| query | 24.17 | 3719 |
+| recheck-statements | 24.16 | 3719 |
+| review-state | 64.10 | 2320 |
+| reviewer-decisions | 10.40 | 699 |
+| reviews | 10.40 | 699 |
+| revise-actions-apply | 77.77 | 5305 |
+| revise-actions | 77.77 | 5305 |
+| rewrite | 77.81 | 5304 |
+| source-relevance | 64.09 | 2320 |
+| stacktrace-test | 10.40 | 699 |
+| suggest-revision | 24.17 | 3719 |
+| suggest-roles | 24.17 | 3719 |
+| summarize-rewrite-label | 24.16 | 3719 |
+| summarize-source-usage | 24.17 | 3719 |
+| summarize-source | 77.77 | 5304 |
+| synthesize-review | 24.17 | 3719 |
+| text-status | 10.40 | 699 |
+| texts | 10.40 | 699 |
+| web-search | 10.40 | 699 |
+| Total | 1298.1 | 42 functions |
+
+1298.1 MB is 11 percent of 11564.0 MB. The check printed `BUNDLES OK 42 functions 1298.1 MB`.
+
+Preview created-to-ready for this commit is written at the end of this section once that deployment is ready. B642's range was 4m 23s to 5m 13s.
+
 ## Spend
 
 No model calls. USD 0. Vercel build meters above are seconds of build machine, not a model price. No USD figure was returned by the deployment API.
