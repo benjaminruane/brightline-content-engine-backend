@@ -784,6 +784,8 @@ Closed 2026-05-31, tag `r6.3-principle-based-suppression`. Replaces R3.4's rule-
 
 **Mechanism:** When Evidence verdict is `conflicting` and Editorial has concerns, a small LLM judge (gpt-4o-mini, temp 0, constrained JSON schema) reads the statement, the Evidence-conflict explanation, and the list of Editorial concerns. For each Editorial concern it decides DUPLICATE (the concern materially restates the Evidence finding) or INDEPENDENT (the concern is about register, voice, structure, defined terms, style, or any other dimension unrelated to the factual conflict). Defaults to INDEPENDENT when in doubt. Returns indices of concerns to suppress. Suppressed concerns are dropped from the card; remaining concerns render normally. Editorial verdict recomputes via existing `recomputeV4EditorialVerdictFromConcerns`; if all concerns suppress, Editorial renders Clean.
 
+B647. The same call now also judges Caution notes, and a note that only restates the conflict is dropped so Caution can render Clean.
+
 **Why principle-based not rule-ID:** Rule-ID matching is the wrong granularity. Two concerns from the same rule code on different statements may differ in whether they duplicate the Evidence finding. Per-instance LLM judgment handles per-instance variance; rule-ID matching produces brittle coverage gaps as new rules are added.
 
 **Architecture:** Judge lives in new module `lib/qc/editorial-duplication-judge.mjs`. Suppression branch lives in `assemble-card.mjs` (replaced R3.4 logic, which is fully removed). Editorial review continues to run in parallel with Evidence — judge is downstream at card-assembly time only. `assembleCard` is now async, ripples to callers `qc-pipeline-v3.mjs` and `pipeline-v4/index.mjs` (await Promise.all).

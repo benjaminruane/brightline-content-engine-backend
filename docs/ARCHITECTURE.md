@@ -107,7 +107,7 @@ Partial results are not shown, not cached and not exported.
 | Evaluates | Whether each statement is supported, partially supported, contradicted, or not addressed by uploaded sources. |
 | Does not evaluate | Writing quality, regulatory framing, or marketing register. |
 | qcCard fields | `supportState`, `displayVerdict`, `factualBadge` (boolean; absent or true keeps the evidence badge; false shows the note with an outline and no badge word, **B400**), `concernLevel`, `hasConflict`, `statement`, `charStart` / `charEnd`, `draftSpan`, `primaryExcerpt` (string or null), `conflictExcerpt` (object or null; second shown passage when distinct) (**B360**, **B362**), `conflictExcerptEmptyReason` (`no_distinct_passage` when a conflict face has no distinct second passage), `evidenceSummary`, `reasoningParagraph`, `commentaryNotReviewed`, `commentaryUnaddressed` (diagnostic; not rendered), `supportRefIds`, `supportRefTitles`, `hasRealExcerpt`, `excerptNotLocatable`, `evidenceNotReviewedReason`, `supportSpans`. When claim spans ran: additive `decomposed`, `claimUpgrade`, `claims[]` (frontend does not read these; verdict still flows through `displayVerdict` / `supportState`). |
-| Interaction | R6.3 (v4 only): when evidence verdict is `conflicting`, editorial concerns that duplicate the Evidence-conflict finding are dropped at card assembly via a gpt-4o-mini judgment (`lib/qc/editorial-duplication-judge.mjs`). The judge runs only on `conflicting`. Errs toward keeping. Canary: `editorial_concern_suppressed_by_judgment`. Editorial and Compliance on the same promotional phrase may both appear. Intentional. |
+| Interaction | R6.3 (v4 only): when evidence verdict is `conflicting`, one gpt-4o-mini judgment (`lib/qc/editorial-duplication-judge.mjs`) reads the Editorial notes and the Caution notes for that statement. A note that restates the conflict (wrong figure, date, name, or period) is dropped. The judge runs only on `conflicting`. Errs toward keeping. Canaries: `editorial_concern_suppressed_by_judgment`, `caution_concern_suppressed_by_judgment`. Schema failure keeps every note (`editorial_duplication_judge_failed`). Editorial and Caution on the same promotional phrase may both appear. Intentional. Framing and source recency are not sent to the judge. |
 
 ### Editorial+Style (Stage 6, combined on v4)
 
@@ -116,7 +116,7 @@ Partial results are not shown, not cached and not exported.
 | Evaluates | Craft, per `lib/rulebook/editorialRules.js` and `lib/rulebook/styleGuide.js`. House voice is one table: `lib/prompt-library/house-voice.mjs`. |
 | Does not evaluate | Source-by-source factual matching, or fund-marketing regulatory rules. |
 | qcCard fields | `editorialVerdict`, `editorialConcerns[]`, `editorialNote`, `editorialSuggestedDirection`, `editorialSuggestedRewrite`, `editorialNotReviewedReason` (machine-readable; not shown on the card). |
-| Interaction | Subject to R6.3 on conflicting evidence. Otherwise independent of Compliance. |
+| Interaction | Subject to R6.3 on conflicting evidence, in the same call as Caution. Otherwise independent of Caution. |
 
 A requested editorial check that does not complete is `editorialVerdict: "not_reviewed"`. A genuine clean note is `No editorial or style concerns identified under the listed rules.` Style rules with a structurally checkable property have a deterministic backstop in `STYLE_RULE_DETERMINISTIC_FILTERS`.
 
@@ -127,7 +127,7 @@ A requested editorial check that does not complete is `editorialVerdict: "not_re
 | Evaluates | Regulatory and disclosure risk, per `lib/rulebook/complianceRules.js`, filtered by output type and visibility. |
 | Does not evaluate | Whether a source confirms a number, or whether a sentence is clumsy. |
 | qcCard fields | `complianceVerdict`, `complianceConcerns[]`, `complianceNote`, `complianceSuggestedDirection`, `complianceSuggestedRewrite`, `complianceNotReviewedReason` (machine-readable; not shown on the card). |
-| Interaction | Independent of Editorial except shared sentence text. Visibility (section 5) changes which rules are in the prompt. |
+| Interaction | On a conflicting statement, a caution note that restates the evidence finding is dropped by the same R6.3 judge as Editorial. A performance warning, forward-looking note, or other independent caution stays. Visibility (section 5) changes which rules are in the prompt. |
 
 Concern list shape: `concernCode`, `note`, `category`. Optional: `suggestedDirection`, `suggestedRewrite`, `concernText`, `span: { startChar, endChar, source }`.
 

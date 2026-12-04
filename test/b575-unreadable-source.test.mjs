@@ -1,6 +1,6 @@
 /**
- * B575. An unreadable upload says so and records a problem.
- * A review whose sources produced no text says so and records a problem.
+ * B575. An unreadable upload says so.
+ * B647. That refusal, and a review of only unreadable sources, is not a problem.
  */
 import assert from "node:assert/strict";
 import { afterEach, test, vi } from "vitest";
@@ -84,7 +84,7 @@ afterEach(() => {
   vi.unstubAllEnvs();
 });
 
-test("an empty file tells the reader it could not be read and records a problem", async () => {
+test("an empty file tells the reader it could not be read and is not a problem", async () => {
   assert.match(unreadableFileMessage("scan.pdf"), /not a real PDF/);
   assert.equal(unreadableFileMessage("scan.pdf").includes("—"), false);
   const sql = problemSql();
@@ -105,12 +105,10 @@ test("an empty file tells the reader it could not be read and records a problem"
   assert.equal(res.body.unreadable, true);
   assert.equal(res.body.message, unreadableFileMessage("scan.pdf"));
   assert.equal(res.headers["Access-Control-Allow-Origin"], "https://brightline-content-engine-frontend.vercel.app");
-  assert.equal(sql.rows.length, 1);
-  assert.equal(sql.rows[0].route, "extract-draft-text");
-  assert.equal(sql.rows[0].message, unreadableFileMessage("scan.pdf"));
+  assert.equal(sql.rows.length, 0);
 });
 
-test("a review of only unreadable sources returns the specific message and records a problem", async () => {
+test("a review of only unreadable sources returns the specific message and is not a problem", async () => {
   const sources = [
     { name: "scan.pdf", text: "" },
     { name: "photo.png", text: "   " },
@@ -127,9 +125,7 @@ test("a review of only unreadable sources returns the specific message and recor
     startedAt: Date.now(),
   });
   assert.deepEqual(body, { ok: false, error: NONE_READABLE });
-  assert.equal(sql.rows.length, 1);
-  assert.equal(sql.rows[0].message, NONE_READABLE);
-  assert.equal(sql.rows[0].route, "analyse-statements");
+  assert.equal(sql.rows.length, 0);
   const readable = await refuseIfUnreadable({
     sources: [{ text: "Revenue rose." }],
     account,
@@ -137,5 +133,5 @@ test("a review of only unreadable sources returns the specific message and recor
     sql,
   });
   assert.equal(readable, null);
-  assert.equal(sql.rows.length, 1);
+  assert.equal(sql.rows.length, 0);
 });

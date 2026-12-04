@@ -73,7 +73,10 @@ async function handler(req, res) {
         componentStack: typeof body.componentStack === "string" ? body.componentStack : "",
         sql,
       });
-      if (!result.recorded) return res.status(500).json({ error: "problem_not_recorded" });
+      if (!result.recorded) {
+        if (result.reason === "expected_refusal") return res.status(200).json({ ok: true, id: null });
+        return res.status(500).json({ error: "problem_not_recorded" });
+      }
       return res.status(200).json({ ok: true, id: result.id ?? null });
     }
 
