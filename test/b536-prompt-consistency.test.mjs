@@ -76,16 +76,16 @@ describe("B536 assembled prompts", () => {
     assert.equal(press.includes("full internal brief"), false);
   });
 
-  test("the reviewer's note names the text and may refer to it naturally", () => {
+  test("the reviewer's note says this type of text and does not name the type", () => {
     const note = writerFeedbackInstructions({
       eventType: EVENT_TYPE.NEW_PRIMARY_COMMITMENT,
       outputType: OUTPUT_TYPE.REPORTING_COMMENTARY,
       visibility: "complete",
     });
     assert.equal(note.includes("Reporting commentary"), true);
-    assert.equal(note.includes("New fund commitment"), true);
-    assert.equal(note.includes("Refer to it naturally"), true);
-    assert.equal(note.includes("Never call it something it is not"), true);
+    assert.equal(note.includes("The text type is"), false);
+    assert.equal(note.includes("this type of text"), true);
+    assert.equal(note.includes("Refer to it naturally"), false);
     assert.equal(note.includes("Call it that. Do not give it another name."), false);
   });
 });
