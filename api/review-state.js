@@ -160,6 +160,7 @@ async function handler(req, res) {
         ownerKey,
         state,
         accountId: scopedAccountId,
+        preserveUpdatedAt: body.preserveUpdatedAt === true,
       });
       if (result.ok === false && result.reason === "too_large") {
         return res.status(413).json({
