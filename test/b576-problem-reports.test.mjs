@@ -18,11 +18,11 @@ import {
 } from "../lib/feedback-email.mjs";
 import { presentProblem, reportRouteFailure } from "../lib/problem-events.mjs";
 
-const NONE_READABLE = "None of your sources could be read.";
+const SAMPLE_PROBLEM = "Review timed out before the cards were saved.";
 
 function exactPayload() {
   return {
-    message: NONE_READABLE,
+    message: SAMPLE_PROBLEM,
     componentStack: "",
     stack: "",
     status: null,
@@ -162,7 +162,7 @@ test("the pre-request review payload is stored with route review and status null
   assert.equal(sql.rows[0].route, "review");
   assert.equal(sql.rows[0].status, null);
   assert.equal(sql.rows[0].duration_ms, null);
-  assert.equal(sql.rows[0].message, NONE_READABLE);
+  assert.equal(sql.rows[0].message, SAMPLE_PROBLEM);
 
   const previous = createRes();
   await handler({
@@ -198,7 +198,7 @@ test("a failed insert does not turn the next report into a duplicate", async () 
   const input = {
     account: { accountId: "user_retry", name: "Ada" },
     route: "review",
-    error: NONE_READABLE,
+    error: SAMPLE_PROBLEM,
     status: null,
     startedAt: null,
     sql,
@@ -275,7 +275,7 @@ test("missing Resend settings log one line and label the item", async () => {
     lines.push(args.map((item) => String(item)).join(" "));
   };
   try {
-    const problem = await sendProblemEmail({ force: true, name: "Ada", route: "review", message: NONE_READABLE });
+    const problem = await sendProblemEmail({ force: true, name: "Ada", route: "review", message: SAMPLE_PROBLEM });
     const feedback = await sendFeedbackEmail({ force: true, comment: "The counts were hard to read." });
     assert.equal(problem.sent, false);
     assert.equal(problem.reason, "not_configured");
