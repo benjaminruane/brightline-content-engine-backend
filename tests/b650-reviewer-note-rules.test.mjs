@@ -6,7 +6,7 @@ import { describe, test } from "vitest";
 import { EVENT_TYPE } from "../lib/event-type.js";
 import { OUTPUT_TYPE } from "../lib/output-intent.js";
 import { WRITER_FEEDBACK_PROMPT } from "../lib/qc/reading-contract.mjs";
-import { reviewerNoteFormReason, writerFeedbackInstructions, writerNote } from "../lib/qc/reading-review.mjs";
+import { assessmentLabelForCards, reviewerNoteFormReason, writerFeedbackInstructions, writerNote } from "../lib/qc/reading-review.mjs";
 
 const TARGET =
   "The text covers the essentials, but its last sentence gives the wrong figure for 31 December 2024, so it needs correcting before it goes out. The source has 10.8% for that date; 11.2% is the March 2025 figure. Change it to 10.8%, or remove the sentence. This type of text usually also says what drove the change, and your source doesn't cover that, so add a source that explains the quarter if you want to include it.";
@@ -28,6 +28,10 @@ describe("B650 reviewer note rules", () => {
     assert.match(WRITER_FEEDBACK_PROMPT, /Most notes will not need it/);
     assert.match(WRITER_FEEDBACK_PROMPT, /kind of writing in general/);
     assert.match(WRITER_FEEDBACK_PROMPT, /For the draft itself say "the text" or "your draft"/);
+    assert.match(WRITER_FEEDBACK_PROMPT, /That sentence matches the assessment label/);
+    assert.match(WRITER_FEEDBACK_PROMPT, /Ready means the draft is ready to go out, with any small points/);
+    assert.match(WRITER_FEEDBACK_PROMPT, /Needs work means the draft is usable once specific fixes are made/);
+    assert.match(WRITER_FEEDBACK_PROMPT, /Needs significant work means the draft needs substantial rework before it can go out/);
     assert.equal(WRITER_FEEDBACK_PROMPT.includes("when you need to name what the draft is"), false);
     assert.match(WRITER_FEEDBACK_PROMPT, /sources already to hand/);
     assert.match(WRITER_FEEDBACK_PROMPT, /already one of the sources/);
@@ -48,6 +52,40 @@ describe("B650 reviewer note rules", () => {
     assert.match(instructions, /this type of text/);
     assert.match(instructions, /For the draft itself say the text or your draft/);
     assert.equal(instructions.includes("Refer to it as this type of text"), false);
+
+    const labelled = writerFeedbackInstructions({
+      eventType: EVENT_TYPE.SPECIAL_TOPIC,
+      outputType: OUTPUT_TYPE.REPORTING_COMMENTARY,
+      visibility: "complete",
+      assessmentLabel: "Needs work",
+    });
+    assert.match(labelled, /The assessment label is Needs work/);
+    assert.match(labelled, /The opening sentence matches that level/);
+  });
+
+  test("the note writer receives the assessment label", async () => {
+    const calls = [];
+    await writerNote("The draft is one sentence.", async (messages) => {
+      calls.push(messages);
+      return JSON.stringify({ note: TARGET });
+    }, {
+      eventType: "SPECIAL_TOPIC",
+      outputType: "reporting_commentary",
+      visibility: "complete",
+      assessmentLabel: "Needs work",
+      cards: [],
+    });
+    assert.match(String(calls[0][0].content), /The assessment label is Needs work/);
+    const label = assessmentLabelForCards([{
+      statement: "The price is USD 49.",
+      shownReason: "The source gives USD 49, which supports the sentence.",
+      sentenceState: "nothing_raised",
+      sentenceLabel: "Nothing raised",
+      displayVerdict: "confirmed",
+      supportState: "confirmed",
+    }], [{ index: 0, text: "The recommended price is USD 49." }]);
+    assert.equal(typeof label, "string");
+    assert.equal(label.length > 0, true);
   });
 
   test("the guard rejects To fix and the brief, and the target note passes", () => {
