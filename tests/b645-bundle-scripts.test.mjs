@@ -10,7 +10,13 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { describe, test } from "vitest";
 import { formatBundlesOk, outsideCopyMissing, parseBundlesLine } from "../scripts/check-function-bundles.mjs";
-import { classifyStatus, decideHealthPoll, listSmokeRoutes, methodFor } from "../scripts/smoke-preview-endpoints.mjs";
+import {
+  classifyStatus,
+  decideHealthPoll,
+  deployableSmokeTarget,
+  listSmokeRoutes,
+  methodFor,
+} from "../scripts/smoke-preview-endpoints.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -74,6 +80,32 @@ describe("B645 bundle scripts", () => {
     assert.equal(older.action, "wait");
     const ready = decideHealthPoll({ status: 200, text: "{\"ok\":true}", commit: "abc1234", want: "abc1234" });
     assert.equal(ready.action, "ready");
+  });
+
+  test("smoke waits on the newest deployable commit when HEAD only skips", () => {
+    const skipped = deployableSmokeTarget({
+      head: "ccccccc",
+      commits: [
+        { sha: "ccccccc", files: ["docs/BACKLOG.md", "scripts/diagnostic/b650/caution-repro.json", "tests/b650-reviewer-note-rules.test.mjs"] },
+        { sha: "bbbbbbb", files: ["test/b543-general-text-type.test.mjs"] },
+        { sha: "aaaaaaa", files: ["lib/qc/reading-contract.mjs"] },
+      ],
+    });
+    assert.equal(skipped.sha, "aaaaaaa");
+    assert.equal(skipped.head, "ccccccc");
+    assert.equal(skipped.skipped, true);
+    assert.equal(skipped.line, "SMOKE target aaaaaaa (HEAD ccccccc has no deployable changes)");
+
+    const headDeploys = deployableSmokeTarget({
+      head: "ddddddd",
+      commits: [
+        { sha: "ddddddd", files: ["scripts/smoke-preview-endpoints.mjs"] },
+        { sha: "aaaaaaa", files: ["lib/qc/reading-contract.mjs"] },
+      ],
+    });
+    assert.equal(headDeploys.sha, "ddddddd");
+    assert.equal(headDeploys.line, "");
+    assert.equal(headDeploys.skipped, false);
   });
 
   test("resolution outside the copy counts as missing", () => {

@@ -1,0 +1,20 @@
+{
+  "statementIndex": 12,
+  "model": "gpt-4o-2024-08-06",
+  "provider": "openai",
+  "maxTokens": null,
+  "inputChars": 24136,
+  "estimateUsd": 0.025085,
+  "costUsd": 0.013995,
+  "latencyMs": 2879,
+  "finishReason": "stop",
+  "contentFilter": false,
+  "output": "{\"violations\":[{\"concernCode\":\"return_figure_gross_net_qualifier_missing\",\"note\":\"The statement 'The fund reports an IRR of 15.9 percent' presents a return figure without a gross-or-net-of-fees qualifier.\",\"suggestedDirection\":\"Add a qualifier to 'The fund reports an IRR of 15.9 percent' to specify whether it is gross or net of fees.\",\"concernText\":\"The statement 'The fund reports an IRR of 15.9 percent' presents a return figure without a gross-or-net-of-fees qualifier. Add a qualifier to specify whether it is gross or net of fees.\"}]}",
+  "usage": {
+    "inputTokens": 5058,
+    "outputTokens": 135,
+    "cachedInputTokens": 0,
+    "cacheHitRate": 0
+  },
+  "error": null
+}

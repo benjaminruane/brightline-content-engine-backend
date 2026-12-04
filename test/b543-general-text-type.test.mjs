@@ -62,7 +62,8 @@ describe("B543 General text type", () => {
       visibility: "complete",
     });
     assert.equal(note.includes("General text"), true);
-    assert.equal(note.includes("The text type is General."), true);
+    assert.equal(note.includes("The text type is General."), false);
+    assert.equal(note.includes("this type of text"), true);
     assert.equal(note.includes("Never call it an investment note."), true);
     assert.equal(note.includes("Do not invent facts"), true);
     assert.equal(note.includes("portfolio company"), false);

@@ -46,6 +46,35 @@ export function decideHealthPoll({ status, text, commit, want }) {
   return { action: "wait", line: "", body: "" };
 }
 
+/** Paths the Vercel ignore step skips. A commit that only touches these is not a deploy. */
+export const SMOKE_IGNORED_PREFIXES = ["docs/", "scripts/diagnostic/", "test/", "tests/"];
+
+export function pathIsDeployable(file) {
+  const cleaned = String(file || "").replace(/\\/g, "/").replace(/^\.\//, "");
+  if (!cleaned) return false;
+  return !SMOKE_IGNORED_PREFIXES.some(
+    (prefix) => cleaned === prefix.slice(0, -1) || cleaned.startsWith(prefix)
+  );
+}
+
+/**
+ * Newest commit that changes a path the ignore step would deploy.
+ * When HEAD is not that commit, line is the sentence smoke prints before it waits.
+ */
+export function deployableSmokeTarget({ head, commits } = {}) {
+  const list = Array.isArray(commits) ? commits : [];
+  const headSha = String(head || list[0]?.sha || "");
+  const target = list.find((row) => Array.isArray(row?.files) && row.files.some(pathIsDeployable));
+  if (!target || !target.sha) return { sha: "", head: headSha, skipped: false, line: "" };
+  if (target.sha === headSha) return { sha: target.sha, head: headSha, skipped: false, line: "" };
+  return {
+    sha: target.sha,
+    head: headSha,
+    skipped: true,
+    line: `SMOKE target ${target.sha} (HEAD ${headSha} has no deployable changes)`,
+  };
+}
+
 export function methodFor(rel) {
   if (rel === "health.js") return "GET";
   if (rel === "cron/langfuse-retention.js") return "GET";
@@ -77,6 +106,30 @@ function localSha() {
   const res = spawnSync("git", ["rev-parse", "--short=7", "HEAD"], { cwd: ROOT, encoding: "utf8" });
   if (res.status !== 0) return "";
   return String(res.stdout || "").trim();
+}
+
+function recentCommitFiles(limit = 40) {
+  const log = spawnSync("git", ["log", `-n${limit}`, "--abbrev=7", "--format=%h"], {
+    cwd: ROOT,
+    encoding: "utf8",
+  });
+  if (log.status !== 0) return [];
+  return String(log.stdout || "")
+    .split("\n")
+    .map((line) => line.trim())
+    .filter(Boolean)
+    .map((sha) => {
+      const diff = spawnSync(
+        "git",
+        ["diff-tree", "--no-commit-id", "--name-only", "-r", "--root", sha],
+        { cwd: ROOT, encoding: "utf8" }
+      );
+      const files = String(diff.stdout || "")
+        .split("\n")
+        .map((line) => line.trim())
+        .filter(Boolean);
+      return { sha, files };
+    });
 }
 
 function sleep(ms) {
@@ -130,13 +183,19 @@ async function waitForCommit(base, sha) {
 
 async function main() {
   const base = (process.argv[2] || process.env.SMOKE_PREVIEW_BASE || DEFAULT_BASE).replace(/\/$/, "");
-  const sha = localSha();
-  if (!sha) {
+  const head = localSha();
+  if (!head) {
     process.stdout.write("SMOKE NOT OK /api/health no local sha\n");
     process.exit(1);
   }
-  const health = await waitForCommit(base, sha);
-  if (health.commit !== sha) {
+  const target = deployableSmokeTarget({ head, commits: recentCommitFiles() });
+  if (!target.sha) {
+    process.stdout.write("SMOKE NOT OK /api/health no deployable commit\n");
+    process.exit(1);
+  }
+  if (target.line) process.stdout.write(`${target.line}\n`);
+  const health = await waitForCommit(base, target.sha);
+  if (health.commit !== target.sha) {
     process.stdout.write(`SMOKE NOT OK /api/health ${health.commit || health.status || "timeout"}\n`);
     process.exit(1);
   }
