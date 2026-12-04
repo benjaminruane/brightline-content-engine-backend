@@ -22,6 +22,13 @@ describe("B650 reviewer note rules", () => {
     assert.match(WRITER_FEEDBACK_PROMPT, /Do not write "the brief", "prompt", "spec", or "rubric"/);
     assert.match(WRITER_FEEDBACK_PROMPT, /this type of text/);
     assert.match(WRITER_FEEDBACK_PROMPT, /suggest adding a source that does/);
+    assert.match(WRITER_FEEDBACK_PROMPT, /describe the kind of information a source could add/);
+    assert.match(WRITER_FEEDBACK_PROMPT, /such as a manager update/);
+    assert.match(WRITER_FEEDBACK_PROMPT, /Never name a specific document as if it exists/);
+    assert.match(WRITER_FEEDBACK_PROMPT, /Most notes will not need it/);
+    assert.match(WRITER_FEEDBACK_PROMPT, /kind of writing in general/);
+    assert.match(WRITER_FEEDBACK_PROMPT, /For the draft itself say "the text" or "your draft"/);
+    assert.equal(WRITER_FEEDBACK_PROMPT.includes("when you need to name what the draft is"), false);
     assert.match(WRITER_FEEDBACK_PROMPT, /sources already to hand/);
     assert.match(WRITER_FEEDBACK_PROMPT, /already one of the sources/);
     assert.match(WRITER_FEEDBACK_PROMPT, /drop a comparison the draft does not make/);
@@ -39,6 +46,8 @@ describe("B650 reviewer note rules", () => {
     assert.equal(instructions.includes("This draft is a"), false);
     assert.equal(instructions.includes("The text type is"), false);
     assert.match(instructions, /this type of text/);
+    assert.match(instructions, /For the draft itself say the text or your draft/);
+    assert.equal(instructions.includes("Refer to it as this type of text"), false);
   });
 
   test("the guard rejects To fix and the brief, and the target note passes", () => {
