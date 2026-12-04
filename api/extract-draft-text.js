@@ -5,6 +5,9 @@ import { prepareUploadedSourcesForPipeline } from "../lib/extract-text-from-sour
 import { reportRouteFailure } from "../lib/problem-events.mjs";
 import { unreadableFileMessage } from "../lib/unreadable-source.mjs";
 import { decodeSourceText } from "../lib/ingest/text-encoding.mjs";
+import { spreadsheetKind } from "../lib/spreadsheet-to-text.mjs";
+
+const NO_TEXT = "This file had no text to read.";
 
 
 async function handler(req, res) {
@@ -19,7 +22,7 @@ async function handler(req, res) {
   const mimeType = typeof body.mimeType === "string" ? body.mimeType : "text/plain";
   const text = typeof body.text === "string" ? body.text : "";
   const contentBase64 = typeof body.contentBase64 === "string" ? body.contentBase64 : "";
-  const isText = mimeType === "text/plain" || /\.txt$/i.test(name);
+  const isText = !spreadsheetKind(name, mimeType) && (mimeType === "text/plain" || /\.txt$/i.test(name));
 
   // B603 F65: prefer bytes + encoding detection for .txt uploads.
   if (isText && contentBase64) {
@@ -56,14 +59,33 @@ async function handler(req, res) {
         },
       ]
     );
+    if (prepared?.error) {
+      const message = typeof prepared.error.message === "string" && prepared.error.message.trim()
+        ? prepared.error.message.trim()
+        : unreadableFileMessage(name);
+      await reportRouteFailure({
+        account,
+        route: "extract-draft-text",
+        req,
+        status: 200,
+        error: message,
+        startedAt: routeStartedAt,
+      });
+      return res.status(200).json({ ok: false, text: "", unreadable: true, message, status: null });
+    }
     const row = Array.isArray(prepared?.sources) ? prepared.sources[0] : null;
     const extractedText = typeof row?.text === "string" ? row.text : "";
     const status = row?.meta?.extraction?.status ?? null;
     const furnitureLineIndexes = Array.isArray(row?.meta?.extraction?.furnitureLineIndexes)
       ? row.meta.extraction.furnitureLineIndexes
       : [];
+    const spreadsheet = row?.meta?.extraction?.spreadsheet;
     if (!extractedText.trim()) {
-      const message = unreadableFileMessage(name);
+      const fileType = row?.meta?.extraction?.fileType;
+      const scannedKind = fileType === "pdf" || fileType === "docx" || fileType === "pptx"
+        || fileType === "xlsx" || fileType === "xlsm" || fileType === "xls"
+        || /\.(pdf|docx|pptx|xlsx|xlsm|xls)$/i.test(name);
+      const message = scannedKind ? unreadableFileMessage(name) : NO_TEXT;
       await reportRouteFailure({
         account,
         route: "extract-draft-text",
@@ -74,7 +96,13 @@ async function handler(req, res) {
       });
       return res.status(200).json({ ok: false, text: "", unreadable: true, message, status });
     }
-    return res.status(200).json({ ok: true, text: extractedText, status, furnitureLineIndexes });
+    return res.status(200).json({
+      ok: true,
+      text: extractedText,
+      status,
+      furnitureLineIndexes,
+      ...(spreadsheet && typeof spreadsheet === "object" ? { spreadsheet } : {}),
+    });
   } catch (err) {
     await reportRouteFailure({
       account,

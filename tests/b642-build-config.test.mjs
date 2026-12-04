@@ -59,6 +59,7 @@ describe("B642 build config", () => {
       assert.equal(includeCovers(include, PDFJS), true, route);
       assert.equal(includeCovers(include, LINUX_CANVAS), true, route);
       assert.equal(includeCovers(include, "node_modules/@napi-rs/canvas/index.js"), true, route);
+      assert.equal(includeCovers(include, "node_modules/xlsx/xlsx.mjs"), true, route);
     }
     assert.equal(includeCovers(firstIncludeFiles(vercel.functions, "api/export.js"), LINUX_CANVAS), false);
     assert.equal(includeCovers(firstIncludeFiles(vercel.functions, "api/account.js"), PDFJS), false);

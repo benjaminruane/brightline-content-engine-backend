@@ -187,6 +187,7 @@ export function probesFor(routeId) {
   if (EXTRACT.has(routeId)) {
     probes.push(
       { type: "import", spec: "officeparser" },
+      { type: "import", spec: "xlsx" },
       { type: "import", spec: "file-type" },
       { type: "import", spec: "pdfjs-dist/legacy/build/pdf.mjs" },
       { type: "import", spec: "@napi-rs/canvas" },

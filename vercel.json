@@ -5,102 +5,102 @@
   "functions": {
     "api/adapt.js": {
       "maxDuration": 300,
-      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,entities,form-data-encoder,formdata-node,jsdom,json-schema-to-ts,lru-cache,mime-db,node-fetch,officeparser,openai,tr46,whatwg-encoding,agentkeepalive,file-type,pdfjs*,@napi-rs}/**}",
+      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,entities,form-data-e*,formdata-node,jsdom,json-schema-to-ts,lru-cache,mime-db,node-fetch,officeparser,xlsx,openai,tr46,whatwg-encoding,agentkeepalive,file-type,pdfjs*,@napi-rs}/**}",
       "excludeFiles": "node_modules/{tesseract.js,tesseract.js-core}/**"
     },
     "api/analyse-statements.js": {
       "maxDuration": 300,
-      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,entities,form-data-encoder,formdata-node,jsdom,json-schema-to-ts,lru-cache,mime-db,node-fetch,officeparser,openai,tr46,whatwg-encoding,agentkeepalive,file-type,pdfjs*,@napi-rs}/**}",
+      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,entities,form-data-e*,formdata-node,jsdom,json-schema-to-ts,lru-cache,mime-db,node-fetch,officeparser,xlsx,openai,tr46,whatwg-encoding,agentkeepalive,file-type,pdfjs*,@napi-rs}/**}",
       "excludeFiles": "node_modules/{tesseract.js,tesseract.js-core}/**"
     },
     "api/generate.js": {
       "maxDuration": 300,
-      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,entities,form-data-encoder,formdata-node,jsdom,json-schema-to-ts,lru-cache,mime-db,node-fetch,officeparser,openai,tr46,whatwg-encoding,agentkeepalive,file-type,pdfjs*,@napi-rs}/**}",
+      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,entities,form-data-e*,formdata-node,jsdom,json-schema-to-ts,lru-cache,mime-db,node-fetch,officeparser,xlsx,openai,tr46,whatwg-encoding,agentkeepalive,file-type,pdfjs*,@napi-rs}/**}",
       "excludeFiles": "node_modules/{tesseract.js,tesseract.js-core}/**"
     },
     "api/rewrite.js": {
       "maxDuration": 300,
-      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,entities,form-data-encoder,formdata-node,jsdom,json-schema-to-ts,lru-cache,mime-db,node-fetch,officeparser,openai,tr46,whatwg-encoding,agentkeepalive,file-type,pdfjs*,@napi-rs}/**}",
+      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,entities,form-data-e*,formdata-node,jsdom,json-schema-to-ts,lru-cache,mime-db,node-fetch,officeparser,xlsx,openai,tr46,whatwg-encoding,agentkeepalive,file-type,pdfjs*,@napi-rs}/**}",
       "excludeFiles": "node_modules/{tesseract.js,tesseract.js-core}/**"
     },
     "api/summarize-source.js": {
       "maxDuration": 300,
-      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,entities,form-data-encoder,formdata-node,jsdom,json-schema-to-ts,lru-cache,mime-db,node-fetch,officeparser,openai,tr46,whatwg-encoding,agentkeepalive,file-type,pdfjs*,@napi-rs}/**}",
+      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,entities,form-data-e*,formdata-node,jsdom,json-schema-to-ts,lru-cache,mime-db,node-fetch,officeparser,xlsx,openai,tr46,whatwg-encoding,agentkeepalive,file-type,pdfjs*,@napi-rs}/**}",
       "excludeFiles": "node_modules/{tesseract.js,tesseract.js-core}/**"
     },
     "api/revise-actions.js": {
       "maxDuration": 300,
-      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,entities,form-data-encoder,formdata-node,jsdom,json-schema-to-ts,lru-cache,mime-db,node-fetch,officeparser,openai,tr46,whatwg-encoding,agentkeepalive,file-type,pdfjs*,@napi-rs}/**}",
+      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,entities,form-data-e*,formdata-node,jsdom,json-schema-to-ts,lru-cache,mime-db,node-fetch,officeparser,xlsx,openai,tr46,whatwg-encoding,agentkeepalive,file-type,pdfjs*,@napi-rs}/**}",
       "excludeFiles": "node_modules/{tesseract.js,tesseract.js-core}/**"
     },
     "api/revise-actions-apply.js": {
       "maxDuration": 300,
-      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,entities,form-data-encoder,formdata-node,jsdom,json-schema-to-ts,lru-cache,mime-db,node-fetch,officeparser,openai,tr46,whatwg-encoding,agentkeepalive,file-type,pdfjs*,@napi-rs}/**}",
+      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,entities,form-data-e*,formdata-node,jsdom,json-schema-to-ts,lru-cache,mime-db,node-fetch,officeparser,xlsx,openai,tr46,whatwg-encoding,agentkeepalive,file-type,pdfjs*,@napi-rs}/**}",
       "excludeFiles": "node_modules/{tesseract.js,tesseract.js-core}/**"
     },
     "api/extract-draft-text.js": {
       "maxDuration": 300,
-      "includeFiles": "{lib/**,VERSION,node_modules/{@clerk/backend,@tokenizer/inflate,entities,file-type,jsdom,lru-cache,mime-db,officeparser,pdfjs-dist,strtok3,token-types,tr46,uint8array-extras,whatwg-encoding,@napi-rs}/**}",
+      "includeFiles": "{lib/**,VERSION,node_modules/{@clerk/backend,@tokenizer/inflate,entities,file-type,jsdom,lru-cache,mime-db,officeparser,xlsx,pdfjs-dist,strtok3,token-types,tr46,uint8array-extras,whatwg-encoding,@napi-rs}/**}",
       "excludeFiles": "node_modules/{tesseract.js,tesseract.js-core}/**"
     },
     "api/source-relevance.js": {
       "maxDuration": 300,
-      "includeFiles": "{lib/**,VERSION,node_modules/{@clerk/backend,@tokenizer/inflate,entities,file-type,jsdom,lru-cache,mime-db,officeparser,pdfjs-dist,strtok3,token-types,tr46,uint8array-extras,whatwg-encoding,@napi-rs}/**}",
+      "includeFiles": "{lib/**,VERSION,node_modules/{@clerk/backend,@tokenizer/inflate,entities,file-type,jsdom,lru-cache,mime-db,officeparser,xlsx,pdfjs-dist,strtok3,token-types,tr46,uint8array-extras,whatwg-encoding,@napi-rs}/**}",
       "excludeFiles": "node_modules/{tesseract.js,tesseract.js-core}/**"
     },
     "api/review-state.js": {
       "maxDuration": 300,
-      "includeFiles": "{lib/**,VERSION,node_modules/{@clerk/backend,@tokenizer/inflate,entities,file-type,jsdom,lru-cache,mime-db,officeparser,pdfjs-dist,strtok3,token-types,tr46,uint8array-extras,whatwg-encoding,@napi-rs}/**}",
+      "includeFiles": "{lib/**,VERSION,node_modules/{@clerk/backend,@tokenizer/inflate,entities,file-type,jsdom,lru-cache,mime-db,officeparser,xlsx,pdfjs-dist,strtok3,token-types,tr46,uint8array-extras,whatwg-encoding,@napi-rs}/**}",
       "excludeFiles": "node_modules/{tesseract.js,tesseract.js-core}/**"
     },
     "api/account.js": {
       "maxDuration": 300,
-      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,agentkeepalive,form-data-encoder,formdata-node,json-schema-to-ts,node-fetch,openai}/**}",
+      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,agentkeepalive,form-data-e*,formdata-node,json-schema-to-ts,node-fetch,openai}/**}",
       "excludeFiles": "node_modules/{tesseract.js,tesseract.js-core}/**"
     },
     "api/constructive-feedback.js": {
       "maxDuration": 300,
-      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,agentkeepalive,form-data-encoder,formdata-node,json-schema-to-ts,node-fetch,openai}/**}",
+      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,agentkeepalive,form-data-e*,formdata-node,json-schema-to-ts,node-fetch,openai}/**}",
       "excludeFiles": "node_modules/{tesseract.js,tesseract.js-core}/**"
     },
     "api/query.js": {
       "maxDuration": 300,
-      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,agentkeepalive,form-data-encoder,formdata-node,json-schema-to-ts,node-fetch,openai}/**}",
+      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,agentkeepalive,form-data-e*,formdata-node,json-schema-to-ts,node-fetch,openai}/**}",
       "excludeFiles": "node_modules/{tesseract.js,tesseract.js-core}/**"
     },
     "api/query-sources.js": {
       "maxDuration": 300,
-      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,agentkeepalive,form-data-encoder,formdata-node,json-schema-to-ts,node-fetch,openai}/**}",
+      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,agentkeepalive,form-data-e*,formdata-node,json-schema-to-ts,node-fetch,openai}/**}",
       "excludeFiles": "node_modules/{tesseract.js,tesseract.js-core}/**"
     },
     "api/recheck-statements.js": {
       "maxDuration": 300,
-      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,agentkeepalive,form-data-encoder,formdata-node,json-schema-to-ts,node-fetch,openai}/**}",
+      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,agentkeepalive,form-data-e*,formdata-node,json-schema-to-ts,node-fetch,openai}/**}",
       "excludeFiles": "node_modules/{tesseract.js,tesseract.js-core}/**"
     },
     "api/suggest-revision.js": {
       "maxDuration": 300,
-      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,agentkeepalive,form-data-encoder,formdata-node,json-schema-to-ts,node-fetch,openai}/**}",
+      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,agentkeepalive,form-data-e*,formdata-node,json-schema-to-ts,node-fetch,openai}/**}",
       "excludeFiles": "node_modules/{tesseract.js,tesseract.js-core}/**"
     },
     "api/suggest-roles.js": {
       "maxDuration": 300,
-      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,agentkeepalive,form-data-encoder,formdata-node,json-schema-to-ts,node-fetch,openai}/**}",
+      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,agentkeepalive,form-data-e*,formdata-node,json-schema-to-ts,node-fetch,openai}/**}",
       "excludeFiles": "node_modules/{tesseract.js,tesseract.js-core}/**"
     },
     "api/summarize-rewrite-label.js": {
       "maxDuration": 300,
-      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,agentkeepalive,form-data-encoder,formdata-node,json-schema-to-ts,node-fetch,openai}/**}",
+      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,agentkeepalive,form-data-e*,formdata-node,json-schema-to-ts,node-fetch,openai}/**}",
       "excludeFiles": "node_modules/{tesseract.js,tesseract.js-core}/**"
     },
     "api/summarize-source-usage.js": {
       "maxDuration": 300,
-      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,agentkeepalive,form-data-encoder,formdata-node,json-schema-to-ts,node-fetch,openai}/**}",
+      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,agentkeepalive,form-data-e*,formdata-node,json-schema-to-ts,node-fetch,openai}/**}",
       "excludeFiles": "node_modules/{tesseract.js,tesseract.js-core}/**"
     },
     "api/synthesize-review.js": {
       "maxDuration": 300,
-      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,agentkeepalive,form-data-encoder,formdata-node,json-schema-to-ts,node-fetch,openai}/**}",
+      "includeFiles": "{lib/**,VERSION,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,agentkeepalive,form-data-e*,formdata-node,json-schema-to-ts,node-fetch,openai}/**}",
       "excludeFiles": "node_modules/{tesseract.js,tesseract.js-core}/**"
     },
     "api/fetch-url.js": {
@@ -115,7 +115,7 @@
     },
     "api/health.js": {
       "maxDuration": 300,
-      "includeFiles": "{lib/**,VERSION,db/migrations/**,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,entities,form-data-encoder,formdata-node,jsdom,json-schema-to-ts,lru-cache,mime-db,node-fetch,officeparser,openai,tr46,whatwg-e*,file-type,pdfjs-dist,@napi-rs}/**}",
+      "includeFiles": "{lib/**,VERSION,db/migrations/**,node_modules/{@anthropic-ai,@clerk/backend,abort-controller,entities,form-data-e*,formdata-node,jsdom,json-schema-to-ts,lru-cache,mime-db,node-fetch,officeparser,xlsx,openai,tr46,whatwg-e*,file-type,pdfjs-dist,@napi-rs}/**}",
       "excludeFiles": "node_modules/{tesseract.js,tesseract.js-core}/**"
     },
     "api/*.js": {

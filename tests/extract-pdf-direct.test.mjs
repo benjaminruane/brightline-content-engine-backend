@@ -9,8 +9,12 @@ import { fileURLToPath } from "node:url";
 import { afterEach, describe, test } from "vitest";
 import {
   SUPPORTED_MIME_TYPES,
+  detectFileType,
   extractTextFromSource,
+  prepareUploadedSourcesForPipeline,
 } from "../lib/extract-text-from-source.mjs";
+import { UNSUPPORTED_UPLOAD_MESSAGE, spreadsheetTooLargeMessage } from "../lib/spreadsheet-to-text.mjs";
+import * as XLSX from "xlsx";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const CORPUS = path.join(__dirname, "extraction-corpus", "files");
@@ -129,4 +133,79 @@ describe("B321 extract-pdf-direct", () => {
     },
     60_000
   );
+});
+
+describe("B646 spreadsheet routing", () => {
+  test("csv is recognised by mime and by extension, and xls by mime", () => {
+    assert.equal(detectFileType("text/csv", "upload.bin"), SUPPORTED_MIME_TYPES.CSV);
+    assert.equal(detectFileType("text/plain", "kpi.csv"), SUPPORTED_MIME_TYPES.CSV);
+    assert.equal(detectFileType("application/vnd.ms-excel", "book.xls"), SUPPORTED_MIME_TYPES.XLS);
+    assert.equal(detectFileType("", "model.xlsm"), SUPPORTED_MIME_TYPES.XLSM);
+  });
+
+  test("a csv reaches the labelled reader by mime and by extension", async () => {
+    const csv = "Metric,Q1\nRevenue,11.2%\n";
+    const byMime = await prepareUploadedSourcesForPipeline([{
+      name: "upload.bin",
+      mimeType: "text/csv",
+      contentBase64: Buffer.from(csv).toString("base64"),
+    }]);
+    assert.equal(byMime.error, undefined);
+    assert.equal(byMime.sources[0].text, "Sheet: upload\nRevenue: 11.2%");
+    assert.equal(byMime.sources[0].meta.extraction.method, "sheetjs");
+    assert.equal(byMime.sources[0].meta.extraction.spreadsheet.figures, 1);
+
+    const byExt = await prepareUploadedSourcesForPipeline([{
+      name: "kpi.csv",
+      mimeType: "text/plain",
+      contentBase64: Buffer.from(csv).toString("base64"),
+    }]);
+    assert.equal(byExt.error, undefined);
+    assert.equal(byExt.sources[0].text, "Sheet: kpi\nRevenue: 11.2%");
+    assert.equal(byExt.sources[0].meta.extraction.fileType, "csv");
+  });
+
+  test("an xls file is read as a spreadsheet, not refused", async () => {
+    const sheet = XLSX.utils.aoa_to_sheet([["Fee", 10]]);
+    const workbook = XLSX.utils.book_new();
+    XLSX.utils.book_append_sheet(workbook, sheet, "Fees");
+    const buffer = XLSX.write(workbook, { type: "buffer", bookType: "xls" });
+    const result = await prepareUploadedSourcesForPipeline([{
+      name: "fees.xls",
+      mimeType: "application/octet-stream",
+      contentBase64: buffer.toString("base64"),
+    }]);
+    assert.equal(result.error, undefined);
+    assert.equal(result.sources[0].text, "Sheet: Fees\nFee: 10");
+    assert.equal(result.sources[0].meta.extraction.method, "sheetjs");
+    assert.equal(result.sources[0].meta.extraction.fileType, "xls");
+  });
+
+  test("a file type that is still not handled names the types Content Engine reads", async () => {
+    const result = await prepareUploadedSourcesForPipeline([{
+      name: "photo.png",
+      mimeType: "image/png",
+      contentBase64: Buffer.from("not a png").toString("base64"),
+    }]);
+    assert.equal(result.error?.code, "unsupported_type");
+    assert.equal(result.error?.message, UNSUPPORTED_UPLOAD_MESSAGE);
+    assert.equal(result.error.message.includes("—"), false);
+  });
+
+  test("a spreadsheet over the figure cap is refused with the count", async () => {
+    const rows = [["Item", "Value"]];
+    for (let i = 1; i <= 2001; i += 1) rows.push([`Row ${i}`, i]);
+    const sheet = XLSX.utils.aoa_to_sheet(rows);
+    const workbook = XLSX.utils.book_new();
+    XLSX.utils.book_append_sheet(workbook, sheet, "Big");
+    const buffer = XLSX.write(workbook, { type: "buffer", bookType: "xlsx" });
+    const result = await prepareUploadedSourcesForPipeline([{
+      name: "big.xlsx",
+      mimeType: SUPPORTED_MIME_TYPES.XLSX,
+      contentBase64: buffer.toString("base64"),
+    }]);
+    assert.equal(result.error?.code, "spreadsheet_too_large");
+    assert.equal(result.error?.message, spreadsheetTooLargeMessage(2001));
+    assert.equal(result.error.message, "This spreadsheet has 2,001 figures. Upload a smaller export, or just the tab you need.");
+  });
 });
