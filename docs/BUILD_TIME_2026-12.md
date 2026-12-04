@@ -60,11 +60,112 @@ That is not shorter. 5m 2s sits inside the previous range of 4m 23s to 5m 13s. D
 
 ## Options not taken
 
-1. Replace `includeFiles: node_modules/**` with file tracing plus an explicit list for the imports tracing has missed. This is the change that touches the two long phases (119 to 156 seconds of bundling plus 131 to 137 seconds of upload). Estimated saving: most of those four minutes, if the traced bundles are actually small. Not measured, because it was not shipped. Risk: B42. Tracing has missed the dynamic `import("officeparser")` and OpenAI transitive dependencies before. A missing file changes an endpoint at runtime. `excludeFiles` cannot punch that hole while the blanket include stays (R7, 269.01 MB, byte-identical). Production would take the same risk on the next release build.
+1. Replace `includeFiles: node_modules/**` with file tracing plus an explicit list for the imports tracing has missed. This is the change that touches the two long phases (119 to 156 seconds of bundling plus 131 to 137 seconds of upload). B645 measured it and then reverted it. The section below has the sizes and the two preview times. Risk: B42. Tracing has missed the dynamic `import("officeparser")` and OpenAI transitive dependencies before. A missing file changes an endpoint at runtime. `excludeFiles` cannot punch that hole while the blanket include stays (R7, 269.01 MB, byte-identical). Production would take the same risk on the next release build.
 
 2. `npm ci --omit=dev` on Vercel. Local measurement: 286 MB and 13763 files with devDependencies, 261 MB and 12962 files without, install 2.4s. That is about 9 percent of the tree, so about 20 seconds off the two long phases, and only if the pruned tree is what gets bundled. The live log does not run `npm ci` on a cache hit. It prints `up to date`. The cache file count matches the full install. The flag might do nothing until the lockfile changes, or it might throw away the cache once. devDependencies are not imported by `api/` or `lib/`. Not done. The ship checks need them locally and do not run on Vercel either way.
 
 3. Remove or move lint, tests, or the schema check. They are not in the backend build log. Taking them off `verify:ship` would not shorten preview, and it would drop a check. Not done.
+
+## B645. Functions carry traced files plus named dynamic loads
+
+Tried on commit `c59c479`, deployment `36rz7lj4k`. Reverted on `a91b091`, deployment `ni1rzqfic`. The blanket `{node_modules/**,lib/**}` is what preview is running again. Production was not deployed.
+
+Same measurement as the before sizes above: local `vercel build`, then the union of files in each `.func` directory and the `filePathMap` in `.vc-config.json`. That map is what deploy copies in. `includeFiles` are not copied during the local build, which is why a local build stayed near 50 seconds while the preview spent its time packaging the map.
+
+`includeFiles` is capped at 256 characters. A long `node_modules/<pkg>/**` list does not fit. Each route used one brace glob under that cap. `node_modules/**` was removed. `lib/**` stayed on every function: stage prompts are `readFile` of a path under `lib/qc/pipeline-v4/prompts`, example reviews read `lib/examples/saved/<id>.json` by id, and the example stamp `readdir`s `lib/qc`. Those reads are not fully traced. `VERSION` was named beside `lib/**` because health and problem reports read it.
+
+Tesseract was not named. `officeparser` imports it only when creating an OCR worker. Extract sets `ocr` off, and `terminateOcr` does not import it. There is no traineddata file in the repo. `excludeFiles` still drops `tesseract.js` and `tesseract.js-core` if a trace picks them up.
+
+What each group named, and why:
+
+| Routes | Named beyond `lib/**` and `VERSION` | Why |
+|---|---|---|
+| Every function, including the cron | `@clerk/backend` | `import("@clerk/backend")` inside account checks |
+| Account, feedback, query, recheck, suggestions, summaries, synthesize | OpenAI, Anthropic, `node-fetch`, `formdata-node`, `form-data-encoder`, `abort-controller`, `agentkeepalive`, `json-schema-to-ts` | Static SDK imports, plus the node shim's `require("formdata-node/file-from-path")` and `tr46` `mappingTable.json`, which tracing left out |
+| Fetch URL | `jsdom`, `lru-cache`, `entities`, `mime-db`, `tr46`, `whatwg-encoding` | HTML extract. Partial traces of `lru-cache` and `entities` do not load (`type: module` with only the CommonJS file). `mime-db/db.json` and the encoding tables were missing |
+| Extract only (draft text, source relevance, review state) | The fetch-url set, plus `officeparser`, `pdfjs-dist`, `file-type` and its tokenizer packages | `import("officeparser")`, `import("file-type")` behind `String()`, and `pdfjs-dist/legacy/build/pdf.mjs` plus `pdf.worker.mjs` |
+| Draft, review, rewrite, adapt, source summary, revise actions | The LLM set and the extract set | Those routes reach both |
+| Health | That combined set, plus `db/migrations/**` | Health reads migration files with `readdir` when it applies an additive migration. `agentkeepalive` was left off this one line so the glob stayed within 256 characters. It was already in the traced set on adapt. |
+| Export | `pdfkit` | AFM fonts and the sRGB profile are `readFileSync` under `pdfkit/js/data`. Tracing copied the code and not those files |
+
+`@napi-rs/canvas` was not named. `pdfjs-dist` loads it when drawing is set up. The full install has it, so the blanket include did too. The narrow list did not.
+
+### Before and after sizes
+
+Before, with `includeFiles` `{node_modules/**,lib/**}`. Every function was 275.33 to 275.37 MB and 14084 files, except health at 275.34 MB and 14102 files. Total 11564.0 MB.
+
+After, on the local build of `c59c479`:
+
+| Function | MB | Files |
+|---|---|---|
+| account-claim | 10.40 | 699 |
+| account-delete | 10.40 | 699 |
+| account | 24.17 | 3719 |
+| adapt | 77.78 | 5304 |
+| admin-accounts | 10.40 | 699 |
+| analyse-statements-restamp-edit | 10.40 | 699 |
+| analyse-statements-restamp-status | 10.40 | 699 |
+| analyse-statements | 77.79 | 5304 |
+| constructive-feedback | 24.17 | 3719 |
+| cron/langfuse-retention | 12.88 | 992 |
+| debug-node | 10.40 | 699 |
+| example-review | 14.81 | 1395 |
+| export | 20.16 | 784 |
+| extract-draft-text | 64.09 | 2320 |
+| feedback | 10.40 | 699 |
+| fetch-url | 17.30 | 1591 |
+| generate-minimal | 10.40 | 699 |
+| generate | 77.80 | 5304 |
+| health | 77.77 | 5318 |
+| house-style | 10.40 | 699 |
+| import-web-helper-test | 10.40 | 699 |
+| problem-event | 10.40 | 699 |
+| query-sources | 24.17 | 3719 |
+| query | 24.17 | 3719 |
+| recheck-statements | 24.16 | 3719 |
+| review-state | 64.10 | 2320 |
+| reviewer-decisions | 10.40 | 699 |
+| reviews | 10.40 | 699 |
+| revise-actions-apply | 77.77 | 5305 |
+| revise-actions | 77.77 | 5305 |
+| rewrite | 77.81 | 5304 |
+| source-relevance | 64.09 | 2320 |
+| stacktrace-test | 10.40 | 699 |
+| suggest-revision | 24.17 | 3719 |
+| suggest-roles | 24.17 | 3719 |
+| summarize-rewrite-label | 24.16 | 3719 |
+| summarize-source-usage | 24.17 | 3719 |
+| summarize-source | 77.77 | 5304 |
+| synthesize-review | 24.17 | 3719 |
+| text-status | 10.40 | 699 |
+| texts | 10.40 | 699 |
+| web-search | 10.40 | 699 |
+| Total | 1298.1 | 42 functions |
+
+1298.1 MB is 11 percent of 11564.0 MB. The check printed `BUNDLES OK 42 functions 1298.1 MB`.
+
+### Preview times
+
+Same log method as the tables above. Queue here is `createdAt` to the first "Running build" line. The inspect object did not include `buildingAt`. Bundle seconds are from the last install line to `Build Completed`. Upload is `Deploying outputs` to `Deployment completed`.
+
+| Deployment | Commit | Queue | Clone | Install | Function bundle | Upload and deploy | Created to ready |
+|---|---|---|---|---|---|---|---|
+| 36rz7lj4k | c59c479 | 1.0s | 2.078s | 575ms | 93.2s (log says 2m) | 11.6s | 1m 49s |
+| ni1rzqfic | a91b091 | 0.7s | 2.124s | 572ms | 118.5s (log says 2m) | 4.9s | 2m 8s |
+
+Both restored the build cache. The narrow deploy restored the earlier 89.41 MB cache. The revert restored the cache saved by `c59c479`. Install was `up to date` with 45 funding packages both times.
+
+`c59c479` is 1m 49s against B642's 4m 23s to 5m 13s, and against the 5m 2s after `tests/**` was dropped. The revert, with the blanket include put back, was 2m 8s. The bundle step moved with the include (93.2s narrow, 118.5s blanket, against 119 to 167 seconds before). The upload step was 11.6s and 4.9s, against 128 to 137 seconds on the B642 deploys. Both of today's uploads were short, so the drop from about five minutes to about two is not only the narrower include.
+
+### Why it was reverted
+
+Preview health on `c59c479` returned 500 with `FUNCTION_INVOCATION_FAILED`. The runtime log is `ReferenceError: DOMMatrix is not defined` while loading `pdfjs-dist/legacy/build/pdf.mjs`, after `Cannot load "@napi-rs/canvas"`. The process exited 1. The smoke script waited for `build.commit` and printed `SMOKE NOT OK /api/health timeout`. No route was skipped. OPTIONS is answered before the handler, and health and the retention cron are GET. Preview `AUTH_MODE` is on.
+
+The local check imported the health entry and printed `BUNDLES OK`. Node resolves a missing package by walking up from `.vercel/output/functions` into the repo `node_modules`, where `@napi-rs/canvas` is installed. On Vercel the function root is `/var/task`, so that walk stops and the import throws. Importing `pdfjs-dist` from the repo root locally succeeds for the same reason. `DOMMatrix` is not a global in the local Node 24 either.
+
+`a91b091` put the blanket include back. Its preview health showed that commit, and the same smoke script printed `SMOKE OK 42 routes`.
+
+A later attempt has to name `@napi-rs/canvas` on every function that carries `pdfjs-dist`, and the bundle check has to treat a module that resolves outside the function directory as missing.
 
 ## Spend
 
