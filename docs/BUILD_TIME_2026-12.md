@@ -167,6 +167,74 @@ The local check imported the health entry and printed `BUNDLES OK`. Node resolve
 
 A later attempt has to name `@napi-rs/canvas` on every function that carries `pdfjs-dist`, and the bundle check has to treat a module that resolves outside the function directory as missing.
 
+## B645b. Canvas is named, and the bundle check cannot see the repo
+
+The B645 includes are back, plus `node_modules/@napi-rs/**` on every function that carries `pdfjs-dist`. That is the extract set, the combined set, and health. The glob covers the platform package npm ci installs on Vercel, for example `@napi-rs/canvas-linux-x64-gnu`. The local machine has the macOS binary instead. That is enough for the import check. The Linux file is asserted from `vercel.json`, because it is not installed here.
+
+`installCommand`, `maxDuration`, `ignoreCommand`, and `excludeFiles` are unchanged. No route handler changed.
+
+Vercel rejects an `includeFiles` string longer than 256 characters, and it applies one functions key per file: the first match. A second key for the same route does not add files. Putting `@napi-rs` in the existing brace took the combined routes to 260 characters and health to 262. Nothing was dropped. On the combined routes, `pdfjs-dist` is written `pdfjs*`, which matches only `pdfjs-dist`. On health, `whatwg-encoding` is written `whatwg-e*`, which matches only `whatwg-encoding`. Both lines are 256 characters. Health still leaves `agentkeepalive` off that line, as B645 did. The extract routes had room, so their names stayed written out.
+
+The bundle check copies each `.func` directory to a new folder under the OS temp directory, outside this repo, and follows symlinks so the copy is the files deploy would ship. Imports run there with `NODE_PATH` unset. If a module resolves to a path outside that copy, the check prints `BUNDLES NOT OK`. It also imports `pdfjs-dist/legacy/build/pdf.mjs` on every function that carries it. That import throws `DOMMatrix is not defined` when canvas is absent. B645's check imported from inside the repo, so Node walked up into `node_modules` and the missing canvas package looked present.
+
+Preview smoke, while it is waiting for health to name this commit, fails immediately if health returns a 5xx or a body that says `FUNCTION_INVOCATION_FAILED`. It prints the status and the first 300 characters of the body. The ten minute wait remains only when health answers and the commit is an older one.
+
+Removing `@napi-rs` from health only, then running the check, printed:
+
+`BUNDLES NOT OK api/health.func include does not cover node_modules/@napi-rs/canvas-linux-x64-gnu/package.json`
+
+`BUNDLES NOT OK api/health.func DOMMatrix is not defined; pdfjs-dist/legacy/build/pdf.mjs DOMMatrix is not defined; @napi-rs/canvas Cannot find package '@napi-rs/canvas'`
+
+The canvas lookup was from the temp copy, not from this repo. Restoring the include printed `BUNDLES OK 42 functions 1583.0 MB`.
+
+| Function | MB | Files |
+|---|---|---|
+| account-claim | 10.40 | 699 |
+| account-delete | 10.40 | 699 |
+| account | 24.17 | 3719 |
+| adapt | 103.67 | 5317 |
+| admin-accounts | 10.40 | 699 |
+| analyse-statements-restamp-edit | 10.40 | 699 |
+| analyse-statements-restamp-status | 10.40 | 699 |
+| analyse-statements | 103.68 | 5317 |
+| constructive-feedback | 24.17 | 3719 |
+| cron/langfuse-retention | 12.88 | 992 |
+| debug-node | 10.40 | 699 |
+| example-review | 14.81 | 1395 |
+| export | 20.16 | 784 |
+| extract-draft-text | 89.99 | 2333 |
+| feedback | 10.40 | 699 |
+| fetch-url | 17.30 | 1591 |
+| generate-minimal | 10.40 | 699 |
+| generate | 103.70 | 5317 |
+| health | 103.66 | 5331 |
+| house-style | 10.40 | 699 |
+| import-web-helper-test | 10.40 | 699 |
+| problem-event | 10.40 | 699 |
+| query-sources | 24.17 | 3719 |
+| query | 24.17 | 3719 |
+| recheck-statements | 24.16 | 3719 |
+| review-state | 89.99 | 2333 |
+| reviewer-decisions | 10.40 | 699 |
+| reviews | 10.40 | 699 |
+| revise-actions-apply | 103.67 | 5318 |
+| revise-actions | 103.67 | 5318 |
+| rewrite | 103.70 | 5317 |
+| source-relevance | 89.98 | 2333 |
+| stacktrace-test | 10.40 | 699 |
+| suggest-revision | 24.17 | 3719 |
+| suggest-roles | 24.17 | 3719 |
+| summarize-rewrite-label | 24.16 | 3719 |
+| summarize-source-usage | 24.17 | 3719 |
+| summarize-source | 103.66 | 5317 |
+| synthesize-review | 24.17 | 3719 |
+| text-status | 10.40 | 699 |
+| texts | 10.40 | 699 |
+| web-search | 10.40 | 699 |
+| Total | 1583.0 | 42 functions |
+
+1583.0 MB is the B645 total of 1298.1 MB plus the canvas library on the 11 PDF routes. Preview created-to-ready times are filled after the two preview builds.
+
 ## Spend
 
 No model calls. USD 0. Vercel build meters above are seconds of build machine, not a model price. No USD figure was returned by the deployment API.
