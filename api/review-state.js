@@ -15,7 +15,7 @@ import { stateWithStoredSourceText } from "../lib/persist-source-text.mjs";
 import { listTextStatusEvents, deleteTextStatusEventsForReview } from "../lib/db/text-status-events.mjs";
 import { prepareIncomingSave, textStatusView } from "../lib/text-status.mjs";
 import { recordTextList } from "../lib/text-list-meta.mjs";
-import { textCostUsd } from "../lib/spend/admin-costs.mjs";
+import { textCostUsd, textCreatedAt } from "../lib/spend/admin-costs.mjs";
 
 function readJsonBody(req) {
   if (req.body && typeof req.body === "object") return req.body;
@@ -116,9 +116,18 @@ async function handler(req, res) {
       };
       if (emailIsAdmin(account.email)) {
         try {
-          payload.adminCostUsd = await textCostUsd(sql, scopedAccountId, result.reviewId);
+          const spent = await textCostUsd(sql, scopedAccountId, result.reviewId);
+          if (spent !== undefined) payload.adminCostUsd = spent;
         } catch (err) {
           console.error("[spend] the text cost was not read", err?.message || err);
+        }
+        if (Object.prototype.hasOwnProperty.call(payload, "adminCostUsd")) {
+          try {
+            const createdAt = await textCreatedAt(sql, result.reviewId);
+            if (createdAt) payload.adminTextCreatedAt = createdAt;
+          } catch (err) {
+            console.error("[spend] the text cost was not read", err?.message || err);
+          }
         }
       }
       return res.status(200).json(payload);

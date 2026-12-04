@@ -92,6 +92,7 @@ function handlerSql() {
           owner_key: OWNER_KEY,
           state: { draftText: "A note." },
           updated_at: "2026-12-02T00:00:00.000Z",
+          created_at: "2026-12-04T00:00:00.000Z",
           account_id: caller,
         }];
       }
