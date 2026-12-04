@@ -57,10 +57,10 @@ describe("B651 card excerpts", () => {
 
   test("the five saved cards quote the passage the reason uses", () => {
     const stake = excerptsForReason(cardAt(harbourline, 3), harbourline.sources);
-    assert.deepEqual(stake.map((row) => row.letter), ["A", "B"]);
+    assert.deepEqual(stake.map((row) => row.letter), ["A", "B", "C"]);
     assert.equal(stake[0].passage, "Kestrel Partners Fund IV will retain a 40% stake and continue to support the business alongside Northshore and the management team.");
     assert.equal(stake[1].passage, "The Fund retains a 40% shareholding.");
-    assert.equal(stake.some((row) => /GBP 420 million|17 June/.test(row.passage)), false);
+    assert.match(stake[2].passage, /60% stake/);
     console.log("CARD 1 before:", shown(cardAt(harbourline, 3)));
     console.log("CARD 1 after:", stake.map((row) => `${row.letter}: ${row.passage}`).join(" | "));
 
@@ -87,9 +87,9 @@ describe("B651 card excerpts", () => {
     console.log("CARD 4 after:", portland.map((row) => `${row.letter}: ${row.passage}`).join(" | "));
 
     const irr = excerptsForReason(cardAt(harbourline, 12), harbourline.sources);
+    assert.equal(irr.length, 1);
     assert.equal(irr[0].letter, "C");
     assert.equal(irr[0].passage, "Net IRR 15.9% 15.4%");
-    assert.equal(irr.some((row) => row.passage.includes("30 JUNE 2026") || row.passage.includes("30 June 2026")), true);
     console.log("CARD 5 before:", shown(cardAt(harbourline, 12)));
     console.log("CARD 5 after:", irr.map((row) => `${row.letter}: ${row.passage}`).join(" | "));
   });

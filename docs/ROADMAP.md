@@ -18,7 +18,7 @@ Every "next work" list below this section is superseded by it.
 
 > **Vision:** Enable investment writers to produce, review, and govern institutional-grade content with speed, auditability, and confidence.
 
-Last updated: 2026-09-26 (B332. Record brought current to the 25 September ships: review completeness, Ben's incomplete-review copy, three database states. Ingestion is no longer the active block.)
+Last updated: 2026-12-04 (B653. Release 0.9.14 to production.)
 
 > **Superseded 2026-09-21.** The 2026-09-15 next-work paragraph ended on **B194** to **B197** as the open front. Those four are closed or answered (B194 shipped 17 September; B195 measured 17 September; B196 swept 18 September; B197 answered 18 September). Kept below for history.
 >
@@ -161,6 +161,10 @@ Still open from the superseded paragraph and not part of that closed front: **B1
 ---
 
 ## Recently shipped (closed specs)
+
+### Release 0.9.14 (2026-12-04)
+
+- **B653.** Production release. Backend tag `v0.9.14`. Frontend tag `v0.9.14`. The release command is the 0.9.13 one: fast-forward `release`, then the tag. Migration 016 and the text-list backfill (61 rows read, 61 written, 0 skipped) ran on production before the backend deploy. Migration 017 added `spend_events_review_id_idx` on production. The narrow-package deploy `9054fab` was smoked, 42 routes, then the saved examples were regenerated for pipeline stamp `980042a088585200`. List USD 2.631978. Discounted USD 1.845837. 226 calls, 0 unpriced. No retries.
 
 ### Review completeness and incomplete-review copy (2026-09-25)
 
