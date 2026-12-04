@@ -4,6 +4,7 @@
  * (USD 1.00 unless B629_SPEND_CAP is set). Never runs the long 3i PDF.
  *
  *   node scripts/diagnostic/b629/save-example-reviews.mjs
+ *   node scripts/diagnostic/b629/save-example-reviews.mjs harbourline-investor-letter
  */
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
@@ -93,12 +94,19 @@ const examples = [
   },
 ];
 
+const onlyId = typeof process.argv[2] === "string" ? process.argv[2].trim() : "";
+const selected = onlyId ? examples.filter((example) => example.id === onlyId) : examples;
+if (onlyId && selected.length !== 1) {
+  console.log(`No example named ${onlyId}.`);
+  process.exit(2);
+}
+
 function estimateOne(example) {
   const words = example.draft.trim().split(/\s+/).filter(Boolean).length;
   return measuredReviewCostUsd({ draftWords: words });
 }
 
-const estimates = examples.map((example) => ({ id: example.id, usd: estimateOne(example) }));
+const estimates = selected.map((example) => ({ id: example.id, usd: estimateOne(example) }));
 const total = estimates.reduce((sum, row) => sum + row.usd, 0);
 for (const row of estimates) console.log(`${row.id}: estimated USD ${row.usd.toFixed(2)}`);
 console.log(`Estimated total USD ${total.toFixed(2)}. Ceiling USD ${CAP.toFixed(2)}.`);
@@ -126,7 +134,7 @@ mkdirSync(outDir, { recursive: true });
 const spend = [];
 
 try {
-  for (const example of examples) {
+  for (const example of selected) {
     const res = resStub();
     await analyse({
       method: "POST",
@@ -180,4 +188,4 @@ try {
 }
 
 writeFileSync(path.join(here, "spend.json"), JSON.stringify({ stamp, estimates, spend, totalUsd: spend.reduce((sum, row) => sum + row.costUsd, 0) }, null, 2));
-console.log(`Wrote ${examples.length} saved reviews. Stamp ${stamp}.`);
+console.log(`Wrote ${selected.length} saved reviews. Stamp ${stamp}.`);

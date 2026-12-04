@@ -1,0 +1,25 @@
+{
+  "stamp": "c71fe0626012daea",
+  "estimates": [
+    {
+      "id": "harbourline-investor-letter",
+      "usd": 0.87
+    }
+  ],
+  "spend": [
+    {
+      "id": "harbourline-investor-letter",
+      "status": 200,
+      "ok": true,
+      "costUsd": 0.76609105,
+      "statements": 13
+    }
+  ],
+  "totalUsd": 0.76609105,
+  "listUsd": 1.455477,
+  "calls": 119,
+  "unpricedCalls": 0,
+  "kept": false,
+  "unfinished": "Caution on the IRR sentence did not complete. Connection error, zero_token_failure.",
+  "secondStart": "Not running. Estimate USD 0.87. Remaining ceiling USD 0.43."
+}
