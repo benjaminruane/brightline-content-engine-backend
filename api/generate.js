@@ -16,7 +16,7 @@ import { applyCors } from "../lib/http/frontend-origins.mjs";
 import { rememberAccount, requireAccount } from "../lib/auth/require-account.mjs";
 import { reportRouteFailure } from "../lib/problem-events.mjs";
 import { refuseIfUnreadable } from "../lib/unreadable-source.mjs";
-import { beginBillableRequest, endBillableRequest, enterRequestSpend } from "../lib/spend/ledger.mjs";
+import { beginBillableRequest, endBillableRequest, enterRequestSpend, forwardedBillableCall } from "../lib/spend/ledger.mjs";
 import {
   tavilySearch,
   formatWebResultsForPrompt,
@@ -141,13 +141,15 @@ async function populateSourceUsageSummaries(req, rows, draftText) {
     row.usedFor = "";
     if (!sourceName || !snippet) return Promise.resolve("");
 
+    const forwarded = forwardedBillableCall(req);
     return fetch(apiUrl, {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
+      headers: forwarded.headers,
       body: JSON.stringify({
         sourceName,
         snippet,
         draftText: draftExcerpt,
+        ...(forwarded.reviewId ? { reviewId: forwarded.reviewId } : {}),
       }),
     })
       .then((resp) => (resp?.ok ? resp.json() : null))

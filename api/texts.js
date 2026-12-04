@@ -1,6 +1,6 @@
 import { withCors } from "../lib/http/with-cors.mjs";
 import { applyCors } from "../lib/http/frontend-origins.mjs";
-import { rememberAccount, requireAccount } from "../lib/auth/require-account.mjs";
+import { emailIsAdmin, rememberAccount, requireAccount } from "../lib/auth/require-account.mjs";
 import { getSql, respondIfDbFailure } from "../lib/db/client.mjs";
 import { validateReviewId } from "../lib/db/review-state.mjs";
 import { draftTitle } from "../lib/db/accounts.mjs";
@@ -67,7 +67,9 @@ async function handler(req, res) {
   if (!account.accountId) return res.status(200).json({ texts: [] });
 
   try {
-    const texts = await listTextsForAccount(sql, account.accountId);
+    const texts = await listTextsForAccount(sql, account.accountId, {
+      includeCost: emailIsAdmin(account.email),
+    });
     return res.status(200).json({ texts });
   } catch (err) {
     if (respondIfDbFailure(res, err)) return;

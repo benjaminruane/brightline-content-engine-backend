@@ -4,6 +4,7 @@ import { emailIsAdmin, rememberAccount, requireAccount } from "../lib/auth/requi
 import { listAccountsForAdmin, normaliseAllowance, setMonthlyAllowance } from "../lib/db/accounts.mjs";
 import { getSql, respondIfDbFailure } from "../lib/db/client.mjs";
 import { monthStart, resolveAllowanceUsd } from "../lib/spend/allowance.mjs";
+import { adminCostReport } from "../lib/spend/admin-costs.mjs";
 
 
 function readJsonBody(req) {
@@ -12,6 +13,12 @@ function readJsonBody(req) {
     try { return JSON.parse(req.body); } catch { return {}; }
   }
   return {};
+}
+
+function queryView(req) {
+  const raw = req?.query?.view;
+  const value = Array.isArray(raw) ? raw[0] : raw;
+  return typeof value === "string" ? value.trim() : "";
 }
 
 function withResolvedAllowance(row) {
@@ -54,6 +61,10 @@ async function handler(req, res) {
       const saved = await setMonthlyAllowance(sql, { id: accountId, monthlyAllowanceUsd });
       if (!saved) return res.status(404).json({ error: "not_found" });
       return res.status(200).json({ ok: true, accountId, monthlyAllowanceUsd });
+    }
+    if (queryView(req) === "costs") {
+      const costs = await adminCostReport(sql, new Date());
+      return res.status(200).json(costs);
     }
     const accounts = (await listAccountsForAdmin(sql, monthStart(new Date()))).map(withResolvedAllowance);
     return res.status(200).json({ accounts });

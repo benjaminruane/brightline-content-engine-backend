@@ -23,6 +23,9 @@ describe("B524 every model route writes one row", () => {
     const sql = {
       async query(text, params) {
         rows.push({ text, params });
+        if (/from review_state/i.test(text) && params[0] === "review_ada" && params[1] === "acc_ada") {
+          return [{ review_id: "review_ada" }];
+        }
         return [];
       },
     };
@@ -35,11 +38,12 @@ describe("B524 every model route writes one row", () => {
         req: { body: { reviewId: "review_ada" } },
         authOn: true,
       });
-      assert.equal(rows.length, 1);
-      assert.equal(rows[0].params[0], "acc_ada");
-      assert.equal(rows[0].params[1], "generate");
-      assert.equal(rows[0].params[2], "review_ada");
-      assert.equal(Number(rows[0].params[3]), getLlmSpend().costUsd);
+      const insert = rows.find((row) => /insert into spend_events/i.test(row.text));
+      assert.ok(insert);
+      assert.equal(insert.params[0], "acc_ada");
+      assert.equal(insert.params[1], "generate");
+      assert.equal(insert.params[2], "review_ada");
+      assert.equal(Number(insert.params[3]), getLlmSpend().costUsd);
     });
   });
 });
