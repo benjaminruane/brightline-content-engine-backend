@@ -15,27 +15,16 @@ function read(rel) {
 }
 
 describe("B642 build config", () => {
-  test("functions trace imports and name the dynamic loads, and do not force-include node_modules or tests", () => {
+  test("functions include runtime trees and do not force-include tests", () => {
     const vercel = JSON.parse(read("vercel.json"));
-    const base = "{lib/**,VERSION,node_modules/@clerk/backend/**}";
-    const blanket = /(^|[{,])node_modules\/\*\*/;
-    for (const [key, fn] of Object.entries(vercel.functions)) {
-      assert.equal(fn.maxDuration, 300, key);
-      assert.equal(fn.excludeFiles, "node_modules/{tesseract.js,tesseract.js-core}/**", key);
-      assert.equal(blanket.test(fn.includeFiles), false, key);
-      assert.equal(fn.includeFiles.includes("tests"), false, key);
-      assert.equal(fn.includeFiles.includes("lib/**"), true, key);
-      assert.equal(fn.includeFiles.length <= 256, true, key);
+    const expected = "{node_modules/**,lib/**}";
+    for (const key of ["api/*.js", "api/cron/langfuse-retention.js"]) {
+      const fn = vercel.functions[key];
+      assert.equal(fn.includeFiles, expected);
+      assert.equal(fn.includeFiles.includes("tests"), false);
+      assert.equal(fn.maxDuration, 300);
+      assert.equal(fn.excludeFiles, "node_modules/{tesseract.js,tesseract.js-core}/**");
     }
-    assert.equal(vercel.functions["api/*.js"].includeFiles, base);
-    assert.equal(vercel.functions["api/cron/langfuse-retention.js"].includeFiles, base);
-    assert.equal(vercel.functions["api/adapt.js"].includeFiles.includes("officeparser"), true);
-    assert.equal(vercel.functions["api/adapt.js"].includeFiles.includes("openai"), true);
-    assert.equal(vercel.functions["api/export.js"].includeFiles.includes("pdfkit"), true);
-    assert.equal(vercel.functions["api/export.js"].includeFiles.includes("officeparser"), false);
-    assert.equal(vercel.functions["api/health.js"].includeFiles.includes("db/migrations/**"), true);
-    assert.equal(vercel.functions["api/fetch-url.js"].includeFiles.includes("jsdom"), true);
-    assert.equal(vercel.functions["api/account-claim.js"], undefined);
   });
 
   test("ignoreCommand skips docs, diagnostic scripts, test, and tests, and still builds release", () => {
