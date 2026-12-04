@@ -170,7 +170,7 @@ try {
     }
     writeFileSync(path.join(outDir, `${example.id}.json`), JSON.stringify({
       exampleId: example.id,
-      savedOn: "2026-12-01",
+      savedOn: "2026-12-04",
       reviewStamp: stamp,
       review: res.body,
     }));
