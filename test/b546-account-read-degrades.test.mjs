@@ -95,7 +95,7 @@ describe("B546 schema check", () => {
   test("migrations 001 to 013 are additive; 014 backfills alert stamps so health does not auto-apply it", () => {
     const dir = path.join(ROOT, "db/migrations");
     const files = readdirSync(dir).filter((name) => name.endsWith(".sql")).sort();
-    assert.deepEqual(files.map((name) => name.slice(0, 3)), ["001", "002", "003", "004", "005", "006", "007", "008", "009", "010", "011", "012", "013", "014", "015", "016", "017"]);
+    assert.deepEqual(files.map((name) => name.slice(0, 3)), ["001", "002", "003", "004", "005", "006", "007", "008", "009", "010", "011", "012", "013", "014", "015", "016", "017", "018"]);
     for (const name of files) {
       const text = readFileSync(path.join(dir, name), "utf8");
       assert.equal(splitSqlStatements(text).length > 0, true, name);
@@ -176,7 +176,7 @@ describe("B546 schema check", () => {
     ].map(([table_name, column_name]) => ({ table_name, column_name }));
     const status = statusFromColumnRows(present);
     assert.equal(status.state, "missing");
-    assert.deepEqual(status.missingMigrations, ["007", "015", "016"]);
+    assert.deepEqual(status.missingMigrations, ["007", "015", "016", "018"]);
     assert.equal(status.missing.includes("007 accounts.spelling"), true);
     assert.equal(status.missing.includes("007 accounts.thousands"), true);
     assert.equal(status.missing.includes("007 accounts.feedback_banner_closed_at"), true);

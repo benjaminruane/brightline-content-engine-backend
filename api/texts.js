@@ -5,6 +5,7 @@ import { getSql, respondIfDbFailure } from "../lib/db/client.mjs";
 import { validateReviewId } from "../lib/db/review-state.mjs";
 import { draftTitle } from "../lib/db/accounts.mjs";
 import { listTextsForAccount } from "../lib/texts-list.mjs";
+import { backfillAccountTags } from "../lib/text-tags.mjs";
 import { normaliseTextName, renameText } from "../lib/text-list-meta.mjs";
 
 function readJsonBody(req) {
@@ -67,6 +68,11 @@ async function handler(req, res) {
   if (!account.accountId) return res.status(200).json({ texts: [] });
 
   try {
+    try {
+      await backfillAccountTags(sql, account.accountId);
+    } catch (err) {
+      console.error("[tags] existing investment names were not read", err?.message || err);
+    }
     const texts = await listTextsForAccount(sql, account.accountId, {
       includeCost: emailIsAdmin(account.email),
     });

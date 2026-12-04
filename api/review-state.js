@@ -15,6 +15,7 @@ import { stateWithStoredSourceText } from "../lib/persist-source-text.mjs";
 import { listTextStatusEvents, deleteTextStatusEventsForReview } from "../lib/db/text-status-events.mjs";
 import { prepareIncomingSave, textStatusView } from "../lib/text-status.mjs";
 import { recordTextList } from "../lib/text-list-meta.mjs";
+import { syncTextTags, tagsFromState } from "../lib/text-tags.mjs";
 import { textCostUsd, textCreatedAt } from "../lib/spend/admin-costs.mjs";
 
 function readJsonBody(req) {
@@ -183,6 +184,15 @@ async function handler(req, res) {
           await recordTextList(sql, { reviewId, accountId: scopedAccountId, state, events });
         } catch (err) {
           console.error("[texts] the list row was not stored", err?.message || err);
+        }
+        try {
+          await syncTextTags(sql, {
+            reviewId,
+            accountId: scopedAccountId,
+            tags: tagsFromState(state),
+          });
+        } catch (err) {
+          console.error("[tags] the tags were not stored", err?.message || err);
         }
       }
       // B619. First completed review for this account emails Ben once.
