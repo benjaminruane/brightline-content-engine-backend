@@ -36,6 +36,8 @@ import { applyDraftHouseStyle } from "../lib/qc/draft-house-style.mjs";
 import { styleForRequest } from "../lib/style-guide/request-style.mjs";
 import { splitMethodologyOutput } from "../lib/prompt-library/methodology-note.mjs";
 import { appendContextSourceLine } from "../lib/prompt-library/compose.mjs";
+import { pastFinalsRequested } from "../lib/past-finals.mjs";
+import { appendPastFinalBlock, beginPastFinals, completePastFinals, redraftMessages } from "../lib/past-finals-draft.mjs";
 import { applyPlaceholderGuard } from "../lib/prompt-library/placeholder-guard.mjs";
 import { resolveAuthoringOrganisationName } from "../lib/qc/first-person-actor.mjs";
 import {
@@ -794,7 +796,33 @@ Return ONLY valid JSON with no markdown or extra text:
 }
 `.trim();
 
-    const prompt = appendContextSourceLine(promptBody, sources);
+    let prompt = appendContextSourceLine(promptBody, sources);
+    let pastBegun = null;
+    let pastReport = null;
+    const callPastModel = (args) => callLLM({
+      provider: args.provider || modelConfig.provider,
+      model: args.model || modelId,
+      temperature: args.temperature ?? 0.2,
+      messages: args.messages,
+      traceName: args.traceName,
+      spanName: args.spanName,
+      metadata: args.metadata,
+    });
+    if (pastFinalsRequested(body)) {
+      pastBegun = await beginPastFinals({
+        account,
+        body,
+        textType: eventType,
+        investments: Array.isArray(body.investments) ? body.investments : [],
+        sources,
+        dates: houseStyle?.dates,
+        callModel: callPastModel,
+      });
+      if (pastBegun?.error) {
+        return res.status(400).json({ ok: false, error: pastBegun.error });
+      }
+      prompt = appendPastFinalBlock(prompt, pastBegun?.block);
+    }
     const houseOpts = {
       outputType,
       authoringOrganisation: resolveAuthoringOrganisationName(body?.authoringOrganisation) || "",
@@ -857,7 +885,31 @@ Return ONLY valid JSON with no markdown or extra text:
     }
     let finalDraftText = produced.finalDraftText;
     const sourcesUsedRows = produced.sourcesUsedRows;
-    const methodologyNote = produced.methodologyNote;
+    let methodologyNote = produced.methodologyNote;
+    if (pastBegun && !pastBegun.error) {
+      const finished = await completePastFinals({
+        draft: finalDraftText,
+        methodologyNote,
+        begun: pastBegun,
+        sources,
+        callModel: callPastModel,
+        redraft: async ({ draft, reasons, lookAt, block }) => {
+          const again = await draftFromPrompt(redraftMessages({
+            draft,
+            sourcesText: sources.map((row) => (typeof row?.text === "string" ? row.text : "")).filter(Boolean).join("\n\n"),
+            reasons,
+            lookAt,
+            block,
+          })[1].content);
+          return again.finalDraftText;
+        },
+      });
+      if (finished) {
+        finalDraftText = finished.draft;
+        methodologyNote = finished.methodologyNote;
+        pastReport = finished.pastFinals;
+      }
+    }
     const parsed = produced.parsed;
     await populateSourceUsageSummaries(req, sourcesUsedRows, finalDraftText);
 
@@ -1026,6 +1078,7 @@ Return ONLY valid JSON with no markdown or extra text:
       draftText: finalDraftText,
       unchanged: rewriteTextUnchanged(finalDraftText, text),
       methodologyNote,
+      ...(pastReport ? { pastFinals: pastReport } : {}),
       lengthNotice,
       sourcesUsedRows,
       meta: {

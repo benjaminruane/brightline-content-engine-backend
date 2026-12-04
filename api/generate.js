@@ -48,6 +48,8 @@ import { STAGE_MODELS } from "../lib/qc/model-config.mjs";
 import { beginRequestBudget, FUNCTION_MAX_DURATION_MS } from "../lib/qc/request-budget.mjs";
 import { sourcesForPrompt } from "../lib/source-role.mjs";
 import { draftErrorFromProvider, sourcesForDraftPrompt } from "../lib/draft-sources.mjs";
+import { pastFinalsRequested } from "../lib/past-finals.mjs";
+import { appendPastFinalBlock, beginPastFinals, completePastFinals, redraftMessages } from "../lib/past-finals-draft.mjs";
 
 // ------------------------------------------------------------------
 // CORS
@@ -683,7 +685,7 @@ async function handler(req, res) {
 
     const dayLabel = fullDate(safeTransactionDate);
     const dayInput = dayLabel ? `\nTransaction date: ${dayLabel.day} ${dayLabel.monthName} ${dayLabel.year}` : "";
-    const userPrompt = `
+    let userPrompt = `
 You are generating a draft. Follow the style guide.
 
 Inputs:
@@ -746,6 +748,33 @@ Return ONLY JSON:
 }
 `.trim();
 
+    let pastBegun = null;
+    let pastReport = null;
+    const callPastModel = (args) => callLLM({
+      provider: args.provider || modelConfig.provider,
+      model: args.model || modelId,
+      temperature: args.temperature ?? 0.2,
+      messages: args.messages,
+      traceName: args.traceName,
+      spanName: args.spanName,
+      metadata: args.metadata,
+    });
+    if (pastFinalsRequested(body)) {
+      pastBegun = await beginPastFinals({
+        account,
+        body,
+        textType: eventType,
+        investments: Array.isArray(body.investments) ? body.investments : [],
+        sources: safeSources,
+        dates: houseStyle?.dates,
+        callModel: callPastModel,
+      });
+      if (pastBegun?.error) {
+        return res.status(400).json({ ok: false, error: pastBegun.error });
+      }
+      userPrompt = appendPastFinalBlock(userPrompt, pastBegun?.block);
+    }
+
     const completion = await callLLM({
       provider: modelConfig.provider,
       model: modelId,
@@ -786,7 +815,7 @@ Return ONLY JSON:
     let currentDraftText = drafted.text;
     styleFixes.push(...drafted.fired);
     const noted = draftHouseStyleReport(splitDraft.methodologyNote, houseOpts);
-    const methodologyNote = noted.text;
+    let methodologyNote = noted.text;
     styleFixes.push(...noted.fired);
     const ceilingWords = lengthAllowanceWords(effectiveMaxWords);
     if (ceilingWords && countWords(currentDraftText) > ceilingWords) {
@@ -884,6 +913,36 @@ Return ONLY JSON:
 
     await populateSourceUsageSummaries(req, sourcesUsedRows, currentDraftText);
 
+    if (pastBegun && !pastBegun.error) {
+      const finished = await completePastFinals({
+        draft: currentDraftText,
+        methodologyNote,
+        begun: pastBegun,
+        sources: safeSources,
+        callModel: callPastModel,
+        redraft: async ({ draft, reasons, lookAt, block }) => {
+          const retry = await callLLM({
+            provider: modelConfig.provider,
+            model: modelId,
+            temperature: 0.2,
+            messages: redraftMessages({ draft, sourcesText: sourceText, reasons, lookAt, block }),
+            traceName: "writing-generate-past-final",
+            spanName: "writing-generate-past-final",
+            metadata: { route: "generate" },
+          });
+          const parsedRetry = safeJsonParse(retry?.text || "");
+          const next = parsedRetry && typeof parsedRetry.draftText === "string" ? parsedRetry.draftText : "";
+          if (!next.trim()) return "";
+          return draftHouseStyleReport(next, houseOpts).text;
+        },
+      });
+      if (finished) {
+        currentDraftText = finished.draft;
+        methodologyNote = finished.methodologyNote;
+        pastReport = finished.pastFinals;
+      }
+    }
+
     if (!currentDraftText.trim()) {
       await reportRouteFailure({
         account,
@@ -942,6 +1001,7 @@ Return ONLY JSON:
       ok: true,
       draftText: currentDraftText,
       methodologyNote,
+      ...(pastReport ? { pastFinals: pastReport } : {}),
       styleFixes: [...new Set(styleFixes)],
       publicFigureNote,
       sourcesUsedRows,
