@@ -140,7 +140,7 @@ describe("B402 reading contract", () => {
     assert.match(READING_NOTE_PROMPT, /confirmed, verified, or correct/);
     assert.match(READING_NOTE_PROMPT, /which supports the sentence/);
     assert.match(READING_NOTE_PROMPT, /does not replace the sentence's word/);
-    assert.match(READING_NOTE_PROMPT, /The note names that gap/);
+    assert.match(READING_NOTE_PROMPT, /Do not call a true approximation a vaguer restatement/);
   });
 
   test("a surface outside the statement is rejected and not disputed", () => {
