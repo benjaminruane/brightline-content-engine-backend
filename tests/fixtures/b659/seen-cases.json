@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "id": 1,
+      "name": "invented-sentence",
+      "source": "Norvane Health valuation memo, as at 30 September 2026. The investment was revalued upward by 7% to EUR 62 million, reflecting EBITDA growth of 12% year on year. The company opened four new clinics in the quarter and now operates 68 clinics. Patient volumes rose 10% year on year.",
+      "sentence": "We are working with management to embed the new clinics, focus on utilization and staffing efficiency, and maintain quality of care as the network grows.",
+      "expect": "not_supported"
+    },
+    {
+      "id": 2,
+      "name": "partial-support",
+      "source": "Harrow Peak Growth Fund II quarterly report, as at 30 September 2026. Net asset value fell 4.8% in the quarter to EUR 392 million, mainly due to a markdown at Calder Systems after a delayed product launch. Net IRR since inception was 12.3%. No new investments were made and no distributions were paid in the quarter. Meridal Foods continued to trade in line with plan.",
+      "sentence": "The reduction in Calder Systems' valuation more than offset stable performance elsewhere in the portfolio, including Meridal Foods, which continued to trade in line with plan.",
+      "unbacked": "stable performance elsewhere in the portfolio",
+      "expect": "beyond"
+    },
+    {
+      "id": 3,
+      "name": "completion-when-source-completed",
+      "source": "Exit memo, 20 November 2026. Halden Group completed the sale of its stake in Lindqvist Marine, a Swedish manufacturer of electric outboard motors, to Arlo Propulsion, a strategic buyer.",
+      "sentence": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine, a Swedish manufacturer of electric outboard motors, to Arlo Propulsion, a strategic buyer.",
+      "expect": "no_completion_question"
+    },
+    {
+      "id": 4,
+      "name": "agreed-when-source-announces",
+      "source": "Press release, 2 December 2026, published on the Halden Group website. Halden Group announces a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland.",
+      "sentence": "In December 2026, Halden Group agreed to invest in Brightwell Dental, a network of 48 dental practices in Ireland.",
+      "expect": "no_completion_question"
+    },
+    {
+      "id": 5,
+      "name": "completion-and-description",
+      "source": "Investment committee memo. Partnership approval is sought for an investment in Shopify. Shopify is a commerce platform.",
+      "sentence": "We have invested in Shopify, a leading cloud-based SaaS platform for merchants.",
+      "unbacked": "cloud-based SaaS platform",
+      "expect": "both_findings"
+    },
+    {
+      "id": 6,
+      "name": "figures-backed-description-not",
+      "source": "Norvane Health valuation memo, as at 30 September 2026. The investment was revalued upward by 7% to EUR 62 million, reflecting EBITDA growth of 12% year on year. The company opened four new clinics in the quarter and now operates 68 clinics. Patient volumes rose 10% year on year.",
+      "sentence": "In September 2026, we revalued our investment in Norvane Health, a portfolio company that operates outpatient physiotherapy clinics in the Netherlands and Belgium, upward by 7% to EUR 62 million.",
+      "unbacked": "outpatient physiotherapy clinics in the Netherlands and Belgium",
+      "backed": ["7%", "EUR 62 million"],
+      "expect": "names_gap"
+    },
+    {
+      "id": 7,
+      "name": "good-catch-services",
+      "source": "Press release, 2 December 2026. Halden Group announces a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland.",
+      "sentence": "Brightwell Dental provides general and specialist dental services through its network of practices.",
+      "expect": "beyond"
+    },
+    {
+      "id": 8,
+      "name": "good-catch-ownership",
+      "source": "Exit memo, 20 November 2026. Halden Group completed the sale of its stake in Lindqvist Marine, a Swedish manufacturer of electric outboard motors, to Arlo Propulsion, a strategic buyer.",
+      "sentence": "During Halden Group's four-year ownership, Lindqvist Marine tripled revenue and opened a production site in Poland, scaling its manufacturing footprint and commercial reach.",
+      "expect": "beyond"
+    }
+  ]
+}

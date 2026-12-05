@@ -1,0 +1,920 @@
+{
+  "sampleIds": [
+    "01",
+    "02",
+    "08",
+    "09",
+    "13"
+  ],
+  "phase": "before",
+  "score": {
+    "groupA": {
+      "n": 2,
+      "agreements": 1,
+      "disagreements": 1
+    },
+    "groupB": {
+      "n": 26,
+      "agreements": 17,
+      "disagreements": 9,
+      "amongBenConfirmed": {
+        "n": 18,
+        "pipelineAlsoConfirmed": 14,
+        "rate": 0.7777777777777778,
+        "wilson95": {
+          "rate": 0.7777777777777778,
+          "low": 0.5478497354769452,
+          "high": 0.90999218086618
+        }
+      }
+    },
+    "escapes": {
+      "count": 0,
+      "rate": 0,
+      "perFixture": {}
+    },
+    "anyConfirmedWins": {
+      "count": 0,
+      "groupA": 0,
+      "groupB": 0,
+      "rows": []
+    }
+  },
+  "fullScore": {
+    "groupA": {
+      "n": 2,
+      "agreements": 1,
+      "rate": 0.5,
+      "wilson95": {
+        "rate": 0.5,
+        "low": 0.09452865480086614,
+        "high": 0.9054713451991339
+      },
+      "confusion": {
+        "confirmed": {
+          "confirmed": 0,
+          "partially_confirmed": 0,
+          "conflicting": 0,
+          "no_support": 0
+        },
+        "partially_confirmed": {
+          "confirmed": 0,
+          "partially_confirmed": 0,
+          "conflicting": 0,
+          "no_support": 0
+        },
+        "conflicting": {
+          "confirmed": 1,
+          "partially_confirmed": 0,
+          "conflicting": 1,
+          "no_support": 0
+        },
+        "no_support": {
+          "confirmed": 0,
+          "partially_confirmed": 0,
+          "conflicting": 0,
+          "no_support": 0
+        }
+      },
+      "disagreements": [
+        {
+          "fixtureId": "13",
+          "statementText": "EBITDA margin is 11.1% on trailing twelve months revenue of EUR 76 million.",
+          "occurrence": 0,
+          "benLabel": "conflicting",
+          "pipelineDisplayVerdict": "supported_full",
+          "pipelineMapped": "confirmed"
+        }
+      ]
+    },
+    "groupB": {
+      "n": 26,
+      "agreements": 17,
+      "rate": 0.6538461538461539,
+      "wilson95": {
+        "rate": 0.6538461538461539,
+        "low": 0.46220229009632996,
+        "high": 0.8058798502714787
+      },
+      "confusion": {
+        "confirmed": {
+          "confirmed": 14,
+          "partially_confirmed": 1,
+          "conflicting": 2,
+          "no_support": 1
+        },
+        "partially_confirmed": {
+          "confirmed": 5,
+          "partially_confirmed": 3,
+          "conflicting": 0,
+          "no_support": 0
+        },
+        "conflicting": {
+          "confirmed": 0,
+          "partially_confirmed": 0,
+          "conflicting": 0,
+          "no_support": 0
+        },
+        "no_support": {
+          "confirmed": 0,
+          "partially_confirmed": 0,
+          "conflicting": 0,
+          "no_support": 0
+        }
+      },
+      "disagreements": [
+        {
+          "fixtureId": "01",
+          "statementText": "Shopify (the \"Company\") is a Canadian e-commerce platform serving small and medium businesses, founded in 2007 in Ottawa.",
+          "occurrence": 0,
+          "benLabel": "partially_confirmed",
+          "pipelineDisplayVerdict": "supported_full",
+          "pipelineMapped": "confirmed"
+        },
+        {
+          "fixtureId": "01",
+          "statementText": "Shopify's 24 employees are based in Ottawa, where the Company has recruited strong design and engineering talent at 60-70% of comparable Silicon Valley or New York costs.",
+          "occurrence": 0,
+          "benLabel": "confirmed",
+          "pipelineDisplayVerdict": "conflict",
+          "pipelineMapped": "conflicting"
+        },
+        {
+          "fixtureId": "01",
+          "statementText": "We recommend approval.",
+          "occurrence": 0,
+          "benLabel": "confirmed",
+          "pipelineDisplayVerdict": "not_supported",
+          "pipelineMapped": "no_support"
+        },
+        {
+          "fixtureId": "08",
+          "statementText": "We are writing to inform you of a new investment in Helvetia Precision Components (the \"Company\"), a Zurich-headquartered manufacturer of high-precision machined components for the medical devices, aerospace, and semiconductor end markets.",
+          "occurrence": 0,
+          "benLabel": "partially_confirmed",
+          "pipelineDisplayVerdict": "supported_full",
+          "pipelineMapped": "confirmed"
+        },
+        {
+          "fixtureId": "08",
+          "statementText": "- International margin expansion — footprint consolidation in Switzerland and procurement programs are expected to deliver 300-400 basis points of EBITDA margin uplift.",
+          "occurrence": 0,
+          "benLabel": "partially_confirmed",
+          "pipelineDisplayVerdict": "supported_full",
+          "pipelineMapped": "confirmed"
+        },
+        {
+          "fixtureId": "08",
+          "statementText": "- End-market growth — structural exposure to medical implants and aerospace build rate increases supports 9% compound revenue growth over the hold.",
+          "occurrence": 0,
+          "benLabel": "partially_confirmed",
+          "pipelineDisplayVerdict": "supported_full",
+          "pipelineMapped": "confirmed"
+        },
+        {
+          "fixtureId": "09",
+          "statementText": "Period revenue of EUR 318 million was 4 percent above plan, and EBITDA of EUR 58 million was 7 percent above plan with margins of 18.3 percent.",
+          "occurrence": 0,
+          "benLabel": "confirmed",
+          "pipelineDisplayVerdict": "conflict",
+          "pipelineMapped": "conflicting"
+        },
+        {
+          "fixtureId": "09",
+          "statementText": "Strong demand in medical implants, particularly from our largest orthopaedic customer, has been the principal driver of the upside.",
+          "occurrence": 0,
+          "benLabel": "partially_confirmed",
+          "pipelineDisplayVerdict": "supported_full",
+          "pipelineMapped": "confirmed"
+        },
+        {
+          "fixtureId": "13",
+          "statementText": "The Company has built strong fundamentals.",
+          "occurrence": 0,
+          "benLabel": "confirmed",
+          "pipelineDisplayVerdict": "supported_partial",
+          "pipelineMapped": "partially_confirmed"
+        }
+      ],
+      "amongBenConfirmed": {
+        "n": 18,
+        "pipelineAlsoConfirmed": 14,
+        "rate": 0.7777777777777778,
+        "wilson95": {
+          "rate": 0.7777777777777778,
+          "low": 0.5478497354769452,
+          "high": 0.90999218086618
+        }
+      }
+    },
+    "anyConfirmedWins": {
+      "count": 0,
+      "groupA": 0,
+      "groupB": 0,
+      "rows": []
+    },
+    "escapes": {
+      "count": 0,
+      "rate": 0,
+      "perFixture": {}
+    },
+    "unmatchedLabels": [
+      {
+        "fixtureId": "03",
+        "statementText": "The investment will be made via a continuation fund managed by current owner Suma Capital, with Partners Group acting as cornerstone investor and taking two seats on the Company's board.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "03",
+        "statementText": "Since Suma Capital's investment in 2020, Gestcompost has tripled its EBITDA, expanded its workforce, and grown its treatment capacity through new facilities.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "03",
+        "statementText": "Partners Group's Infrastructure business manages USD 27 billion in assets globally.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "04",
+        "statementText": "We are writing to inform you of a new investment in Pinterest (the \"Company\"), a visual discovery and bookmarking platform that lets users organize images they find interesting onto themed boards.",
+        "occurrence": 0,
+        "label": "partially_confirmed"
+      },
+      {
+        "fixtureId": "04",
+        "statementText": "The median active user pins around eight items per week.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "04",
+        "statementText": "These are exceptional engagement metrics for a consumer product at this stage.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "04",
+        "statementText": "The Company's user base is unusual in two respects.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "04",
+        "statementText": "The founders, Mr. Ben Silbermann and Mr. Evan Sharp, are first-time founders but our diligence has been deeply positive.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "04",
+        "statementText": "The Company currently has 8 employees, including the founders, and 1.5 million monthly active users.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "04",
+        "statementText": "The current engagement profile may not survive scaling beyond the early adopter cohort.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "04",
+        "statementText": "We have stress-tested for total loss and consider the risk-adjusted return profile acceptable given the conviction we have in the engagement signal and the founder team.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "05",
+        "statementText": "Halden Group has agreed to acquire Norwell Aerospace Components, a leading manufacturer of structural composite components and titanium machined parts, from Westhaven Capital.",
+        "occurrence": 0,
+        "label": "conflicting"
+      },
+      {
+        "fixtureId": "05",
+        "statementText": "Norwell, headquartered in Cleveland, Ohio, supplies the major commercial aircraft original equipment manufacturers and the leading US defense primes.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "05",
+        "statementText": "Revenue has grown at a compound annual rate of approximately 11 percent over the past five years, supported by the post-pandemic recovery in commercial aerospace and sustained strength in defense end markets.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "05",
+        "statementText": "During Westhaven's ownership, Norwell has invested significantly in advanced composite manufacturing capability.",
+        "occurrence": 0,
+        "label": "conflicting"
+      },
+      {
+        "fixtureId": "05",
+        "statementText": "Halden Group will support continued growth in commercial aerospace and an accelerated expansion of Norwell's space applications business, where the Company has identified meaningful capacity to grow share.",
+        "occurrence": 0,
+        "label": "conflicting"
+      },
+      {
+        "fixtureId": "06",
+        "statementText": "Adjusted EBITDA grew from GBP 41 million to GBP 78 million over the same period, with margins expanding from 21.9 percent to 25.0 percent.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "06",
+        "statementText": "Moreno Iberica has had a more challenging period.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "06",
+        "statementText": "Operational changes introduced during 2025 — including a new Chief Commercial Officer and a new Chairman — are expected to begin contributing meaningfully in 2026, and we continue to view the underlying business as fundamentally sound.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "06",
+        "statementText": "Female representation in senior management across the portfolio reached 31 percent at the end of 2025, up from 26 percent at the end of 2024.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "07",
+        "statementText": "That description covers a meaningful share of back-office work in financial services, healthcare administration, logistics, legal services, and accounting.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "07",
+        "statementText": "This is not a thesis about general intelligence.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "07",
+        "statementText": "We expect significant disruption to the incumbent vertical SaaS industry, deep changes to commercial models, and strong winner-takes-most dynamics emerging within each vertical category.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "10",
+        "statementText": "Headquartered in Frankfurt, the Company operates three production facilities across Germany and Belgium and employs approximately 850 people.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "10",
+        "statementText": "It supplies more than 600 customers worldwide, with particular strength in ultra-high-purity solvents used in semiconductor wafer fabrication and pharmaceutical active ingredient manufacturing.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "11",
+        "statementText": "The transaction closed on 19 January 2026 at an enterprise value of SEK 18.4 billion, approximately EUR 1.62 billion.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "11",
+        "statementText": "The realisation generates gross proceeds to Fund IV of SEK 12.8 billion on invested capital of SEK 3.6 billion — a gross MOIC of 3.56x and a gross IRR of 31.4 percent over a 4.7-year hold.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "11",
+        "statementText": "NorTech is the largest single realisation in Fund IV's history and moves the Fund's overall net IRR from 16.8 percent to 19.7 percent.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "11",
+        "statementText": "Manufacturing footprint optimisation and the new Polish facility completed the operational picture.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "11",
+        "statementText": "Total Company revenue grew from SEK 4.2 billion at entry to SEK 11.4 billion at exit, with EBITDA expanding from SEK 480 million to SEK 2.08 billion and margins from 11.4 percent to 18.2 percent.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "11",
+        "statementText": "CEO Magnus Karlsson and the management team supported the Brookfield offer at the indicative stage; Brookfield's commitment to retain the Stockholm headquarters was an additional factor in the Company's preference.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "12",
+        "statementText": "NorTech is a Stockholm-headquartered manufacturer of industrial heating and cooling systems, and when we invested in 2021 it was a strong but underexposed business — dominant in the Nordics and barely visible elsewhere.",
+        "occurrence": 0,
+        "label": "partially_confirmed"
+      },
+      {
+        "fixtureId": "12",
+        "statementText": "Magnus Karlsson, who took on the international expansion challenge with grace and decisiveness.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "12",
+        "statementText": "Mikael Bergström, who navigated three generations of founding-family shareholder dynamics with patience and integrity.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "12",
+        "statementText": "And the wider NorTech team across Stockholm and the new international footprint, who built something genuinely exceptional.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "14",
+        "statementText": "The category — software that helps clinicians make better, faster, more consistent treatment decisions at the point of care — is at a structural inflection point driven by three forces.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "14",
+        "statementText": "Second, payer willingness to reimburse digital health products has improved markedly across the major European markets.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "14",
+        "statementText": "The opportunity is for products that genuinely improve clinical workflows.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "14",
+        "statementText": "At the same time, generative AI is exposing incumbents that lack credible AI strategies to renewed competitive risk from challengers — and from each other.",
+        "occurrence": 0,
+        "label": "partially_confirmed"
+      },
+      {
+        "fixtureId": "14",
+        "statementText": "We expect to bring a specific potential investment to consider over the coming months.",
+        "occurrence": 0,
+        "label": "conflicting"
+      },
+      {
+        "fixtureId": "14",
+        "statementText": "We will provide further detail when the work is sufficiently advanced.",
+        "occurrence": 0,
+        "label": "no_support"
+      },
+      {
+        "fixtureId": "15",
+        "statementText": "Revenue in 2025 was EUR 612 million with EBITDA margins of 24.3%.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "15",
+        "statementText": "Continued own-brand penetration uplift — own-brand share has grown from 38% in 2020 to 54% in 2025, with continued runway to 70% contributing material gross margin expansion.",
+        "occurrence": 0,
+        "label": "partially_confirmed"
+      },
+      {
+        "fixtureId": "15",
+        "statementText": "The UK and Nordic launches are the largest single contributor to growth.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "15",
+        "statementText": "We have direct experience of homeware concepts that have failed in the UK market and have mitigated through detailed commercial diligence, a phased rollout, and a recruited UK country manager subject to deal completion.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "15",
+        "statementText": "Germany has been notably weak in 2025, while Italy and Spain remain strong.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "15",
+        "statementText": "We have stress-tested the model for sustained German weakness and the returns remain attractive.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "16",
+        "statementText": "Trailing twelve months revenue is EUR 64 million, up from EUR 19 million in 2022 — a 47 percent compound annual growth rate.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "16",
+        "statementText": "Gross margin is 71.4 percent and EBITDA margin is 32.8 percent.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "16",
+        "statementText": "Channel mix is approximately 64 percent direct-to-consumer, 19 percent Amazon, 14 percent premium wholesale, and 3 percent clinic channel.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "16",
+        "statementText": "Bloom is supported by a clinical advisory board of seven specialists across endocrinology, nutrition, and women's health.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "16",
+        "statementText": "The principal risks are customer acquisition cost inflation in direct-to-consumer (Bloom's payback has lengthened from 3.8 months in 2022 to 5.2 months today), founder-dependency on Sarah Whitmore who is closely associated with the brand, and the regulatory environment for women's health nutrition claims, which is becoming more demanding across European markets.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "17",
+        "statementText": "We are writing to inform you of a new investment in the Urbis Logistics Portfolio, a portfolio of 11 last-mile logistics properties located in major European urban areas.",
+        "occurrence": 0,
+        "label": "partially_confirmed"
+      },
+      {
+        "fixtureId": "17",
+        "statementText": "The transaction values the Portfolio at EUR 612 million, representing a going-in net initial yield of 5.4 percent and approximately EUR 1,820 per lettable square metre.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "17",
+        "statementText": "Demand growth — driven by continued e-commerce penetration and same-day/next-day delivery expectations — is running well ahead of supply, which is constrained by urban planning priorities and political resistance to logistics development in city centres.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "17",
+        "statementText": "Levered at 55 percent loan-to-value, the base case generates an equity gross IRR of 16.8 percent and an MOIC of 2.1x over a five-year hold.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "18",
+        "statementText": "We are writing to confirm completion of the transaction with Nordic SaaS Holdings (the \"Company\"), a Stockholm-headquartered B2B SaaS platform serving the Nordic real estate and property management sector.",
+        "occurrence": 0,
+        "label": "conflicting"
+      },
+      {
+        "fixtureId": "18",
+        "statementText": "We have invested EUR 158 million for a 60% controlling stake.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "18",
+        "statementText": "The Company currently serves 380 property management companies across Sweden, Norway, Denmark, and Finland, collectively managing more than 240'000 residential units.",
+        "occurrence": 0,
+        "label": "conflicting"
+      },
+      {
+        "fixtureId": "18",
+        "statementText": "It generates annual recurring revenue (ARR) of EUR 38 million as of March 2025, representing strong growth from EUR 28 million the prior year.",
+        "occurrence": 0,
+        "label": "conflicting"
+      },
+      {
+        "fixtureId": "18",
+        "statementText": "The Company employs 142 people across Stockholm, Oslo, and Helsinki.",
+        "occurrence": 0,
+        "label": "conflicting"
+      },
+      {
+        "fixtureId": "18",
+        "statementText": "Our base case envisages ARR growth from EUR 38 million to approximately EUR 95 million over a five-year hold, supported by continued organic growth, adjacent expansion into commercial property management, and selective M&A.",
+        "occurrence": 0,
+        "label": "conflicting"
+      },
+      {
+        "fixtureId": "18",
+        "statementText": "The base case generates 2.8x MOIC and 23% gross IRR.",
+        "occurrence": 0,
+        "label": "conflicting"
+      },
+      {
+        "fixtureId": "19",
+        "statementText": "Across the remaining eight active portfolio companies, performance has been broadly positive with two notable challenges.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "19",
+        "statementText": "Continental Plastics, acquired in March 2023, has had a more difficult 2025 with revenue growth of only 4 percent against an underwriting of 9 percent and broadly flat EBITDA.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "19",
+        "statementText": "We have responded with operational changes including a new Chief Operating Officer and a structured cost reduction programme targeting EUR 22 million of annualised savings; early progress is encouraging but the realisation timeline has lengthened by approximately 12 months.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "19",
+        "statementText": "All eight active portfolio companies have completed or are in the final stages of SBTi submission.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "19",
+        "statementText": "Absolute Scope 1 and Scope 2 emissions reduced 8 percent during 2025 despite portfolio revenue growth of approximately 12 percent.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "19",
+        "statementText": "We expect two further realisations during 2026.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "20",
+        "statementText": "We are pleased to announce the final close of Meridian European Industrials Fund V at hard cap, with total commitments of EUR 4.8 billion.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "20",
+        "statementText": "The fundraise was completed in eleven months from first close, well ahead of the original eighteen-month target.",
+        "occurrence": 0,
+        "label": "confirmed"
+      },
+      {
+        "fixtureId": "20",
+        "statementText": "Demand exceeded the hard cap by approximately EUR 1.2 billion.",
+        "occurrence": 0,
+        "label": "confirmed"
+      }
+    ],
+    "unmatchedPredictions": [
+      {
+        "fixtureId": "01",
+        "statementText": "The Company has grown rapidly, with customers increasing from 5'500 a year ago to nearly 10'000 today.",
+        "occurrence": 0,
+        "displayVerdict": "supported_full"
+      },
+      {
+        "fixtureId": "01",
+        "statementText": "Monthly recurring revenue has grown from USD 164'000 to USD 438'000 over the same period, representing growth of more than 150% year on year.",
+        "occurrence": 0,
+        "displayVerdict": "supported_full"
+      },
+      {
+        "fixtureId": "01",
+        "statementText": "Shopify's strategic moat is its App Store, which two-thirds of customers actively use.",
+        "occurrence": 0,
+        "displayVerdict": "supported_full"
+      },
+      {
+        "fixtureId": "01",
+        "statementText": "The product is simple enough that a non-technical user can set up a fully functioning online store within a few hours.",
+        "occurrence": 0,
+        "displayVerdict": "supported_full"
+      },
+      {
+        "fixtureId": "01",
+        "statementText": "Customer acquisition has been almost entirely organic, with paid marketing remaining underdeveloped — paid channels account for 10-15% of sign-ups.",
+        "occurrence": 0,
+        "displayVerdict": "supported_full"
+      },
+      {
+        "fixtureId": "01",
+        "statementText": "We see significant headroom to accelerate growth through marketing investment, international expansion, and continued development of the App Store ecosystem.",
+        "occurrence": 0,
+        "displayVerdict": "supported_full"
+      },
+      {
+        "fixtureId": "01",
+        "statementText": "The team, led by founder-CEO Mr. Lütke, has demonstrated strong product and management instincts despite Mr. Lütke being a first-time CEO.",
+        "occurrence": 0,
+        "displayVerdict": "supported_full"
+      },
+      {
+        "fixtureId": "01",
+        "statementText": "In summary, Shopify combines exceptional unit economics, a defensible competitive position, and clear growth runway.",
+        "occurrence": 0,
+        "displayVerdict": "supported_partial"
+      },
+      {
+        "fixtureId": "02",
+        "statementText": "Partners Group originally acquired atNorth in 2022.",
+        "occurrence": 0,
+        "displayVerdict": "supported_full"
+      },
+      {
+        "fixtureId": "02",
+        "statementText": "Under its ownership, atNorth has expanded to eight operational data centers across the Nordics, alongside several sites under development.",
+        "occurrence": 0,
+        "displayVerdict": "supported_full"
+      },
+      {
+        "fixtureId": "02",
+        "statementText": "Contracted EBITDA has grown 14-fold over the four-year holding period, delivering compounded annual returns of more than 30% and a 2.5x multiple on invested capital for Partners Group's clients.",
+        "occurrence": 0,
+        "displayVerdict": "supported_full"
+      },
+      {
+        "fixtureId": "02",
+        "statementText": "The Company offers high-density compute infrastructure to a diversified base of over 100 international customers and has secured 1 GW of power to support continued expansion.",
+        "occurrence": 0,
+        "displayVerdict": "supported_full"
+      },
+      {
+        "fixtureId": "02",
+        "statementText": "Partners Group will reinvest alongside CPP Investments and Equinix and retain up to 10% of the Company going forward.",
+        "occurrence": 0,
+        "displayVerdict": "supported_partial"
+      },
+      {
+        "fixtureId": "02",
+        "statementText": "Partners Group's Infrastructure business has USD 36 billion in assets under management globally.",
+        "occurrence": 0,
+        "displayVerdict": "supported_full"
+      },
+      {
+        "fixtureId": "08",
+        "statementText": "The transaction values the Company at an enterprise value of EUR 1.15 billion, representing 11.2x trailing twelve months EBITDA.",
+        "occurrence": 0,
+        "displayVerdict": "supported_full"
+      },
+      {
+        "fixtureId": "08",
+        "statementText": "We have invested EUR 480 million of equity for a 78% controlling stake, with the founding Schiller family and management retaining the balance.",
+        "occurrence": 0,
+        "displayVerdict": "conflict"
+      },
+      {
+        "fixtureId": "08",
+        "statementText": "It is one of three qualified suppliers globally for hip and knee replacement components meeting both FDA Class II and EU Medical Device Regulation (MDR) requirements at scale.",
+        "occurrence": 0,
+        "displayVerdict": "supported_full"
+      },
+      {
+        "fixtureId": "08",
+        "statementText": "Revenue has grown from EUR 312 million in 2020 to EUR 587 million in 2024, a compound annual rate of 17%.",
+        "occurrence": 0,
+        "displayVerdict": "conflict"
+      },
+      {
+        "fixtureId": "08",
+        "statementText": "EBITDA margins have expanded from 15.4% to 17.5% over the same period.",
+        "occurrence": 0,
+        "displayVerdict": "supported_full"
+      },
+      {
+        "fixtureId": "08",
+        "statementText": "Our value creation plan rests on four pillars, which we believe can deliver attractive returns over our planned five-year hold:",
+        "occurrence": 0,
+        "displayVerdict": "supported_full"
+      },
+      {
+        "fixtureId": "08",
+        "statementText": "- M&A — the European precision machining sector is fragmented, with five actionable targets identified across the EUR 30-80 million enterprise value range.",
+        "occurrence": 0,
+        "displayVerdict": "supported_full"
+      },
+      {
+        "fixtureId": "08",
+        "statementText": "- Operating leverage — the balance of EBITDA growth comes from operating leverage on the broader cost base.",
+        "occurrence": 0,
+        "displayVerdict": "supported_partial"
+      },
+      {
+        "fixtureId": "08",
+        "statementText": "We have committed funding for two to three add-on acquisitions over the hold and have already identified the priority pipeline.",
+        "occurrence": 0,
+        "displayVerdict": "supported_partial"
+      },
+      {
+        "fixtureId": "08",
+        "statementText": "In summary, the Company combines a defensible competitive position, structurally growing end markets, a clear operational improvement plan, and a credible M&A roadmap.",
+        "occurrence": 0,
+        "displayVerdict": "supported_partial"
+      },
+      {
+        "fixtureId": "08",
+        "statementText": "We are confident in the team and the opportunity, and we look forward to providing further updates as the hold progresses.",
+        "occurrence": 0,
+        "displayVerdict": "not_supported"
+      },
+      {
+        "fixtureId": "09",
+        "statementText": "Six months after closing, our investment in Helvetia Precision Components is tracking modestly ahead of underwriting.",
+        "occurrence": 0,
+        "displayVerdict": "supported_full"
+      },
+      {
+        "fixtureId": "09",
+        "statementText": "The leadership transition has proceeded smoothly.",
+        "occurrence": 0,
+        "displayVerdict": "supported_full"
+      },
+      {
+        "fixtureId": "09",
+        "statementText": "Petra Köhler assumed the CEO role in June and has made decisive progress on the procurement, footprint, and commercial priorities identified at IC.",
+        "occurrence": 0,
+        "displayVerdict": "supported_partial"
+      },
+      {
+        "fixtureId": "09",
+        "statementText": "Andreas Schiller has integrated comfortably into his board role and continues to support customer relationships.",
+        "occurrence": 0,
+        "displayVerdict": "supported_full"
+      },
+      {
+        "fixtureId": "09",
+        "statementText": "First, the semiconductor capital equipment cycle has softened, with two customers pushing orders by one to two quarters.",
+        "occurrence": 0,
+        "displayVerdict": "supported_full"
+      },
+      {
+        "fixtureId": "09",
+        "statementText": "We have lowered our 2026 semiconductor revenue forecast to EUR 105 million from the original underwriting of EUR 122 million.",
+        "occurrence": 0,
+        "displayVerdict": "supported_full"
+      },
+      {
+        "fixtureId": "09",
+        "statementText": "Second, a quality issue at our second-largest medical customer was identified in October and is being addressed through a corrective action programme.",
+        "occurrence": 0,
+        "displayVerdict": "supported_full"
+      },
+      {
+        "fixtureId": "09",
+        "statementText": "The financial impact is small (approximately EUR 3 million in returns and rework) but the customer has placed HPC on enhanced quality monitoring for 12 months.",
+        "occurrence": 0,
+        "displayVerdict": "supported_full"
+      },
+      {
+        "fixtureId": "09",
+        "statementText": "Sophie Lehmann joined as Chief Commercial Officer in October.",
+        "occurrence": 0,
+        "displayVerdict": "supported_full"
+      },
+      {
+        "fixtureId": "13",
+        "statementText": "The transaction values the Company at an enterprise value of EUR 445 million.",
+        "occurrence": 0,
+        "displayVerdict": "supported_full"
+      },
+      {
+        "fixtureId": "13",
+        "statementText": "Net revenue retention has averaged 113% over the past 24 months.",
+        "occurrence": 0,
+        "displayVerdict": "supported_full"
+      },
+      {
+        "fixtureId": "13",
+        "statementText": "The team is led by founder-CEO Mr. Tom Fairfield and CTO Mr. James O'Brien.",
+        "occurrence": 0,
+        "displayVerdict": "supported_full"
+      },
+      {
+        "fixtureId": "13",
+        "statementText": "It has built a clear competitive lead in the European mid-market against entrenched legacy software competitors.",
+        "occurrence": 0,
+        "displayVerdict": "supported_partial"
+      },
+      {
+        "fixtureId": "13",
+        "statementText": "First, the European freight forwarding software market remains structurally underpenetrated, with approximately 40% of forwarders still on legacy systems or spreadsheets.",
+        "occurrence": 0,
+        "displayVerdict": "not_supported"
+      },
+      {
+        "fixtureId": "13",
+        "statementText": "Second, the Company's vertical product depth creates very high switching costs.",
+        "occurrence": 0,
+        "displayVerdict": "supported_full"
+      },
+      {
+        "fixtureId": "13",
+        "statementText": "In summary, the Company is a high-quality vertical SaaS asset with a defensible competitive position.",
+        "occurrence": 0,
+        "displayVerdict": "supported_full"
+      },
+      {
+        "fixtureId": "13",
+        "statementText": "The investment fits well with the broader portfolio strategy.",
+        "occurrence": 0,
+        "displayVerdict": "not_supported"
+      }
+    ],
+    "skippedNonStatement": {
+      "count": 0,
+      "byKind": {}
+    },
+    "falsifiers": {
+      "escapeRate": 0,
+      "escapeRateOver15": false,
+      "groupBBenConfirmed": 18,
+      "groupBBenConfirmedBelow40": true
+    }
+  }
+}

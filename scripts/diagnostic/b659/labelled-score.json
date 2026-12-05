@@ -1,0 +1,192 @@
+{
+  "sampleIds": [
+    "01",
+    "02",
+    "08",
+    "09",
+    "13"
+  ],
+  "fullRunEstimateUsd": 52.2,
+  "costRule": "full before-and-after exceeds USD 8; sample only",
+  "afterCostUsd": 0.7160975,
+  "before": {
+    "groupA": {
+      "n": 2,
+      "agreements": 1,
+      "disagreements": 1
+    },
+    "groupB": {
+      "n": 26,
+      "agreements": 17,
+      "disagreements": 9,
+      "amongBenConfirmed": {
+        "n": 18,
+        "pipelineAlsoConfirmed": 14,
+        "rate": 0.7777777777777778,
+        "wilson95": {
+          "rate": 0.7777777777777778,
+          "low": 0.5478497354769452,
+          "high": 0.90999218086618
+        }
+      }
+    },
+    "escapes": {
+      "count": 0,
+      "rate": 0,
+      "perFixture": {}
+    },
+    "anyConfirmedWins": {
+      "count": 0,
+      "groupA": 0,
+      "groupB": 0,
+      "rows": []
+    }
+  },
+  "after": {
+    "groupA": {
+      "n": 2,
+      "agreements": 2,
+      "disagreements": 0
+    },
+    "groupB": {
+      "n": 26,
+      "agreements": 17,
+      "disagreements": 9,
+      "amongBenConfirmed": {
+        "n": 18,
+        "pipelineAlsoConfirmed": 14,
+        "rate": 0.7777777777777778,
+        "wilson95": {
+          "rate": 0.7777777777777778,
+          "low": 0.5478497354769452,
+          "high": 0.90999218086618
+        }
+      }
+    },
+    "escapes": {
+      "count": 0,
+      "rate": 0,
+      "perFixture": {}
+    },
+    "anyConfirmedWins": {
+      "count": 0,
+      "groupA": 0,
+      "groupB": 0,
+      "rows": []
+    }
+  },
+  "changed": [
+    {
+      "fixtureId": "01",
+      "occurrence": 0,
+      "statement": "Shopify's 24 employees are based in Ottawa, where the Company has recruited strong design and engineering talent at 60-70% of comparable Silicon Valley or New York costs.",
+      "before": "conflict",
+      "after": "supported_full",
+      "reading": "Matcher variation (known open question F01). Not clearly P1-P5. Open question."
+    },
+    {
+      "fixtureId": "02",
+      "occurrence": 0,
+      "statement": "The Company offers high-density compute infrastructure to a diversified base of over 100 international customers and has secured 1 GW of power to support continued expansion.",
+      "before": "supported_full",
+      "after": "supported_partial",
+      "reading": "Right under P1 if power or customer-base intensifiers are not fully backed; likely claim-coverage. Open question on exact span."
+    },
+    {
+      "fixtureId": "02",
+      "occurrence": 0,
+      "statement": "As AI workloads continue to drive demand for location-agnostic compute, atNorth is exceptionally well positioned to capitalize on this opportunity.",
+      "before": "supported_partial",
+      "after": "supported_full",
+      "reading": "Likely matcher variation back toward green. Open question."
+    },
+    {
+      "fixtureId": "02",
+      "occurrence": 0,
+      "statement": "Partners Group will reinvest alongside CPP Investments and Equinix and retain up to 10% of the Company going forward.",
+      "before": "supported_partial",
+      "after": "supported_full",
+      "reading": "Likely matcher variation. Open question."
+    },
+    {
+      "fixtureId": "08",
+      "occurrence": 0,
+      "statement": "The Company's competitive position is exceptional.",
+      "before": "supported_full",
+      "after": "supported_partial",
+      "reading": "Right under P1: intensifier exceptional without source backing is partial."
+    },
+    {
+      "fixtureId": "08",
+      "occurrence": 0,
+      "statement": "Revenue has grown from EUR 312 million in 2020 to EUR 587 million in 2024, a compound annual rate of 17%.",
+      "before": "conflict",
+      "after": "supported_full",
+      "reading": "Matcher variation (figure conflict cleared). Open question."
+    },
+    {
+      "fixtureId": "08",
+      "occurrence": 0,
+      "statement": "Our value creation plan rests on four pillars, which we believe can deliver attractive returns over our planned five-year hold:",
+      "before": "supported_full",
+      "after": "supported_partial",
+      "reading": "Right under P1: plan/returns claim often half-backed."
+    },
+    {
+      "fixtureId": "08",
+      "occurrence": 0,
+      "statement": "- End-market growth — structural exposure to medical implants and aerospace build rate increases supports 9% compound revenue growth over the hold.",
+      "before": "supported_full",
+      "after": "supported_partial",
+      "reading": "Aligns with Ben P label on 9% compound (open question F08). Partial is right direction."
+    },
+    {
+      "fixtureId": "08",
+      "occurrence": 0,
+      "statement": "We have committed funding for two to three add-on acquisitions over the hold and have already identified the priority pipeline.",
+      "before": "supported_partial",
+      "after": "supported_full",
+      "reading": "Matcher variation. Open question."
+    },
+    {
+      "fixtureId": "08",
+      "occurrence": 0,
+      "statement": "In summary, the Company combines a defensible competitive position, structurally growing end markets, a clear operational improvement plan, and a credible M&A roadmap.",
+      "before": "supported_partial",
+      "after": "supported_full",
+      "reading": "Summary intensifiers; partial-to-full may be matcher noise. Open question."
+    },
+    {
+      "fixtureId": "09",
+      "occurrence": 0,
+      "statement": "Period revenue of EUR 318 million was 4 percent above plan, and EBITDA of EUR 58 million was 7 percent above plan with margins of 18.3 percent.",
+      "before": "conflict",
+      "after": "supported_full",
+      "reading": "Matcher variation (known open question F09). Open question."
+    },
+    {
+      "fixtureId": "13",
+      "occurrence": 0,
+      "statement": "EBITDA margin is 11.1% on trailing twelve months revenue of EUR 76 million.",
+      "before": "supported_full",
+      "after": "conflict",
+      "reading": "Known Group A miss direction (11.1% vs approx 13%). Conflict may be right; keep as open question."
+    },
+    {
+      "fixtureId": "13",
+      "occurrence": 0,
+      "statement": "First, the European freight forwarding software market remains structurally underpenetrated, with approximately 40% of forwarders still on legacy systems or spreadsheets.",
+      "before": "not_supported",
+      "after": "supported_partial",
+      "reading": "Toward support from not_supported; partial naming underpenetration is plausible. Open question."
+    },
+    {
+      "fixtureId": "13",
+      "occurrence": 0,
+      "statement": "We project ARR growth from EUR 81 million today to approximately EUR 195 million over a five-year hold, representing 19% CAGR.",
+      "before": "supported_full",
+      "after": "conflict",
+      "reading": "Projection vs source; conflict may be right under whole-sentence. Open question."
+    }
+  ]
+}

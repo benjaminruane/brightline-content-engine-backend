@@ -1,0 +1,390 @@
+{
+  "capUsd": 1,
+  "totalUsd": 0.573737,
+  "failed": [],
+  "runs": [
+    {
+      "name": "invented-sentence",
+      "id": 1,
+      "expect": "not_supported",
+      "status": 200,
+      "ok": true,
+      "costUsd": 0.068127,
+      "runningUsd": 0.068127,
+      "ms": 15572,
+      "face": {
+        "text": "We are working with management to embed the new clinics, focus on utilization and staffing efficiency, and maintain quality of care as the network grows.",
+        "state": "not_in_source",
+        "label": "Not in the source",
+        "reason": "The source gives the valuation uplift, EBITDA growth, new clinics and patient volumes, and the sentence describes forward-looking work with management on embedding clinics and utilization. The sentence discusses operational strategies and goals, which the source does not address. The source provides financial and operational metrics but does not cover management strategies or focus areas.",
+        "statusNeedsConfirm": false,
+        "statusDependent": false,
+        "primary": ""
+      },
+      "problems": [],
+      "calls": [
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0015775
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.00869
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0036049999999999997
+        },
+        {
+          "trace": "",
+          "costUsd": 0.026389999999999997
+        },
+        {
+          "trace": "",
+          "costUsd": 0.027864999999999997
+        }
+      ]
+    },
+    {
+      "name": "partial-support",
+      "id": 2,
+      "expect": "beyond",
+      "status": 200,
+      "ok": true,
+      "costUsd": 0.049402,
+      "runningUsd": 0.14845,
+      "ms": 15183,
+      "face": {
+        "state": "beyond",
+        "reason": "The source does not support \"The reduction in Calder Systems' valuation more than offset stable performance elsewhere in the portfolio\".",
+        "label": "Goes beyond the source"
+      },
+      "problems": [],
+      "calls": [
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0016150000000000001
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0050975
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.00199
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0045875
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.006337500000000001
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.00602
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0028049999999999998
+        },
+        {
+          "trace": "",
+          "costUsd": 0.025595
+        },
+        {
+          "trace": "",
+          "costUsd": 0.026275000000000003
+        }
+      ],
+      "rerun": true,
+      "priorCostUsd": 0.080323
+    },
+    {
+      "name": "completion-when-source-completed",
+      "id": 3,
+      "expect": "no_completion_question",
+      "status": 200,
+      "ok": true,
+      "costUsd": 0.069545,
+      "runningUsd": 0.217995,
+      "ms": 12901,
+      "face": {
+        "text": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine, a Swedish manufacturer of electric outboard motors, to Arlo Propulsion, a strategic buyer.",
+        "state": "nothing_raised",
+        "label": "Nothing raised",
+        "reason": "Source 3 states Halden Group completed the sale of its stake in Lindqvist Marine, a Swedish manufacturer of electric outboard motors, to Arlo Propulsion on 20 November 2026, in line with the sentence.",
+        "statusNeedsConfirm": false,
+        "statusDependent": false,
+        "primary": "Exit memo, 20 November 2026. Halden Group completed the sale of its stake in Lindqvist Marine, a Swedish manufacturer of electric outboard motors, to Arlo Propulsion, a strategic buyer."
+      },
+      "problems": [],
+      "calls": [
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0017275
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.006025000000000001
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0059475
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.004065
+        },
+        {
+          "trace": "",
+          "costUsd": 0.02496
+        },
+        {
+          "trace": "",
+          "costUsd": 0.026820000000000004
+        }
+      ]
+    },
+    {
+      "name": "agreed-when-source-announces",
+      "id": 4,
+      "expect": "no_completion_question",
+      "status": 200,
+      "ok": true,
+      "costUsd": 0.051938,
+      "runningUsd": 0.269933,
+      "ms": 12121,
+      "face": {
+        "text": "In December 2026, Halden Group agreed to invest in Brightwell Dental, a network of 48 dental practices in Ireland.",
+        "state": "nothing_raised",
+        "label": "Nothing raised",
+        "reason": "Source 4 reports a EUR 35 million investment by Halden Group in Brightwell Dental, a network of 48 dental practices in Ireland, dated 2 December 2026, in line with the sentence.",
+        "statusNeedsConfirm": false,
+        "statusDependent": false,
+        "primary": "Halden Group announces a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland."
+      },
+      "problems": [],
+      "calls": [
+        {
+          "trace": "qc-run",
+          "costUsd": 0.001565
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.004709999999999999
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.005722499999999999
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0037249999999999996
+        },
+        {
+          "trace": "",
+          "costUsd": 0.025085
+        },
+        {
+          "trace": "",
+          "costUsd": 0.011130999999999999
+        }
+      ]
+    },
+    {
+      "name": "completion-and-description",
+      "id": 5,
+      "expect": "both_findings",
+      "status": 200,
+      "ok": true,
+      "costUsd": 0.067868,
+      "runningUsd": 0.337801,
+      "ms": 19735,
+      "face": {
+        "text": "We have invested in Shopify, a leading cloud-based SaaS platform for merchants.",
+        "state": "not_in_source",
+        "label": "Not in the source",
+        "reason": "Source 5 is a memo seeking partnership approval for an investment in Shopify and describes it as a commerce platform; the sentence asserts the investment has been made and describes Shopify as a cloud-based SaaS platform, which the source does not state. Confirm its status below, or add the closing document.",
+        "statusNeedsConfirm": true,
+        "statusDependent": true,
+        "primary": "Partnership approval is sought for an investment in Shopify."
+      },
+      "problems": [],
+      "calls": [
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0014275
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.004754999999999999
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.005707500000000001
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.003855
+        },
+        {
+          "trace": "",
+          "costUsd": 0.026055
+        },
+        {
+          "trace": "",
+          "costUsd": 0.012701500000000001
+        },
+        {
+          "trace": "",
+          "costUsd": 0.0133665
+        }
+      ]
+    },
+    {
+      "name": "figures-backed-description-not",
+      "id": 6,
+      "expect": "names_gap",
+      "status": 200,
+      "ok": true,
+      "costUsd": 0.053406,
+      "runningUsd": 0.391207,
+      "ms": 12057,
+      "face": {
+        "text": "In September 2026, we revalued our investment in Norvane Health, a portfolio company that operates outpatient physiotherapy clinics in the Netherlands and Belgium, upward by 7% to EUR 62 million.",
+        "state": "not_in_source",
+        "label": "Not in the source",
+        "reason": "Source 6 gives the 7% upward revaluation to EUR 62 million as at 30 September 2026, but it does not describe Norvane Health as operating outpatient physiotherapy clinics in the Netherlands and Belgium.",
+        "statusNeedsConfirm": false,
+        "statusDependent": false,
+        "primary": "The investment was revalued upward by 7% to EUR 62 million, reflecting EBITDA growth of 12% year on year."
+      },
+      "problems": [],
+      "calls": [
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0017775
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0056500000000000005
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0038624999999999996
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.004185
+        },
+        {
+          "trace": "",
+          "costUsd": 0.026924999999999998
+        },
+        {
+          "trace": "",
+          "costUsd": 0.011006
+        }
+      ]
+    },
+    {
+      "name": "good-catch-services",
+      "id": 7,
+      "expect": "beyond",
+      "status": 200,
+      "ok": true,
+      "costUsd": 0.063473,
+      "runningUsd": 0.45468,
+      "ms": 15701,
+      "face": {
+        "text": "Brightwell Dental provides general and specialist dental services through its network of practices.",
+        "state": "beyond",
+        "label": "Goes beyond the source",
+        "reason": "The source describes Brightwell Dental as a network of 48 dental practices in Ireland but says nothing about the types of services offered. The sentence adds that the practices provide general and specialist dental services, which the source does not state.",
+        "statusNeedsConfirm": false,
+        "statusDependent": false,
+        "primary": "Halden Group announces a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland."
+      },
+      "problems": [],
+      "calls": [
+        {
+          "trace": "qc-run",
+          "costUsd": 0.001415
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.004679999999999999
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.005682500000000001
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.003615
+        },
+        {
+          "trace": "",
+          "costUsd": 0.025345
+        },
+        {
+          "trace": "",
+          "costUsd": 0.011924
+        },
+        {
+          "trace": "",
+          "costUsd": 0.0108115
+        }
+      ]
+    },
+    {
+      "name": "good-catch-ownership",
+      "id": 8,
+      "expect": "beyond",
+      "status": 200,
+      "ok": true,
+      "costUsd": 0.069655,
+      "runningUsd": 0.524335,
+      "ms": 14273,
+      "face": {
+        "text": "During Halden Group's four-year ownership, Lindqvist Marine tripled revenue and opened a production site in Poland, scaling its manufacturing footprint and commercial reach.",
+        "state": "not_in_source",
+        "label": "Not in the source",
+        "reason": "The source states Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion, but does not address a four-year ownership, tripled revenue, or a production site opened in Poland. These additional claims are not covered by the source.",
+        "statusNeedsConfirm": false,
+        "statusDependent": false,
+        "primary": "Halden Group completed the sale of its stake in Lindqvist Marine, a Swedish manufacturer of electric outboard motors, to Arlo Propulsion, a strategic buyer."
+      },
+      "problems": [],
+      "calls": [
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0016275
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.005365
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.005837500000000001
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.003994999999999999
+        },
+        {
+          "trace": "",
+          "costUsd": 0.025385
+        },
+        {
+          "trace": "",
+          "costUsd": 0.027445
+        }
+      ]
+    }
+  ],
+  "partialRerunUsd": 0.049402
+}
