@@ -109,16 +109,16 @@ describe("B659 P4 status never replaces other findings", () => {
       }],
     };
     assert.equal(completionEffect(card), "conflicts");
-    assert.equal(shownState(card), "beyond");
+    // Most severe colour wins (conflicts over beyond); description finding stays in the reason.
+    assert.equal(shownState(card), "conflicts");
 
     const gated = applyExitGate(card, {
       subject: "Shopify",
-      eventType: "NEW_DIRECT",
+      eventType: "NEW_DIRECT_INVESTMENT",
     });
     const reason = String(gated.shownReason || "");
     assert.match(reason, /cloud-based SaaS|SaaS platform/i);
     assert.notEqual(gated.sentenceState, "nothing_raised");
-    // Status ask may still be present, composed with the description finding.
     if (gated.statusNeedsConfirm) {
       assert.match(reason, /status|complet/i);
     }
