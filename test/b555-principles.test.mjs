@@ -35,7 +35,7 @@ describe("B555 writing principles", () => {
     assert.match(generated, /Tell the investment story/);
     assert.match(generated, /Lead with what happened/);
     assert.match(generated, /Public means public/);
-    assert.match(generated, /published_external/);
+    assert.match(generated, /approximated at the account's chosen closeness/);
     assert.match(generated, /own investment amount may be stated/);
     const adapt = readFileSync(new URL("api/adapt.js", root), "utf8");
     const rewrite = readFileSync(new URL("api/rewrite.js", root), "utf8");
@@ -54,7 +54,7 @@ describe("B555 writing principles", () => {
     });
     assert.match(text, /IC paper\): restricted/);
     assert.match(text, /Press release\): published_external/);
-    assert.match(text, /confidential figure/);
+    assert.match(text, /exact figure is stated only when a public source states it/);
     assert.equal(visibilityForDraft("investor_letter", "public"), VISIBILITY.COMPLETE);
     assert.equal(visibilityForDraft("INVESTOR_LETTER", "PUBLIC"), VISIBILITY.COMPLETE);
     assert.equal(visibilityForDraft("press_release", "complete"), VISIBILITY.PUBLIC);
