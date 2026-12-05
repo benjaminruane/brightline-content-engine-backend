@@ -185,8 +185,10 @@ test("a vague sense failure on the same situation passes, and a borrowed descrip
     }),
     redraft: async () => borrowedDraft,
   });
-  assert.equal(named.pastFinals.senseLine.includes(quoted), true);
-  assert.equal(named.pastFinals.senseLine.includes(quoted.toLowerCase()), false);
+  const namedMessage = named.pastFinals.leaks.map((row) => row.message).join(" ");
+  assert.equal(named.pastFinals.senseLine, "");
+  assert.equal(namedMessage.includes(quoted), true);
+  assert.equal(namedMessage.includes(quoted.toLowerCase()), false);
   assert.equal(named.pastFinals.senseLine.includes("Read this draft against today's sources"), false);
   assert.equal(/only the figures/.test(named.methodologyNote), false);
   assert.match(named.methodologyNote, /The round is the Series B/);

@@ -894,6 +894,7 @@ Return ONLY valid JSON with no markdown or extra text:
         begun: pastBegun,
         sources,
         transactionDate,
+        houseStyle,
         callModel: callPastModel,
         redraft: async ({ draft, reasons, lookAt, block }) => {
           const again = await draftFromPrompt(redraftMessages({

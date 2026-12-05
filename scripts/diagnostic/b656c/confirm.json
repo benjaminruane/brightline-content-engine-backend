@@ -1,0 +1,64 @@
+{
+  "capUsd": 0.1,
+  "totalUsd": 0.01111875,
+  "stopped": "",
+  "preview": "faithful copies: found 0 of 2 preview rows",
+  "runs": [
+    {
+      "fixture": "shopify",
+      "pass": 1,
+      "status": 200,
+      "error": "",
+      "draft": "In November 2026, we agreed to lead Shopify's Series B financing.\n\nShopify is a SaaS platform that enables merchants to set up and run online stores. The company now serves about 18,000 merchants and reached a significantly higher annualised revenue in October 2026 compared with the prior year, while remaining profitable.\n\nProceeds from this round will support Shopify's international expansion and the launch of a payments product. Closing is expected in December 2026.",
+      "panel": [
+        {
+          "title": "Reporting commentary",
+          "words": 16,
+          "explanation": "Your Reporting commentary told the same kind of story, so its structure and tone were followed."
+        },
+        {
+          "title": "LinkedIn post",
+          "words": 19,
+          "explanation": "Your LinkedIn post was followed, and its description of Shopify was reused and is marked for you to check."
+        }
+      ],
+      "messages": [
+        "'Shopify is a SaaS platform that enables merchants to set up and run online stores.' comes from your LinkedIn post, not today's sources. Check it is still accurate, or add a source that backs it."
+      ],
+      "senseLine": "",
+      "methodologyNote": "This draft synthesizes the investment committee note, keeping to the specified LinkedIn style and public constraints. It presents only figures and facts supported by the source, focuses on the investment terms, Shopify's scale and growth, and the planned use of proceeds, and omits internal process detail. All valuation and round terms come from the single provided source to avoid mixing versions.\n\nIts description of Shopify was reused and is marked for you to check. The draft reused Shopify's standing description from a past text and updated the financing, scale, and growth details using today's sources, while omitting unsupported past figures and valuation terms.",
+      "descriptionsFound": [
+        "Shopify is a SaaS platform that enables merchants to set up and run online stores."
+      ],
+      "calls": [
+        {
+          "traceName": "past-final-suitability",
+          "model": "openai/gpt-5.1-2025-11-13",
+          "costUsd": 0.00238125,
+          "at": 0
+        },
+        {
+          "traceName": "writing-generate",
+          "model": "openai/gpt-5.1",
+          "costUsd": 0.0037525,
+          "at": 1
+        },
+        {
+          "traceName": "writing-generate-public-figures",
+          "model": "openai/gpt-5.1",
+          "costUsd": 0.00139,
+          "at": 2
+        },
+        {
+          "traceName": "past-final-sense",
+          "model": "openai/gpt-5.1-2025-11-13",
+          "costUsd": 0.0035949999999999997,
+          "at": 3
+        }
+      ],
+      "costUsd": 0.01111875,
+      "ms": 10316,
+      "problems": []
+    }
+  ]
+}

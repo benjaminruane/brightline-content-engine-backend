@@ -55,9 +55,9 @@ test("a word overlap is a candidate, and the warning quotes the draft", async ()
   });
   assert.equal(sawCandidates, true);
   assert.equal(quiet.pastFinals.senseLine, "");
-  assert.equal(quiet.pastFinals.usage[0].explanation, "Both texts told the same kind of story, so the structure and opening were followed.");
-  assert.match(quiet.pastFinals.usage[0].explanation, /today's sources|texts/);
+  assert.equal(quiet.pastFinals.usage[0].explanation, "Your LinkedIn post was followed, and its description of Shopify was reused and is marked for you to check.");
   assert.equal(/\bsources\b/.test(quiet.pastFinals.usage[0].explanation), false);
+  assert.match(quiet.pastFinals.leaks.map((row) => row.message).join(" "), /SaaS platform that enables small and mid-sized businesses/);
 
   const exact = "a SaaS platform that enables small and mid-sized businesses to set up and run online stores";
   const named = await completePastFinals({
@@ -76,9 +76,11 @@ test("a word overlap is a candidate, and the warning quotes the draft", async ()
     }),
     redraft: async () => draft,
   });
-  assert.equal(named.pastFinals.senseLine.includes(exact), true);
-  assert.equal(named.pastFinals.senseLine.includes("mid sized"), false);
-  assert.equal(named.pastFinals.senseLine.includes("in november"), false);
+  const namedMessage = named.pastFinals.leaks.map((row) => row.message).join(" ");
+  assert.equal(named.pastFinals.senseLine, "");
+  assert.equal(namedMessage.includes(exact), true);
+  assert.equal(namedMessage.includes("mid sized"), false);
+  assert.equal(namedMessage.includes("in november"), false);
 });
 
 test("quotes keep the draft's comma, and the note falls back only when the judge does not write one", () => {

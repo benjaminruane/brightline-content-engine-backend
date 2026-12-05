@@ -1,0 +1,340 @@
+{
+  "capUsd": 0.1,
+  "totalUsd": 0.0761305,
+  "stopped": "",
+  "preview": "faithful copies: found 0 of 2 preview rows",
+  "runs": [
+    {
+      "fixture": "shopify",
+      "pass": 1,
+      "status": 200,
+      "error": "",
+      "draft": "In November 2026, we agreed to lead Shopify's Series B financing.\n\nShopify is a SaaS platform that enables merchants to set up and run online stores. Shopify now serves about 18,000 merchants and reached strong annualised revenue in October 2026, up significantly year on year, while remaining profitable.\n\nProceeds from this round will support international expansion and the launch of a payments product. Closing is expected in December 2026.",
+      "panel": [
+        {
+          "title": "Reporting commentary",
+          "words": 28,
+          "explanation": "This reporting commentary supplied the standing description of Shopify, which the draft reused as a marked description for the writer to check, while leaving its older figures aside."
+        },
+        {
+          "title": "LinkedIn post",
+          "words": 19,
+          "explanation": "Your LinkedIn post was followed, and its description of Shopify was reused and is marked for you to check."
+        }
+      ],
+      "messages": [
+        "'Shopify is a SaaS platform that enables merchants to set up and run online stores.' comes from your LinkedIn post, not today's sources. Check it is still accurate, or add a source that backs it."
+      ],
+      "senseLine": "",
+      "methodologyNote": "This draft is based solely on the restricted investment committee note dated 28 November 2026. It synthesizes the company description from prior public wording, and the investment amount, valuation, scale, growth, profitability, use of proceeds, and expected closing from the source. The draft follows the LinkedIn and style guidelines, keeps to public-safe detail, and omits internal process, legal terms, and non-public performance metrics.\n\nIts description of Shopify was reused and is marked for you to check. The draft reuses the standing description of Shopify from earlier texts and updates the investment, scale, and growth details using today's sources. It omits past figures and valuations and keeps language high level.",
+      "descriptionsFound": [
+        "Shopify is a SaaS platform that enables merchants to set up and run online stores."
+      ],
+      "calls": [
+        {
+          "traceName": "past-final-suitability",
+          "model": "openai/gpt-5.1-2025-11-13",
+          "costUsd": 0.00242125,
+          "at": 0
+        },
+        {
+          "traceName": "writing-generate",
+          "model": "openai/gpt-5.1",
+          "costUsd": 0.0108475,
+          "at": 1
+        },
+        {
+          "traceName": "writing-generate-public-figures",
+          "model": "openai/gpt-5.1",
+          "costUsd": 0.0013475,
+          "at": 2
+        },
+        {
+          "traceName": "past-final-sense",
+          "model": "openai/gpt-5.1-2025-11-13",
+          "costUsd": 0.00366,
+          "at": 3
+        }
+      ],
+      "costUsd": 0.01827625,
+      "ms": 13939,
+      "problems": []
+    },
+    {
+      "fixture": "shopify",
+      "pass": 2,
+      "status": 200,
+      "error": "",
+      "draft": "In November 2026, we agreed to lead Shopify's Series B financing.\n\nShopify is a SaaS platform that enables merchants to set up and run online stores. We have committed to the round at a pre-money valuation. Shopify now serves about 18,000 merchants and reached annualised revenue in October 2026, up year on year, while remaining profitable.\n\nProceeds will support international expansion and the launch of a payments product, building on Shopify's existing momentum.",
+      "panel": [
+        {
+          "title": "Reporting commentary",
+          "words": 22,
+          "explanation": "This reporting commentary supplied the standing description of Shopify, which the draft reused and which is marked for the writer to check."
+        },
+        {
+          "title": "LinkedIn post",
+          "words": 22,
+          "explanation": "This LinkedIn post contributed similar structure and phrasing around agreeing to back Shopify, without carrying over its specific figures or round details."
+        }
+      ],
+      "messages": [
+        "'Shopify is a SaaS platform that enables merchants to set up and run online stores.' comes from your Reporting commentary, not today's sources. Check it is still accurate, or add a source that backs it."
+      ],
+      "senseLine": "",
+      "methodologyNote": "This draft synthesizes the investment committee note, using only figures and facts stated there. It presents the Series B investment terms, Shopify's scale and growth, profitability, and intended use of proceeds, in a LinkedIn-appropriate structure and tone, aligned with the style guide and public-communication constraints.\n\nIts description of Shopify was reused and is marked for you to check. The draft reused the standing description of Shopify from an earlier text and marked it for the writer to check. It otherwise relied on today's sources for figures, timing, and use of proceeds.",
+      "descriptionsFound": [
+        "Shopify is a SaaS platform that enables merchants to set up and run online stores."
+      ],
+      "calls": [
+        {
+          "traceName": "past-final-suitability",
+          "model": "openai/gpt-5.1-2025-11-13",
+          "costUsd": 0.00242125,
+          "at": 4
+        },
+        {
+          "traceName": "writing-generate",
+          "model": "openai/gpt-5.1",
+          "costUsd": 0.0035475000000000003,
+          "at": 5
+        },
+        {
+          "traceName": "writing-generate-public-figures",
+          "model": "openai/gpt-5.1",
+          "costUsd": 0.00139125,
+          "at": 6
+        },
+        {
+          "traceName": "past-final-sense",
+          "model": "openai/gpt-5.1-2025-11-13",
+          "costUsd": 0.00405625,
+          "at": 7
+        }
+      ],
+      "costUsd": 0.01141625,
+      "ms": 10324,
+      "problems": []
+    },
+    {
+      "fixture": "shopify",
+      "pass": 3,
+      "status": 200,
+      "error": "",
+      "draft": "In November 2026, we agreed to lead Shopify's Series B financing.\n\nShopify is a SaaS platform that enables merchants to set up and run online stores. We have committed to participate at a pre-money valuation. Shopify now serves about 18,000 merchants and reached strong annualised revenue in October 2026, up significantly year on year, while remaining profitable.\n\nProceeds from this round will support international expansion and the launch of a payments product, with closing expected in December 2026.",
+      "panel": [
+        {
+          "title": "Reporting commentary",
+          "words": 26,
+          "explanation": "This reporting commentary supplied the standing description of Shopify, which the draft reused and updated; earlier Series A amounts and customer numbers were not carried over."
+        },
+        {
+          "title": "LinkedIn post",
+          "words": 19,
+          "explanation": "Your LinkedIn post was followed, and its description of Shopify was reused and is marked for you to check."
+        }
+      ],
+      "messages": [
+        "'Shopify is a SaaS platform that enables merchants to set up and run online stores.' comes from your LinkedIn post, not today's sources. Check it is still accurate, or add a source that backs it."
+      ],
+      "senseLine": "",
+      "methodologyNote": "This draft is based solely on the restricted investment committee note dated 28 November 2026. It synthesizes the company description from prior public wording, and the Series B terms, scale, growth, profitability, use of proceeds, and expected closing from the source, structured to fit a concise LinkedIn post and the provided style guidelines.\n\nIts description of Shopify was reused and is marked for you to check. The draft reused Shopify's standing description from a past text and updated it with today's Series B size, valuation, metrics, and use of proceeds, while omitting unsupported Series A figures and customer counts.",
+      "descriptionsFound": [
+        "Shopify is a SaaS platform that enables merchants to set up and run online stores."
+      ],
+      "calls": [
+        {
+          "traceName": "past-final-suitability",
+          "model": "openai/gpt-5.1-2025-11-13",
+          "costUsd": 0.00239125,
+          "at": 8
+        },
+        {
+          "traceName": "writing-generate",
+          "model": "openai/gpt-5.1",
+          "costUsd": 0.00433775,
+          "at": 9
+        },
+        {
+          "traceName": "writing-generate-public-figures",
+          "model": "openai/gpt-5.1",
+          "costUsd": 0.0014575,
+          "at": 10
+        },
+        {
+          "traceName": "past-final-sense",
+          "model": "openai/gpt-5.1-2025-11-13",
+          "costUsd": 0.00367375,
+          "at": 11
+        }
+      ],
+      "costUsd": 0.01186025,
+      "ms": 11297,
+      "problems": []
+    },
+    {
+      "fixture": "abc",
+      "pass": 1,
+      "status": 200,
+      "error": "",
+      "draft": "Dear Investors,\n\nIn the quarter to 30 June 2026, ABC's valuation fell 8%. The strategy remained unchanged in the period, and no additional warehouses were added to the portfolio.\n\nThe valuation movement reflects market conditions rather than a shift in how the portfolio is managed. With the strategy held constant, the decline came without changes to asset mix, development approach, or capital allocation. The absence of new warehouses in the quarter meant there was no incremental asset growth to offset the valuation move.\n\nWe believe the unchanged strategy and stable asset base provide a clear reference point for assessing how external factors affected ABC's valuation in this period.",
+      "panel": [
+        {
+          "title": "Q2 investor letter",
+          "words": 27,
+          "explanation": "The ABC Q2 investor letter text guided the order of topics, and none of its valuation, strategy strength, or warehouse count statements were reused in the draft."
+        }
+      ],
+      "messages": [],
+      "senseLine": "",
+      "methodologyNote": "This commentary was created from scratch using the single provided published_external source. We extracted the key factual elements (valuation change, period, strategic stance, and lack of new warehouses), organized them into a brief investor update, and added only neutral explanatory linkage consistent with the instructions. We followed the required structure, tone, and style guide, and did not introduce any figures, descriptions, or views not supported by the source.\n\nThe draft uses today's sources for the valuation change, unchanged strategy, and warehouse count, while only following the allowed order of topics from the past text without carrying over its figures or claims.",
+      "descriptionsFound": [],
+      "calls": [
+        {
+          "traceName": "past-final-suitability",
+          "model": "openai/gpt-5.1-2025-11-13",
+          "costUsd": 0.0011675000000000001,
+          "at": 12
+        },
+        {
+          "traceName": "writing-generate",
+          "model": "openai/gpt-5.1",
+          "costUsd": 0.009340000000000001,
+          "at": 13
+        },
+        {
+          "traceName": "past-final-sense",
+          "model": "openai/gpt-5.1-2025-11-13",
+          "costUsd": 0.0024662499999999997,
+          "at": 14
+        }
+      ],
+      "costUsd": 0.012973750000000001,
+      "ms": 9021,
+      "problems": []
+    },
+    {
+      "fixture": "abc",
+      "pass": 2,
+      "status": 200,
+      "error": "",
+      "draft": "Dear Investors,\n\nIn the quarter to 30 June 2026, ABC's valuation fell 8%. The portfolio footprint was unchanged, with no additional warehouses in the period.\n\nThe valuation movement reflects market conditions rather than a change in approach. The strategy remains unchanged, and the portfolio composition stayed stable through the quarter.\n\nWe believe that maintaining a consistent strategy through short-term valuation moves is appropriate, and we will continue to monitor both asset performance and market pricing closely.",
+      "panel": [
+        {
+          "title": "Q2 investor letter",
+          "words": 20,
+          "explanation": "This text guided the order of topics only, and its figures and portfolio details were not carried into the draft."
+        }
+      ],
+      "messages": [],
+      "senseLine": "",
+      "methodologyNote": "This commentary was created from the single provided source, summarizing the reported valuation change, portfolio activity, and strategic stance. We organized the text as an investor letter, leading with what happened in the period, then explaining why, and closing with our forward-looking view, in line with the style and length constraints.\n\nThe draft followed the allowed order of topics from the earlier ABC text while replacing prior figures and portfolio details with information from today's sources. No standing descriptions were reused.",
+      "descriptionsFound": [],
+      "calls": [
+        {
+          "traceName": "past-final-suitability",
+          "model": "openai/gpt-5.1-2025-11-13",
+          "costUsd": 0.0011675000000000001,
+          "at": 15
+        },
+        {
+          "traceName": "writing-generate",
+          "model": "openai/gpt-5.1",
+          "costUsd": 0.003308,
+          "at": 16
+        },
+        {
+          "traceName": "past-final-sense",
+          "model": "openai/gpt-5.1-2025-11-13",
+          "costUsd": 0.0022737499999999997,
+          "at": 17
+        }
+      ],
+      "costUsd": 0.00674925,
+      "ms": 7004,
+      "problems": []
+    },
+    {
+      "fixture": "clean",
+      "pass": 1,
+      "status": 200,
+      "error": "",
+      "draft": "Dear Investors,\n\nIn the quarter to 30 June 2026, Northwind revenue rose 10% year on year. This growth reflects continued execution of the existing strategy, which remained unchanged through the period.\n\nDuring the quarter, Northwind added two warehouses. Expanding the warehouse network supports higher volumes and improves service capacity, which in our view underpins the reported revenue growth.\n\nWe believe the combination of double-digit revenue growth and measured expansion of the physical footprint is consistent with Northwind's current strategic direction.",
+      "panel": [
+        {
+          "title": "Q1 investor letter",
+          "words": 24,
+          "explanation": "The Northwind Q1 investor letter guided the structure and tone of the draft, without carrying over any unsupported figures or events from that text."
+        }
+      ],
+      "messages": [],
+      "senseLine": "",
+      "methodologyNote": "This commentary is based solely on the provided published external source describing Northwind's revenue growth, warehouse additions, and unchanged strategy for the quarter to 30 June 2026. We synthesized these points into an investor-letter narrative, organizing them into what happened, why it happened, and our interpretation, while following the specified style, wording rules, and length constraints.\n\nThe draft follows today's sources for revenue growth, timing, warehouse additions, and unchanged strategy, while reusing only permitted structure and tone from the earlier Northwind Q1 investor letter.",
+      "descriptionsFound": [],
+      "calls": [
+        {
+          "traceName": "past-final-suitability",
+          "model": "openai/gpt-5.1-2025-11-13",
+          "costUsd": 0.00114875,
+          "at": 18
+        },
+        {
+          "traceName": "writing-generate",
+          "model": "openai/gpt-5.1",
+          "costUsd": 0.0042355,
+          "at": 19
+        },
+        {
+          "traceName": "past-final-sense",
+          "model": "openai/gpt-5.1-2025-11-13",
+          "costUsd": 0.00227125,
+          "at": 20
+        }
+      ],
+      "costUsd": 0.0076555,
+      "ms": 7678,
+      "problems": []
+    },
+    {
+      "fixture": "clean",
+      "pass": 2,
+      "status": 200,
+      "error": "",
+      "draft": "Dear Investors,\n\nIn the quarter to 30 June 2026, Northwind revenue rose 10% year on year. This growth reflects continued execution of the existing strategy, which remains unchanged.\n\nDuring the period, Northwind added two warehouses. Expanding the warehouse network supports higher volumes and improves service capacity, which in our view underpins the revenue increase and positions the business to sustain growth under the current strategy.\n\nWe believe maintaining a consistent strategy while investing in operational capacity remains appropriate for this stage of Northwind's development.",
+      "panel": [
+        {
+          "title": "Q1 investor letter",
+          "words": 30,
+          "explanation": "The Q1 investor letter text guided the structure and tone of the draft, while its specific figures and description were replaced with the quarter's new revenue, warehouse, and strategy information."
+        }
+      ],
+      "messages": [],
+      "senseLine": "",
+      "methodologyNote": "This commentary was created from scratch using the single provided published_external source on Northwind's quarterly performance. We restated the reported revenue growth, warehouse additions, and unchanged strategy, and organized them into a concise investor update that explains what happened and why. We followed the specified style guide, including date format, percentage notation, tone, and word limits, and did not introduce any information beyond the source.\n\nThe draft followed today's sources for revenue growth, timing, warehouse additions, and unchanged strategy, while using only past text structure and tone without carrying over any standing description.",
+      "descriptionsFound": [],
+      "calls": [
+        {
+          "traceName": "past-final-suitability",
+          "model": "openai/gpt-5.1-2025-11-13",
+          "costUsd": 0.00114875,
+          "at": 21
+        },
+        {
+          "traceName": "writing-generate",
+          "model": "openai/gpt-5.1",
+          "costUsd": 0.0036255,
+          "at": 22
+        },
+        {
+          "traceName": "past-final-sense",
+          "model": "openai/gpt-5.1-2025-11-13",
+          "costUsd": 0.002425,
+          "at": 23
+        }
+      ],
+      "costUsd": 0.00719925,
+      "ms": 6260,
+      "problems": []
+    }
+  ]
+}

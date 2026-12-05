@@ -921,6 +921,7 @@ Return ONLY JSON:
         begun: pastBegun,
         sources: safeSources,
         transactionDate: safeTransactionDate,
+        houseStyle,
         callModel: callPastModel,
         redraft: async ({ draft, reasons, lookAt, block }) => {
           const retry = await callLLM({
