@@ -46,7 +46,7 @@ test("a word overlap is a candidate, and the warning quotes the draft", async ()
           pass: true,
           lookAt: "",
           reasons: [],
-          methodologySection: "This draft followed the structure and tone of the LinkedIn post and set aside the description of the business, because today's sources do not give that description. The opening was kept as house phrasing.",
+          carried: [{ sentence: "Shopify is a SaaS platform that enables small and mid-sized businesses to set up and run online stores.", reviewId: "post" }],
           finals: [{ reviewId: "post", explanation: "Both sources told the same kind of story, so the structure and opening were followed." }],
         }),
       };
@@ -55,7 +55,7 @@ test("a word overlap is a candidate, and the warning quotes the draft", async ()
   });
   assert.equal(sawCandidates, true);
   assert.equal(quiet.pastFinals.senseLine, "");
-  assert.equal(quiet.pastFinals.usage[0].explanation, "Your LinkedIn post was followed, and its description of Shopify was reused and is marked for you to check.");
+  assert.equal(quiet.pastFinals.usage[0].explanation, "Your LinkedIn post was followed, and a sentence from it was carried over and is marked for you to check.");
   assert.equal(/\bsources\b/.test(quiet.pastFinals.usage[0].explanation), false);
   assert.match(quiet.pastFinals.leaks.map((row) => row.message).join(" "), /SaaS platform that enables small and mid-sized businesses/);
 

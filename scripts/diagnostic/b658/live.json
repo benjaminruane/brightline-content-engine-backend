@@ -1,0 +1,91 @@
+{
+  "capUsd": 0.3,
+  "spentUsd": 0.0264935,
+  "note": "draft-2 trace sum is the cost. An earlier harness delta treated that per-request total as cumulative and stored 0.000333. Two earlier pairs, before this file was rewritten: USD 0.033312 with the sentence unmarked, then USD 0.025368 with the sentence marked. Session total USD 0.085174.",
+  "runs": [
+    {
+      "name": "draft-1",
+      "status": 200,
+      "error": "",
+      "costUsd": 0.01308025,
+      "runningUsd": 0.01308025,
+      "draft": "In November 2026, we agreed to lead Shopify's Series B financing.\n\nShopify is a SaaS platform that enables merchants to set up and run online stores. The company now serves about 18,000 merchants and reached annualized revenue of more than USD 9 million in October 2026, representing solid year-on-year growth while remaining profitable.\n\nWe are backing Shopify to accelerate international expansion and launch a payments product, building on its growing merchant base and revenue scale. Closing of the transaction is expected in December 2026.",
+      "leaks": [
+        {
+          "phrase": "Shopify is a SaaS platform that enables merchants to set up and run online stores.",
+          "message": "'Shopify is a SaaS platform that enables merchants to set up and run online stores.' comes from your LinkedIn post, not today's sources. Check it is still accurate, or add a source that backs it."
+        }
+      ],
+      "panel": [
+        "This reporting commentary text provided the SaaS platform description and general framing, while the draft replaced its older investment and customer figures with numbers from today's sources.",
+        "Your LinkedIn post was followed, and a sentence from it was carried over and is marked for you to check."
+      ],
+      "methodologyNote": "This draft synthesizes the investment committee note into a concise, public LinkedIn update. All wording follows the provided style rules on structure, tone, and dates.\n\nA sentence from your LinkedIn post was carried over and is marked for you to check. The draft follows the past Shopify texts for structure and tone, reusing the SaaS platform description and timing language while updating figures, growth, profitability, and use of proceeds from today's sources.",
+      "calls": [
+        {
+          "trace": "past-final-suitability",
+          "costUsd": 0.00243625
+        },
+        {
+          "trace": "writing-generate",
+          "costUsd": 0.003544
+        },
+        {
+          "trace": "writing-generate-public-figures",
+          "costUsd": 0.0015975
+        },
+        {
+          "trace": "past-final-sense",
+          "costUsd": 0.00394
+        },
+        {
+          "trace": "writing-generate-public-figures",
+          "costUsd": 0.0015625
+        }
+      ],
+      "problems": []
+    },
+    {
+      "name": "draft-2",
+      "status": 200,
+      "error": "",
+      "costUsd": 0.01341325,
+      "runningUsd": 0.013413249999999998,
+      "draft": "In November 2026, we agreed to lead Shopify's Series B financing.\n\nShopify is a SaaS platform that enables merchants to set up and run online stores. The company now serves roughly eighteen thousand merchants and reached annualized revenue of more than USD 9 million in October 2026, with strong double-digit year-on-year growth, while remaining profitable.\n\nWe are backing Shopify to accelerate international expansion and launch a payments product, building on its growing merchant base and revenue scale. Closing of the transaction is expected in December 2026.",
+      "leaks": [
+        {
+          "phrase": "Shopify is a SaaS platform that enables merchants to set up and run online stores.",
+          "message": "'Shopify is a SaaS platform that enables merchants to set up and run online stores.' comes from your LinkedIn post, not today's sources. Check it is still accurate, or add a source that backs it."
+        }
+      ],
+      "panel": [
+        "This reporting commentary text guided the SaaS platform description and general structure, while the draft replaced its older Series A figures and customer numbers with today's Series B evidence.",
+        "Your LinkedIn post was followed, and a sentence from it was carried over and is marked for you to check."
+      ],
+      "methodologyNote": "This draft synthesizes the investment committee note into a concise, public LinkedIn update. It focuses on the nature of the investment, Shopify's scale and growth, profitability, and planned use of proceeds, and aligns with the specified style and wording rules. The exact revenue figure from the restricted source is approximated to more than USD 9 million, consistent with the public-disclosure guidance.\n\nA sentence from your LinkedIn post was carried over and is marked for you to check. The draft follows the past Shopify texts for structure and tone, reusing the SaaS platform description as house phrasing. All specific figures, growth, profitability, timing, and use of proceeds come from today's sources.",
+      "calls": [
+        {
+          "trace": "past-final-suitability",
+          "costUsd": 0.00239625
+        },
+        {
+          "trace": "writing-generate",
+          "costUsd": 0.0038469999999999997
+        },
+        {
+          "trace": "writing-generate-public-figures",
+          "costUsd": 0.0015875
+        },
+        {
+          "trace": "past-final-sense",
+          "costUsd": 0.0040149999999999995
+        },
+        {
+          "trace": "writing-generate-public-figures",
+          "costUsd": 0.0015674999999999999
+        }
+      ],
+      "problems": []
+    }
+  ]
+}

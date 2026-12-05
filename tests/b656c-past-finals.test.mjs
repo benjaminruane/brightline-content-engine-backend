@@ -57,6 +57,7 @@ test("a reused description is marked, and editing the sentence clears it", async
     draft,
     finals: [row()],
     sourcesText: sourceText,
+    judged: [{ sentence: description, reviewId: "post" }],
   });
   assert.equal(marked.marks.length, 1);
   assert.equal(marked.marks[0].phrase, description);
@@ -79,7 +80,7 @@ test("a reused description is marked, and editing the sentence clears it", async
         pass: true,
         lookAt: "",
         reasons: [],
-        descriptions: [],
+        descriptions: [{ sentence: description, reviewId: "post" }],
         methodologySection: "This draft followed the structure of the LinkedIn post and set aside a description of the business, because the note does not describe Shopify. The investment is the new round.",
         finals: [{ reviewId: "post", explanation: "Your LinkedIn post told the same kind of story, so its structure was followed." }],
       }),
@@ -89,7 +90,7 @@ test("a reused description is marked, and editing the sentence clears it", async
   const message = finished.pastFinals.leaks.find((item) => String(item.key).startsWith("description:")).message;
   assert.equal(message, `"${description}" comes from your LinkedIn post, not today's sources. Check it is still accurate, or add a source that backs it.`);
   assert.equal(/only today's sources/.test(finished.methodologyNote), false);
-  assert.match(finished.methodologyNote, /Its description of Shopify was reused and is marked for you to check/);
+  assert.match(finished.methodologyNote, /A sentence from your LinkedIn post was carried over and is marked for you to check/);
   assert.equal(/accurac/i.test(finished.methodologyNote), false);
   const { leaksStillInDraft } = await import("../lib/past-finals.mjs");
   assert.equal(leaksStillInDraft("Halden Group has agreed to invest.", finished.pastFinals.leaks).some((item) => String(item.key).startsWith("description:")), false);
@@ -132,11 +133,11 @@ test("a source-only claim is removed, and the most recent past text is named", a
   });
   assert.equal(/based solely|only figures and facts/i.test(finished.methodologyNote), false);
   assert.match(finished.methodologyNote, /The round is the Series B/);
-  assert.match(finished.methodologyNote, /was reused and is marked/);
+  assert.match(finished.methodologyNote, /was carried over and is marked/);
   assert.match(finished.pastFinals.leaks[0].message, /LinkedIn post/);
   const commentaryLine = finished.pastFinals.usage.find((item) => item.reviewId === "commentary").explanation;
   assert.equal(/standing description|description of/i.test(commentaryLine), false);
-  assert.match(finished.pastFinals.usage.find((item) => item.reviewId === "post").explanation, /description of Shopify was reused/);
+  assert.match(finished.pastFinals.usage.find((item) => item.reviewId === "post").explanation, /a sentence from it was carried over/);
 });
 
 test("a figure inside a borrowed description is dropped, and today's description is preferred", () => {
@@ -145,6 +146,7 @@ test("a figure inside a borrowed description is dropped, and today's description
     draft: figured,
     finals: [row({ text: figured })],
     sourcesText: sourceText,
+    judged: [{ sentence: figured, reviewId: "post" }],
   });
   assert.equal(dropped.draft.includes("10,000"), false);
   assert.equal(dropped.draft.includes("about"), false);
@@ -156,11 +158,12 @@ test("a figure inside a borrowed description is dropped, and today's description
     draft: description,
     finals: [row()],
     sourcesText: `${sourceText} ${description}`,
+    judged: [{ sentence: description, reviewId: "post" }],
   });
   assert.equal(preferred.marks.length, 0);
   assert.equal(preferred.draft, description);
   const guidance = pastFinalGuidance([row()], `${sourceText} ${description}`);
-  assert.match(guidance, /Today's sources describe the company/);
+  assert.match(guidance, /Today's sources decide what is said/);
   assert.equal(guidance.includes("Reuse this sentence"), false);
 });
 
@@ -176,6 +179,7 @@ test("a description is not taken from a different kind of event, and an opposite
     draft: different.text,
     finals: [different],
     sourcesText: sourceText,
+    judged: [{ sentence: different.text, reviewId: "exit" }],
   }).marks.length, 0);
 
   const opposite = row({
@@ -187,13 +191,15 @@ test("a description is not taken from a different kind of event, and an opposite
   });
   const same = row({ reviewId: "older", asAt: "31 March 2026", text: "An older line about warehouses." });
   const guidance = pastFinalGuidance([opposite, same], sourceText);
-  assert.match(guidance, /except the standing description/);
-  assert.match(guidance, /Shopify provides software that helps merchants run their stores/);
+  assert.match(guidance, /Do not reuse its wording/);
+  assert.equal(guidance.includes("standing description"), false);
   assert.equal(guidance.includes("Exit note"), false);
+  const kept = "Shopify provides software that helps merchants run their stores.";
   const marked = applyStandingDescriptions({
-    draft: "Shopify provides software that helps merchants run their stores.",
+    draft: kept,
     finals: [different, opposite, same],
     sourcesText: sourceText,
+    judged: [{ sentence: kept, reviewId: "letter" }],
   });
   assert.equal(marked.marks[0].reviewId, "letter");
   assert.notEqual(marked.marks[0].reviewId, "exit");
@@ -267,7 +273,7 @@ test("the real generate request marks a description and loads the account house 
           pass: true,
           lookAt: "",
           reasons: [],
-          descriptions: [],
+          descriptions: [{ sentence: description, reviewId: finalsFile.rows[0].reviewId }],
           methodologySection: "This draft followed the structure and tone of the LinkedIn post and set aside a description of the business, because the note does not say what Shopify is. The round is the new financing.",
           finals: [
             { reviewId: finalsFile.rows[0].reviewId, explanation: long },
@@ -292,8 +298,8 @@ test("the real generate request marks a description and loads the account house 
   assert.match(systemPrompt, /Dates in prose use September 30, 2026/);
   assert.match(systemPrompt, /straight double quotation marks/);
   assert.match(generatePrompt, /restricted/);
-  assert.match(generatePrompt, /Reuse this sentence/);
-  assert.match(generatePrompt, /Shopify is a SaaS platform that enables merchants to set up and run online stores/);
+  assert.match(generatePrompt, /Today's sources decide what is said/);
+  assert.equal(generatePrompt.includes("Reuse this sentence"), false);
   const mark = res.body.pastFinals.leaks.find((item) => String(item.key).startsWith("description:"));
   assert.equal(mark.phrase, description);
   assert.equal(mark.title, "LinkedIn post");
