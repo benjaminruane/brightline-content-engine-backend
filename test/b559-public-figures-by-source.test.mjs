@@ -31,15 +31,18 @@ test("row 11 percentages fail when the only source is restricted, and counts and
     draft: DRAFT,
     sources,
     visibility: "PUBLIC",
-    regenerate: async (figures) => {
+    regenerate: async () => {
       calls += 1;
-      assert.equal(figures.some((row) => row.surface === "45.2%"), true);
       return DRAFT;
     },
   });
-  assert.equal(calls, 1);
-  assert.equal(settled.text, DRAFT);
-  assert.match(settled.note, /45\.2%/);
+  assert.equal(calls, 0);
+  assert.equal(/6%|26%|47\.2%|45\.2%/.test(settled.text), false);
+  assert.match(settled.text, /13 software holdings/);
+  assert.match(settled.text, /57 companies/);
+  assert.match(settled.text, /first quarter of 2026/);
+  assert.match(settled.text, /double-digit/);
+  assert.equal(settled.note, "");
 });
 
 test("the same percentages pass when a public source states them", async () => {

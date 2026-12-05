@@ -855,30 +855,33 @@ Return ONLY JSON:
       .filter((part) => part.trim())
       .join("\n\n");
     let publicFigureNote = "";
+    const regeneratePublic = async (figures, draft) => {
+      const named = figures.map((row) => row.surface).join(", ");
+      const closeness = houseStyle?.confidentialFigures === "broad" ? "broad" : "close";
+      const retry = await callLLM({
+        provider: modelConfig.provider,
+        model: modelId,
+        temperature: 0,
+        messages: [
+          {
+            role: "system",
+            content: `Rewrite the draft for a public reader. The account approximates restricted figures ${closeness === "broad" ? "broadly, one step looser than the nearest round number" : "closely, at the nearest round number"}. These exact figures come from a restricted source and must not stay exact: ${named}. Approximate a revenue, a count, or a growth rate so the wording is true and natural. Leave out an investment amount, a valuation, a multiple, an IRR, a DPI, or a return, and keep each sentence complete. Do not leave a stub. Do not write "up significantly". Do not add facts. Return JSON only: {"draftText":"..."}.`,
+          },
+          { role: "user", content: draft },
+        ],
+        traceName: "writing-generate-public-figures",
+        spanName: "writing-generate-public-figures",
+        metadata: { route: "generate" },
+      });
+      const parsedRetry = safeJsonParse(retry?.text || "");
+      return parsedRetry && typeof parsedRetry.draftText === "string" ? parsedRetry.draftText : "";
+    };
     const settled = await settlePublicDraft({
       draft: currentDraftText,
       sources: safeSources,
       visibility,
-      regenerate: async (figures) => {
-        const named = figures.map((row) => row.surface).join(", ");
-        const retry = await callLLM({
-          provider: modelConfig.provider,
-          model: modelId,
-          temperature: 0,
-          messages: [
-            {
-              role: "system",
-              content: `Rewrite the draft so it does not state these confidential figures or return measures, because they do not appear in a public source: ${named}. A return measure stays out however it is worded or rounded. Do not add facts. Do not delete any other sentence. Return JSON only: {"draftText":"..."}.`,
-            },
-            { role: "user", content: currentDraftText },
-          ],
-          traceName: "writing-generate-public-figures",
-          spanName: "writing-generate-public-figures",
-          metadata: { route: "generate" },
-        });
-        const parsedRetry = safeJsonParse(retry?.text || "");
-        return parsedRetry && typeof parsedRetry.draftText === "string" ? parsedRetry.draftText : "";
-      },
+      houseStyle,
+      regenerate: (figures) => regeneratePublic(figures, currentDraftText),
     });
     if (settled.regenerated && settled.text !== currentDraftText) {
       const restyled = draftHouseStyleReport(settled.text, houseOpts);
@@ -888,6 +891,7 @@ Return ONLY JSON:
         draft: currentDraftText,
         sources: safeSources,
         visibility,
+        houseStyle,
         regenerate: async () => currentDraftText,
       });
       publicFigureNote = again.note;
@@ -943,6 +947,17 @@ Return ONLY JSON:
         currentDraftText = finished.draft;
         methodologyNote = finished.methodologyNote;
         pastReport = finished.pastFinals;
+        const afterPast = await settlePublicDraft({
+          draft: currentDraftText,
+          sources: safeSources,
+          visibility,
+          houseStyle,
+          regenerate: (figures) => regeneratePublic(figures, currentDraftText),
+        });
+        if (afterPast.text && afterPast.text !== currentDraftText) {
+          currentDraftText = draftHouseStyleReport(afterPast.text, houseOpts).text;
+        }
+        if (afterPast.note) publicFigureNote = afterPast.note;
       }
     }
 
@@ -970,7 +985,9 @@ Return ONLY JSON:
       });
     }
 
-    // Extract citations and derive usedReferenceIds
+    const finalStyle = draftHouseStyleReport(currentDraftText, houseOpts);
+    currentDraftText = finalStyle.text;
+    styleFixes.push(...finalStyle.fired);
     const citations = extractCitations(currentDraftText);
     const usedReferenceIds = citations.filter((id) => 
       webReferences.some((ref) => ref.id === id)

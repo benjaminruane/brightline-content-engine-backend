@@ -130,5 +130,9 @@
   {
     "id": "banned_words",
     "rule": "Do not use a word on the account's banned list."
+  },
+  {
+    "id": "confidential_figures",
+    "rule": "In a public text, an exact figure from a restricted source is not stated. Approximate it at the account's chosen closeness. Leave out an investment amount, a valuation, a multiple, an IRR, a DPI, or a return unless a public source states it. A growth rate from a restricted source is a band that contains the real rate."
   }
 ]

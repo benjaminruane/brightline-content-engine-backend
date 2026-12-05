@@ -1,0 +1,45 @@
+{
+  "capUsd": 0.018,
+  "totalUsd": 0.01162075,
+  "stopped": "",
+  "accountSpelling": "US",
+  "runs": [
+    {
+      "kind": "close",
+      "pass": 1,
+      "status": 200,
+      "error": "",
+      "draft": "In November 2026, we agreed to lead Shopify's Series B financing.\n\nShopify is a SaaS platform that enables merchants to set up and run online stores. The company now serves close to 20,000 merchants and reached annualised revenue of just over USD 9 million in October 2026, up by roughly two-thirds over the preceding twelve months. Shopify remains profitable.\n\nThe Series B funding will support international expansion and the launch of a new payments product, advancing Shopify's plan to deepen its merchant relationships and increase transaction volumes. Closing is expected in December 2026.",
+      "publicFigureNote": "",
+      "methodologyNote": "This draft synthesizes the restricted investment note and the standing Shopify description into a concise LinkedIn post, following the house style, public-figure rules, and November 2026 transaction date. Exact restricted revenue figures were rounded, and merchant counts were approximated, consistent with the public guidance. The text focuses on what Shopify does, current scale, growth, profitability, use of proceeds, and expected closing.\n\nIts description of Shopify was reused and is marked for you to check. The draft reuses Shopify's standing description from a past text and updates the financing, scale, and growth figures using today's sources. Earlier Series A amounts and valuations were set aside as not relevant here.",
+      "spelling": "US",
+      "closeness": "close",
+      "calls": [
+        {
+          "trace": "past-final-suitability",
+          "costUsd": 0.00216125
+        },
+        {
+          "trace": "writing-generate",
+          "costUsd": 0.0040345
+        },
+        {
+          "trace": "writing-generate-public-figures",
+          "costUsd": 0.00167125
+        },
+        {
+          "trace": "past-final-sense",
+          "costUsd": 0.00375375
+        }
+      ],
+      "costUsd": 0.01162075,
+      "runningUsd": 0.01162075,
+      "ms": 13263,
+      "problems": [
+        "Close revenue approximation is missing",
+        "Close merchant approximation is missing",
+        "Close growth band is missing"
+      ]
+    }
+  ]
+}

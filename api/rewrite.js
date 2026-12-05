@@ -33,6 +33,7 @@ import {
 } from "../lib/event-type.js";
 import { buildBasePrompt, detectRewriteClash } from "../lib/prompt-library/index.js";
 import { applyDraftHouseStyle } from "../lib/qc/draft-house-style.mjs";
+import { settlePublicDraft } from "../lib/style-guide/public-figures.mjs";
 import { styleForRequest } from "../lib/style-guide/request-style.mjs";
 import { splitMethodologyOutput } from "../lib/prompt-library/methodology-note.mjs";
 import { appendContextSourceLine } from "../lib/prompt-library/compose.mjs";
@@ -913,6 +914,36 @@ Return ONLY valid JSON with no markdown or extra text:
         pastReport = finished.pastFinals;
       }
     }
+    let publicFigureNote = "";
+    const settledRewrite = await settlePublicDraft({
+      draft: finalDraftText,
+      sources,
+      visibility,
+      houseStyle,
+      regenerate: async (figures) => {
+        const named = figures.map((row) => row.surface).join(", ");
+        const closeness = houseStyle?.confidentialFigures === "broad" ? "broad" : "close";
+        const retry = await callLLM({
+          provider: modelConfig.provider,
+          model: modelId,
+          temperature: 0,
+          messages: [
+            {
+              role: "system",
+              content: `Rewrite the draft for a public reader. The account approximates restricted figures ${closeness === "broad" ? "broadly, one step looser than the nearest round number" : "closely, at the nearest round number"}. These exact figures come from a restricted source and must not stay exact: ${named}. Approximate a revenue, a count, or a growth rate so the wording is true and natural. Leave out an investment amount, a valuation, a multiple, an IRR, a DPI, or a return, and keep each sentence complete. Do not leave a stub. Do not write "up significantly". Do not add facts. Return JSON only: {"draftText":"..."}.`,
+            },
+            { role: "user", content: finalDraftText },
+          ],
+          traceName: "writing-rewrite-public-figures",
+          spanName: "writing-rewrite-public-figures",
+          metadata: { route: "rewrite" },
+        });
+        const parsedRetry = safeJsonParse(retry?.text || "");
+        return parsedRetry && typeof parsedRetry.draftText === "string" ? parsedRetry.draftText : "";
+      },
+    });
+    if (settledRewrite.text) finalDraftText = applyDraftHouseStyle(settledRewrite.text, houseOpts);
+    publicFigureNote = settledRewrite.note;
     const parsed = produced.parsed;
     await populateSourceUsageSummaries(req, sourcesUsedRows, finalDraftText);
 
@@ -1081,6 +1112,7 @@ Return ONLY valid JSON with no markdown or extra text:
       draftText: finalDraftText,
       unchanged: rewriteTextUnchanged(finalDraftText, text),
       methodologyNote,
+      publicFigureNote,
       ...(pastReport ? { pastFinals: pastReport } : {}),
       lengthNotice,
       sourcesUsedRows,

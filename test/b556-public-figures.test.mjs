@@ -32,7 +32,7 @@ describe("B556 public figures", () => {
     assert.match(text, /Press release\): published_external/);
     assert.match(text, /Distribution notice: restricted/);
     assert.match(text, /Press release: public/);
-    assert.match(text, /may come only from a public source/);
+    assert.match(text, /exact figure is stated only when a public source states it/);
   });
 
   test("a restricted multiple is found, regenerated once, and then noted without being deleted", async () => {
@@ -59,7 +59,8 @@ describe("B556 public figures", () => {
     assert.equal(calls, 1);
     assert.equal(settled.text, draft);
     assert.match(settled.note, /2\.8x/);
-    assert.match(settled.note, /32_kestrel_distribution_notice\.txt \(restricted\)/);
+    assert.match(settled.note, /32_kestrel_distribution_notice\.txt/);
+    assert.match(settled.note, /restricted/);
   });
 
   test("a figure stated by a public source passes, and a complete draft is not checked", async () => {

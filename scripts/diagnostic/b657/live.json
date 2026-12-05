@@ -1,0 +1,218 @@
+{
+  "capUsd": 0.1,
+  "totalUsd": 0.0812245,
+  "stopped": "",
+  "accountSpelling": "US",
+  "runs": [
+    {
+      "kind": "close",
+      "pass": 1,
+      "status": 200,
+      "error": "",
+      "draft": "In November 2026, we agreed to lead Shopify's Series B financing.\n\nShopify is a SaaS platform that enables merchants to set up and run online stores. The company now serves nearly 20,000 merchants and generated annualised revenue of just under USD 10 million in the twelve months to October 2026, representing growth of more than 60% year on year, while remaining profitable.\n\nWe see this investment as supporting Shopify's next phase of growth, with proceeds funding international expansion and a new payments product.Closing is expected in December 2026.",
+      "publicFigureNote": "",
+      "methodologyNote": "This draft synthesizes the restricted investment note and prior standing description of Shopify into a concise LinkedIn post, following the house style, public-figure rules, and November 2026 transaction date. Exact restricted figures are rounded where required, and only supported facts are included. The draft emphasizes what happened, the business model, growth metrics, and intended use of proceeds.\n\nIts description of Shopify was reused and is marked for you to check. The draft reuses Shopify's standing description from earlier texts and updates figures, growth, and profitability using today's sources. It keeps prior structure and tone while setting aside outdated Series A financing details.",
+      "spelling": "US",
+      "closeness": "close",
+      "calls": [
+        {
+          "trace": "past-final-suitability",
+          "costUsd": 0.00239125
+        },
+        {
+          "trace": "writing-generate",
+          "costUsd": 0.010721249999999998
+        },
+        {
+          "trace": "writing-generate-public-figures",
+          "costUsd": 0.00163375
+        },
+        {
+          "trace": "past-final-sense",
+          "costUsd": 0.00373
+        }
+      ],
+      "costUsd": 0.01847625,
+      "runningUsd": 0.01847625,
+      "ms": 13902,
+      "problems": [
+        "Close revenue approximation is missing",
+        "Close growth band is missing"
+      ]
+    },
+    {
+      "kind": "close",
+      "pass": 2,
+      "status": 200,
+      "error": "",
+      "draft": "In November 2026, we agreed to lead Shopify's Series B financing.\n\nShopify is a SaaS platform that enables merchants to set up and run online stores. The company now serves nearly 20,000 merchants and reached annualised revenue of just over USD 9 million in October 2026, up by roughly two-thirds year on year, while remaining profitable.\n\nProceeds from this round will support Shopify's international expansion and the launch of a payments product.Closing is expected in December 2026.",
+      "publicFigureNote": "",
+      "methodologyNote": "This draft synthesizes the restricted investment note and our standing Shopify description into a concise LinkedIn post, following the house style and public-figure rules. Exact restricted figures are rounded where required, growth is stated with its period, and legal or process detail is omitted. The text focuses on timing, Shopify's business model, scale, growth, profitability, use of proceeds, and expected closing.\n\nIts description of Shopify was reused and is marked for you to check. The draft reuses house phrasing and the existing standing description of Shopify from earlier texts, while updating all figures and round details to match today's sources. It",
+      "spelling": "US",
+      "closeness": "close",
+      "calls": [
+        {
+          "trace": "past-final-suitability",
+          "costUsd": 0.00242125
+        },
+        {
+          "trace": "writing-generate",
+          "costUsd": 0.003907
+        },
+        {
+          "trace": "writing-generate-public-figures",
+          "costUsd": 0.0015025
+        },
+        {
+          "trace": "past-final-sense",
+          "costUsd": 0.003885
+        }
+      ],
+      "costUsd": 0.011715749999999999,
+      "runningUsd": 0.030191999999999997,
+      "ms": 10205,
+      "problems": [
+        "Close revenue approximation is missing",
+        "Close growth band is missing"
+      ]
+    },
+    {
+      "kind": "close",
+      "pass": 3,
+      "status": 200,
+      "error": "",
+      "draft": "In November 2026, we agreed to invest in Shopify's Series B financing.\n\nShopify is a SaaS platform that enables merchants to set up and run online stores. The round is led by us. Shopify now serves nearly 20,000 merchants and reached annualised revenue of just over USD 9 million in the twelve months to October 2026, growing by more than 60% year on year, while remaining profitable.\n\nWe expect the new capital to support international expansion and the launch of a payments product, building on Shopify's existing momentum.",
+      "publicFigureNote": "",
+      "methodologyNote": "This draft synthesizes the restricted investment note and the standing Shopify description into a concise LinkedIn post, following the house style, public-figure rules, and November 2026 transaction date. Exact restricted figures are rounded, growth is banded, and only supported facts are included. The text emphasizes what Shopify does, key operating metrics, valuation context, use of proceeds, and our role leading the Series B.\n\nIts description of Shopify was reused and is marked for you to check.",
+      "spelling": "US",
+      "closeness": "close",
+      "calls": [
+        {
+          "trace": "past-final-suitability",
+          "costUsd": 0.00242125
+        },
+        {
+          "trace": "writing-generate",
+          "costUsd": 0.003953
+        },
+        {
+          "trace": "writing-generate-public-figures",
+          "costUsd": 0.00161375
+        },
+        {
+          "trace": "past-final-sense",
+          "costUsd": 0.00378875
+        }
+      ],
+      "costUsd": 0.01177675,
+      "runningUsd": 0.04196875,
+      "ms": 10057,
+      "problems": [
+        "Close revenue approximation is missing",
+        "Close growth band is missing"
+      ]
+    },
+    {
+      "kind": "broad",
+      "pass": 1,
+      "status": 200,
+      "error": "",
+      "draft": "In November 2026, we agreed to invest in Shopify's Series B financing, which we are leading.\n\nShopify is a SaaS platform that enables merchants to set up and run online stores. The company now serves nearly twenty thousand merchants and reached annualised revenue of around USD 10 million in October 2026, growing by more than sixty percent year on year, while remaining profitable.\n\nProceeds from the round will support international expansion and the launch of a payments product, building on Shopify's existing momentum.Closing is expected in December 2026.",
+      "publicFigureNote": "",
+      "methodologyNote": "This draft synthesizes the restricted investment note and the standing Shopify description, focusing on the investment decision, company profile, growth metrics, and planned use of proceeds, in line with the LinkedIn and style instructions. The exact USD 9.1 million revenue figure is approximated as close to USD 10 million for public use. The Series B pre-money valuation and our investment amount are omitted, as required.\n\nIts description of Shopify was reused and is marked for you to check. The draft reuses house phrasing and the standing description of Shopify that today's sources already cover, while updating round size, valuation, metrics, and use of proceeds to match today's sources.",
+      "spelling": "US",
+      "closeness": "broad",
+      "calls": [
+        {
+          "trace": "past-final-suitability",
+          "costUsd": 0.0024012499999999997
+        },
+        {
+          "trace": "writing-generate",
+          "costUsd": 0.0070905
+        },
+        {
+          "trace": "writing-generate-public-figures",
+          "costUsd": 0.0016099999999999999
+        },
+        {
+          "trace": "past-final-sense",
+          "costUsd": 0.00365125
+        }
+      ],
+      "costUsd": 0.014753,
+      "runningUsd": 0.05672175,
+      "ms": 11130,
+      "problems": [
+        "Broad revenue approximation is missing",
+        "Broad merchant approximation is missing"
+      ]
+    },
+    {
+      "kind": "complete",
+      "pass": 1,
+      "status": 200,
+      "error": "",
+      "draft": "In November 2026, we agreed to lead Shopify's Series B financing.\n\nShopify is a SaaS platform that enables merchants to set up and run online stores. The company now serves nearly 20,000 merchants and reached annualised revenue of just over USD 9 million in the twelve months to October 2026, up by roughly two-thirds year on year, while remaining profitable.\n\nWe are backing this round to support Shopify's international expansion and the launch of its payments product, which we believe can deepen customer relationships and broaden the platform's revenue base.",
+      "publicFigureNote": "",
+      "methodologyNote": "This draft synthesizes the investment committee note and prior standing description of Shopify. It focuses on the dated investment decision, Shopify's scale and growth, profitability, and intended use of proceeds, omitting legal terms and cash amounts beyond what public rules allow. Figures from the restricted source are rounded in line with the public guidance.\n\nIts description of Shopify was reused and is marked for you to check. The draft reuses a standing description of Shopify from earlier texts and updates the financing, scale, growth, profitability, and use of proceeds using today's sources. No unsupported historic figures, dates, or valuations were introduced.",
+      "spelling": "US",
+      "closeness": "close",
+      "calls": [
+        {
+          "trace": "past-final-suitability",
+          "costUsd": 0.0024012499999999997
+        },
+        {
+          "trace": "writing-generate",
+          "costUsd": 0.0036904999999999998
+        },
+        {
+          "trace": "writing-generate-public-figures",
+          "costUsd": 0.0016075000000000002
+        },
+        {
+          "trace": "past-final-sense",
+          "costUsd": 0.0038075
+        }
+      ],
+      "costUsd": 0.01150675,
+      "runningUsd": 0.0682285,
+      "ms": 10369,
+      "problems": [
+        "a complete draft dropped the source figures"
+      ]
+    },
+    {
+      "kind": "published",
+      "pass": 1,
+      "status": 200,
+      "error": "",
+      "draft": "In November 2026, we agreed to lead Shopify's Series B financing.Shopify is a SaaS platform that enables merchants to set up and run online stores. The round values the company at a pre-money valuation of USD 40 million.We are committing USD 8 million.Shopify now serves nearly 20,000 merchants and reached annualized revenue of more than USD 9 million in October 2026, up 65% year on year, while remaining profitable.Proceeds from the round will support international expansion and the launch of a payments product.Closing is expected in December 2026.",
+      "publicFigureNote": "",
+      "methodologyNote": "This draft synthesizes the investment committee note and prior Shopify descriptions into a concise LinkedIn post, following the house style and public-figure rules. It keeps all supported figures, emphasizes the investment decision, valuation, growth, profitability, and use of proceeds, and omits internal process detail. The pre-money valuation of USD 40 million from the source is used consistently.\n\nIts description of Shopify was reused and is marked for you to check.",
+      "spelling": "US",
+      "closeness": "close",
+      "calls": [
+        {
+          "trace": "past-final-suitability",
+          "costUsd": 0.0024012499999999997
+        },
+        {
+          "trace": "writing-generate",
+          "costUsd": 0.006821000000000001
+        },
+        {
+          "trace": "past-final-sense",
+          "costUsd": 0.00377375
+        }
+      ],
+      "costUsd": 0.012996,
+      "runningUsd": 0.0812245,
+      "ms": 8503,
+      "problems": [
+        "a published figure was approximated"
+      ]
+    }
+  ]
+}
