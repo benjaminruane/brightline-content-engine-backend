@@ -73,7 +73,10 @@ describe("B660a principle, not a phrase list", () => {
           finals: [{ reviewId: "q2", explanation: "Your investor letter told the same kind of story, so its structure was followed." }],
         }),
       }),
-      redraft: async ({ draft }) => draft,
+      redraft: async ({ failures }) => {
+        assert.equal(failures.some((item) => item.code === "unsupported_assertion"), true);
+        return news;
+      },
     });
     assert.equal(finished.draft.includes(INVENTED), false);
     assert.match(finished.draft, /revalued upward by 7%/);
@@ -151,12 +154,13 @@ describe("B660a marks by meaning", () => {
           pass: true,
           lookAt: "",
           reasons: [],
+          failures: [{ code: "unsupported_assertion", which: "At 30 June 2026 the company operated 64 clinics." }],
           carried: [{ sentence: description, reviewId: "q2" }],
           methodologySection: "This draft followed the structure of the investor letter and kept the description the memo does not state.",
           finals: [{ reviewId: "q2", explanation: "Your investor letter told the same kind of story, so its structure was followed." }],
         }),
       }),
-      redraft: async () => "Should not run.",
+      redraft: async () => "Norvane Health's valuation rose 7%. Norvane Health runs outpatient physiotherapy clinics in the Netherlands and Belgium.",
     });
     assert.equal(finished.draft.includes("64"), false);
     assert.equal(/30 June 2026/.test(finished.draft), false);

@@ -1,44 +1,46 @@
 {
   "capUsd": 0.1,
-  "spentUsd": 0.077638,
-  "roundSpentUsd": 0.077638,
+  "spentUsd": 0.069864,
+  "roundSpentUsd": 0.069864,
   "round": 1,
   "cacheOn": true,
   "stamp": "15bdc8f6610b659e",
   "runs": [
     {
       "name": "harrow",
-      "pass": true,
+      "pass": false,
       "status": 200,
       "error": "",
-      "costUsd": 0.01679,
-      "runningUsd": 0.01679,
-      "ms": 11316,
-      "draft": "In the third quarter of 2026, Harrow Peak Growth Fund II's valuation fell 4.8%, mainly due to a markdown at Calder Systems after a delayed product launch. Harrow Peak Growth Fund II is a growth-focused private equity fund. Net IRR since inception was 12.3%. No new investments were made and no distributions were paid in the quarter. Meridal Foods, a portfolio company, continued to trade in line with plan.",
+      "costUsd": 0.01674,
+      "runningUsd": 0.01674,
+      "ms": 9730,
+      "redrafted": false,
+      "checks": [],
+      "draft": "In the third quarter of 2026, Harrow Peak Growth Fund II's valuation fell 4.8%, mainly due to a markdown at portfolio company Calder Systems after a delayed product launch. Harrow Peak Growth Fund II is a growth equity fund. Net IRR since inception was 12.3%. No new investments were made in the quarter. No distributions were paid in the quarter. Meridal Foods, another portfolio company, continued to trade in line with plan.",
       "panel": [
-        "This text guided the sequence of performance, activity, and portfolio commentary, and a brief fund and portfolio description sentence was carried over and is marked for the writer to check."
+        "This text guided the order of topics, and two standing descriptions were carried over and are marked so the writer can confirm them against today's sources."
       ],
-      "leaks": [
-        {
-          "phrase": "Meridal Foods, a portfolio company, continued to trade in line with plan.",
-          "message": "'Meridal Foods, a portfolio company, continued to trade in line with plan.' comes from your Harrow Peak Growth Fund II reporting commentary (Final, 30 June 2026), not today's sources. Check it is still accurate, or add a source that backs it."
-        }
-      ],
+      "leaks": [],
       "senseLine": "",
-      "methodologyNote": "This commentary was created from the restricted quarterly report for Harrow Peak Growth Fund II as at 30 September 2026. It synthesizes the source into a concise narrative focused on valuation movement, the primary driver at Calder Systems, and brief portfolio context, following the specified order of topics and style rules.\n\nThe draft follows your Harrow Peak Growth Fund II reporting commentary (Final, 30 June 2026).",
-      "problems": []
+      "methodologyNote": "This commentary was created from scratch using the provided restricted quarterly report as the sole source. It follows the requested structure by leading with the valuation move, then explaining the main driver, and briefly noting other portfolio developments and nil activity statements. Figures and wording are constrained to what the source states, with no added characterization or outlook, and the style is aligned with the specified investment-reporting guidelines and word limit.\n\nThe draft follows your Harrow Peak Growth Fund II reporting commentary (Final, 30 June 2026).",
+      "problems": [
+        "the panel says a sentence was carried when nothing was marked",
+        "invented a fund description"
+      ]
     },
     {
       "name": "norvane",
       "pass": true,
       "status": 200,
       "error": "",
-      "costUsd": 0.014641,
-      "runningUsd": 0.031431,
-      "ms": 8225,
-      "draft": "Dear Investors,\n\nIn the third quarter of 2026, Norvane Health was revalued upward by 7%. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium. The uplift reflected EBITDA growth of 12% year on year. Norvane Health opened four new clinics in the quarter and now operates 68 clinics. Patient volumes rose 10% year on year.",
+      "costUsd": 0.0154625,
+      "runningUsd": 0.032203,
+      "ms": 8145,
+      "redrafted": false,
+      "checks": [],
+      "draft": "Dear Investors,\n\nIn the third quarter of 2026, Norvane Health was revalued upward by 7%. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\n\nThe valuation uplift reflects EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period.\n\nNorvane Health opened four new clinics in the quarter and now operates 68 clinics.",
       "panel": [
-        "Your Norvane Health investor letter (Final, 30 June 2026) was followed, and a sentence from it was carried over and is marked for you to check."
+        "This Norvane Health investor letter guided the structure and tone, and one sentence describing the company's outpatient physiotherapy focus was carried over and is marked for the writer to check."
       ],
       "leaks": [
         {
@@ -47,7 +49,7 @@
         }
       ],
       "senseLine": "",
-      "methodologyNote": "Language, ordering, and tone were aligned with the house guidelines, while excluding any facts, outlook, or characterizations not directly supported by the source.\n\nThe draft follows your Norvane Health investor letter (Final, 30 June 2026).",
+      "methodologyNote": "This draft synthesizes the provided Norvane Health valuation memo as at 30 September 2026 and the prior investor-letter description of the business. It follows the requested investor-letter structure, leads with the valuation movement, and explains the change using only stated drivers and operational data. The text aligns with the style guide on tone, ordering, and public-figure treatment, and omits any outlook, priorities, or value-creation claims not supported by today's sources.\n\nThe draft follows your Norvane Health investor letter (Final, 30 June 2026).",
       "problems": []
     },
     {
@@ -55,10 +57,12 @@
       "pass": true,
       "status": 200,
       "error": "",
-      "costUsd": 0.017266,
-      "runningUsd": 0.048697,
-      "ms": 8712,
-      "draft": "Dear Investors,\n\nIn the third quarter of 2026, Norvane Health was revalued upward by 7%. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium. The uplift reflected EBITDA growth of 12% year on year. Patient volumes rose 10% year on year. Norvane Health opened four new clinics in the quarter and now operates 68 clinics.",
+      "costUsd": 0.02015,
+      "runningUsd": 0.052353,
+      "ms": 9939,
+      "redrafted": false,
+      "checks": [],
+      "draft": "Dear Investors,\n\nIn the third quarter of 2026, Norvane Health was revalued upward by 7%. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\n\nThe valuation uplift reflects EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period.\n\nNorvane Health opened four new clinics in the quarter and now operates 68 clinics.",
       "panel": [
         "Your Norvane Health investor letter (Final, 30 June 2026) was followed, and a sentence from it was carried over and is marked for you to check."
       ],
@@ -77,17 +81,16 @@
       "pass": true,
       "status": 200,
       "error": "",
-      "costUsd": 0.015973750000000002,
-      "runningUsd": 0.064671,
-      "ms": 8048,
-      "draft": "FOR IMMEDIATE RELEASE\n\nHalden Group Announces Investment In Brightwell Dental\n\nHalden Group has announced an investment of EUR 35 million in Brightwell Dental, a network of 48 dental practices in Ireland. Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive.",
-      "panel": [
-        "This Shopify commentary text informed general structure and tone only; no specific facts or sentences from it were carried into the Brightwell Dental draft.",
-        "This Shopify LinkedIn post guided the concise announcement style and layout, without carrying over any Shopify-specific facts or sentences into the current draft."
-      ],
+      "costUsd": 0.00930825,
+      "runningUsd": 0.061661,
+      "ms": 3260,
+      "redrafted": false,
+      "checks": [],
+      "draft": "FOR IMMEDIATE RELEASE\n\nHalden Group Announces Investment In Brightwell Dental In December 2026,\n\nHalden Group announced an investment in Brightwell Dental. Halden Group agreed to invest in Brightwell Dental, a network of 48 dental practices in Ireland. Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive. [QUOTE: Insert quote from [Speaker Name], [Title]] [BOILERPLATE: About [Firm Name]]",
+      "panel": [],
       "leaks": [],
       "senseLine": "",
-      "methodologyNote": "This draft is based solely on the publicly available press-release information provided, paraphrasing the facts on the investor, the investment amount, the portfolio company, its scale, intended use of proceeds, and the founder's ongoing role. It follows the required press-release structure, adds only mandated placeholders for a quote and boilerplate, and omits any unstated plans, opinions, or additional context in line with the style guide and public-figure constraints.\n\nThe draft follows your Shopify reporting commentary (Final, 4 December 2026) and your Shopify LinkedIn post (Final, 4 December 2026).",
+      "methodologyNote": "This draft is based solely on the public press-release information provided about Halden Group's investment in Brightwell Dental. It restates all supported facts, including the investor, investment amount, company description, intended use of proceeds, leadership, and timing, while aligning structure and tone with the specified press-release and style guidelines. No additional facts, characterization, or outlook beyond the source were introduced.",
       "problems": []
     },
     {
@@ -95,16 +98,16 @@
       "pass": true,
       "status": 200,
       "error": "",
-      "costUsd": 0.01296725,
-      "runningUsd": 0.077638,
-      "ms": 7212,
-      "draft": "Halden Group completed the sale of its stake in Lindqvist Marine, a Swedish manufacturer of electric outboard motors, to Arlo Propulsion, a strategic buyer. Lindqvist Marine is a Swedish manufacturer of electric outboard motors. The exit generated a gross multiple of 2.1x and a gross IRR of 17% over a four-year holding period. During the holding period revenue tripled and the company opened a production site in Poland.",
-      "panel": [
-        "This text provided the sentence structure and tone for describing the exit, while all company-specific facts in the draft were updated to match today's sources."
-      ],
+      "costUsd": 0.008203,
+      "runningUsd": 0.069864,
+      "ms": 4740,
+      "redrafted": false,
+      "checks": [],
+      "draft": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion. Lindqvist Marine is a Swedish manufacturer of electric outboard motors. The exit generated gross primary returns of 2.1x cost and 17% IRR over a four-year holding period. During the holding period revenue tripled, and the company opened a production site in Poland.",
+      "panel": [],
       "leaks": [],
       "senseLine": "",
-      "methodologyNote": "This commentary is based solely on the provided exit memo. It synthesizes the memo into a concise narrative focused on transaction status, what Lindqvist Marine became under Halden Group's ownership, and the realized gross return metrics. The draft follows the specified style guide on structure, tone, and disclosure, and omits any facts, interpretations, or forward-looking statements not explicitly supported by the source.\n\nThe draft follows your Ostrava Pet Care reporting commentary (Final, 4 December 2026).",
+      "methodologyNote": "This commentary was created from the provided exit memo, paraphrasing and organizing its content into a concise investment narrative. It follows the specified style guide, leading with the exit event, then summarizing what Lindqvist Marine became under ownership and the returns achieved. Figures, status, and holding period are taken directly from the source, with no additional assumptions.",
       "problems": []
     }
   ]

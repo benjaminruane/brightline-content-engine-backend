@@ -33,8 +33,7 @@ import {
   getEventTypeLabel,
 } from "../lib/event-type.js";
 import { buildBasePrompt } from "../lib/prompt-library/index.js";
-import { DRAFT_FACTS_LINE, fullDate, speakUpdatePeriod } from "../lib/style-guide/principles.mjs";
-import { omitResultingAmounts, resolveStyleChoices } from "../lib/style-guide/render.mjs";
+import { DRAFT_FACTS_LINE, fullDate } from "../lib/style-guide/principles.mjs";
 import { lengthAllowanceWords, lengthFloorWords, outputTypeWordCeiling, sourcesCannotSupportLength } from "../lib/prompt-library/outputTypeGuidance.js";
 import { omitDatelineWhenSourceHasBoth, separatePressReleaseHeadline } from "../lib/press-dateline.mjs";
 import { referenceDateForDraft } from "../lib/text-tags.mjs";
@@ -943,12 +942,12 @@ Return ONLY JSON:
         investment: safeInvestment,
         houseStyle,
         callModel: callPastModel,
-        redraft: async ({ draft, reasons, lookAt, block }) => {
+        redraft: async ({ draft, reasons, lookAt, block, failures }) => {
           const retry = await callLLM({
             provider: modelConfig.provider,
             model: modelId,
             temperature: 0.2,
-            messages: redraftMessages({ draft, sourcesText: sourceText, reasons, lookAt, block }),
+            messages: redraftMessages({ draft, sourcesText: sourceText, reasons, lookAt, block, failures, instruction: "" }),
             traceName: "writing-generate-past-final",
             spanName: "writing-generate-past-final",
             metadata: { route: "generate" },
@@ -992,12 +991,6 @@ Return ONLY JSON:
       });
     }
 
-    currentDraftText = omitResultingAmounts(currentDraftText, houseStyle);
-    currentDraftText = speakUpdatePeriod(currentDraftText, {
-      eventType,
-      referenceDate,
-      periods: resolveStyleChoices(houseStyle).periods,
-    });
     if (outputType === "PRESS_RELEASE") currentDraftText = separatePressReleaseHeadline(currentDraftText);
 
     const guardedGenerate = applyPlaceholderGuard(currentDraftText, "", "Generate");

@@ -8,6 +8,7 @@ import { agreeVerdictWithReason, sourceStanceOf } from "../lib/qc/exit-gate.mjs"
 import {
   applyStandingDescriptions,
   ensureStandingDescription,
+  pastFinalGuidance,
   pastTextShortForm,
 } from "../lib/past-finals.mjs";
 import { completePastFinals, senseMessages, suitabilityMessages } from "../lib/past-finals-draft.mjs";
@@ -60,11 +61,11 @@ describe("B660b standing description kept and marked", () => {
       }),
       redraft: async () => "Should not run.",
     });
-    assert.match(finished.draft, /physiotherapy clinics/);
+    assert.doesNotMatch(finished.draft, /physiotherapy clinics/);
     assert.match(finished.draft, /rose 7%/);
-    const mark = finished.pastFinals.leaks.find((item) => /physiotherapy/i.test(item.phrase || ""));
-    assert.equal(Boolean(mark), true);
-    assert.match(mark.message, /Norvane Health investor letter \(Final, 30 June 2026\)/);
+    const guidance = pastFinalGuidance([past], NORVANE, { investment: "Norvane Health" });
+    assert.match(guidance, /Place this once, in its own sentence after the news/);
+    assert.match(guidance, /physiotherapy clinics/);
   });
 
   it("does not remove a marked standing description via the support check path", () => {

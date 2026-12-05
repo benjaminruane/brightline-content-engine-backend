@@ -13,7 +13,7 @@ delete process.env.QC_LLM_CACHE;
 delete process.env.QC_LLM_CACHE_DISK;
 process.env.QC_LLM_CACHE = "1";
 
-const CAP = 0.1;
+const CAP = 0.12;
 const ALREADY = Number(process.env.B660D_ALREADY) || 0;
 const dir = path.dirname(fileURLToPath(import.meta.url));
 
@@ -153,6 +153,7 @@ function problemsFor(name, draft, leaks, panel) {
       if (!/Meridal Foods/i.test(text)) problems.push("drops Meridal Foods");
       if (/\bis an?\b/i.test(text)) problems.push("invented a fund description");
       if (/as at 30 September 2026/i.test(text)) problems.push("uses as at for the reference date");
+    if (!(panel || []).length) problems.push("no past text panel");
     }
   if (name === "norvane" || name === "norvane-rewrite") {
     if (!/7%/.test(body)) problems.push("the news does not lead");
@@ -162,9 +163,11 @@ function problemsFor(name, draft, leaks, panel) {
     if (!/patient volumes rose 10%/i.test(text)) problems.push("drops the patient-volume fact");
     if (/near-term priorities|working with management|value creation|consolidat/i.test(text)) problems.push("adds an outlook");
     const described = /provider of outpatient physiotherapy clinics|physiotherapy clinics in the Netherlands/i.test(text);
+    const times = text.match(/provider of outpatient physiotherapy clinics/gi) || [];
     const marked = (leaks || []).some((item) => /physiotherapy|Netherlands/i.test(item.phrase || "") && /not today's sources/.test(item.message || ""));
-    if (!described) problems.push("the standing description is missing");
+    if (!described || times.length !== 1) problems.push("the standing description is missing or repeated");
     if (described && !marked) problems.push("the description is not marked");
+    if (!(panel || []).length) problems.push("no past text panel");
   }
   if (name === "norvane-rewrite") {
     const sentences = text.split(/(?<=[.!?])\s+/).filter(Boolean);
@@ -179,8 +182,14 @@ function problemsFor(name, draft, leaks, panel) {
     if (/USD per month|USD million/i.test(text)) problems.push("a stripped figure sentence remains");
     if ((panel || []).some((line) => /linkedin/i.test(line) && !/LinkedIn/.test(line))) problems.push("the output type is not capitalised");
   }
+  if (name === "press" || name === "exit") {
+    if ((panel || []).length) problems.push("a past text was used");
+  }
   if (name === "exit") {
-    if (!/\bsale\b/i.test(body) || !/Arlo Propulsion/i.test(text)) problems.push("the sale does not lead");
+    if (!/In November 2026/.test(body)) problems.push("does not open with the transaction month");
+    if (!/\bsale\b/i.test(text) || !/Arlo Propulsion/i.test(text)) problems.push("the sale does not lead");
+    const described = text.match(/Swedish manufacturer of electric outboard motors/gi) || [];
+    if (described.length !== 1) problems.push("the description is not stated once");
     if (!/2\.1/.test(text)) problems.push("drops the multiple");
     if (!/17%/.test(text)) problems.push("drops the IRR");
     if (!/tripled|production site in Poland/i.test(text)) problems.push("drops a holding-period fact");
@@ -238,7 +247,7 @@ async function main() {
         investments: ["Harrow Peak Growth Fund II"],
         sources: source(HARROW_SOURCE, "restricted"),
         publicSearch: false,
-        pastFinals: { mode: "chosen", reviewIds: [HARROW_FINAL.reviewId] },
+        pastFinals: { mode: "default" },
       },
     },
     {
@@ -254,7 +263,7 @@ async function main() {
         investments: ["Norvane Health"],
         sources: source(NORVANE_SOURCE, "restricted"),
         publicSearch: false,
-        pastFinals: { mode: "chosen", reviewIds: [NORVANE_FINAL.reviewId] },
+        pastFinals: { mode: "default" },
       },
     },
     {
@@ -272,7 +281,7 @@ async function main() {
         instructions: REWRITE_INSTRUCTION,
         sources: source(NORVANE_SOURCE, "restricted"),
         publicSearch: false,
-        pastFinals: { mode: "chosen", reviewIds: [NORVANE_FINAL.reviewId] },
+        pastFinals: { mode: "default" },
       }),
     },
     {
@@ -288,7 +297,7 @@ async function main() {
         investments: ["Brightwell Dental"],
         sources: source(PRESS_SOURCE, "published_external"),
         publicSearch: false,
-        pastFinals: { mode: "chosen", reviewIds: [SHOPIFY_REPORT.reviewId, SHOPIFY_POST.reviewId] },
+        pastFinals: { mode: "default" },
       },
     },
     {
@@ -304,7 +313,7 @@ async function main() {
         investments: ["Lindqvist Marine"],
         sources: source(EXIT_SOURCE, "restricted"),
         publicSearch: false,
-        pastFinals: { mode: "chosen", reviewIds: [OSTRAVA_FINAL.reviewId] },
+        pastFinals: { mode: "default" },
       },
     },
   ];
@@ -352,8 +361,10 @@ async function main() {
     if (res.statusCode !== 200) problems.push(`status ${res.statusCode} ${res.body?.error || error}`);
     if (error && !problems.length) problems.push(error);
     problems.push(...problemsFor(job.name, draft, leaks, panel));
+    const checks = past.checks || [];
+    const redrafted = past.redrafted === true;
     const pass = problems.length === 0;
-    console.log(`${pass ? "PASS" : "FAIL"} ${job.name}`);
+    console.log(`${pass ? "PASS" : "FAIL"} ${job.name} ${ms}ms redraft=${redrafted} checks=${JSON.stringify(checks)}`);
     runs.push({
       name: job.name,
       pass,
@@ -362,6 +373,8 @@ async function main() {
       costUsd: cost,
       runningUsd: Number(spent.toFixed(6)),
       ms,
+      redrafted,
+      checks,
       draft,
       panel,
       leaks: leaks.map((item) => ({ phrase: item.phrase, message: item.message })),

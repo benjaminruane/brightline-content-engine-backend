@@ -12,6 +12,7 @@ import { DRAFT_FACTS_LINE } from "../lib/style-guide/principles.mjs";
 import {
   applyStandingDescriptions,
   ensureStandingDescription,
+  pastFinalGuidance,
   standingDescriptionFromPastSentence,
 } from "../lib/past-finals.mjs";
 import { completePastFinals } from "../lib/past-finals-draft.mjs";
@@ -74,10 +75,11 @@ describe("B660c standing description from real Final shapes", () => {
       }),
       redraft: async () => "Should not run.",
     });
-    assert.match(finished.draft, /physiotherapy clinics/);
-    const mark = finished.pastFinals.leaks.find((item) => /physiotherapy/i.test(item.phrase || ""));
-    assert.equal(Boolean(mark), true);
-    assert.match(mark.message, /investor letter \(Final, 30 June 2026\)/);
+    assert.doesNotMatch(finished.draft, /physiotherapy clinics/);
+    assert.equal(finished.pastFinals.redrafted, false);
+    const guidance = pastFinalGuidance([past], NORVANE_SRC, { investment: "Norvane Health" });
+    assert.match(guidance, /Place this once/);
+    assert.match(guidance, /physiotherapy clinics/);
   });
 
   it("does not invent a Harrow description the stored Final never stated", () => {

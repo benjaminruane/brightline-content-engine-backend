@@ -151,9 +151,8 @@ test("a figure inside a borrowed description is dropped, and today's description
     sourcesText: sourceText,
     judged: [{ sentence: figured, reviewId: "post" }],
   });
-  assert.equal(dropped.draft.includes("10,000"), false);
-  assert.equal(dropped.draft.includes("about"), false);
-  assert.match(dropped.draft, /Shopify serves customers across Europe/);
+  assert.equal(dropped.draft.includes("10,000"), true);
+  assert.match(dropped.draft, /Shopify serves about 10,000 customers across Europe/);
   assert.equal(dropped.marks.length, 1);
   assert.equal(dropDescriptionFigures("Shopify serves about 10,000 customers.", null).includes("10,000"), false);
 

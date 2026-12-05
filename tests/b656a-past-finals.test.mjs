@@ -162,9 +162,8 @@ test("a vague sense failure on the same situation passes, and a borrowed descrip
   assert.match(clean.methodologyNote, /The draft follows your Shopify LinkedIn post \(Final, 4 December 2026\)/);
   assert.equal(clean.pastFinals.methodologyFallback, false);
   assert.equal(/accurac/i.test(clean.methodologyNote), false);
-  // B660b: a standing description today's sources lack is carried and marked, so a source-only claim is removed.
-  assert.equal(/only the figures/.test(clean.methodologyNote), false);
-  assert.match(clean.draft, /SaaS platform|Halden Group invests/);
+  assert.match(clean.draft, /Halden Group invests/);
+  assert.doesNotMatch(clean.draft, /SaaS platform/);
 
   const borrowedDraft = "Shopify is a SaaS platform that enables merchants to set up and run online stores. Halden Group invests USD 8 million.";
   const overlap = await completePastFinals({

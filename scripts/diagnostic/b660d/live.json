@@ -1,27 +1,31 @@
 {
-  "capUsd": 0.1,
-  "spentUsd": 0.085903,
-  "roundSpentUsd": 0.008265,
+  "capUsd": 0.12,
+  "spentUsd": 0.079468,
+  "roundSpentUsd": 0.009604,
   "round": 2,
   "cacheOn": true,
   "stamp": "15bdc8f6610b659e",
   "runs": [
     {
       "name": "harrow",
-      "pass": true,
+      "pass": false,
       "status": 200,
       "error": "",
-      "costUsd": 0.008265,
-      "runningUsd": 0.008265,
-      "ms": 8057,
-      "draft": "In the third quarter of 2026, the valuation of Harrow Peak Growth Fund II fell 4.8%, mainly due to a markdown at portfolio company Calder Systems after a delayed product launch. No new investments were made and no distributions were paid in the quarter. Net IRR since inception was 12.3%. Meridal Foods, another portfolio company, continued to trade in line with plan.",
+      "costUsd": 0.00960425,
+      "runningUsd": 0.009604,
+      "ms": 9110,
+      "redrafted": false,
+      "checks": [],
+      "draft": "In the third quarter of 2026, Harrow Peak Growth Fund II's valuation fell 4.8%. The fund is a growth equity fund. The decline was mainly due to a markdown at portfolio company Calder Systems after a delayed product launch. Net IRR since inception was 12.3%. No new investments were made in the quarter, and no distributions were paid. Meridal Foods, another portfolio company, continued to trade in line with plan.",
       "panel": [
         "Only the order of topics was taken from your Harrow Peak Growth Fund II reporting commentary (Final, 30 June 2026), because the news runs the other way."
       ],
       "leaks": [],
       "senseLine": "",
-      "methodologyNote": "This commentary was created from the restricted quarterly report for Harrow Peak Growth Fund II as at 30 September 2026. It synthesizes the source into a concise narrative focused on the direction of the valuation move, the named driver at Calder Systems, and other explicit fund-level updates. The draft follows the required structure, wording constraints, and public-figure rules, and omits cash amounts and unstated opinions.\n\nThe draft follows your Harrow Peak Growth Fund II reporting commentary (Final, 30 June 2026).",
-      "problems": []
+      "methodologyNote": "This commentary was created from scratch using the provided restricted quarterly report. It follows the requested structure by leading with the valuation move, then explaining the main driver, and finally noting other portfolio and fund-level points. Figures and wording for the valuation change, its cause, net IRR, and activity levels are taken directly from the source or lightly paraphrased, in line with the style guide and the 150-word limit.\n\nThe draft follows your Harrow Peak Growth Fund II reporting commentary (Final, 30 June 2026).",
+      "problems": [
+        "invented a fund description"
+      ]
     }
   ]
 }
