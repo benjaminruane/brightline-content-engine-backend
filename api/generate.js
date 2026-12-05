@@ -33,8 +33,8 @@ import {
   getEventTypeLabel,
 } from "../lib/event-type.js";
 import { buildBasePrompt } from "../lib/prompt-library/index.js";
-import { DRAFT_FACTS_LINE, fullDate } from "../lib/style-guide/principles.mjs";
-import { omitResultingAmounts } from "../lib/style-guide/render.mjs";
+import { DRAFT_FACTS_LINE, fullDate, speakUpdatePeriod } from "../lib/style-guide/principles.mjs";
+import { omitResultingAmounts, resolveStyleChoices } from "../lib/style-guide/render.mjs";
 import { lengthAllowanceWords, lengthFloorWords, outputTypeWordCeiling, sourcesCannotSupportLength } from "../lib/prompt-library/outputTypeGuidance.js";
 import { omitDatelineWhenSourceHasBoth, separatePressReleaseHeadline } from "../lib/press-dateline.mjs";
 import { referenceDateForDraft } from "../lib/text-tags.mjs";
@@ -44,7 +44,7 @@ import { styleForRequest } from "../lib/style-guide/request-style.mjs";
 import { fitToWordCeiling } from "../lib/qc/word-ceiling.mjs";
 import { splitMethodologyOutput } from "../lib/prompt-library/methodology-note.mjs";
 import { countWords } from "../lib/qc/token-estimate.mjs";
-import { applyPlaceholderGuard } from "../lib/prompt-library/placeholder-guard.mjs";
+import { applyPlaceholderGuard, unexpectedPlaceholders } from "../lib/prompt-library/placeholder-guard.mjs";
 import { callLLM, flushObservability, getLlmSpend, hasProviderApiKey } from "../lib/observability.js";
 import { STAGE_MODELS } from "../lib/qc/model-config.mjs";
 import { beginRequestBudget, FUNCTION_MAX_DURATION_MS } from "../lib/qc/request-budget.mjs";
@@ -992,10 +992,16 @@ Return ONLY JSON:
     }
 
     currentDraftText = omitResultingAmounts(currentDraftText, houseStyle);
+    currentDraftText = speakUpdatePeriod(currentDraftText, {
+      eventType,
+      referenceDate,
+      periods: resolveStyleChoices(houseStyle).periods,
+    });
     if (outputType === "PRESS_RELEASE") currentDraftText = separatePressReleaseHeadline(currentDraftText);
 
     const guardedGenerate = applyPlaceholderGuard(currentDraftText, "", "Generate");
     if (!guardedGenerate.accepted) {
+      console.error("[generate] placeholder in the draft", unexpectedPlaceholders(currentDraftText));
       return res.status(422).json({
         ok: false,
         error: guardedGenerate.message,

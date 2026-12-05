@@ -1,0 +1,40 @@
+{
+  "capUsd": 0.15,
+  "spentUsd": 0.029555,
+  "round": 1,
+  "runs": [
+    {
+      "name": "harrow",
+      "status": 200,
+      "error": "",
+      "costUsd": 0.01421625,
+      "runningUsd": 0.014216,
+      "draft": "In the third quarter of 2026, the valuation of Harrow Peak Growth Fund II fell 4.8%. Harrow Peak Growth Fund II is a European growth equity fund. The decline was mainly driven by a markdown at portfolio company Calder Systems after a delayed product launch. Net IRR since inception was 12.3%. No new investments were made in the quarter, and no distributions were paid. Portfolio company Meridal Foods continued to trade in line with plan.",
+      "panel": [
+        "This text provided the phrasing and structure for describing Harrow Peak Growth Fund II as a European growth equity fund, which the draft reused for stylistic consistency."
+      ],
+      "leaks": [],
+      "senseLine": "",
+      "methodologyNote": "This commentary was created from scratch using the restricted quarterly report extract as the sole factual input. It follows the requested structure by leading with the valuation move, then explaining the main driver and briefly noting other portfolio developments. Figures and wording align with the source and the house style, including the focus on valuation movement rather than cash flows. The text respects the 150-word ceiling and other specific drafting constraints.\n\nThe draft follows your Harrow Peak Growth Fund II investor letter (Final, 30 June 2026).",
+      "problems": []
+    },
+    {
+      "name": "norvane",
+      "status": 422,
+      "error": "",
+      "costUsd": 0.015339,
+      "runningUsd": 0.029555,
+      "draft": "",
+      "panel": [],
+      "leaks": [],
+      "senseLine": "",
+      "methodologyNote": "",
+      "problems": [
+        "status 422 The Generate came back with a placeholder in it, so your draft has not changed. Add the missing detail to the draft, or try again.",
+        "does not speak of the period",
+        "does not state the 7% move",
+        "the standing description is missing"
+      ]
+    }
+  ]
+}

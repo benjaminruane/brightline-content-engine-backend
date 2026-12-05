@@ -12,8 +12,8 @@ import { reportRouteFailure } from "../lib/problem-events.mjs";
 import { beginBillableRequest, endBillableRequest, enterRequestSpend, forwardedBillableCall } from "../lib/spend/ledger.mjs";
 import { callLLM, flushObservability, getLlmSpend, hasProviderApiKey } from "../lib/observability.js";
 import { STAGE_MODELS } from "../lib/qc/model-config.mjs";
-import { DRAFT_FACTS_LINE } from "../lib/style-guide/principles.mjs";
-import { omitResultingAmounts } from "../lib/style-guide/render.mjs";
+import { DRAFT_FACTS_LINE, speakUpdatePeriod } from "../lib/style-guide/principles.mjs";
+import { omitResultingAmounts, resolveStyleChoices } from "../lib/style-guide/render.mjs";
 import { beginRequestBudget, FUNCTION_MAX_DURATION_MS } from "../lib/qc/request-budget.mjs";
 import { sourcesForPrompt } from "../lib/source-role.mjs";
 import { draftErrorFromProvider, sourcesForDraftPrompt } from "../lib/draft-sources.mjs";
@@ -975,6 +975,11 @@ Return ONLY valid JSON with no markdown or extra text:
     }
 
     finalDraftText = omitResultingAmounts(finalDraftText, houseStyle);
+    finalDraftText = speakUpdatePeriod(finalDraftText, {
+      eventType,
+      referenceDate,
+      periods: resolveStyleChoices(houseStyle).periods,
+    });
     if (outputType === "PRESS_RELEASE") finalDraftText = separatePressReleaseHeadline(finalDraftText);
 
     const guarded = applyPlaceholderGuard(finalDraftText, text, "Rewrite");
