@@ -1,0 +1,51 @@
+{
+  "capUsd": 0.1,
+  "spentUsd": 0.030326,
+  "roundSpentUsd": 0.030326,
+  "round": 1,
+  "runs": [
+    {
+      "name": "harrow",
+      "status": 200,
+      "error": "",
+      "costUsd": 0.014703,
+      "runningUsd": 0.014703,
+      "ms": 10485,
+      "draft": "In the third quarter of 2026, the valuation of Harrow Peak Growth Fund II declined by 4.8%, mainly due to a markdown at portfolio company Calder Systems after a delayed product launch. Harrow Peak Growth Fund II is a European growth equity fund. Calder Systems was the largest driver of the valuation move, as the delayed launch led to a lower assessment of its near-term prospects. Other portfolio companies were broadly stable, with Meridal Foods continuing to trade in line with plan. Net IRR since inception was 12.3% at the end of the quarter.",
+      "panel": [
+        "The harrow-q2 text provided the fund description and general reporting style; its sentence on the fund being a European growth equity fund was carried over and is marked for the."
+      ],
+      "leaks": [
+        {
+          "phrase": "Harrow Peak Growth Fund II is a European growth equity fund.",
+          "message": "'Harrow Peak Growth Fund II is a European growth equity fund.' comes from your Harrow Peak Growth Fund II reporting commentary (Final, 30 June 2026), not today's sources. Check it is still accurate, or add a source that backs it."
+        }
+      ],
+      "senseLine": "",
+      "methodologyNote": "This commentary was created from scratch using the provided restricted quarterly report. It synthesizes the stated figures and explanations into a concise narrative focused on valuation movement and its main drivers, following the specified structure, style, and word limits.\n\nThe draft follows your Harrow Peak Growth Fund II reporting commentary (Final, 30 June 2026).",
+      "problems": [
+        "drops the no-investments fact",
+        "drops the no-distributions fact"
+      ]
+    },
+    {
+      "name": "norvane",
+      "status": 422,
+      "error": "",
+      "costUsd": 0.015623,
+      "runningUsd": 0.030326,
+      "ms": 9016,
+      "draft": "",
+      "panel": [],
+      "leaks": [],
+      "senseLine": "",
+      "methodologyNote": "",
+      "problems": [
+        "status 422 The Generate came back with a placeholder in it, so your draft has not changed. Add the missing detail to the draft, or try again.",
+        "does not speak of the period",
+        "does not state the 7% move",
+        "the standing description is missing"
+      ]
+    }
+  ]
+}

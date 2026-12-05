@@ -198,13 +198,15 @@ describe("B660a period wording and copy", () => {
 });
 
 describe("B660a Review label agrees with the reason", () => {
-  it("uses Goes beyond when the reason says the source is silent", () => {
+  it("uses Goes beyond when the structured stance says the source is silent", () => {
+    // B660b: label follows readingNote.sourceStance / bucket, not reason wording.
     const silent = agreeVerdictWithReason({
       statement: "Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.",
       sentenceState: "conflicts",
       statementVerdict: { state: "conflicts" },
       shownReason: "The source says nothing about the type of clinics or the countries of operation.",
       sentenceLabel: "Conflicts with the source",
+      readingNote: { bucket: "beyond", sourceStance: "silent" },
     });
     assert.equal(silent.sentenceState, "beyond");
     assert.equal(silent.sentenceLabel, "Goes beyond the source");
@@ -215,6 +217,7 @@ describe("B660a Review label agrees with the reason", () => {
       statementVerdict: { state: "conflicts" },
       shownReason: "The source gives 12% and the sentence gives 7%. The figures differ.",
       sentenceLabel: "Conflicts with the source",
+      readingNote: { bucket: "conflicts", sourceStance: "different" },
     });
     assert.equal(different.sentenceState, "conflicts");
     assert.equal(different.sentenceLabel, "Conflicts with the source");
@@ -225,6 +228,7 @@ describe("B660a Review label agrees with the reason", () => {
     const changed = [];
     for (const run of sample.runs) {
       const face = run.face || {};
+      // B660b decision: without a structured stance, reason wording alone does not rewrite the label.
       const card = agreeVerdictWithReason({
         statement: face.text,
         sentenceState: face.state,
@@ -239,8 +243,16 @@ describe("B660a Review label agrees with the reason", () => {
         changed.push({ id: run.id, name: run.name, before: face.label, after: card.sentenceLabel });
       }
     }
-    assert.deepEqual(changed.map((row) => row.id), [1, 6, 8]);
-    assert.equal(changed.every((row) => row.before === "Not in the source" && row.after === "Goes beyond the source"), true);
+    assert.deepEqual(changed, []);
+
+    const withStance = agreeVerdictWithReason({
+      sentenceState: "not_in_source",
+      statementVerdict: { state: "not_in_source" },
+      shownReason: "The source says nothing about management strategies.",
+      sentenceLabel: "Not in the source",
+      readingNote: { bucket: "beyond", sourceStance: "silent" },
+    });
+    assert.equal(withStance.sentenceLabel, "Goes beyond the source");
 
     const labelled = JSON.parse(readFileSync(path.join(ROOT, "scripts/diagnostic/b659/labelled-after.json"), "utf8"));
     const cards = Array.isArray(labelled.cards) ? labelled.cards : [];

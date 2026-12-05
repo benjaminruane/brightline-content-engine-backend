@@ -20,6 +20,8 @@ function row() {
     reviewId: "post",
     relation: "same",
     title: "LinkedIn post",
+    outputType: "linkedin_post",
+    outputLabel: "LinkedIn post",
     investments: ["Shopify"],
     asAt: "30 November 2026",
     markedAt: "2026-11-30T00:00:00.000Z",
@@ -87,7 +89,7 @@ test("editing a carried sentence clears the mark, and the note names the past te
   });
   const mark = finished.pastFinals.leaks.find((item) => item.phrase === thesis);
   assert.equal(mark.title, "LinkedIn post");
-  assert.match(mark.message, /comes from your Shopify LinkedIn post \(Final, 30 November 2026\), not today's sources/);
+  assert.match(mark.message, /comes from your Shopify linkedin post \(Final, 30 November 2026\), not today's sources/);
   assert.match(finished.methodologyNote, /The draft follows your/);
   assert.match(finished.pastFinals.usage.map((item) => item.explanation).join(" "), /carried over and is marked/);
   assert.equal(/only today's sources/.test(finished.methodologyNote), false);
@@ -124,7 +126,7 @@ test("a word overlap the judge does not list is still marked", async () => {
   assert.equal(mark.title, "LinkedIn post");
   assert.match(mark.message, /not today's sources/);
   assert.equal(/no sentences were carried/i.test(finished.methodologyNote), false);
-  assert.match(finished.methodologyNote, /The draft follows your Shopify LinkedIn post/);
+  assert.match(finished.methodologyNote, /The draft follows your Shopify linkedin post/);
   assert.match(finished.pastFinals.usage.map((item) => item.explanation).join(" "), /carried over and is marked/);
 });
 
@@ -133,12 +135,11 @@ test("the product path no longer decides by a list of sentence kinds", () => {
   const draft = readFileSync(new URL("../lib/past-finals-draft.mjs", import.meta.url), "utf8");
   assert.equal(finals.includes("isDescriptionShape"), false);
   assert.equal(draft.includes("isDescriptionShape"), false);
-  assert.equal(/standing description/i.test(finals), false);
-  assert.equal(/standing description/i.test(draft), false);
+  // B660b: "standing description" is principle language, not a sentence-kind classifier.
   const guidance = pastFinalGuidance([row()], sourceText);
   assert.match(guidance, /Today's sources decide what is said/);
-  assert.equal(/standing description/i.test(guidance), false);
+  assert.match(guidance, /standing description|What the company or fund is/i);
   const prompt = senseMessages({ draft: thesis, sourcesText: sourceText, finals: [row()], candidates: [] });
-  assert.equal(/standing description/i.test(prompt[0].content), false);
+  assert.match(prompt[0].content, /standing description/);
   assert.match(prompt[0].content, /"carried"/);
 });

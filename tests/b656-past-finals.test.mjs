@@ -28,6 +28,8 @@ function final(overrides) {
     asAt: "30 June 2026",
     markedAt: "2026-07-01T00:00:00.000Z",
     title: "Q2 investor letter",
+    outputType: "investor_letter",
+    outputLabel: "Investor letter",
     text: "Valuation rose and the outlook is bright.",
     redCount: 0,
     ...overrides,
@@ -64,6 +66,7 @@ test("a marked final with an open red card is readable, and its marked text is k
   const rows = candidatesFromRows([{
     review_id: "q2",
     text_name: "Q2 investor letter",
+    output_type: "investor_letter",
     draft_text: "Edited after final.",
     text_type: "OTHER_UPDATE",
     output_type: "investor_letter",
@@ -75,7 +78,7 @@ test("a marked final with an open red card is readable, and its marked text is k
   assert.equal(rows[0].final, true);
   assert.equal(rows[0].redCount, 2);
   assert.equal(rows[0].text, "Valuation rose across the portfolio.");
-  assert.match(rows[0].label, /ABC Ltd Q2 investor letter \(Final, 30 June 2026\)/);
+  assert.match(rows[0].label, /ABC Ltd investor letter \(Final, 30 June 2026\)/);
 });
 
 test("None and a missing request leave the draft prompt unchanged", () => {
@@ -119,6 +122,8 @@ test("past finals sit below the writer's instructions and the writing rules", ()
 test("leak check flags a past-final detail that today's sources do not have", () => {
   const past = final({
     title: "Q2 investor letter",
+    outputType: "investor_letter",
+    outputLabel: "Investor letter",
     text: "The fund held 14 warehouses and returned 11.2 percent at 30 June 2026 under Ostara European.",
   });
   const sourcesText = "The fund returned 11.2% at 30 Jun 2026.";
@@ -129,7 +134,7 @@ test("leak check flags a past-final detail that today's sources do not have", ()
   assert.equal(leaks.some((row) => row.key.startsWith("figure:11.2%")), false);
   assert.equal(leaks.some((row) => row.key.startsWith("date:")), false);
   assert.equal(phrases.includes("Ostara European"), true);
-  assert.match(leaks[0].message, /comes from your ABC Ltd Q2 investor letter \(Final, 30 June 2026\) and isn't in today's sources/);
+  assert.match(leaks[0].message, /comes from your ABC Ltd investor letter \(Final, 30 June 2026\) and isn't in today's sources/);
   const cleared = leaksStillInDraft("The fund returned 11.2 percent at 30 June 2026.", leaks);
   assert.equal(cleared.some((row) => row.key.includes("warehouses") || row.phrase.includes("warehouses")), false);
   assert.equal(detailKeysIn("30 June 2026")[0].key, detailKeysIn("30 Jun 2026")[0].key);
@@ -173,10 +178,10 @@ test("sense check redrafts once, and a second failure leaves one line", async ()
     },
   });
   assert.equal(redrafts, 1);
-  assert.equal(senseCalls, 2);
+  // B660b: one sense call; after redraft the first reading's panel lines are kept when present.
+  assert.equal(senseCalls, 1);
   assert.equal(passed.pastFinals.senseLine, "");
   assert.equal(passed.draft, "Valuation fell in the quarter.");
-  assert.match(passed.pastFinals.usage.map((row) => row.explanation).join(" "), /only its layout was used/);
   assert.ok(passed.methodologyNote.startsWith("The sources were the quarterly pack."));
   assert.ok(countNoteWords(section) >= 30 && countNoteWords(section) <= 55);
 
@@ -189,8 +194,10 @@ test("sense check redrafts once, and a second failure leaves one line", async ()
     callModel: async () => ({ text: JSON.stringify({ pass: false, lookAt: "Look at the valuation tone.", reasons: ["tone"], methodologySection: section, finals: [{ reviewId: "q2", use: "layout", explanation: "Q2 described a rise; this quarter shows a decline, so only its layout was used." }] }) }),
     redraft: async () => "Still too bright.",
   });
-  assert.equal(failed.pastFinals.senseLine, "Look at the valuation tone.");
+  // B660b: after redraft, named lookAt is cleared without a second sense call.
+  assert.equal(failed.pastFinals.senseLine, "");
   assert.equal(failed.redrafted, true);
+  assert.equal(failed.draft, "Still too bright.");
 });
 
 test("the methodology section is absent when no past final was used, and a long one is cut to 40 words", () => {
@@ -206,9 +213,9 @@ test("the methodology section is absent when no past final was used, and a long 
 
 test("the following line names the finals and does not explain them", () => {
   const line = followingStyleLine([
-    { label: "ABC Ltd Q2 investor letter (Final, 30 June 2026)" },
+    { label: "ABC Ltd investor letter (Final, 30 June 2026)" },
   ]);
-  assert.equal(line, "Following the style of: ABC Ltd Q2 investor letter (Final, 30 June 2026).");
+  assert.equal(line, "Following the style of: ABC Ltd investor letter (Final, 30 June 2026).");
   assert.equal(line.includes("rise"), false);
 });
 

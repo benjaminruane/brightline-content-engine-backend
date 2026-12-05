@@ -13,6 +13,8 @@ function final(overrides) {
     reviewId: "post",
     relation: "same",
     title: "LinkedIn post",
+    outputType: "linkedin_post",
+    outputLabel: "LinkedIn post",
     text: "In November 2026, we agreed to back Shopify. Shopify is a SaaS platform that enables small and mid-sized businesses to set up and run online stores.",
     ...overrides,
   };
@@ -55,7 +57,7 @@ test("a word overlap is a candidate, and the warning quotes the draft", async ()
   });
   assert.equal(sawCandidates, true);
   assert.equal(quiet.pastFinals.senseLine, "");
-  assert.equal(quiet.pastFinals.usage[0].explanation, "Your LinkedIn post was followed, and a sentence from it was carried over and is marked for you to check.");
+  assert.equal(quiet.pastFinals.usage[0].explanation, "Your linkedin post (Final) was followed, and a sentence from it was carried over and is marked for you to check.");
   assert.equal(/\bsources\b/.test(quiet.pastFinals.usage[0].explanation), false);
   assert.match(quiet.pastFinals.leaks.map((row) => row.message).join(" "), /SaaS platform that enables small and mid-sized businesses/);
 
@@ -100,7 +102,7 @@ test("quotes keep the draft's comma, and the note falls back only when the judge
   assert.match(written.text, /The draft follows your/);
   const missed = composeMethodologySection({ prose: "", usable: [final()] });
   assert.equal(missed.fallback, false);
-  assert.match(missed.text, /The draft follows your LinkedIn post/);
+  assert.match(missed.text, /The draft follows your linkedin post/);
   const refused = composeMethodologySection({
     prose: "The past text contained inaccuracies and the draft corrected them so the result is accurate for the reader today.",
     usable: [final()],

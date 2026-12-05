@@ -103,6 +103,8 @@ describe("B660 campaign checks", () => {
   const past = {
     reviewId: "q2",
     title: "investor letter",
+    outputType: "investor_letter",
+    outputLabel: "Investor letter",
     investments: ["Norvane Health"],
     asAt: "30 June 2026",
     text: "Norvane Health runs outpatient physiotherapy clinics in the Netherlands and Belgium.",
