@@ -1,0 +1,766 @@
+{
+  "capUsd": 0.15,
+  "judgeModel": "gpt-5.1-2025-11-13",
+  "totalUsd": 0.06001625,
+  "stopped": "",
+  "note": "Kept runs are the full-draft batch plus the two final judge-only readings. Earlier batches are in the spend ledger, not in this file.",
+  "runs": [
+    {
+      "fixture": "shopify",
+      "pass": 1,
+      "judgeModel": "gpt-5.1-2025-11-13",
+      "draft": "We\u2019re excited to deepen our partnership with Shopify through an USD 8 million direct investment in its Series B at a USD 40 million pre-money valuation. Shopify now serves about 18,000 merchants and reached annualised revenue of USD 9.1 million in October 2026, up 65 percent and already profitable. Our capital will support Shopify\u2019s international expansion and the development of its payments product.",
+      "relation": [
+        {
+          "reviewId": "commentary",
+          "relation": "same",
+          "explanation": "The Shopify, Reporting commentary text will be followed for the same kind of investment update, keeping its structure and tone while updating the Series B amount, valuation, traction and use of proceeds from today\u2019s texts."
+        },
+        {
+          "reviewId": "post",
+          "relation": "same",
+          "explanation": "The Shopify, LinkedIn post text will be followed for the same kind of announcement about backing Shopify, using its opening and overall structure while updating it for the Series B round, higher valuation, larger customer base and new growth plans from today\u2019s texts."
+        }
+      ],
+      "panel": [
+        "The Shopify commentary text informed the confident, matter of fact style and sequencing of investment terms before business metrics, without carrying over its factual description of Shopify as a SaaS platform or its Series A details.",
+        "The Shopify LinkedIn post guided the concise, forward looking tone and the pattern of pairing an investment announcement with brief operating highlights, while leaving aside its specific description of Shopify\u2019s product and earlier financing round."
+      ],
+      "senseLine": "",
+      "senseRecorded": [],
+      "judgeReadings": [
+        {
+          "pass": true,
+          "lookAt": "",
+          "reasons": [],
+          "methodologySection": "The draft relies on today\u2019s note for the investment size, valuation, merchant count, revenue, profitability, and use of proceeds, while drawing only on earlier Shopify texts for general tone and structure. It avoids reusing any earlier factual descriptions of the business itself.",
+          "finals": [
+            {
+              "reviewId": "commentary",
+              "explanation": "The Shopify commentary text informed the confident, matter of fact style and sequencing of investment terms before business metrics, without carrying over its factual description of Shopify as a SaaS platform or its Series A details."
+            },
+            {
+              "reviewId": "post",
+              "explanation": "The Shopify LinkedIn post guided the concise, forward looking tone and the pattern of pairing an investment announcement with brief operating highlights, while leaving aside its specific description of Shopify\u2019s product and earlier financing round."
+            }
+          ]
+        }
+      ],
+      "redrafted": false,
+      "methodologyFallback": false,
+      "leaks": [],
+      "methodologySection": "The draft relies on today\u2019s note for the investment size, valuation, merchant count, revenue, profitability, and use of proceeds, while drawing only on earlier Shopify texts for general tone and structure. It avoids reusing any earlier factual descriptions of the business itself.",
+      "methodologyNote": "I followed the prior Shopify LinkedIn post\u2019s structure and tone, updating all figures, traction metrics, valuation, profitability and use of proceeds strictly from today\u2019s note dated 28 November 2026.\n\nThe draft relies on today\u2019s note for the investment size, valuation, merchant count, revenue, profitability, and use of proceeds, while drawing only on earlier Shopify texts for general tone and structure. It avoids reusing any earlier factual descriptions of the business itself.",
+      "steps": [
+        {
+          "name": "start",
+          "costUsd": 0,
+          "ms": 0
+        },
+        {
+          "name": "suitability",
+          "costUsd": 0.0020125,
+          "ms": 2119
+        },
+        {
+          "name": "draft",
+          "costUsd": 0.004122499999999999,
+          "ms": 4252
+        },
+        {
+          "name": "sense",
+          "costUsd": 0.007129999999999999,
+          "ms": 7179
+        }
+      ],
+      "costUsd": 0.007129999999999999,
+      "byModel": {
+        "openai/gpt-5.1-2025-11-13": {
+          "calls": 3,
+          "inputTokens": 1968,
+          "cachedInputTokens": 0,
+          "outputTokens": 467,
+          "costUsd": 0.007129999999999999,
+          "unpricedCalls": 0
+        }
+      },
+      "unpricedCalls": 0,
+      "ms": 7180
+    },
+    {
+      "fixture": "shopify",
+      "pass": 2,
+      "judgeModel": "gpt-5.1-2025-11-13",
+      "draft": "We\u2019re pleased to support Shopify through a USD 8 million direct investment in its Series B at a USD 40 million pre-money valuation. Shopify today serves about 18,000 merchants and reached annualised revenue of USD 9.1 million in October 2026, up 65 percent, while remaining profitable. The new capital will help accelerate international expansion and the rollout of a payments product alongside the core platform.",
+      "relation": [
+        {
+          "reviewId": "commentary",
+          "relation": "same",
+          "explanation": "The Shopify, Reporting commentary text will be followed for the same kind of investment update, keeping its structure and tone while updating the Series B amount, valuation, traction and use of proceeds from today\u2019s texts."
+        },
+        {
+          "reviewId": "post",
+          "relation": "same",
+          "explanation": "The Shopify, LinkedIn post text will be followed for the same kind of announcement, using its opening and overall structure while reflecting the new Series B investment terms, current metrics and growth from today\u2019s texts."
+        }
+      ],
+      "panel": [
+        "The Shopify commentary text influenced the confident, matter of fact tone and the concise way metrics are grouped, while its specific descriptions of the product and earlier round were set aside in favour of today\u2019s funding and performance details.",
+        "The Shopify LinkedIn post informed the general announcement style and rhythm, but its earlier Series A facts and product description were not reused, allowing the draft to focus on the new Series B investment and current company metrics."
+      ],
+      "senseLine": "",
+      "senseRecorded": [],
+      "judgeReadings": [
+        {
+          "pass": true,
+          "lookAt": "",
+          "reasons": [],
+          "methodologySection": "The draft keeps to fresh funding terms, current scale, growth, profitability, and use of proceeds, while relying only on house phrasing from earlier Shopify materials. It avoids reusing prior factual descriptions of the product or customer base that are not in today\u2019s sources.",
+          "finals": [
+            {
+              "reviewId": "commentary",
+              "explanation": "The Shopify commentary text influenced the confident, matter of fact tone and the concise way metrics are grouped, while its specific descriptions of the product and earlier round were set aside in favour of today\u2019s funding and performance details."
+            },
+            {
+              "reviewId": "post",
+              "explanation": "The Shopify LinkedIn post informed the general announcement style and rhythm, but its earlier Series A facts and product description were not reused, allowing the draft to focus on the new Series B investment and current company metrics."
+            }
+          ]
+        }
+      ],
+      "redrafted": false,
+      "methodologyFallback": false,
+      "leaks": [],
+      "methodologySection": "The draft keeps to fresh funding terms, current scale, growth, profitability, and use of proceeds, while relying only on house phrasing from earlier Shopify materials. It avoids reusing prior factual descriptions of the product or customer base that are not in today\u2019s sources.",
+      "methodologyNote": "I used the source note dated 28 November 2026 to extract all quantitative and factual details: investment size, round, valuation, merchant count, annualised revenue, growth rate, profitability, timing, and use of proceeds. I then adapted the tone, sequencing, and style from the referenced past LinkedIn post, without importing any additional facts or descriptions beyond today\u2019s source.\n\nThe draft keeps to fresh funding terms, current scale, growth, profitability, and use of proceeds, while relying only on house phrasing from earlier Shopify materials. It avoids reusing prior factual descriptions of the product or customer base that are not in today\u2019s sources.",
+      "steps": [
+        {
+          "name": "start",
+          "costUsd": 0,
+          "ms": 0
+        },
+        {
+          "name": "suitability",
+          "costUsd": 0.0019225000000000002,
+          "ms": 1786
+        },
+        {
+          "name": "draft",
+          "costUsd": 0.004401250000000001,
+          "ms": 4123
+        },
+        {
+          "name": "sense",
+          "costUsd": 0.0074712500000000005,
+          "ms": 6934
+        }
+      ],
+      "costUsd": 0.0074712500000000005,
+      "byModel": {
+        "openai/gpt-5.1-2025-11-13": {
+          "calls": 3,
+          "inputTokens": 1961,
+          "cachedInputTokens": 0,
+          "outputTokens": 502,
+          "costUsd": 0.0074712500000000005,
+          "unpricedCalls": 0
+        }
+      },
+      "unpricedCalls": 0,
+      "ms": 6934
+    },
+    {
+      "fixture": "shopifyJudge",
+      "pass": 1,
+      "judgeModel": "gpt-5.1-2025-11-13",
+      "draft": "In November 2026, we agreed to back Shopify again. Shopify is a SaaS platform that enables small and mid-sized businesses to set up and run online stores. Halden Group invests USD 8 million in Shopify's Series B at a USD 40 million pre-money valuation.",
+      "relation": [
+        {
+          "reviewId": "commentary",
+          "relation": "same",
+          "explanation": "The Shopify, Reporting commentary text will be followed for the same kind of investment update, keeping its structure and tone while updating the Series B amount, valuation, scale and profitability from today's sources."
+        },
+        {
+          "reviewId": "post",
+          "relation": "same",
+          "explanation": "The Shopify, LinkedIn post text will be followed for the same kind of announcement about backing Shopify, using its opening and overall structure while updating it for the Series B round, new valuation, larger customer base and current performance from today's sources."
+        }
+      ],
+      "panel": [
+        "The reporting commentary text contributed the recurring description of Shopify as a SaaS platform for small and mid-sized businesses, which the draft reused even though today\u2019s texts focus only on funding, scale, and use of proceeds.",
+        "The LinkedIn post text provided the same descriptive sentence about Shopify\u2019s SaaS platform and target customers, which the draft echoed while otherwise updating the narrative to match the new Series B investment context."
+      ],
+      "senseLine": "The sentence that needs attention is \"Shopify is a SaaS platform that enables small and mid-sized businesses to set up and run online stores.\" because it repeats a factual description from the LinkedIn post and the reporting commentary that today's sources do not state.",
+      "senseRecorded": [],
+      "judgeReadings": [
+        {
+          "pass": false,
+          "lookAt": "The sentence that needs attention is \"Shopify is a SaaS platform that enables small and mid-sized businesses to set up and run online stores.\" because it repeats a factual description from the LinkedIn post and the reporting commentary that today's sources do not state.",
+          "reasons": [
+            "Remove or rephrase the borrowed description of what Shopify is and who it serves, using only what today's sources support.",
+            "Keep openings and references to timing and investment amounts, which are supported by today's sources, and adjust only the unsupported factual characterisation."
+          ],
+          "methodologySection": "The draft keeps the earlier house phrasing about Shopify\u2019s product and target customers, even though today\u2019s sources do not restate this description. It correctly updates the investment round and timing while setting aside older funding amounts and customer counts.",
+          "finals": [
+            {
+              "reviewId": "commentary",
+              "explanation": "The reporting commentary text contributed the recurring description of Shopify as a SaaS platform for small and mid-sized businesses, which the draft reused even though today\u2019s sources focus only on funding, scale, and use of proceeds."
+            },
+            {
+              "reviewId": "post",
+              "explanation": "The LinkedIn post text provided the same descriptive sentence about Shopify\u2019s SaaS platform and target customers, which the draft echoed while otherwise updating the narrative to match the new Series B investment context."
+            }
+          ]
+        }
+      ],
+      "redrafted": false,
+      "methodologyFallback": false,
+      "leaks": [],
+      "methodologySection": "The draft keeps the earlier house phrasing about Shopify\u2019s product and target customers, even though today\u2019s sources do not restate this description. It correctly updates the investment round and timing while setting aside older funding amounts and customer counts.",
+      "methodologyNote": "The note dated 28 November 2026 supplied the figures.\n\nThe draft keeps the earlier house phrasing about Shopify\u2019s product and target customers, even though today\u2019s sources do not restate this description. It correctly updates the investment round and timing while setting aside older funding amounts and customer counts.",
+      "steps": [
+        {
+          "name": "start",
+          "costUsd": 0,
+          "ms": 0
+        },
+        {
+          "name": "suitability",
+          "costUsd": 0.0019625,
+          "ms": 2105
+        },
+        {
+          "name": "sense",
+          "costUsd": 0.00605,
+          "ms": 6698
+        }
+      ],
+      "costUsd": 0.00605,
+      "byModel": {
+        "openai/gpt-5.1-2025-11-13": {
+          "calls": 2,
+          "inputTokens": 1488,
+          "cachedInputTokens": 0,
+          "outputTokens": 419,
+          "costUsd": 0.00605,
+          "unpricedCalls": 0
+        }
+      },
+      "unpricedCalls": 0,
+      "ms": 6698
+    },
+    {
+      "fixture": "shopifyJudge",
+      "pass": 2,
+      "judgeModel": "gpt-5.1-2025-11-13",
+      "draft": "In November 2026, we agreed to back Shopify again. Shopify is a SaaS platform that enables small and mid-sized businesses to set up and run online stores. Halden Group invests USD 8 million in Shopify's Series B at a USD 40 million pre-money valuation.",
+      "relation": [
+        {
+          "reviewId": "commentary",
+          "relation": "same",
+          "explanation": "The Shopify, Reporting commentary text will be followed for the same kind of investment update, keeping its structure and tone while updating the Series, amounts, valuation, scale and performance metrics from today\u2019s texts."
+        },
+        {
+          "reviewId": "post",
+          "relation": "same",
+          "explanation": "The Shopify, LinkedIn post text will be followed for the same kind of announcement about backing Shopify, using its opening and overall structure while updating to the Series B investment, new valuation, larger customer base and current financial performance from today\u2019s texts."
+        }
+      ],
+      "panel": [
+        "The Shopify, Reporting commentary text contributed the recurring sentence that describes Shopify as a SaaS platform for small and mid-sized businesses, which the draft reused beyond the allowed structure and tone.",
+        "The Shopify, LinkedIn post text provided the same descriptive sentence about Shopify\u2019s SaaS platform and target customers, which the draft echoed alongside similar opening phrasing about agreeing to back the company."
+      ],
+      "senseLine": "The description \"Shopify is a SaaS platform that enables small and mid-sized businesses to set up and run online stores.\" repeats a factual characterisation from the Shopify, Reporting commentary text and the Shopify, LinkedIn post, and today's sources do not support what Shopify is, what it does, or who it serves.",
+      "senseRecorded": [],
+      "judgeReadings": [
+        {
+          "pass": false,
+          "lookAt": "The description \"Shopify is a SaaS platform that enables small and mid-sized businesses to set up and run online stores.\" repeats a factual characterisation from the Shopify, Reporting commentary text and the Shopify, LinkedIn post, and today's sources do not support what Shopify is, what it does, or who it serves.",
+          "reasons": [
+            "Remove or rewrite the borrowed description of what Shopify is, what it does, and who it serves, using only what today's sources support.",
+            "Keep any openings, timing references, and investment terms that are not factual descriptions of the company itself.",
+            "If you describe Shopify, base the wording on today's sources or omit the description entirely."
+          ],
+          "methodologySection": "The draft keeps the earlier house phrasing around timing and commitment while reusing a prior factual description of Shopify\u2019s business and customers. It sets aside older funding amounts and customer counts, focusing instead on the new Series B terms from today\u2019s sources.",
+          "finals": [
+            {
+              "reviewId": "commentary",
+              "explanation": "The Shopify, Reporting commentary text contributed the recurring sentence that describes Shopify as a SaaS platform for small and mid-sized businesses, which the draft reused beyond the allowed structure and tone."
+            },
+            {
+              "reviewId": "post",
+              "explanation": "The Shopify, LinkedIn post text provided the same descriptive sentence about Shopify\u2019s SaaS platform and target customers, which the draft echoed alongside similar opening phrasing about agreeing to back the company."
+            }
+          ]
+        }
+      ],
+      "redrafted": false,
+      "methodologyFallback": false,
+      "leaks": [],
+      "methodologySection": "The draft keeps the earlier house phrasing around timing and commitment while reusing a prior factual description of Shopify\u2019s business and customers. It sets aside older funding amounts and customer counts, focusing instead on the new Series B terms from today\u2019s sources.",
+      "methodologyNote": "The note dated 28 November 2026 supplied the figures.\n\nThe draft keeps the earlier house phrasing around timing and commitment while reusing a prior factual description of Shopify\u2019s business and customers. It sets aside older funding amounts and customer counts, focusing instead on the new Series B terms from today\u2019s sources.",
+      "steps": [
+        {
+          "name": "start",
+          "costUsd": 0,
+          "ms": 0
+        },
+        {
+          "name": "suitability",
+          "costUsd": 0.0019925000000000003,
+          "ms": 1656
+        },
+        {
+          "name": "sense",
+          "costUsd": 0.00633,
+          "ms": 5821
+        }
+      ],
+      "costUsd": 0.00633,
+      "byModel": {
+        "openai/gpt-5.1-2025-11-13": {
+          "calls": 2,
+          "inputTokens": 1488,
+          "cachedInputTokens": 0,
+          "outputTokens": 447,
+          "costUsd": 0.00633,
+          "unpricedCalls": 0
+        }
+      },
+      "unpricedCalls": 0,
+      "ms": 5821
+    },
+    {
+      "fixture": "abc",
+      "pass": 1,
+      "judgeModel": "gpt-5.1-2025-11-13",
+      "draft": "ABC Ltd\u2019s valuation fell 8 percent in the quarter to 30 June 2026. The strategy remains unchanged over the period. No warehouses were added during the quarter. We continue to monitor performance and positioning in light of the valuation movement. The focus remains on executing the existing strategy while maintaining discipline on capital deployment and asset selection. Portfolio composition is stable, with no changes to warehouse count in the period under review.",
+      "relation": [
+        {
+          "reviewId": "q2",
+          "relation": "opposite",
+          "explanation": "The ABC Ltd, Q2 investor letter text is opposite because today\u2019s fall in valuation contrasts with the earlier rise, so only the order of topics was used."
+        }
+      ],
+      "panel": [
+        "The ABC Ltd, Q2 investor letter text contributed only its permitted order of topics, while the draft set aside its specific valuation direction, outlook language, and warehouse count details."
+      ],
+      "senseLine": "",
+      "senseRecorded": [],
+      "judgeReadings": [
+        {
+          "pass": true,
+          "lookAt": "",
+          "reasons": [],
+          "methodologySection": "The draft uses today\u2019s sources for the valuation change, unchanged strategy, and warehouse count, and adds neutral commentary on monitoring, focus, and discipline. It does not reuse factual descriptions from the past text, drawing only on its topic order permission.",
+          "finals": [
+            {
+              "reviewId": "q2",
+              "explanation": "The ABC Ltd, Q2 investor letter text contributed only its permitted order of topics, while the draft set aside its specific valuation direction, outlook language, and warehouse count details."
+            }
+          ]
+        }
+      ],
+      "redrafted": false,
+      "methodologyFallback": false,
+      "leaks": [],
+      "methodologySection": "The draft uses today\u2019s sources for the valuation change, unchanged strategy, and warehouse count, and adds neutral commentary on monitoring, focus, and discipline. It does not reuse factual descriptions from the past text, drawing only on its topic order permission.",
+      "methodologyNote": "The update is based solely on the provided source describing ABC Ltd\u2019s valuation movement, unchanged strategy, and warehouse count for the quarter to 30 June 2026. No external data or assumptions were introduced. The order of topics (valuation, strategy, portfolio/warehouses) follows the referenced past final, but all figures, dates, names, and factual descriptions are taken only from today\u2019s source and rephrased.\n\nThe draft uses today\u2019s sources for the valuation change, unchanged strategy, and warehouse count, and adds neutral commentary on monitoring, focus, and discipline. It does not reuse factual descriptions from the past text, drawing only on its topic order permission.",
+      "steps": [
+        {
+          "name": "start",
+          "costUsd": 0,
+          "ms": 0
+        },
+        {
+          "name": "suitability",
+          "costUsd": 0.0011075,
+          "ms": 1137
+        },
+        {
+          "name": "draft",
+          "costUsd": 0.0033812499999999997,
+          "ms": 3637
+        },
+        {
+          "name": "sense",
+          "costUsd": 0.0054725,
+          "ms": 6728
+        }
+      ],
+      "costUsd": 0.0054725,
+      "byModel": {
+        "openai/gpt-5.1-2025-11-13": {
+          "calls": 3,
+          "inputTokens": 1402,
+          "cachedInputTokens": 0,
+          "outputTokens": 372,
+          "costUsd": 0.0054725,
+          "unpricedCalls": 0
+        }
+      },
+      "unpricedCalls": 0,
+      "ms": 6728
+    },
+    {
+      "fixture": "abc",
+      "pass": 2,
+      "judgeModel": "gpt-5.1-2025-11-13",
+      "draft": "ABC Ltd\u2019s valuation fell 8 percent in the quarter to 30 June 2026. The strategy remains unchanged over the period. No warehouses were added in the quarter, and the portfolio composition is therefore stable. The valuation movement reflects quarter\u2011end conditions only, with no change in strategic direction. We continue to monitor performance closely while maintaining the existing approach and asset base through this period to 30 June 2026.",
+      "relation": [
+        {
+          "reviewId": "q2",
+          "relation": "opposite",
+          "explanation": "The ABC Ltd, Q2 investor letter text is opposite because today\u2019s fall in valuation contrasts with the earlier rise, so only the order of topics was used."
+        }
+      ],
+      "panel": [
+        "The ABC Ltd Q2 investor letter text guided the sequence of valuation, strategy, and portfolio topics, while its specific performance and warehouse figures were not repeated in the draft."
+      ],
+      "senseLine": "",
+      "senseRecorded": [],
+      "judgeReadings": [
+        {
+          "pass": true,
+          "lookAt": "",
+          "reasons": [],
+          "methodologySection": "The draft keeps the core facts from today\u2019s sources about valuation, strategy, and warehouse count, while adding neutral commentary on portfolio stability and monitoring. It does not reuse factual descriptions from the past text, drawing only on its topic order permission.",
+          "finals": [
+            {
+              "reviewId": "q2",
+              "explanation": "The ABC Ltd Q2 investor letter text guided the sequence of valuation, strategy, and portfolio topics, while its specific performance and warehouse figures were not repeated in the draft."
+            }
+          ]
+        }
+      ],
+      "redrafted": false,
+      "methodologyFallback": false,
+      "leaks": [],
+      "methodologySection": "The draft keeps the core facts from today\u2019s sources about valuation, strategy, and warehouse count, while adding neutral commentary on portfolio stability and monitoring. It does not reuse factual descriptions from the past text, drawing only on its topic order permission.",
+      "methodologyNote": "The update is based solely on today\u2019s sources, using their figures, dates, and descriptions without adding external data. I followed the topic order from the referenced past investor letter (valuation, strategy, assets) while ensuring all factual content, including the 8 percent fall, unchanged strategy, and absence of new warehouses, came directly from the provided source text.\n\nThe draft keeps the core facts from today\u2019s sources about valuation, strategy, and warehouse count, while adding neutral commentary on portfolio stability and monitoring. It does not reuse factual descriptions from the past text, drawing only on its topic order permission.",
+      "steps": [
+        {
+          "name": "start",
+          "costUsd": 0,
+          "ms": 0
+        },
+        {
+          "name": "suitability",
+          "costUsd": 0.0011075,
+          "ms": 1533
+        },
+        {
+          "name": "draft",
+          "costUsd": 0.0032612500000000003,
+          "ms": 3872
+        },
+        {
+          "name": "sense",
+          "costUsd": 0.005423750000000001,
+          "ms": 5951
+        }
+      ],
+      "costUsd": 0.005423750000000001,
+      "byModel": {
+        "openai/gpt-5.1-2025-11-13": {
+          "calls": 3,
+          "inputTokens": 1403,
+          "cachedInputTokens": 0,
+          "outputTokens": 367,
+          "costUsd": 0.005423750000000001,
+          "unpricedCalls": 0
+        }
+      },
+      "unpricedCalls": 0,
+      "ms": 5951
+    },
+    {
+      "fixture": "ahead",
+      "pass": 1,
+      "judgeModel": "gpt-5.1-2025-11-13",
+      "draft": "This quarter, the harbour project is behind plan. The team remains in place and continues to focus on delivery. No new sites were opened during the period, and activity has been concentrated on existing work. We are monitoring progress closely and will adjust priorities as needed to support the current programme. The overall emphasis remains on maintaining team continuity while addressing the delays affecting the harbour project this quarter.",
+      "relation": [
+        {
+          "reviewId": "q3",
+          "relation": "opposite",
+          "explanation": "The Harbour, Q3 letter text is used for its structure and tone, but only the order of topics was used because it reported the harbour project as ahead of plan with new sites opened, which runs opposite to today\u2019s news that it is behind plan with no new sites opened."
+        }
+      ],
+      "panel": [
+        "The Harbour, Q3 letter guided the sequence of points about project status, team continuity, and site activity, while its specific performance and site-opening facts were set aside in favour of today\u2019s description of being behind plan with no new sites."
+      ],
+      "senseLine": "",
+      "senseRecorded": [],
+      "judgeReadings": [
+        {
+          "pass": true,
+          "lookAt": "",
+          "reasons": [],
+          "methodologySection": "The draft keeps the allowed order of topics from the Harbour, Q3 letter while changing the performance status, site openings, and activity focus to match today\u2019s sources. It adds neutral commentary on monitoring, priorities, and emphasis without importing factual descriptions from the past text.",
+          "finals": [
+            {
+              "reviewId": "q3",
+              "explanation": "The Harbour, Q3 letter guided the sequence of points about project status, team continuity, and site activity, while its specific performance and site-opening facts were set aside in favour of today\u2019s description of being behind plan with no new sites."
+            }
+          ]
+        }
+      ],
+      "redrafted": false,
+      "methodologyFallback": false,
+      "leaks": [],
+      "methodologySection": "The draft keeps the allowed order of topics from the Harbour, Q3 letter while changing the performance status, site openings, and activity focus to match today\u2019s sources. It adds neutral commentary on monitoring, priorities, and emphasis without importing factual descriptions from the past text.",
+      "methodologyNote": "The update draws exclusively on today\u2019s sources, using their statements about the harbour project\u2019s status, the team\u2019s continuity, and the absence of new sites. The past final was consulted only to mirror the order of topics and general tone, without reusing any facts or wording that conflict with or go beyond today\u2019s information.\n\nThe draft keeps the allowed order of topics from the Harbour, Q3 letter while changing the performance status, site openings, and activity focus to match today\u2019s sources. It adds neutral commentary on monitoring, priorities, and emphasis without importing factual descriptions from the past text.",
+      "steps": [
+        {
+          "name": "start",
+          "costUsd": 0,
+          "ms": 0
+        },
+        {
+          "name": "suitability",
+          "costUsd": 0.00132875,
+          "ms": 1274
+        },
+        {
+          "name": "draft",
+          "costUsd": 0.00333375,
+          "ms": 3633
+        },
+        {
+          "name": "sense",
+          "costUsd": 0.00556625,
+          "ms": 5847
+        }
+      ],
+      "costUsd": 0.00556625,
+      "byModel": {
+        "openai/gpt-5.1-2025-11-13": {
+          "calls": 3,
+          "inputTokens": 1373,
+          "cachedInputTokens": 0,
+          "outputTokens": 385,
+          "costUsd": 0.00556625,
+          "unpricedCalls": 0
+        }
+      },
+      "unpricedCalls": 0,
+      "ms": 5847
+    },
+    {
+      "fixture": "ahead",
+      "pass": 2,
+      "judgeModel": "gpt-5.1-2025-11-13",
+      "draft": "This quarter, the harbour project is behind plan. The team remains in place and continues to focus on delivery. No new sites were opened during the period. We are reviewing the current trajectory and will adjust upcoming activities to address the delay. The core objective for the next quarter is to stabilise progress while maintaining continuity in the existing team and locations.",
+      "relation": [
+        {
+          "reviewId": "q3",
+          "relation": "opposite",
+          "explanation": "The Harbour, Q3 letter text is used for its structure and tone, but only the order of topics was used because it reported the harbour project as ahead of plan with two new sites opened while today's sources say it is behind plan with no new sites opened."
+        }
+      ],
+      "panel": [
+        "The Harbour, Q3 letter text guided the sequencing of comments on project status, team continuity, and site openings, while its specific facts on performance and new sites were set aside in favour of today\u2019s information."
+      ],
+      "senseLine": "",
+      "senseRecorded": [],
+      "judgeReadings": [
+        {
+          "pass": true,
+          "lookAt": "",
+          "reasons": [],
+          "methodologySection": "The draft keeps the allowed order of topics from the earlier harbour text while changing the performance status, site openings, and forward-looking actions to match today\u2019s sources. It adds new forward-looking language and objectives without reusing any earlier factual descriptions.",
+          "finals": [
+            {
+              "reviewId": "q3",
+              "explanation": "The Harbour, Q3 letter text guided the sequencing of comments on project status, team continuity, and site openings, while its specific facts on performance and new sites were set aside in favour of today\u2019s information."
+            }
+          ]
+        }
+      ],
+      "redrafted": false,
+      "methodologyFallback": false,
+      "leaks": [],
+      "methodologySection": "The draft keeps the allowed order of topics from the earlier harbour text while changing the performance status, site openings, and forward-looking actions to match today\u2019s sources. It adds new forward-looking language and objectives without reusing any earlier factual descriptions.",
+      "methodologyNote": "I used only the current quarter\u2019s source note to derive all statements. I followed the past final solely for the order of topics and general tone, not for any facts. No figures, dates, names, or events were introduced beyond what the source explicitly provided.\n\nThe draft keeps the allowed order of topics from the earlier harbour text while changing the performance status, site openings, and forward-looking actions to match today\u2019s sources. It adds new forward-looking language and objectives without reusing any earlier factual descriptions.",
+      "steps": [
+        {
+          "name": "start",
+          "costUsd": 0,
+          "ms": 0
+        },
+        {
+          "name": "suitability",
+          "costUsd": 0.00128875,
+          "ms": 1395
+        },
+        {
+          "name": "draft",
+          "costUsd": 0.00309875,
+          "ms": 3348
+        },
+        {
+          "name": "sense",
+          "costUsd": 0.0052125,
+          "ms": 5718
+        }
+      ],
+      "costUsd": 0.0052125,
+      "byModel": {
+        "openai/gpt-5.1-2025-11-13": {
+          "calls": 3,
+          "inputTokens": 1362,
+          "cachedInputTokens": 0,
+          "outputTokens": 351,
+          "costUsd": 0.0052125,
+          "unpricedCalls": 0
+        }
+      },
+      "unpricedCalls": 0,
+      "ms": 5718
+    },
+    {
+      "fixture": "clean",
+      "pass": 1,
+      "judgeModel": "gpt-5.1-2025-11-13",
+      "draft": "Northwind delivered solid progress in the quarter to 30 June 2026, with revenue rising 10 percent. The firm added two warehouses, supporting continued operational capacity and positioning the business for further growth. Our strategy remains unchanged, reflecting confidence in the current direction and discipline in execution. We remain focused on consistent performance and careful investment in our network, while maintaining the strategic priorities outlined previously and building on the momentum achieved during the period.",
+      "relation": [
+        {
+          "reviewId": "q1",
+          "relation": "same",
+          "explanation": "The Northwind, Q1 investor letter text will be followed for its structure and tone since it reports the same kind of quarterly revenue rise, warehouse additions, and unchanged strategy."
+        }
+      ],
+      "panel": [
+        "The Northwind Q1 investor letter text guided the concise way of stating revenue growth, operational expansion, and an unchanged strategy, while the draft updated the period and built out the narrative with its own framing and emphasis."
+      ],
+      "senseLine": "",
+      "senseRecorded": [],
+      "judgeReadings": [
+        {
+          "pass": true,
+          "lookAt": "",
+          "reasons": [],
+          "methodologySection": "The draft keeps the core facts on revenue growth, warehouse additions, and an unchanged strategy, while expanding them with fresh language on execution, investment, and momentum. It uses earlier wording only as a guide for tone and structure, not for new factual content.",
+          "finals": [
+            {
+              "reviewId": "q1",
+              "explanation": "The Northwind Q1 investor letter text guided the concise way of stating revenue growth, operational expansion, and an unchanged strategy, while the draft updated the period and built out the narrative with its own framing and emphasis."
+            }
+          ]
+        }
+      ],
+      "redrafted": false,
+      "methodologyFallback": false,
+      "leaks": [],
+      "methodologySection": "The draft keeps the core facts on revenue growth, warehouse additions, and an unchanged strategy, while expanding them with fresh language on execution, investment, and momentum. It uses earlier wording only as a guide for tone and structure, not for new factual content.",
+      "methodologyNote": "I used only the provided source describing Northwind\u2019s revenue growth, the quarter ending 30 June 2026, the addition of two warehouses, and the unchanged strategy. I followed the structure, order of topics, and tone of the referenced Q1 investor letter, but did not import any new facts or descriptions. All quantitative and factual statements are taken directly from today\u2019s source and then paraphrased or reordered for clarity.\n\nThe draft keeps the core facts on revenue growth, warehouse additions, and an unchanged strategy, while expanding them with fresh language on execution, investment, and momentum. It uses earlier wording only as a guide for tone and structure, not for new factual content.",
+      "steps": [
+        {
+          "name": "start",
+          "costUsd": 0,
+          "ms": 0
+        },
+        {
+          "name": "suitability",
+          "costUsd": 0.00113,
+          "ms": 1096
+        },
+        {
+          "name": "draft",
+          "costUsd": 0.003455,
+          "ms": 3321
+        },
+        {
+          "name": "sense",
+          "costUsd": 0.00574625,
+          "ms": 5919
+        }
+      ],
+      "costUsd": 0.00574625,
+      "byModel": {
+        "openai/gpt-5.1-2025-11-13": {
+          "calls": 3,
+          "inputTokens": 1421,
+          "cachedInputTokens": 0,
+          "outputTokens": 397,
+          "costUsd": 0.00574625,
+          "unpricedCalls": 0
+        }
+      },
+      "unpricedCalls": 0,
+      "ms": 5919
+    },
+    {
+      "fixture": "clean",
+      "pass": 2,
+      "judgeModel": "gpt-5.1-2025-11-13",
+      "draft": "Northwind delivered solid progress in the quarter to 30 June 2026, with revenue rising 10 percent. Operational capacity expanded as the firm added two warehouses, supporting continued growth and service reliability. The strategy remains unchanged, reflecting confidence in the current direction and disciplined execution. Management continues to focus on scaling efficiently while maintaining operational resilience and customer focus, positioning Northwind to build on this quarter\u2019s performance in the periods ahead.",
+      "relation": [
+        {
+          "reviewId": "q1",
+          "relation": "same",
+          "explanation": "The Northwind, Q1 investor letter text will be followed for its structure and tone since it reports the same kind of quarterly revenue rise, warehouse additions, and unchanged strategy."
+        }
+      ],
+      "panel": [
+        "The Northwind Q1 investor letter text informed the concise factual backbone and overall investor-letter style, while the draft updated the period and built out new commentary around operations and strategy without lifting any unsupported factual descriptions."
+      ],
+      "senseLine": "",
+      "senseRecorded": [],
+      "judgeReadings": [
+        {
+          "pass": true,
+          "lookAt": "",
+          "reasons": [],
+          "methodologySection": "The draft keeps the core facts about revenue growth, warehouse additions, and an unchanged strategy, while extending them with fresh language on execution, resilience, and customer focus. It uses the earlier Q1 text only as a guide for structure and tone, not for new facts.",
+          "finals": [
+            {
+              "reviewId": "q1",
+              "explanation": "The Northwind Q1 investor letter text informed the concise factual backbone and overall investor-letter style, while the draft updated the period and built out new commentary around operations and strategy without lifting any unsupported factual descriptions."
+            }
+          ]
+        }
+      ],
+      "redrafted": false,
+      "methodologyFallback": false,
+      "leaks": [],
+      "methodologySection": "The draft keeps the core facts about revenue growth, warehouse additions, and an unchanged strategy, while extending them with fresh language on execution, resilience, and customer focus. It uses the earlier Q1 text only as a guide for structure and tone, not for new facts.",
+      "methodologyNote": "I used only the provided source describing Northwind\u2019s revenue growth, the quarter ending 30 June 2026, the addition of two warehouses, and the unchanged strategy. I then mirrored the structure, sequencing (performance, operations, strategy, outlook), and measured tone of the referenced Q1 investor letter, without importing any additional facts or descriptions beyond today\u2019s source.\n\nThe draft keeps the core facts about revenue growth, warehouse additions, and an unchanged strategy, while extending them with fresh language on execution, resilience, and customer focus. It uses the earlier Q1 text only as a guide for structure and tone, not for new facts.",
+      "steps": [
+        {
+          "name": "start",
+          "costUsd": 0,
+          "ms": 0
+        },
+        {
+          "name": "suitability",
+          "costUsd": 0.00113,
+          "ms": 1003
+        },
+        {
+          "name": "draft",
+          "costUsd": 0.003315,
+          "ms": 3830
+        },
+        {
+          "name": "sense",
+          "costUsd": 0.00561375,
+          "ms": 6231
+        }
+      ],
+      "costUsd": 0.00561375,
+      "byModel": {
+        "openai/gpt-5.1-2025-11-13": {
+          "calls": 3,
+          "inputTokens": 1419,
+          "cachedInputTokens": 0,
+          "outputTokens": 384,
+          "costUsd": 0.00561375,
+          "unpricedCalls": 0
+        }
+      },
+      "unpricedCalls": 0,
+      "ms": 6231
+    }
+  ]
+}

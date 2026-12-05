@@ -5,11 +5,11 @@ import {
   borrowedDescriptions,
   dateCovers,
   detailKeysIn,
-  directionReversed,
   finalLabel,
   leakCheck,
   methodologySectionFrom,
   plainPastFinalLine,
+  restoreDraftQuotes,
   selectPastFinals,
   withoutFalseSourceClaim,
 } from "../lib/past-finals.mjs";
@@ -82,24 +82,18 @@ test("a borrowed description is named, and a shared description is not", () => {
   assert.equal(clean.length, 0);
 });
 
-test("opposite requires the news to run the other way", () => {
-  assert.equal(directionReversed("Today's valuation fell while the past valuation rose sharply."), true);
-  assert.equal(directionReversed("Today's investment is larger and at a higher valuation compared to the past investment."), false);
-  const shop = applySuitability(
-    [final({ reviewId: "commentary" }), final({ reviewId: "post" })],
-    {
-      finals: [
-        { reviewId: "commentary", relation: "opposite", because: "Today's investment is larger and at a higher valuation compared to the past investment." },
-        { reviewId: "post", relation: "opposite", because: "Both texts are about investments in Shopify, and this round is larger." },
-      ],
-    },
+test("the judge's relation is kept, including ahead of plan against behind plan", () => {
+  const size = applySuitability(
+    [final({ reviewId: "commentary" })],
+    { finals: [{ reviewId: "commentary", relation: "opposite", explanation: "Today's investment is larger and at a higher valuation compared to the past investment." }] },
   );
-  assert.deepEqual(shop.usable.map((row) => row.relation), ["same", "same"]);
-  const abc = applySuitability(
-    [final({ reviewId: "q2", title: "Q2 investor letter" })],
-    { finals: [{ reviewId: "q2", relation: "opposite", because: "Today's valuation fell while the past valuation rose sharply." }] },
+  assert.equal(size.usable[0].relation, "opposite");
+  const plan = applySuitability(
+    [final({ reviewId: "q3", title: "Q3 letter" })],
+    { finals: [{ reviewId: "q3", relation: "opposite", explanation: "The earlier letter said the project was ahead of plan, and this quarter it is behind plan, so only the order of topics was used." }] },
   );
-  assert.equal(abc.usable[0].relation, "opposite");
+  assert.equal(plan.usable[0].relation, "opposite");
+  assert.match(plan.usable[0].explanation, /ahead of plan/);
 });
 
 test("the panel line does not call a past final a source, and the date label follows the stated as-at", () => {
@@ -158,25 +152,46 @@ test("a vague sense failure on the same situation passes, and a borrowed descrip
   assert.equal(clean.pastFinals.senseLine, "");
   assert.equal(clean.pastFinals.senseLine.includes("Read this draft against today's sources"), false);
   assert.deepEqual(clean.pastFinals.senseRecorded, ["tone"]);
-  assert.match(clean.methodologyNote, /Borrowed the structure, tone, and phrasing/);
+  assert.match(clean.methodologyNote, /followed the structure and tone of your LinkedIn post/);
+  assert.equal(clean.pastFinals.methodologyFallback, true);
   assert.equal(/accurac/i.test(clean.methodologyNote), false);
   assert.match(clean.methodologyNote, /only the figures/);
 
   const borrowedDraft = "Shopify is a SaaS platform that enables merchants to set up and run online stores. Halden Group invests USD 8 million.";
+  const overlap = await completePastFinals({
+    draft: borrowedDraft,
+    methodologyNote: "The draft uses only the figures, dates, and names from today's sources. The round is the Series B.",
+    begun,
+    sources: [{ text: "Halden Group invests USD 8 million in Shopify." }],
+    callModel: async () => ({ text: JSON.stringify({ pass: true, lookAt: "", reasons: [], methodologySection: "This draft followed the structure and tone of the LinkedIn post and set aside the earlier round's figures, because those figures are not in today's sources. The opening phrasing was kept." }) }),
+    redraft: async () => borrowedDraft,
+  });
+  assert.equal(overlap.pastFinals.senseLine, "");
+  assert.equal(borrowedDescriptions({ draft: borrowedDraft, finals: [past], sourcesText: "Halden Group invests USD 8 million in Shopify." }).length > 0, true);
+
+  const quoted = "a SaaS platform that enables merchants to set up and run online stores";
   const named = await completePastFinals({
     draft: borrowedDraft,
     methodologyNote: "The draft uses only the figures, dates, and names from today's sources. The round is the Series B.",
     begun,
     sources: [{ text: "Halden Group invests USD 8 million in Shopify." }],
-    callModel: async () => ({ text: JSON.stringify({ pass: true, lookAt: "", reasons: [], borrowed: "the structure", setAside: "", why: "" }) }),
+    callModel: async () => ({
+      text: JSON.stringify({
+        pass: false,
+        lookAt: `The description "${quoted.toLowerCase()}" comes from your LinkedIn post, not today's sources.`,
+        reasons: ["description"],
+        methodologySection: "This draft followed the structure and tone of the LinkedIn post and set aside a description of the business, because today's sources do not describe what Shopify does. The figures come from today's sources.",
+      }),
+    }),
     redraft: async () => borrowedDraft,
   });
-  assert.match(named.pastFinals.senseLine, /comes from your LinkedIn post, not today's sources/);
+  assert.equal(named.pastFinals.senseLine.includes(quoted), true);
+  assert.equal(named.pastFinals.senseLine.includes(quoted.toLowerCase()), false);
   assert.equal(named.pastFinals.senseLine.includes("Read this draft against today's sources"), false);
   assert.equal(/only the figures/.test(named.methodologyNote), false);
   assert.match(named.methodologyNote, /The round is the Series B/);
-  assert.match(named.methodologyNote, /Set aside/);
   assert.equal(/accurac/i.test(named.methodologyNote), false);
+  assert.equal(restoreDraftQuotes(`See "${quoted.toLowerCase()}" here.`, borrowedDraft).includes(quoted), true);
 });
 
 test("a methodology section that claims inaccuracies is not used", () => {
@@ -185,14 +200,14 @@ test("a methodology section that claims inaccuracies is not used", () => {
     usable: [final({ relation: "same", title: "LinkedIn post" })],
   });
   assert.equal(/accurac|inaccurac/i.test(section), false);
-  assert.match(section, /Borrowed/);
+  assert.match(section, /followed the structure and tone of your LinkedIn post/);
   const named = methodologySectionFrom({
     prose: "",
     usable: [final({ relation: "same", title: "LinkedIn post", because: "Halden Group invested in Shopify's Series B." })],
   });
-  assert.match(named, /Halden Group invested/);
+  assert.match(named, /LinkedIn post/);
   assert.equal(named.includes("halden"), false);
-  assert.equal(methodologySectionFrom({ prose: "", usable: [] }).includes("past finals"), true);
+  assert.match(methodologySectionFrom({ prose: "", usable: [] }), /your past texts/);
 });
 
 test("a false only-facts sentence is removed when a leak remains", () => {
