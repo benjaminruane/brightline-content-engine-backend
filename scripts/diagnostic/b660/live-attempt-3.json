@@ -1,0 +1,71 @@
+{
+  "capUsd": 0.3,
+  "spentUsd": 0.04903,
+  "runs": [
+    {
+      "name": "fund-revaluation",
+      "status": 200,
+      "error": "",
+      "costUsd": 0.007633249999999999,
+      "runningUsd": 0.007633,
+      "draft": "In the third quarter of 2026, the valuation of Harrow Peak Growth Fund II declined by 4.8%. Harrow Peak Growth Fund II is a European growth equity fund. The fall was mainly driven by a markdown of portfolio company Calder Systems after a delayed product launch. \n\nMeridal Foods, another portfolio company, continued to trade in line with plan.",
+      "leaks": [],
+      "methodologyNote": "This commentary was created from scratch using the restricted quarterly report extract as the sole factual input. It follows the requested structure by leading with the valuation move, then explaining the main driver, and briefly noting other portfolio developments. Figures and wording are aligned with the source and the style guide, including the treatment of the valuation, ordering of information, and concise, investment-grade tone.\n\nThe draft follows your Harrow Peak Growth Fund II investor letter (Final, 30 June 2026).",
+      "problems": []
+    },
+    {
+      "name": "norvane-revaluation",
+      "status": 200,
+      "error": "",
+      "costUsd": 0.01619425,
+      "runningUsd": 0.023828,
+      "draft": "Dear Investors,\n\nNorvane Health's valuation rose 7% in the third quarter of 2026. [Description of Norvane Health's business and locations - to be confirmed by the writer.] The portfolio company was revalued upward to EUR 62 million, reflecting continued earnings and volume growth.\n\nThe higher valuation was driven by EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period, supporting the earnings trajectory. The company opened four new clinics in the quarter and now operates 68 clinics.\n\nWe believe the combination of clinic roll-out, rising patient volumes, and EBITDA growth supports the updated valuation.",
+      "leaks": [],
+      "methodologyNote": "This draft synthesizes the provided Norvane Health valuation memo as at 30 September 2026 and the prior investor letter description, focusing on valuation movement, its drivers, and key operational metrics. We preserved all stated figures, avoided unstated plans or outlook, and organized the commentary to lead with the valuation change, then explain earnings, volume, and clinic expansion, in line with the style and structural instructions.\n\nThe draft follows your Norvane Health investor letter (Final, 30 June 2026).",
+      "problems": [
+        "states the resulting valuation",
+        "the standing description is missing"
+      ]
+    },
+    {
+      "name": "norvane-rewrite",
+      "status": 200,
+      "error": "",
+      "costUsd": 0.015931,
+      "runningUsd": 0.039759,
+      "draft": "Dear Investors,\n\nNorvane Health's valuation rose 7% in the third quarter of 2026. Norvane Health runs outpatient physiotherapy clinics in the Netherlands and Belgium. The portfolio company was revalued upward, reflecting continued earnings and volume growth.\n\nThe higher valuation was driven by EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period, supporting the earnings trajectory. The company opened four new clinics in the quarter and now operates 68 clinics.",
+      "leaks": [
+        {
+          "phrase": "Norvane Health runs outpatient physiotherapy clinics in the Netherlands and Belgium.",
+          "message": "'Norvane Health runs outpatient physiotherapy clinics in the Netherlands and Belgium.' comes from your Norvane Health investor letter (Final, 30 June 2026), not today's sources. Check it is still accurate, or add a source that backs it."
+        }
+      ],
+      "methodologyNote": "This commentary was created from scratch using the provided valuation memo and prior description of Norvane Health, synthesizing the key valuation movement and operating metrics.\n\nThe draft follows your Norvane Health investor letter (Final, 30 June 2026).",
+      "problems": []
+    },
+    {
+      "name": "press-release",
+      "status": 200,
+      "error": "",
+      "costUsd": 0.004216,
+      "runningUsd": 0.043974,
+      "draft": "Halden Group Announces Investment In Brightwell Dental Halden Group has agreed a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland.\n\nThe investment was announced on 2 December 2026. [QUOTE: Insert quote from [Speaker Name], [Title]] Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive. [BOILERPLATE: About [Firm Name]]",
+      "leaks": [],
+      "methodologyNote": "This draft is based solely on the information in the provided public press release text about Halden Group's investment in Brightwell Dental. It restructures that information into the required press release format, preserving all supported facts, including the investment amount, Brightwell Dental's scale, intended use of proceeds, and leadership continuity. It adds only the mandated generic placeholders for quote, boilerplate, city, and date, in line with the instructions and style guide.",
+      "problems": [
+        "the headline is not on its own line"
+      ]
+    },
+    {
+      "name": "exit",
+      "status": 200,
+      "error": "",
+      "costUsd": 0.005056,
+      "runningUsd": 0.04903,
+      "draft": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine, a Swedish manufacturer of electric outboard motors, to Arlo Propulsion, a strategic buyer. Under Halden Group's ownership, Lindqvist Marine tripled its revenue and opened a production site in Poland. The exit generated a gross multiple of 2.1x cost and a gross IRR of 17% over a four-year holding period.",
+      "leaks": [],
+      "methodologyNote": "This commentary is based solely on the provided exit memo. It synthesizes the transaction description, operational developments, and stated return metrics into a concise narrative, ordered to highlight what the company became under ownership and what the firm realized from the exit. The draft follows the specified style guide, including treatment of returns, dates, and terminology, and excludes any facts, outlook, or qualitative characterization not directly supported by the source.",
+      "problems": []
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "capUsd": 0.3,
+  "spentUsd": 0.047186,
+  "runs": [
+    {
+      "name": "fund-revaluation",
+      "status": 200,
+      "error": "",
+      "costUsd": 0.014006250000000001,
+      "runningUsd": 0.014006,
+      "draft": "The valuation of Harrow Peak Growth Fund II declined in the third quarter of 2026, falling 4.8%. The main driver was a markdown of portfolio company Calder Systems after a delayed product launch. Harrow Peak Growth Fund II is a European growth equity fund. Net IRR since inception was 12.3%. No new investments were made in the quarter, and no distributions were paid. Meridal Foods, another portfolio company, continued to trade in line with plan.",
+      "leaks": [
+        {
+          "phrase": "Harrow Peak Growth Fund II",
+          "message": "'Harrow Peak Growth Fund II' comes from your Harrow Peak Growth Fund II investor letter (Final, 30 June 2026), not today's sources. Check it is still accurate, or add a source that backs it."
+        }
+      ],
+      "methodologyNote": "This commentary synthesizes the restricted quarterly report for Harrow Peak Growth Fund II as at 30 September 2026. It focuses on the direction and size of the valuation move, the primary driver at Calder Systems, and brief updates on performance metrics and portfolio activity. The draft follows the specified style guide, removes cash landing values, and keeps to the required structure, tone, and word limits.\n\nThe draft follows your Harrow Peak Growth Fund II investor letter (Final, 30 June 2026).",
+      "problems": []
+    },
+    {
+      "name": "norvane-revaluation",
+      "status": 422,
+      "error": "",
+      "costUsd": 0.014711,
+      "runningUsd": 0.028717,
+      "draft": "",
+      "leaks": [],
+      "methodologyNote": "",
+      "problems": [
+        "status 422 The Generate came back with a placeholder in it, so your draft has not changed. Add the missing detail to the draft, or try again.",
+        "does not state the 7% move",
+        "the standing description is missing"
+      ]
+    },
+    {
+      "name": "norvane-rewrite",
+      "skipped": true,
+      "reason": "the Norvane draft was empty"
+    },
+    {
+      "name": "press-release",
+      "status": 200,
+      "error": "",
+      "costUsd": 0.009075,
+      "runningUsd": 0.037792,
+      "draft": "Halden Group Announces Investment In Brightwell Dental Halden Group has announced an investment of EUR 35 million in Brightwell Dental, a network of 48 dental practices in Ireland.\n\nThe investment was announced on 2 December 2026. Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive. [QUOTE: Insert quote from [Speaker Name], [Title]] [BOILERPLATE: About [Firm Name]]",
+      "leaks": [],
+      "methodologyNote": "This draft is based solely on the provided public press-release extract about Halden Group's investment in Brightwell Dental. It restates the investment amount, the nature and location of Brightwell Dental, the intended use of proceeds, and the leadership detail, organizing them into the required press-release structure with headline, dateline placeholder, and standard placeholders for a quote and boilerplate. It follows the specified style, public-figure, and length constraints.",
+      "problems": []
+    },
+    {
+      "name": "exit",
+      "status": 200,
+      "error": "",
+      "costUsd": 0.009394249999999998,
+      "runningUsd": 0.047186,
+      "draft": "Halden Group completed the sale of its stake in Lindqvist Marine in November 2026. Lindqvist Marine is a Swedish manufacturer of electric outboard motors. The buyer was Arlo Propulsion, a strategic acquirer.\n\nUnder Halden Group's ownership, Lindqvist Marine tripled its revenue and opened a production site in Poland.\n\nThe exit generated a gross multiple of 2.1x and a gross IRR of 17% over a four-year holding period.",
+      "leaks": [],
+      "methodologyNote": "This commentary is based solely on the provided exit memo. It synthesizes the memo into a concise narrative focused on what Lindqvist Marine became under Halden Group's ownership and the realized returns, following the specified structure and style guidelines, including movement-focused figures and restricted-source handling.",
+      "problems": []
+    }
+  ]
+}

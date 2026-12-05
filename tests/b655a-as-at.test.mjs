@@ -66,12 +66,13 @@ describe("B655a as-at backfill", () => {
       { reviewId: "e", accountId: "acc", sources: sheet, asAt: null, final: true },
       { reviewId: "f", accountId: "acc", sources: [{ text: "Report date: 31 Mar 2025." }], asAt: null, final: false },
     ]);
-    assert.equal(plan.given, 2);
-    assert.deepEqual(plan.writes.map((row) => row.reviewId), ["a", "e"]);
+    assert.equal(plan.given, 3);
+    assert.deepEqual(plan.writes.map((row) => row.reviewId), ["a", "e", "f"]);
     assert.equal(plan.writes[0].date, "31 March 2025");
+    assert.equal(plan.writes[2].date, "31 March 2025");
     assert.equal(plan.finalsFilled, 1);
     assert.equal(plan.kept, 3);
-    assert.equal(plan.leftBlank, 1);
+    assert.equal(plan.leftBlank, 0);
   });
 
   it("adds nothing the second time", () => {

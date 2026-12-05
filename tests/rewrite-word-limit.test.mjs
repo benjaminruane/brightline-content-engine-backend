@@ -58,6 +58,7 @@ describe("rewrite word limit", () => {
           maxWords: 80,
           outputType: "reporting_commentary",
           visibility: "complete",
+          referenceDate: "30 September 2026",
         }),
         res
       );
@@ -104,6 +105,7 @@ describe("rewrite word limit", () => {
         outputType: "reporting_commentary",
         visibility: "complete",
         eventType: "NEW_DIRECT_INVESTMENT",
+        referenceDate: "30 September 2026",
       }),
       res
     );

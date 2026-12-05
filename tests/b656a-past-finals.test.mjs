@@ -103,9 +103,9 @@ test("the panel line does not call a past final a source, and the date label fol
   );
   assert.match(plainPastFinalLine("The figures come from today's sources."), /today's sources/);
   const stated = finalLabel(final({ asAt: "30 November 2026", title: "LinkedIn post", investments: ["Shopify"] }), "day_month");
-  assert.equal(stated, "Shopify, LinkedIn post (Final, as at 30 November 2026)");
+  assert.equal(stated, "Shopify LinkedIn post (Final, 30 November 2026)");
   const marked = finalLabel(final({ asAt: "", markedAt: "2026-12-04T00:00:00.000Z", title: "Reporting commentary", investments: ["Shopify"] }), "day_month");
-  assert.equal(marked, "Shopify, Reporting commentary (Final, 4 December 2026)");
+  assert.equal(marked, "Shopify Reporting commentary (Final, 4 December 2026)");
   assert.equal(marked.includes("as at"), false);
 });
 
@@ -152,8 +152,8 @@ test("a vague sense failure on the same situation passes, and a borrowed descrip
   assert.equal(clean.pastFinals.senseLine, "");
   assert.equal(clean.pastFinals.senseLine.includes("Read this draft against today's sources"), false);
   assert.deepEqual(clean.pastFinals.senseRecorded, ["tone"]);
-  assert.match(clean.methodologyNote, /followed the structure and tone of your LinkedIn post/);
-  assert.equal(clean.pastFinals.methodologyFallback, true);
+  assert.match(clean.methodologyNote, /The draft follows your Shopify LinkedIn post \(Final, 4 December 2026\)/);
+  assert.equal(clean.pastFinals.methodologyFallback, false);
   assert.equal(/accurac/i.test(clean.methodologyNote), false);
   assert.match(clean.methodologyNote, /only the figures/);
 
@@ -169,7 +169,7 @@ test("a vague sense failure on the same situation passes, and a borrowed descrip
   assert.equal(overlap.pastFinals.senseLine, "");
   assert.equal(borrowedDescriptions({ draft: borrowedDraft, finals: [past], sourcesText: "Halden Group invests USD 8 million in Shopify." }).length > 0, true);
 
-  const quoted = "a SaaS platform that enables merchants to set up and run online stores";
+  const quoted = "Shopify is a SaaS platform that enables";
   const named = await completePastFinals({
     draft: borrowedDraft,
     methodologyNote: "The draft uses only the figures, dates, and names from today's sources. The round is the Series B.",
@@ -178,7 +178,7 @@ test("a vague sense failure on the same situation passes, and a borrowed descrip
     callModel: async () => ({
       text: JSON.stringify({
         pass: false,
-        lookAt: `The description "${quoted.toLowerCase()}" comes from your LinkedIn post, not today's sources.`,
+        lookAt: `The description "a saas platform that enables merchants to set up and run online stores" comes from your LinkedIn post, not today's sources.`,
         reasons: ["description"],
         methodologySection: "This draft followed the structure and tone of the LinkedIn post and set aside a description of the business, because today's sources do not describe what Shopify does. The figures come from today's sources.",
       }),
@@ -188,7 +188,7 @@ test("a vague sense failure on the same situation passes, and a borrowed descrip
   const namedMessage = named.pastFinals.leaks.map((row) => row.message).join(" ");
   assert.equal(named.pastFinals.senseLine, "");
   assert.equal(namedMessage.includes(quoted), true);
-  assert.equal(namedMessage.includes(quoted.toLowerCase()), false);
+  assert.equal(namedMessage.includes("merchants"), false);
   assert.equal(named.pastFinals.senseLine.includes("Read this draft against today's sources"), false);
   assert.equal(/only the figures/.test(named.methodologyNote), false);
   assert.match(named.methodologyNote, /The round is the Series B/);
@@ -202,7 +202,7 @@ test("a methodology section that claims inaccuracies is not used", () => {
     usable: [final({ relation: "same", title: "LinkedIn post" })],
   });
   assert.equal(/accurac|inaccurac/i.test(section), false);
-  assert.match(section, /followed the structure and tone of your LinkedIn post/);
+  assert.match(section, /The draft follows your Shopify LinkedIn post \(Final, 4 December 2026\)/);
   const named = methodologySectionFrom({
     prose: "",
     usable: [final({ relation: "same", title: "LinkedIn post", because: "Halden Group invested in Shopify's Series B." })],

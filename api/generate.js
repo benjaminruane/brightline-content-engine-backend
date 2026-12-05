@@ -33,9 +33,11 @@ import {
   getEventTypeLabel,
 } from "../lib/event-type.js";
 import { buildBasePrompt } from "../lib/prompt-library/index.js";
-import { fullDate } from "../lib/style-guide/principles.mjs";
+import { DRAFT_FACTS_LINE, fullDate } from "../lib/style-guide/principles.mjs";
+import { omitResultingAmounts } from "../lib/style-guide/render.mjs";
 import { lengthAllowanceWords, lengthFloorWords, outputTypeWordCeiling, sourcesCannotSupportLength } from "../lib/prompt-library/outputTypeGuidance.js";
-import { omitDatelineWhenSourceHasBoth } from "../lib/press-dateline.mjs";
+import { omitDatelineWhenSourceHasBoth, separatePressReleaseHeadline } from "../lib/press-dateline.mjs";
+import { referenceDateForDraft } from "../lib/text-tags.mjs";
 import { draftHouseStyleReport } from "../lib/qc/draft-house-style.mjs";
 import { settlePublicDraft } from "../lib/style-guide/public-figures.mjs";
 import { styleForRequest } from "../lib/style-guide/request-style.mjs";
@@ -663,10 +665,20 @@ async function handler(req, res) {
       }
     }
 
+    const referenceDate = referenceDateForDraft({
+      requested: typeof body.referenceDate === "string" ? body.referenceDate : "",
+      sources: safeSources,
+      transactionDate: safeTransactionDate,
+    });
+    if (!referenceDate) {
+      return res.status(400).json({ ok: false, error: "No date was found in the sources. Add the reference date." });
+    }
+
     const { basePromptText } = buildBasePrompt({
       outputType,
       visibility,
       eventType,
+      referenceDate,
       transactionDate: safeTransactionDate,
       investment: safeInvestment,
       specialInstructions: safeSpecialInstructions,
@@ -685,13 +697,14 @@ async function handler(req, res) {
 
     const dayLabel = fullDate(safeTransactionDate);
     const dayInput = dayLabel ? `\nTransaction date: ${dayLabel.day} ${dayLabel.monthName} ${dayLabel.year}` : "";
+    const referenceInput = `\nReference date: ${referenceDate}`;
     let userPrompt = `
 You are generating a draft. Follow the style guide.
 
 Inputs:
 Title: ${safeTitle || "(none)"}
 Notes: ${safeNotes || "(none)"}
-Scenario: ${safeScenario || "(none)"}${dayInput}
+Scenario: ${safeScenario || "(none)"}${dayInput}${referenceInput}
 Output type: ${outputType}
 Visibility: ${visibility}
 Version type: ${safeVersionType || "(none)"}
@@ -703,6 +716,8 @@ ${webResultsForPrompt || "(none)"}
 
 SOURCES (user uploaded / URLs):
 ${safeSources.length ? JSON.stringify(sourcesForPrompt(safeSources), null, 2) : "(none)"}
+
+${DRAFT_FACTS_LINE}
 
 CRITICAL ATTRIBUTION RULES (HYBRID):
 ${safePublicSearch && webReferences.length > 0 ? `
@@ -975,6 +990,9 @@ Return ONLY JSON:
         error: "Draft could not be generated. Please try again, or provide more notes and/or sources.",
       });
     }
+
+    currentDraftText = omitResultingAmounts(currentDraftText, houseStyle);
+    if (outputType === "PRESS_RELEASE") currentDraftText = separatePressReleaseHeadline(currentDraftText);
 
     const guardedGenerate = applyPlaceholderGuard(currentDraftText, "", "Generate");
     if (!guardedGenerate.accepted) {

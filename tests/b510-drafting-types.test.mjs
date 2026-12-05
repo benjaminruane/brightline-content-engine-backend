@@ -142,7 +142,7 @@ test("house rules and the new source-roles line are in the composed prompt", () 
       ? `${day.day} ${day.monthName} ${day.year}`
       : "";
     for (const paragraph of paragraphs) {
-      if (dayShown && paragraph.includes("Open with the month and year from the transaction date field")) {
+      if (dayShown && (paragraph.includes("Open with the month and year from the transaction date field") || paragraph.startsWith("Lead with the news"))) {
         assert.equal(
           prompt.includes(`The transaction date is ${dayShown}. Open with that day where it reads naturally, as in On ${dayShown}, we agreed.`),
           true,

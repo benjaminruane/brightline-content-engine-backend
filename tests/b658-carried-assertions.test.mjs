@@ -87,8 +87,9 @@ test("editing a carried sentence clears the mark, and the note names the past te
   });
   const mark = finished.pastFinals.leaks.find((item) => item.phrase === thesis);
   assert.equal(mark.title, "LinkedIn post");
-  assert.match(mark.message, /comes from your LinkedIn post, not today's sources/);
-  assert.match(finished.methodologyNote, /A sentence from your LinkedIn post was carried over and is marked/);
+  assert.match(mark.message, /comes from your Shopify LinkedIn post \(Final, 30 November 2026\), not today's sources/);
+  assert.match(finished.methodologyNote, /The draft follows your/);
+  assert.match(finished.pastFinals.usage.map((item) => item.explanation).join(" "), /carried over and is marked/);
   assert.equal(/only today's sources/.test(finished.methodologyNote), false);
   assert.equal(leaksStillInDraft("The company remains profitable.", finished.pastFinals.leaks).some((item) => item.phrase === thesis), false);
 });
@@ -123,7 +124,8 @@ test("a word overlap the judge does not list is still marked", async () => {
   assert.equal(mark.title, "LinkedIn post");
   assert.match(mark.message, /not today's sources/);
   assert.equal(/no sentences were carried/i.test(finished.methodologyNote), false);
-  assert.match(finished.methodologyNote, /was carried over and is marked/);
+  assert.match(finished.methodologyNote, /The draft follows your Shopify LinkedIn post/);
+  assert.match(finished.pastFinals.usage.map((item) => item.explanation).join(" "), /carried over and is marked/);
 });
 
 test("the product path no longer decides by a list of sentence kinds", () => {

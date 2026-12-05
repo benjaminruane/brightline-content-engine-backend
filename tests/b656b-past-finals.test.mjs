@@ -97,14 +97,15 @@ test("quotes keep the draft's comma, and the note falls back only when the judge
     usable: [final()],
   });
   assert.equal(written.fallback, false);
+  assert.match(written.text, /The draft follows your/);
   const missed = composeMethodologySection({ prose: "", usable: [final()] });
-  assert.equal(missed.fallback, true);
-  assert.match(missed.text, /followed the structure and tone of your LinkedIn post/);
+  assert.equal(missed.fallback, false);
+  assert.match(missed.text, /The draft follows your LinkedIn post/);
   const refused = composeMethodologySection({
     prose: "The past text contained inaccuracies and the draft corrected them so the result is accurate for the reader today.",
     usable: [final()],
   });
-  assert.equal(refused.fallback, true);
+  assert.equal(refused.fallback, false);
   assert.equal(/accurac|inaccurac/i.test(refused.text), false);
 });
 

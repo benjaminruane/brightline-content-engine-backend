@@ -6,8 +6,13 @@
   },
   {
     "id": "lead_with_what_happened",
-    "text": "Lead with what happened. Open with the month and year from the transaction date field, or with the source's own date when that field is empty, then who did what, when the text reports a dated transaction or event. Open with In, then that month and year. The opening date anchors the text. Add a second date only when it tells the reader something new they need, and never a second date for a step in the same story. Commentary and opinion, including a special topic and a general commentary, open with their subject and do not invent a dated framing.",
-    "example": "In September 2026, Kestrel Partners Fund IV called capital to fund the acquisition of a majority stake in Fjordline Software, an Oslo-based provider of maritime software. In October 2026, Kestrel Partners Fund IV distributed proceeds from the sale of a 60% stake in Harbourline Foods, a UK and Irish chilled prepared foods producer, to Northshore Consumer Partners. The fund retains a 40% stake."
+    "text": "Lead with the news. The main clause carries who, what changed, and by how much together. Put a company or fund description in its own sentence, or after the news, never between an action and its result. A transaction opens with the transaction date when that date is given. An update or a revaluation speaks of the period named by the reference date. The opening date anchors the text, never a second date for a step in the same story. Do not use both dates for the same event. Commentary and opinion, including a special topic and a general commentary, open with their subject and do not invent a dated framing.",
+    "example": "Norvane Health's valuation rose 7% in the third quarter of 2026. The company runs outpatient physiotherapy clinics in the Netherlands and Belgium. In September 2026, Kestrel Partners Fund IV distributed proceeds from the sale of a 60% stake in Harbourline Foods."
+  },
+  {
+    "id": "only_what_sources_support",
+    "text": "State only what today's sources support. Connective wording is fine. Do not add a fact, a plan, a priority, a characterisation, or a capability the sources do not state. An instruction to cover priorities, plans, outlook, or value creation applies only where today's sources state that point. Do not write it in general terms. A carried-over assertion from a past text is marked for the writer. Keep source detail the writer can edit away, inside the length limit. Add a closing sentence only when it adds something the sources support.",
+    "example": "The company opened four new clinics in the quarter and now operates 68 clinics."
   },
   {
     "id": "do_not_describe_the_draft",
@@ -21,8 +26,8 @@
   },
   {
     "id": "intelligent_outsider",
-    "text": "Write for an intelligent outsider. Introduce each company or fund briefly when it is first named. Use plain words. Explain source jargon or leave it out. Do not leave an ambiguous it.",
-    "example": "Aldermoor Capital Fund VI, a European mid-market buyout fund, called capital."
+    "text": "Write for an intelligent outsider. Introduce each company or fund briefly when it is first named. The description is its own sentence, or it follows the news. It never sits between an action and its result. Use plain words. Explain source jargon or leave it out. Do not leave an ambiguous it.",
+    "example": "Aldermoor Capital Fund VI called capital. The fund is a European mid-market buyout fund."
   },
   {
     "id": "speak_for_the_firm",

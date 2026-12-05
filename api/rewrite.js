@@ -12,6 +12,8 @@ import { reportRouteFailure } from "../lib/problem-events.mjs";
 import { beginBillableRequest, endBillableRequest, enterRequestSpend, forwardedBillableCall } from "../lib/spend/ledger.mjs";
 import { callLLM, flushObservability, getLlmSpend, hasProviderApiKey } from "../lib/observability.js";
 import { STAGE_MODELS } from "../lib/qc/model-config.mjs";
+import { DRAFT_FACTS_LINE } from "../lib/style-guide/principles.mjs";
+import { omitResultingAmounts } from "../lib/style-guide/render.mjs";
 import { beginRequestBudget, FUNCTION_MAX_DURATION_MS } from "../lib/qc/request-budget.mjs";
 import { sourcesForPrompt } from "../lib/source-role.mjs";
 import { draftErrorFromProvider, sourcesForDraftPrompt } from "../lib/draft-sources.mjs";
@@ -38,6 +40,8 @@ import { styleForRequest } from "../lib/style-guide/request-style.mjs";
 import { splitMethodologyOutput } from "../lib/prompt-library/methodology-note.mjs";
 import { appendContextSourceLine } from "../lib/prompt-library/compose.mjs";
 import { pastFinalsRequested } from "../lib/past-finals.mjs";
+import { separatePressReleaseHeadline } from "../lib/press-dateline.mjs";
+import { referenceDateForDraft } from "../lib/text-tags.mjs";
 import { appendPastFinalBlock, beginPastFinals, completePastFinals, redraftMessages } from "../lib/past-finals-draft.mjs";
 import { applyPlaceholderGuard } from "../lib/prompt-library/placeholder-guard.mjs";
 import { resolveAuthoringOrganisationName } from "../lib/qc/first-person-actor.mjs";
@@ -687,12 +691,21 @@ async function handler(req, res) {
       typeof body.transactionDate === "string" && body.transactionDate.trim()
         ? body.transactionDate.trim()
         : "";
+    const referenceDate = referenceDateForDraft({
+      requested: typeof body.referenceDate === "string" ? body.referenceDate : "",
+      sources,
+      transactionDate,
+    });
+    if (!referenceDate) {
+      return res.status(400).json({ ok: false, error: "No date was found in the sources. Add the reference date." });
+    }
     const investment =
       typeof body.investment === "string" && body.investment.trim() ? body.investment.trim() : "";
     const { basePromptText } = buildBasePrompt({
       outputType,
       visibility,
       eventType,
+      referenceDate,
       transactionDate,
       investment,
       authoringOrganisation: resolveAuthoringOrganisationName(body?.authoringOrganisation),
@@ -705,7 +718,7 @@ async function handler(req, res) {
 
     // A5.13 HARD RULE: Prompt must use normalized instructions only. Raw instructions must never reach the model.
     const rewriteWinsLine =
-      "User rewrite instructions are authoritative and override base guidance if they conflict (advisory conflicts may be reported, but do not block).";
+      "User rewrite instructions are authoritative and override base guidance if they conflict (advisory conflicts may be reported, but do not block). Follow the instruction in full, including a request about structure. When the instruction says what the draft ends with, the last sentence is that point. When it says to leave something out, that thing is absent.";
 
     const promptBody = isLengthOnly
       ? `LENGTH-ONLY REWRITE: Change only the length, to the single length stated in the base guidance. Do not add new facts, change the tone beyond what the length requires, or add sections. Do not drop an essential point. Say it more briefly.
@@ -749,6 +762,8 @@ ${webResultsForPrompt || "(none)"}
 
 SOURCES:
 ${sources.length ? JSON.stringify(sourcesForPrompt(sources), null, 2) : "(none)"}
+
+${DRAFT_FACTS_LINE}
 
 CRITICAL ATTRIBUTION RULES (HYBRID):
 ${publicSearch && webReferences.length > 0 ? `
@@ -958,6 +973,9 @@ Return ONLY valid JSON with no markdown or extra text:
       });
       return res.status(500).json({ ok: false, error: "Rewrite produced empty draftText" });
     }
+
+    finalDraftText = omitResultingAmounts(finalDraftText, houseStyle);
+    if (outputType === "PRESS_RELEASE") finalDraftText = separatePressReleaseHeadline(finalDraftText);
 
     const guarded = applyPlaceholderGuard(finalDraftText, text, "Rewrite");
     if (!guarded.accepted) {

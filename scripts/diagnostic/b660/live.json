@@ -1,0 +1,83 @@
+{
+  "capUsd": 0.3,
+  "spentUsd": 0.038562,
+  "runs": [
+    {
+      "name": "fund-revaluation",
+      "status": 200,
+      "error": "",
+      "costUsd": 0.007375,
+      "runningUsd": 0.007375,
+      "draft": "The valuation of Harrow Peak Growth Fund II declined in the third quarter of 2026. The valuation fell 4.8%, mainly due to a markdown at portfolio company Calder Systems after a delayed product launch. Harrow Peak Growth Fund II is a European growth equity fund.\n\nMeridal Foods, another portfolio company, continued to trade in line with plan in the period.",
+      "leaks": [],
+      "methodologyNote": "This commentary was created from the restricted quarterly report for Harrow Peak Growth Fund II as at 30 September 2026. It synthesizes the stated valuation movement, the named driver at Calder Systems, and the update on Meridal Foods into a concise narrative, following the specified structure and style rules. Figures are used only as supported, with the focus on direction and causes of valuation change.\n\nThe draft follows your Harrow Peak Growth Fund II investor letter (Final, 30 June 2026).",
+      "problems": []
+    },
+    {
+      "name": "norvane-revaluation",
+      "status": 200,
+      "error": "",
+      "costUsd": 0.010382249999999999,
+      "runningUsd": 0.017757,
+      "draft": "Dear Investors,\n\nIn the third quarter of 2026, Norvane Health's valuation rose 7%. Norvane Health runs outpatient physiotherapy clinics in the Netherlands and Belgium. Norvane Health runs outpatient physiotherapy clinics in the Netherlands and Belgium.\n\nThe revaluation reflected EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period, supporting this earnings progression.\n\nOperationally, the portfolio company opened four new clinics in the quarter and now operates 68 clinics. This expansion increased the clinic footprint from at 30 June 2026, contributing to higher activity levels and underpinning the higher valuation.",
+      "leaks": [
+        {
+          "phrase": "Norvane Health runs outpatient physiotherapy clinics in the Netherlands and Belgium.",
+          "message": "'Norvane Health runs outpatient physiotherapy clinics in the Netherlands and Belgium.' comes from your Norvane Health investor letter (Final, 30 June 2026), not today's sources. Check it is still accurate, or add a source that backs it."
+        },
+        {
+          "phrase": "Norvane Health runs outpatient physiotherapy clinics in the Netherlands and Belgium.",
+          "message": "'Norvane Health runs outpatient physiotherapy clinics in the Netherlands and Belgium.' comes from your Norvane Health investor letter (Final, 30 June 2026), not today's sources. Check it is still accurate, or add a source that backs it."
+        },
+        {
+          "phrase": "at 30 June 2026",
+          "message": "'at 30 June 2026' comes from your Norvane Health investor letter (Final, 30 June 2026), not today's sources. Check it is still accurate, or add a source that backs it."
+        },
+        {
+          "phrase": "30 June 2026",
+          "message": "'30 June 2026' comes from your Norvane Health investor letter (Final, 30 June 2026) and isn't in today's sources. Check it, or add a source that backs it."
+        }
+      ],
+      "methodologyNote": "This draft synthesizes the provided Norvane Health valuation memo as at 30 September 2026 and the prior investor letter description, following the specified investor-letter structure and style. It focuses on the direction and size of the valuation move, links it to EBITDA and volume growth, and notes the change in clinic footprint. The wording, figures, and ordering were aligned with the house style, movement-only valuation guidance, and the 300-word limit.\n\nThe draft follows your Norvane Health investor letter (Final, 30 June 2026).",
+      "problems": []
+    },
+    {
+      "name": "norvane-rewrite",
+      "status": 200,
+      "error": "",
+      "costUsd": 0.009476,
+      "runningUsd": 0.027233,
+      "draft": "Dear Investors,\n\nIn the third quarter of 2026, Norvane Health's valuation rose 7%. Norvane Health runs outpatient physiotherapy clinics in the Netherlands and Belgium.\n\nThe revaluation reflected EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period.\n\nOperationally, the portfolio company opened four new clinics in the quarter and now operates 68 clinics.",
+      "leaks": [
+        {
+          "phrase": "Norvane Health runs outpatient physiotherapy clinics in the Netherlands and Belgium.",
+          "message": "'Norvane Health runs outpatient physiotherapy clinics in the Netherlands and Belgium.' comes from your Norvane Health investor letter (Final, 30 June 2026), not today's sources. Check it is still accurate, or add a source that backs it."
+        }
+      ],
+      "methodologyNote": "The draft follows your Norvane Health investor letter (Final, 30 June 2026).",
+      "problems": []
+    },
+    {
+      "name": "press-release",
+      "status": 200,
+      "error": "",
+      "costUsd": 0.004012,
+      "runningUsd": 0.031245,
+      "draft": "Halden Group Announces Investment In Brightwell Dental\n\nHalden Group has agreed a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland. The investment was announced on 2 December 2026. Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive. [QUOTE: Insert quote from [Speaker Name], [Title]] [BOILERPLATE: About [Firm Name]]",
+      "leaks": [],
+      "methodologyNote": "This draft is based solely on the information in the provided public press-release extract about Halden Group's investment in Brightwell Dental. It restates the investment amount, the nature and location of Brightwell Dental, the intended use of proceeds, and the founder's ongoing role, structured to meet the specified press-release format and style guidelines, including required placeholders and public-figure handling.",
+      "problems": []
+    },
+    {
+      "name": "exit",
+      "status": 200,
+      "error": "",
+      "costUsd": 0.007317250000000001,
+      "runningUsd": 0.038562,
+      "draft": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion. Lindqvist Marine is a Swedish manufacturer of electric outboard motors. Over the four-year holding period, revenue tripled and the company opened a production site in Poland. The exit generated a gross multiple of 2.1x cost and a gross IRR of 17%.",
+      "leaks": [],
+      "methodologyNote": "This commentary is based solely on the provided exit memo. It synthesizes the transaction status, buyer, holding-period developments, and realized gross return metrics into a concise narrative, following the specified structure and style guide. The draft focuses on what the company became under ownership and what Halden Group realized from the exit, without adding unsupported context, outlook, or qualitative characterization.\n\nThe draft follows your Lindqvist Marine Reporting commentary (Final, 30 June 2026).",
+      "problems": []
+    }
+  ]
+}

@@ -71,6 +71,7 @@ test("the word target reaches the rewrite prompt and replaces the document limit
         outputType: "reporting_commentary",
         visibility: "complete",
         sources: [{ id: "t1", name: "memo.txt", text: "GP Industries reported a higher margin.", role: "facts" }],
+        referenceDate: "30 September 2026",
       },
     },
     res
@@ -105,6 +106,7 @@ test("a rewrite that lands on the target is not retried", async () => {
         outputType: "reporting_commentary",
         visibility: "complete",
         sources: [{ id: "t1", name: "memo.txt", text: "GP Industries reported a higher margin.", role: "facts" }],
+        referenceDate: "30 September 2026",
       },
     },
     res

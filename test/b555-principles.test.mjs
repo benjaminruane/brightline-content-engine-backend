@@ -33,7 +33,7 @@ describe("B555 writing principles", () => {
     const generated = brief();
     assert.equal(generated.includes(shared), true);
     assert.match(generated, /Tell the investment story/);
-    assert.match(generated, /Lead with what happened/);
+    assert.match(generated, /Lead with the news/);
     assert.match(generated, /Public means public/);
     assert.match(generated, /approximated at the account's chosen closeness/);
     assert.match(generated, /own investment amount may be stated/);

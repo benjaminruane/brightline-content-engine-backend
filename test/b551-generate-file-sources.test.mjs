@@ -130,6 +130,7 @@ describe("B551 file sources", () => {
       outputType: "reporting_commentary",
       visibility: "complete",
       sources: [{ id: "t1", name: "memo.txt", text: "The firm invested USD 5 million in Shopify.", role: "facts" }],
+      referenceDate: "30 September 2026",
     };
 
     vi.spyOn(observability, "callLLM").mockRejectedValue(new Error(raw));

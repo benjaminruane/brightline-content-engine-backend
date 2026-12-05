@@ -128,11 +128,15 @@
     "rule": "Use plain words. Explain a specialist term on first use, or leave it out."
   },
   {
-    "id": "banned_words",
-    "rule": "Do not use a word on the account's banned list."
-  },
-  {
     "id": "confidential_figures",
     "rule": "In a public text, an exact figure from a restricted source is not stated. Approximate it at the account's chosen closeness. Leave out an investment amount, a valuation, a multiple, an IRR, a DPI, or a return unless a public source states it. A growth rate from a restricted source is a band that contains the real rate."
+  },
+  {
+    "id": "resulting_values",
+    "rule": "State the move when the source gives it. Movement only leaves out the resulting valuation and the amount of a call or a distribution. Show amounts may include them. A new investment or an add-on may state the entry valuation and the stake."
+  },
+  {
+    "id": "banned_words",
+    "rule": "Do not use a word on the account's banned list."
   }
 ]

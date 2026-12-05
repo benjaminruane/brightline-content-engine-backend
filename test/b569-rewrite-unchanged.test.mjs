@@ -55,6 +55,7 @@ test("an unchanged rewrite is retried once and then flagged", async () => {
       outputType: "reporting_commentary",
       visibility: "complete",
       sources: [{ id: "s1", name: "notes.txt", mimeType: "text/plain", text: "The draft stays as it is today in the notes.", role: "facts" }],
+      referenceDate: "30 September 2026",
     },
   }, res);
   assert.equal(res.statusCode, 200);
@@ -81,6 +82,7 @@ test("a second attempt that changes the text is not flagged unchanged", async ()
       outputType: "reporting_commentary",
       visibility: "complete",
       sources: [{ id: "s1", name: "notes.txt", mimeType: "text/plain", text: "A warmer opening now starts the draft in the notes.", role: "facts" }],
+      referenceDate: "30 September 2026",
     },
   }, res);
   assert.equal(res.statusCode, 200);

@@ -121,7 +121,8 @@ describe("B655 as-at date", () => {
 
   it("stays empty when no source states one", () => {
     assert.equal(latestAsAtDate([{ text: "No date here." }]), "");
-    assert.equal(nextAsAt({ stored: null, sources: [{ text: "Dated 1 January 2026." }] }).date, "");
+    assert.equal(latestAsAtDate([{ text: "Dated 1 January 2026." }]), "");
+    assert.equal(nextAsAt({ stored: null, sources: [{ text: "No date here." }] }).date, "");
   });
 
   it("keeps a date the writer set when the sources change", () => {
