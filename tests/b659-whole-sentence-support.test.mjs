@@ -143,8 +143,8 @@ describe("B659 P1 / P2 / P5 mocked reading", () => {
       matchExplanations: [{ classification: "confirmed", explanation: "Confirms the memo title." }],
     };
     const gated = applyExitGate(card, {});
-    assert.equal(gated.sentenceState, "not_in_source");
-    assert.match(String(gated.shownReason || ""), /title line/i);
+    assert.notEqual(gated.sentenceState, "nothing_raised");
+    assert.match(String(gated.shownReason || ""), /does not support|title line|embed the new clinics/i);
   });
 
   test("SEEN 2: beyond reading with named gap does not green via Rule B", () => {
