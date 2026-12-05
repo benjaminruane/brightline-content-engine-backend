@@ -35,7 +35,7 @@ import {
 import { buildBasePrompt } from "../lib/prompt-library/index.js";
 import { DRAFT_FACTS_LINE, fullDate } from "../lib/style-guide/principles.mjs";
 import { lengthAllowanceWords, lengthFloorWords, outputTypeWordCeiling, sourcesCannotSupportLength } from "../lib/prompt-library/outputTypeGuidance.js";
-import { omitDatelineWhenSourceHasBoth, separatePressReleaseHeadline } from "../lib/press-dateline.mjs";
+import { draftingTextWithoutPlaceholders, omitDatelineWhenSourceHasBoth, pressModelFields } from "../lib/press-dateline.mjs";
 import { referenceDateForDraft } from "../lib/text-tags.mjs";
 import { draftHouseStyleReport } from "../lib/qc/draft-house-style.mjs";
 import { settlePublicDraft } from "../lib/style-guide/public-figures.mjs";
@@ -692,11 +692,15 @@ async function handler(req, res) {
     const ceilingLine = modelLimit
       ? `Hard length ceiling: ${modelLimit} words. A draft longer than that is wrong. Cover the essential points inside that number and leave out the optional ones.`
       : "";
-    const systemContent = [ceilingLine, basePromptText].filter(Boolean).join("\n\n");
+    const systemContent = draftingTextWithoutPlaceholders([ceilingLine, basePromptText].filter(Boolean).join("\n\n"));
 
     const dayLabel = fullDate(safeTransactionDate);
     const dayInput = dayLabel ? `\nTransaction date: ${dayLabel.day} ${dayLabel.monthName} ${dayLabel.year}` : "";
     const referenceInput = `\nReference date: ${referenceDate}`;
+    const pressRelease = outputType === "PRESS_RELEASE";
+    const returnShape = pressRelease
+      ? `Return the headline and the body as separate fields. Do not write FOR IMMEDIATE RELEASE in either field. Do not write a bracketed placeholder.\n\nReturn ONLY JSON:\n{\n  "headline": "string",\n  "body": "string"\n}`
+      : `Return ONLY JSON:\n{\n  "draftText": "string"\n}`;
     let userPrompt = `
 You are generating a draft. Follow the style guide.
 
@@ -756,11 +760,9 @@ Then append JSON with:
   ]
 }
 
-Return ONLY JSON:
-{
-  "draftText": "string"
-}
+${returnShape}
 `.trim();
+    userPrompt = draftingTextWithoutPlaceholders(userPrompt);
 
     let pastBegun = null;
     let pastReport = null;
@@ -815,7 +817,9 @@ Return ONLY JSON:
 
     const raw = completion?.text || "";
     const parsed = safeJsonParse(raw) || {};
-    const rawDraftText = typeof parsed.draftText === "string" ? parsed.draftText : "";
+    const fromFields = pressRelease ? pressModelFields(parsed) : "";
+    if (pressRelease && !fromFields) console.error("[generate] press release did not return a headline and a body");
+    const rawDraftText = fromFields || (typeof parsed.draftText === "string" ? parsed.draftText : "");
     const sourcesUsedRows = extractSourcesUsedRows(rawDraftText, safeSources);
     const splitDraft = splitMethodologyOutput(stripSourcesUsedBlock(rawDraftText));
     const houseOpts = {
@@ -841,7 +845,7 @@ Return ONLY JSON:
         messages: [
           {
             role: "system",
-            content: `Rewrite the draft so it is at most ${modelLimit} words. Keep the essential points. Drop optional points first. Do not add facts. Do not change a figure, a name, or a date. Return JSON only: {"draftText":"..."}.`,
+            content: `Rewrite the draft so it is at most ${modelLimit} words. Keep the essential points. Drop optional points first. Do not add facts. Do not change a figure, a name, or a date.${pressRelease ? " Keep the headline on its own line." : ""} Return JSON only: {"draftText":"..."}.`,
           },
           { role: "user", content: currentDraftText },
         ],
@@ -947,13 +951,24 @@ Return ONLY JSON:
             provider: modelConfig.provider,
             model: modelId,
             temperature: 0.2,
-            messages: redraftMessages({ draft, sourcesText: sourceText, reasons, lookAt, block, failures, instruction: "" }),
+            messages: redraftMessages({
+              draft,
+              sourcesText: sourceText,
+              reasons,
+              lookAt,
+              block,
+              failures,
+              instruction: "",
+              press: pressRelease,
+            }),
             traceName: "writing-generate-past-final",
             spanName: "writing-generate-past-final",
             metadata: { route: "generate" },
           });
           const parsedRetry = safeJsonParse(retry?.text || "");
-          const next = parsedRetry && typeof parsedRetry.draftText === "string" ? parsedRetry.draftText : "";
+          const laid = pressRelease ? pressModelFields(parsedRetry) : "";
+          if (pressRelease && !laid) console.error("[generate] press redraft did not return a headline and a body");
+          const next = laid || (parsedRetry && typeof parsedRetry.draftText === "string" ? parsedRetry.draftText : "");
           if (!next.trim()) return "";
           return draftHouseStyleReport(next, houseOpts).text;
         },
@@ -991,8 +1006,6 @@ Return ONLY JSON:
       });
     }
 
-    if (outputType === "PRESS_RELEASE") currentDraftText = separatePressReleaseHeadline(currentDraftText);
-
     const guardedGenerate = applyPlaceholderGuard(currentDraftText, "", "Generate");
     if (!guardedGenerate.accepted) {
       console.error("[generate] placeholder in the draft", unexpectedPlaceholders(currentDraftText));
@@ -1005,7 +1018,6 @@ Return ONLY JSON:
 
     const finalStyle = draftHouseStyleReport(currentDraftText, houseOpts);
     currentDraftText = finalStyle.text;
-    if (outputType === "PRESS_RELEASE") currentDraftText = separatePressReleaseHeadline(currentDraftText);
     styleFixes.push(...finalStyle.fired);
     const citations = extractCitations(currentDraftText);
     const usedReferenceIds = citations.filter((id) => 

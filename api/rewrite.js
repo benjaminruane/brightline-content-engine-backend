@@ -39,7 +39,7 @@ import { styleForRequest } from "../lib/style-guide/request-style.mjs";
 import { splitMethodologyOutput } from "../lib/prompt-library/methodology-note.mjs";
 import { appendContextSourceLine } from "../lib/prompt-library/compose.mjs";
 import { pastFinalsRequested } from "../lib/past-finals.mjs";
-import { separatePressReleaseHeadline } from "../lib/press-dateline.mjs";
+import { draftingTextWithoutPlaceholders, pressModelFields } from "../lib/press-dateline.mjs";
 import { referenceDateForDraft } from "../lib/text-tags.mjs";
 import { appendPastFinalBlock, beginPastFinals, completePastFinals, redraftMessages } from "../lib/past-finals-draft.mjs";
 import { applyPlaceholderGuard } from "../lib/prompt-library/placeholder-guard.mjs";
@@ -713,7 +713,7 @@ async function handler(req, res) {
       houseStyle,
       styleChoices: houseStyle,
     });
-    const systemPrompt = [basePromptText, bannedWordsInstruction].filter(Boolean).join("\n\n");
+    const systemPrompt = draftingTextWithoutPlaceholders([basePromptText, bannedWordsInstruction].filter(Boolean).join("\n\n"));
 
     // A5.13 HARD RULE: Prompt must use normalized instructions only. Raw instructions must never reach the model.
     const rewriteWinsLine =
@@ -811,7 +811,10 @@ Return ONLY valid JSON with no markdown or extra text:
 }
 `.trim();
 
-    let prompt = appendContextSourceLine(promptBody, sources);
+    let prompt = draftingTextWithoutPlaceholders(appendContextSourceLine(promptBody, sources));
+    if (outputType === "PRESS_RELEASE") {
+      prompt += "\n\nReturn the headline and the body as separate JSON fields named headline and body. Do not write FOR IMMEDIATE RELEASE in either field. Do not write a bracketed placeholder.";
+    }
     let pastBegun = null;
     let pastReport = null;
     const callPastModel = (args) => callLLM({
@@ -875,7 +878,9 @@ Return ONLY valid JSON with no markdown or extra text:
       const match = raw.match(codeFence);
       if (match) raw = match[1].trim();
       const parsed = safeJsonParse(raw) || {};
-      let draft = typeof parsed.draftText === "string" ? parsed.draftText.trim() : "";
+      const laid = outputType === "PRESS_RELEASE" ? pressModelFields(parsed) : "";
+      if (outputType === "PRESS_RELEASE" && !laid) console.error("[rewrite] press release did not return a headline and a body");
+      let draft = laid || (typeof parsed.draftText === "string" ? parsed.draftText.trim() : "");
       const used = extractSourcesUsedRows(draft, sources);
       const splitDraft = splitMethodologyOutput(stripSourcesUsedBlock(draft));
       draft = applyDraftHouseStyle(splitDraft.commentary, houseOpts);
@@ -924,6 +929,7 @@ Return ONLY valid JSON with no markdown or extra text:
             block,
             failures,
             instruction: rewriteInstructions,
+            press: outputType === "PRESS_RELEASE",
           })[1].content);
           return again.finalDraftText;
         },
@@ -978,8 +984,6 @@ Return ONLY valid JSON with no markdown or extra text:
       });
       return res.status(500).json({ ok: false, error: "Rewrite produced empty draftText" });
     }
-
-    if (outputType === "PRESS_RELEASE") finalDraftText = separatePressReleaseHeadline(finalDraftText);
 
     const guarded = applyPlaceholderGuard(finalDraftText, text, "Rewrite");
     if (!guarded.accepted) {

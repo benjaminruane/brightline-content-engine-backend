@@ -110,7 +110,7 @@ function buildAdaptOptionalGuidance(targetOutputType, quoteAttribution, linkedIn
         lines.push(`Use this exact quote text: ${JSON.stringify(quote)}`);
       } else {
         lines.push(
-          "No quote text was provided; use the bracketed QUOTE placeholder from the structural guidance (with the given speaker name and title) instead of inventing a quote."
+          "No quote text was provided. Do not invent a quote and do not write a placeholder."
         );
       }
     }

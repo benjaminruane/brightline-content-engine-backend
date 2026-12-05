@@ -1,89 +1,75 @@
-# B660f result
+# B660g five-case result
 
-Pipeline stamp before and after: `15bdc8f6610b659e`. Unchanged. Example reviews were not regenerated.
+Pipeline stamp: `15bdc8f6610b659e`. Cache ON. No Review. One round. USD 0.118633 of a USD 0.12 cap. No second round.
 
-Cache ON. No Review. Cap USD 0.12. Recorded route sum USD 0.079468. Not crossed.
+## Harrow, 14832 ms, USD 0.024728
 
-Round 1 ran all five cases (USD 0.069864) and is in `live-attempt-1.json`. Harrow failed that round. Round 2 ran Harrow only (USD 0.009604) and is in `live.json`. The other four drafts are round 1. No further round was run.
+Check found failures. Redraft ran.
 
-## Harrow (round 2, 9110 ms, USD 0.009604)
-
-Check: none. Redraft: no.
+Failures named the description "is a growth-focused private equity fund".
 
 Draft:
 
-In the third quarter of 2026, Harrow Peak Growth Fund II's valuation fell 4.8%. The fund is a growth equity fund. The decline was mainly due to a markdown at portfolio company Calder Systems after a delayed product launch. Net IRR since inception was 12.3%. No new investments were made in the quarter, and no distributions were paid. Meridal Foods, another portfolio company, continued to trade in line with plan.
+The valuation of Harrow Peak Growth Fund II declined 4.8% in the third quarter of 2026. Net asset value fell to EUR 392 million in the quarter, mainly due to a markdown at portfolio company Calder Systems after a delayed product launch. Net IRR since inception was 12.3%. No new investments were made in the quarter. No distributions were paid in the quarter. Portfolio company Meridal Foods continued to trade in line with plan.
 
-Panel:
+Panel: Only the order of topics was taken from your Harrow Peak Growth Fund II reporting commentary (Final, 30 June 2026), because the news runs the other way.
 
-Only the order of topics was taken from your Harrow Peak Growth Fund II reporting commentary (Final, 30 June 2026), because the news runs the other way.
+The description "is a" is gone. The redraft stated the resulting EUR 392 million, and it says "portfolio company", which today's sources do not state.
 
-Marks: none.
+## Norvane, 12164 ms, USD 0.024588
 
-The draft adds "The fund is a growth equity fund.", "portfolio company", and "another portfolio company". Today's sources do not state those words. The check did not name them, so no redraft ran.
+Check found a failure. Redraft ran.
 
-## Norvane (round 1, 8145 ms, USD 0.015463)
-
-Check: none. Redraft: no.
+The check called the news sentence unsupported.
 
 Draft:
 
 Dear Investors,
 
-In the third quarter of 2026, Norvane Health was revalued upward by 7%. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.
+Norvane Health was revalued upward by 7% to EUR 62 million in the third quarter of 2026. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.
 
 The valuation uplift reflects EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period.
 
 Norvane Health opened four new clinics in the quarter and now operates 68 clinics.
 
-Panel:
+The description is present once and marked. The redraft added the resulting EUR 62 million.
 
-This Norvane Health investor letter guided the structure and tone, and one sentence describing the company's outpatient physiotherapy focus was carried over and is marked for the writer to check.
+## Norvane rewrite, 16716 ms, USD 0.029802
 
-Mark:
-
-'a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.' comes from your Norvane Health investor letter (Final, 30 June 2026), not today's sources. Check it is still accurate, or add a source that backs it.
-
-## Norvane rewrite (round 1, 9939 ms, USD 0.020150)
-
-Check: none. Redraft: no.
+Check found failures, including a demand for the EUR 62 million and a date-rule flag on the period sentence. The redraft came back empty, so the draft did not change.
 
 Draft:
 
 Dear Investors,
 
-In the third quarter of 2026, Norvane Health was revalued upward by 7%. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.
+Norvane Health was revalued upward by 7% in the third quarter of 2026. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.
 
 The valuation uplift reflects EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period.
 
 Norvane Health opened four new clinics in the quarter and now operates 68 clinics.
 
-Panel:
+The clinic count is last. Patient volumes stayed. The description is present once and marked. No resulting amount.
 
-Your Norvane Health investor letter (Final, 30 June 2026) was followed, and a sentence from it was carried over and is marked for you to check.
+## Brightwell press release, 10075 ms, USD 0.018738
 
-Mark: the same physiotherapy sentence as the Norvane draft. The clinic count is last. Patient volumes stayed.
-
-## Brightwell press release (round 1, 3260 ms, USD 0.009308)
-
-Check: none. Redraft: no. No past text. No panel.
+Check found failures. Redraft ran. No past text. No panel.
 
 Draft:
 
-FOR IMMEDIATE RELEASE
+Halden Group Announces EUR 35 Million Investment in Brightwell Dental In December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland.
 
-Halden Group Announces Investment In Brightwell Dental In December 2026,
+Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive.
 
-Halden Group announced an investment in Brightwell Dental. Halden Group agreed to invest in Brightwell Dental, a network of 48 dental practices in Ireland. Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive. [QUOTE: Insert quote from [Speaker Name], [Title]] [BOILERPLATE: About [Firm Name]]
+EUR 35 million is stated. There is no placeholder. The headline is not on its own line, and there is no FOR IMMEDIATE RELEASE line. The investment is stated in the headline and again in the first sentence.
 
-The headline is on its own line. The draft does not state the EUR 35 million. It adds a quote placeholder and a boilerplate placeholder. No Shopify sentence.
+## Lindqvist exit, 10965 ms, USD 0.020777
 
-## Lindqvist exit (round 1, 4740 ms, USD 0.008203)
-
-Check: none. Redraft: no. No past text. No panel.
+Check found failures, including the changed term "gross primary returns" and, wrongly, resulting-amount flags on 2.1x and 17%. Redraft ran. No past text. No panel.
 
 Draft:
 
-In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion. Lindqvist Marine is a Swedish manufacturer of electric outboard motors. The exit generated gross primary returns of 2.1x cost and 17% IRR over a four-year holding period. During the holding period revenue tripled, and the company opened a production site in Poland.
+In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine, a Swedish manufacturer of electric outboard motors, to Arlo Propulsion, a strategic buyer.
 
-The sale leads. The description is stated once. The draft does not say "a strategic buyer".
+The exit lifted Halden Group's gross multiple and gross IRR over a four-year holding period, during which revenue tripled and the company opened a production site in Poland.
+
+The sale opens with In November 2026. The buyer is a strategic buyer. The description is stated once. The redraft dropped "gross multiple of 2.1x" and 17%.

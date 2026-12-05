@@ -177,8 +177,11 @@ function problemsFor(name, draft, leaks, panel) {
   }
   if (name === "press") {
     if (!/invest/i.test(body)) problems.push("the news does not lead");
+    if (!/EUR 35 million/.test(text)) problems.push("drops EUR 35 million");
+    if (/announced an investment/i.test(text) && /agreed to invest/i.test(text)) problems.push("says the investment twice");
+    if (/\[(?:QUOTE|BOILERPLATE|City|Speaker Name|Firm Name)/.test(text)) problems.push("contains a placeholder");
     const headline = text.split("\n").find((line) => /Announces/i.test(line)) || "";
-    if (!headline || /has agreed|agreed to invest/i.test(headline)) problems.push("the headline is not on its own line");
+    if (!headline || /has agreed|agreed to invest/i.test(headline) || /,\s*$/.test(headline)) problems.push("the headline is not on its own line");
     if (/USD per month|USD million/i.test(text)) problems.push("a stripped figure sentence remains");
     if ((panel || []).some((line) => /linkedin/i.test(line) && !/LinkedIn/.test(line))) problems.push("the output type is not capitalised");
   }
@@ -190,6 +193,9 @@ function problemsFor(name, draft, leaks, panel) {
     if (!/\bsale\b/i.test(text) || !/Arlo Propulsion/i.test(text)) problems.push("the sale does not lead");
     const described = text.match(/Swedish manufacturer of electric outboard motors/gi) || [];
     if (described.length !== 1) problems.push("the description is not stated once");
+    if (!/gross multiple of 2\.1x/i.test(text)) problems.push("does not say gross multiple of 2.1x");
+    if (!/strategic buyer/i.test(text)) problems.push("drops the strategic buyer");
+    if (/gross primary returns/i.test(text)) problems.push("says gross primary returns");
     if (!/2\.1/.test(text)) problems.push("drops the multiple");
     if (!/17%/.test(text)) problems.push("drops the IRR");
     if (!/tripled|production site in Poland/i.test(text)) problems.push("drops a holding-period fact");

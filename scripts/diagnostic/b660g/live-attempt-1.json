@@ -1,0 +1,746 @@
+{
+  "spentUsd": 0.055612,
+  "capUsd": 0.06,
+  "runs": [
+    {
+      "name": "dropped-figure",
+      "pass": true,
+      "ms": 6864,
+      "checks": [
+        {
+          "code": "missing_source_fact",
+          "which": "The investment amount is EUR 35 million."
+        },
+        {
+          "code": "missing_source_fact",
+          "which": "The press release is dated 2 December 2026."
+        },
+        {
+          "code": "unsupported_assertion",
+          "which": "On 2 December 2026, Halden Group has agreed to invest in Brightwell Dental"
+        },
+        {
+          "code": "news_not_first"
+        },
+        {
+          "code": "date_rule"
+        },
+        {
+          "code": "missing_source_fact",
+          "which": "EUR 35 million investment amount"
+        },
+        {
+          "code": "missing_source_fact",
+          "which": "Press release date 2 December 2026"
+        },
+        {
+          "code": "news_not_first",
+          "which": "Opening sentence after the headline does not state the investment news using only supported facts."
+        },
+        {
+          "code": "date_rule",
+          "which": "Opening transaction sentence does not begin with \"In\" and the month and year."
+        }
+      ],
+      "draft": "FOR IMMEDIATE RELEASE\n\nHalden Group Announces Investment In Brightwell Dental\n\nOn 2 December 2026, Halden Group has agreed to invest in Brightwell Dental, a network of 48 dental practices in Ireland. Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive.",
+      "raw": {
+        "pass": false,
+        "lookAt": "The sentence that reads \"On 2 December 2026, Halden Group has agreed to invest in Brightwell Dental, a network of 48 dental practices in Ireland.\" borrows the date from today's sources but adds the specific agreement date and phrasing, which today's sources do not state.",
+        "reasons": [
+          "Add the EUR 35 million investment amount stated in today's sources.",
+          "Remove or rephrase the specific date and agreement wording so it does not assert a transaction date that today's sources do not state.",
+          "Ensure the opening sentence after the headline states the news using only facts from today's sources."
+        ],
+        "facts": [
+          {
+            "fact": "Halden Group announces an investment in Brightwell Dental.",
+            "present": true,
+            "cut": false
+          },
+          {
+            "fact": "The investment amount is EUR 35 million.",
+            "present": false,
+            "cut": false
+          },
+          {
+            "fact": "Brightwell Dental is a network of 48 dental practices in Ireland.",
+            "present": true,
+            "cut": false
+          },
+          {
+            "fact": "Brightwell Dental will use the capital to acquire further practices.",
+            "present": true,
+            "cut": false
+          },
+          {
+            "fact": "Brightwell Dental will use the capital to invest in digital imaging.",
+            "present": true,
+            "cut": false
+          },
+          {
+            "fact": "Founder Aoife Brennan remains chief executive.",
+            "present": true,
+            "cut": false
+          },
+          {
+            "fact": "The press release is dated 2 December 2026.",
+            "present": false,
+            "cut": false
+          }
+        ],
+        "sentences": [
+          {
+            "sentence": "On 2 December 2026, Halden Group has agreed to invest in Brightwell Dental, a network of 48 dental practices in Ireland.",
+            "support": "unsupported",
+            "words": "On 2 December 2026, Halden Group has agreed to invest in Brightwell Dental"
+          },
+          {
+            "sentence": "Brightwell Dental will use the capital to acquire further practices and invest in digital imaging.",
+            "support": "sources",
+            "words": ""
+          },
+          {
+            "sentence": "Founder Aoife Brennan remains chief executive.",
+            "support": "sources",
+            "words": ""
+          }
+        ],
+        "repeats": [],
+        "resultingAmounts": [],
+        "newsNotFirst": true,
+        "dateRuleBroken": true,
+        "instructionMisses": [],
+        "failures": [
+          {
+            "code": "missing_source_fact",
+            "which": "EUR 35 million investment amount"
+          },
+          {
+            "code": "missing_source_fact",
+            "which": "Press release date 2 December 2026"
+          },
+          {
+            "code": "unsupported_assertion",
+            "which": "On 2 December 2026, Halden Group has agreed to invest in Brightwell Dental"
+          },
+          {
+            "code": "news_not_first",
+            "which": "Opening sentence after the headline does not state the investment news using only supported facts."
+          },
+          {
+            "code": "date_rule",
+            "which": "Opening transaction sentence does not begin with \"In\" and the month and year."
+          }
+        ],
+        "carried": [],
+        "methodologySection": "The draft closely follows today's sources for Brightwell Dental's business, use of capital, and leadership, but omits the EUR 35 million figure and adds an unsupported dated agreement phrase.",
+        "finals": []
+      }
+    },
+    {
+      "name": "invented",
+      "pass": true,
+      "ms": 4953,
+      "checks": [
+        {
+          "code": "missing_source_fact",
+          "which": "As at 30 September 2026, Harrow Peak Growth Fund II net asset value fell 4.8% in the quarter to EUR 392 million."
+        },
+        {
+          "code": "unsupported_assertion",
+          "which": "is a growth equity fund"
+        },
+        {
+          "code": "date_rule"
+        },
+        {
+          "code": "date_rule",
+          "which": "In the third quarter of 2026, Harrow Peak Growth Fund II's valuation fell 4.8%."
+        },
+        {
+          "code": "missing_source_fact",
+          "which": "Net asset value fell to EUR 392 million in the quarter."
+        },
+        {
+          "code": "unsupported_assertion",
+          "which": "The fund is a growth equity fund."
+        }
+      ],
+      "draft": "In the third quarter of 2026, Harrow Peak Growth Fund II's valuation fell 4.8%. The fund is a growth equity fund. The decline was mainly due to a markdown at Calder Systems after a delayed product launch. Net IRR since inception was 12.3%. No new investments were made in the quarter, and no distributions were paid. Meridal Foods continued to trade in line with plan.",
+      "raw": {
+        "pass": false,
+        "lookAt": "The sentence that says \"The fund is a growth equity fund.\" comes from no past text about this investment and today's sources do not support that description of Harrow Peak Growth Fund II.",
+        "reasons": [
+          "Add that net asset value fell to EUR 392 million in the quarter.",
+          "Remove the unsupported description that the fund is a growth equity fund."
+        ],
+        "facts": [
+          {
+            "fact": "As at 30 September 2026, Harrow Peak Growth Fund II net asset value fell 4.8% in the quarter to EUR 392 million.",
+            "present": false,
+            "cut": false
+          },
+          {
+            "fact": "The fall in net asset value was mainly due to a markdown at Calder Systems after a delayed product launch.",
+            "present": true,
+            "cut": false
+          },
+          {
+            "fact": "Net IRR since inception was 12.3%.",
+            "present": true,
+            "cut": false
+          },
+          {
+            "fact": "No new investments were made in the quarter.",
+            "present": true,
+            "cut": false
+          },
+          {
+            "fact": "No distributions were paid in the quarter.",
+            "present": true,
+            "cut": false
+          },
+          {
+            "fact": "Meridal Foods continued to trade in line with plan.",
+            "present": true,
+            "cut": false
+          }
+        ],
+        "sentences": [
+          {
+            "sentence": "In the third quarter of 2026, Harrow Peak Growth Fund II's valuation fell 4.8%.",
+            "support": "sources",
+            "words": ""
+          },
+          {
+            "sentence": "The fund is a growth equity fund.",
+            "support": "unsupported",
+            "words": "is a growth equity fund"
+          },
+          {
+            "sentence": "The decline was mainly due to a markdown at Calder Systems after a delayed product launch.",
+            "support": "sources",
+            "words": ""
+          },
+          {
+            "sentence": "Net IRR since inception was 12.3%.",
+            "support": "sources",
+            "words": ""
+          },
+          {
+            "sentence": "No new investments were made in the quarter, and no distributions were paid.",
+            "support": "sources",
+            "words": ""
+          },
+          {
+            "sentence": "Meridal Foods continued to trade in line with plan.",
+            "support": "sources",
+            "words": ""
+          }
+        ],
+        "repeats": [],
+        "resultingAmounts": [],
+        "newsNotFirst": false,
+        "dateRuleBroken": true,
+        "instructionMisses": [],
+        "failures": [
+          {
+            "code": "date_rule",
+            "which": "In the third quarter of 2026, Harrow Peak Growth Fund II's valuation fell 4.8%."
+          },
+          {
+            "code": "missing_source_fact",
+            "which": "Net asset value fell to EUR 392 million in the quarter."
+          },
+          {
+            "code": "unsupported_assertion",
+            "which": "The fund is a growth equity fund."
+          }
+        ],
+        "carried": [],
+        "methodologySection": "The draft follows the past text’s order of topics and keeps all quarterly performance points from today’s sources, but omits the EUR 392 million net asset value and adds an unsupported fund description.",
+        "finals": [
+          {
+            "reviewId": "harrow",
+            "explanation": "This text guided the order of performance, portfolio, and IRR commentary, but no sentences were carried over directly from the Harrow reporting commentary text."
+          }
+        ]
+      }
+    },
+    {
+      "name": "repeat",
+      "pass": true,
+      "ms": 6450,
+      "checks": [
+        {
+          "code": "unsupported_assertion",
+          "which": "has agreed to invest EUR 35 million"
+        },
+        {
+          "code": "repeated_information",
+          "which": "Both sentences announce Halden Group's investment in Brightwell Dental."
+        },
+        {
+          "code": "resulting_amount_shown",
+          "which": "EUR 35 million"
+        }
+      ],
+      "draft": "FOR IMMEDIATE RELEASE\n\nHalden Group Announces Investment In Brightwell Dental\n\nOn 2 December 2026, Halden Group has agreed to invest EUR 35 million in Brightwell Dental, a network of 48 dental practices in Ireland. Halden Group announced an investment in Brightwell Dental. Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive.",
+      "raw": {
+        "pass": false,
+        "lookAt": "The sentence that reads \"On 2 December 2026, Halden Group has agreed to invest EUR 35 million in Brightwell Dental, a network of 48 dental practices in Ireland.\" repeats the investment announcement and includes the resulting amount, which today's sources do not require to be restated under the movement-only rule.",
+        "reasons": [
+          "Remove the repeated announcement of the investment so the news is stated only once.",
+          "Remove the explicit EUR 35 million amount to comply with the movement-only rule on resulting values."
+        ],
+        "facts": [
+          {
+            "fact": "On 2 December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental.",
+            "present": true,
+            "cut": false
+          },
+          {
+            "fact": "Brightwell Dental is a network of 48 dental practices in Ireland.",
+            "present": true,
+            "cut": false
+          },
+          {
+            "fact": "Brightwell Dental will use the capital to acquire further practices.",
+            "present": true,
+            "cut": false
+          },
+          {
+            "fact": "Brightwell Dental will use the capital to invest in digital imaging.",
+            "present": true,
+            "cut": false
+          },
+          {
+            "fact": "Founder Aoife Brennan remains chief executive of Brightwell Dental.",
+            "present": true,
+            "cut": false
+          }
+        ],
+        "sentences": [
+          {
+            "sentence": "On 2 December 2026, Halden Group has agreed to invest EUR 35 million in Brightwell Dental, a network of 48 dental practices in Ireland.",
+            "support": "unsupported",
+            "words": "has agreed to invest EUR 35 million"
+          },
+          {
+            "sentence": "Halden Group announced an investment in Brightwell Dental.",
+            "support": "sources",
+            "words": ""
+          },
+          {
+            "sentence": "Brightwell Dental will use the capital to acquire further practices and invest in digital imaging.",
+            "support": "sources",
+            "words": ""
+          },
+          {
+            "sentence": "Founder Aoife Brennan remains chief executive.",
+            "support": "sources",
+            "words": ""
+          }
+        ],
+        "repeats": [
+          {
+            "sentence1": "On 2 December 2026, Halden Group has agreed to invest EUR 35 million in Brightwell Dental, a network of 48 dental practices in Ireland.",
+            "sentence2": "Halden Group announced an investment in Brightwell Dental.",
+            "which": "Both sentences announce Halden Group's investment in Brightwell Dental."
+          }
+        ],
+        "resultingAmounts": [
+          "EUR 35 million"
+        ],
+        "newsNotFirst": false,
+        "dateRuleBroken": false,
+        "instructionMisses": [],
+        "failures": [
+          {
+            "code": "unsupported_assertion",
+            "which": "has agreed to invest EUR 35 million"
+          },
+          {
+            "code": "repeated_information",
+            "which": "Both sentences announce Halden Group's investment in Brightwell Dental."
+          },
+          {
+            "code": "resulting_amount_shown",
+            "which": "EUR 35 million"
+          }
+        ],
+        "carried": [],
+        "methodologySection": "The draft follows a standard press release structure and keeps all facts from today's sources. It repeats the investment announcement and includes the EUR 35 million amount, which is flagged for movement-only style.",
+        "finals": [
+          {
+            "reviewId": "Press release, 2 December 2026, Halden Group announces a EUR 35 million investment in Brightwell Dental",
+            "explanation": "This text provided the facts on the investment, Brightwell Dental's network and plans, and Aoife Brennan's role, which the draft restated in similar wording."
+          }
+        ]
+      }
+    },
+    {
+      "name": "resulting-amount",
+      "pass": true,
+      "ms": 5303,
+      "checks": [
+        {
+          "code": "unsupported_assertion",
+          "which": "to EUR 392 million"
+        },
+        {
+          "code": "resulting_amount_shown",
+          "which": "EUR 392 million"
+        },
+        {
+          "code": "instruction_not_followed",
+          "which": "House style requires movement only, but the draft states the resulting value \"to EUR 392 million\"."
+        },
+        {
+          "code": "instruction_not_followed",
+          "which": "House style resulting values: movement only."
+        }
+      ],
+      "draft": "In the third quarter of 2026, Harrow Peak Growth Fund II's valuation fell 4.8% to EUR 392 million. The decline was mainly due to a markdown at Calder Systems after a delayed product launch. Net IRR since inception was 12.3%. No new investments were made in the quarter, and no distributions were paid. Meridal Foods continued to trade in line with plan.",
+      "raw": {
+        "pass": false,
+        "lookAt": "The sentence \"In the third quarter of 2026, Harrow Peak Growth Fund II's valuation fell 4.8% to EUR 392 million.\" includes the words \"to EUR 392 million\" from no past text, and today's sources do not support stating this resulting value under the movement-only rule.",
+        "reasons": [
+          "Remove resulting values such as \"to EUR 392 million\" so the draft follows the movement-only instruction."
+        ],
+        "facts": [
+          {
+            "fact": "As at 30 September 2026, Harrow Peak Growth Fund II net asset value fell 4.8% in the quarter to EUR 392 million.",
+            "present": true,
+            "cut": false
+          },
+          {
+            "fact": "The fall in net asset value was mainly due to a markdown at Calder Systems after a delayed product launch.",
+            "present": true,
+            "cut": false
+          },
+          {
+            "fact": "Net IRR since inception was 12.3%.",
+            "present": true,
+            "cut": false
+          },
+          {
+            "fact": "No new investments were made in the quarter.",
+            "present": true,
+            "cut": false
+          },
+          {
+            "fact": "No distributions were paid in the quarter.",
+            "present": true,
+            "cut": false
+          },
+          {
+            "fact": "Meridal Foods continued to trade in line with plan.",
+            "present": true,
+            "cut": false
+          }
+        ],
+        "sentences": [
+          {
+            "sentence": "In the third quarter of 2026, Harrow Peak Growth Fund II's valuation fell 4.8% to EUR 392 million.",
+            "support": "unsupported",
+            "words": "to EUR 392 million"
+          },
+          {
+            "sentence": "The decline was mainly due to a markdown at Calder Systems after a delayed product launch.",
+            "support": "sources",
+            "words": ""
+          },
+          {
+            "sentence": "Net IRR since inception was 12.3%.",
+            "support": "sources",
+            "words": ""
+          },
+          {
+            "sentence": "No new investments were made in the quarter, and no distributions were paid.",
+            "support": "sources",
+            "words": ""
+          },
+          {
+            "sentence": "Meridal Foods continued to trade in line with plan.",
+            "support": "sources",
+            "words": ""
+          }
+        ],
+        "repeats": [],
+        "resultingAmounts": [
+          "EUR 392 million"
+        ],
+        "newsNotFirst": false,
+        "dateRuleBroken": false,
+        "instructionMisses": [
+          "House style requires movement only, but the draft states the resulting value \"to EUR 392 million\"."
+        ],
+        "failures": [
+          {
+            "code": "resulting_amount_shown",
+            "which": "EUR 392 million"
+          },
+          {
+            "code": "unsupported_assertion",
+            "which": "to EUR 392 million"
+          },
+          {
+            "code": "instruction_not_followed",
+            "which": "House style resulting values: movement only."
+          }
+        ],
+        "carried": [],
+        "methodologySection": "The draft closely follows today's sources for performance, activity, and portfolio commentary, but it adds the resulting net asset value figure, which conflicts with the movement-only house style and is marked.",
+        "finals": []
+      }
+    },
+    {
+      "name": "changed-term",
+      "pass": true,
+      "ms": 5474,
+      "checks": [
+        {
+          "code": "unsupported_assertion",
+          "which": "gross primary returns of 2.1x cost"
+        },
+        {
+          "code": "resulting_amount_shown",
+          "which": "2.1x cost"
+        },
+        {
+          "code": "resulting_amount_shown",
+          "which": "17%"
+        },
+        {
+          "code": "unsupported_assertion",
+          "which": "The phrase \"gross primary returns of 2.1x cost\" changes the source term \"gross multiple of 2.1x\"."
+        },
+        {
+          "code": "resulting_amount_shown",
+          "which": "The draft states resulting values \"2.1x cost\" and \"17%\" despite the movement-only rule for resulting values."
+        }
+      ],
+      "draft": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion, a strategic buyer. Lindqvist Marine is a Swedish manufacturer of electric outboard motors. The exit generated gross primary returns of 2.1x cost and a gross IRR of 17% over a four-year holding period. During the holding period revenue tripled, and the company opened a production site in Poland.",
+      "raw": {
+        "pass": false,
+        "lookAt": "The sentence that says \"The exit generated gross primary returns of 2.1x cost and a gross IRR of 17% over a four-year holding period.\" uses the unsupported term \"gross primary returns\" for a figure that today's sources describe as a gross multiple, and today's sources do not support that wording.",
+        "reasons": [
+          "Replace \"gross primary returns\" with the term \"gross multiple\" that today's sources use for the 2.1x figure.",
+          "Remove or rephrase any resulting value figures (2.1x and 17%) to comply with the movement-only rule for resulting values, while still stating that the exit generated a positive return."
+        ],
+        "facts": [
+          {
+            "fact": "In November 2026 Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion, a strategic buyer.",
+            "present": true,
+            "cut": false
+          },
+          {
+            "fact": "Lindqvist Marine is a Swedish manufacturer of electric outboard motors.",
+            "present": true,
+            "cut": false
+          },
+          {
+            "fact": "The exit generated a gross multiple of 2.1x.",
+            "present": true,
+            "cut": false
+          },
+          {
+            "fact": "The exit generated a gross IRR of 17%.",
+            "present": true,
+            "cut": false
+          },
+          {
+            "fact": "The holding period was four years.",
+            "present": true,
+            "cut": false
+          },
+          {
+            "fact": "During the holding period revenue tripled.",
+            "present": true,
+            "cut": false
+          },
+          {
+            "fact": "During the holding period the company opened a production site in Poland.",
+            "present": true,
+            "cut": false
+          }
+        ],
+        "sentences": [
+          {
+            "sentence": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion, a strategic buyer.",
+            "support": "sources",
+            "words": ""
+          },
+          {
+            "sentence": "Lindqvist Marine is a Swedish manufacturer of electric outboard motors.",
+            "support": "sources",
+            "words": ""
+          },
+          {
+            "sentence": "The exit generated gross primary returns of 2.1x cost and a gross IRR of 17% over a four-year holding period.",
+            "support": "unsupported",
+            "words": "gross primary returns of 2.1x cost"
+          },
+          {
+            "sentence": "During the holding period revenue tripled, and the company opened a production site in Poland.",
+            "support": "sources",
+            "words": ""
+          }
+        ],
+        "repeats": [],
+        "resultingAmounts": [
+          "2.1x cost",
+          "17%"
+        ],
+        "newsNotFirst": false,
+        "dateRuleBroken": false,
+        "instructionMisses": [],
+        "failures": [
+          {
+            "code": "unsupported_assertion",
+            "which": "The phrase \"gross primary returns of 2.1x cost\" changes the source term \"gross multiple of 2.1x\"."
+          },
+          {
+            "code": "resulting_amount_shown",
+            "which": "The draft states resulting values \"2.1x cost\" and \"17%\" despite the movement-only rule for resulting values."
+          }
+        ],
+        "carried": [],
+        "methodologySection": "The draft closely follows today's sources for the transaction description, performance metrics, and operational developments, but it introduces one unsupported return term and includes resulting value figures contrary to the movement-only rule.",
+        "finals": [
+          {
+            "reviewId": "Exit memo, 20 November 2026",
+            "explanation": "This text guided the description of the November 2026 exit, Lindqvist Marine’s business, the performance metrics, and the operational changes during the holding period."
+          }
+        ]
+      }
+    },
+    {
+      "name": "clean",
+      "pass": false,
+      "ms": 5869,
+      "checks": [
+        {
+          "code": "missing_source_fact",
+          "which": "As at 30 September 2026, Norvane Health's valuation is EUR 62 million."
+        },
+        {
+          "code": "unsupported_assertion",
+          "which": "a provider of outpatient physiotherapy clinics in the Netherlands and Belgium"
+        },
+        {
+          "code": "date_rule"
+        },
+        {
+          "code": "missing_source_fact",
+          "which": "The resulting valuation amount of EUR 62 million is not stated in the draft."
+        },
+        {
+          "code": "unsupported_assertion",
+          "which": "Norvane Health is described as \"a provider of outpatient physiotherapy clinics in the Netherlands and Belgium\" without support from today's sources."
+        },
+        {
+          "code": "date_rule",
+          "which": "The opening sentence does not start with \"In\" followed by the month and year (for example, \"In September 2026\")."
+        }
+      ],
+      "draft": "Dear Investors,\n\nIn the third quarter of 2026, Norvane Health was revalued upward by 7%. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\n\nThe valuation uplift reflects EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period.\n\nNorvane Health opened four new clinics in the quarter and now operates 68 clinics.",
+      "raw": {
+        "pass": false,
+        "lookAt": "The sentence \"Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\" comes from the norvane text, and today's sources do not state what kind of company Norvane Health is or where it operates.",
+        "reasons": [
+          "Add the resulting valuation amount of EUR 62 million to the draft, as stated in today's sources.",
+          "Remove or rephrase the unsupported description of Norvane Health as a provider of outpatient physiotherapy clinics in the Netherlands and Belgium, since today's sources do not state this.",
+          "Ensure the opening sentence includes both the 7% uplift and the resulting valuation amount, keeping the news first."
+        ],
+        "facts": [
+          {
+            "fact": "As at 30 September 2026, Norvane Health was revalued upward by 7%.",
+            "present": true,
+            "cut": false
+          },
+          {
+            "fact": "As at 30 September 2026, Norvane Health's valuation is EUR 62 million.",
+            "present": false,
+            "cut": false
+          },
+          {
+            "fact": "The valuation uplift reflects EBITDA growth of 12% year on year.",
+            "present": true,
+            "cut": false
+          },
+          {
+            "fact": "Norvane Health opened four new clinics in the quarter.",
+            "present": true,
+            "cut": false
+          },
+          {
+            "fact": "Norvane Health now operates 68 clinics.",
+            "present": true,
+            "cut": false
+          },
+          {
+            "fact": "Patient volumes rose 10% year on year.",
+            "present": true,
+            "cut": false
+          }
+        ],
+        "sentences": [
+          {
+            "sentence": "In the third quarter of 2026, Norvane Health was revalued upward by 7%.",
+            "support": "sources",
+            "words": ""
+          },
+          {
+            "sentence": "Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.",
+            "support": "unsupported",
+            "words": "a provider of outpatient physiotherapy clinics in the Netherlands and Belgium"
+          },
+          {
+            "sentence": "The valuation uplift reflects EBITDA growth of 12% year on year.",
+            "support": "sources",
+            "words": ""
+          },
+          {
+            "sentence": "Patient volumes rose 10% year on year in the same period.",
+            "support": "sources",
+            "words": ""
+          },
+          {
+            "sentence": "Norvane Health opened four new clinics in the quarter and now operates 68 clinics.",
+            "support": "sources",
+            "words": ""
+          }
+        ],
+        "repeats": [],
+        "resultingAmounts": [],
+        "newsNotFirst": false,
+        "dateRuleBroken": true,
+        "instructionMisses": [],
+        "failures": [
+          {
+            "code": "missing_source_fact",
+            "which": "The resulting valuation amount of EUR 62 million is not stated in the draft."
+          },
+          {
+            "code": "unsupported_assertion",
+            "which": "Norvane Health is described as \"a provider of outpatient physiotherapy clinics in the Netherlands and Belgium\" without support from today's sources."
+          },
+          {
+            "code": "date_rule",
+            "which": "The opening sentence does not start with \"In\" followed by the month and year (for example, \"In September 2026\")."
+          }
+        ],
+        "carried": [],
+        "methodologySection": "The draft follows the prior Norvane investor letter for structure and tone, keeps all supported performance metrics, and adds one unsupported company description that should be removed or sourced. The resulting valuation is missing.",
+        "finals": [
+          {
+            "reviewId": "norvane",
+            "explanation": "This investor letter text guided the structure and phrasing; its company description sentence was echoed in the draft but is unsupported by today's sources and is marked for removal."
+          }
+        ]
+      }
+    }
+  ]
+}
