@@ -113,7 +113,7 @@ test("past finals sit below the writer's instructions and the writing rules", ()
   assert.match(next, /writer's instructions/);
   assert.match(next, /writing rules/);
   assert.match(next, /order of topics only/);
-  assert.match(next, /must come from today's sources/);
+  assert.match(next, /must rest on today's sources/);
 });
 
 test("leak check flags a past-final detail that today's sources do not have", () => {
