@@ -1,0 +1,46 @@
+{
+  "capUsd": 0.06,
+  "spentUsd": 0.024308,
+  "roundSpentUsd": 0.024308,
+  "round": 1,
+  "cacheOn": true,
+  "runs": [
+    {
+      "name": "harrow",
+      "status": 200,
+      "error": "",
+      "costUsd": 0.012351,
+      "runningUsd": 0.012351,
+      "ms": 8630,
+      "draft": "In the third quarter of 2026, Harrow Peak Growth Fund II's valuation fell 4.8%. The decline was mainly driven by a markdown at portfolio company Calder Systems after a delayed product launch. Net IRR since inception was 12.3%. No new investments were made in the quarter, and no distributions were paid. Meridal Foods, another portfolio company, continued to trade in line with plan.",
+      "panel": [
+        "This text guided the sequence of performance, drivers, activity, and outlook, while the draft's numbers and events were updated to match today's sources and no sentences were carried over."
+      ],
+      "leaks": [],
+      "senseLine": "",
+      "methodologyNote": "This commentary was created from scratch using the restricted quarterly report as the sole source. It follows the requested structure by leading with the valuation move, then explaining the main driver and other portfolio updates. Figures, causes, and nil statements are taken directly from the source, with wording adjusted for clarity and to align with the style guide, including the instruction not to restate the landing valuation level.\n\nThe draft follows your Harrow Peak Growth Fund II reporting commentary (Final, 30 June 2026).",
+      "problems": []
+    },
+    {
+      "name": "norvane",
+      "status": 200,
+      "error": "",
+      "costUsd": 0.011957,
+      "runningUsd": 0.024308,
+      "ms": 7749,
+      "draft": "Dear Investors,\n\nIn the third quarter of 2026, Norvane Health was revalued upward by 7%. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium. The higher valuation reflects EBITDA growth of 12% year on year. Norvane Health opened four new clinics in the quarter and now operates 68 clinics. Patient volumes rose 10% year on year.",
+      "panel": [
+        "Your Norvane Health investor letter (Final, 30 June 2026) was followed, and a sentence from it was carried over and is marked for you to check."
+      ],
+      "leaks": [
+        {
+          "phrase": "a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.",
+          "message": "'a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.' comes from your Norvane Health investor letter (Final, 30 June 2026), not today's sources. Check it is still accurate, or add a source that backs it."
+        }
+      ],
+      "senseLine": "",
+      "methodologyNote": "This draft synthesizes the provided Norvane Health valuation memo as at 30 September 2026, applying the specified investor-letter tone and structure. It focuses on the direction and size of the valuation move, and the operational metrics the source links to that move, while omitting unstated context, outlook, or qualitative judgments. The wording follows the house style on periods, figures, and terminology, and respects the 300-word ceiling.\n\nThe draft follows your Norvane Health investor letter (Final, 30 June 2026).",
+      "problems": []
+    }
+  ]
+}
