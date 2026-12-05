@@ -417,6 +417,8 @@ async function handler(req, res) {
       {
         dealStatus: pipelineOptions.dealStatus ?? body?.dealStatus ?? null,
         reviewOptions: effectiveReviewOptions,
+        visibility: body?.visibility || pipelineOptions.requiredVersion || null,
+        houseStyle: body?.houseStyle || null,
       },
     );
     for (let i = 0; i < statements.length; i += 1) {

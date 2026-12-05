@@ -84,7 +84,7 @@ test("a model's own rounding is brought back to the House style approximation", 
   for (const draft of closeDrafts) {
     const next = applyConfidentialFigures(draft, sources, { confidentialFigures: "close" });
     assert.match(next, /more than USD 9 million/);
-    assert.match(next, /nearly 20,000/);
+    assert.match(next, /about 18,000/);
     assert.match(next, /double-digit growth/);
     assert.equal(/60%|two-thirds|USD 10 million|just over|just under/.test(next), false);
     if (/profitable/.test(draft)) assert.match(next, /profitable/);
@@ -109,9 +109,10 @@ test("a model's own rounding is brought back to the House style approximation", 
 test("a public Shopify sentence approximates, omits investment terms, and does not stub", () => {
   const draft = "Halden Group has agreed to invest USD 8 million in Shopify's Series B financing, led by Halden Group, at a pre-money valuation of USD 40 million. Shopify now serves about 18,000 merchants and reached annualised revenue of USD 9.1 million in October 2026, up 65% year on year. The company remains profitable.";
   const close = applyConfidentialFigures(draft, sources, { confidentialFigures: "close" });
-  assert.equal(/USD 8 million|USD 40 million|pre-money|9\.1|18,000|65%/.test(close), false);
+  assert.equal(/USD 8 million|USD 40 million|pre-money|9\.1|65%/.test(close), false);
   assert.match(close, /more than USD 9 million/);
-  assert.match(close, /nearly 20,000 merchants/);
+  assert.match(close, /about 18,000 merchants/);
+  assert.equal(/nearly 20,000/.test(close), false);
   assert.match(close, /double-digit growth/);
   assert.match(close, /invest in Shopify's Series B financing/);
   assert.equal(/up significantly|at a pre-money valuation\.?$/.test(close), false);

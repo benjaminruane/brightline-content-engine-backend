@@ -82,7 +82,7 @@ describe("B645 bundle scripts", () => {
     assert.equal(ready.action, "ready");
   });
 
-  test("smoke waits on the newest deployable commit when HEAD only skips", () => {
+  test("smoke requires the pushed HEAD and fails when that commit will not deploy", () => {
     const skipped = deployableSmokeTarget({
       head: "ccccccc",
       commits: [
@@ -91,10 +91,10 @@ describe("B645 bundle scripts", () => {
         { sha: "aaaaaaa", files: ["lib/qc/reading-contract.mjs"] },
       ],
     });
-    assert.equal(skipped.sha, "aaaaaaa");
+    assert.equal(skipped.sha, "ccccccc");
     assert.equal(skipped.head, "ccccccc");
     assert.equal(skipped.skipped, true);
-    assert.equal(skipped.line, "SMOKE target aaaaaaa (HEAD ccccccc has no deployable changes)");
+    assert.equal(skipped.fail, "SMOKE NOT OK /api/health HEAD ccccccc has no deployable changes, so preview will not show it");
 
     const headDeploys = deployableSmokeTarget({
       head: "ddddddd",
@@ -105,6 +105,7 @@ describe("B645 bundle scripts", () => {
     });
     assert.equal(headDeploys.sha, "ddddddd");
     assert.equal(headDeploys.line, "");
+    assert.equal(headDeploys.fail, "");
     assert.equal(headDeploys.skipped, false);
   });
 

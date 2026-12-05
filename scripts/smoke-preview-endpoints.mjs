@@ -58,21 +58,25 @@ export function pathIsDeployable(file) {
 }
 
 /**
- * Newest commit that changes a path the ignore step would deploy.
- * When HEAD is not that commit, line is the sentence smoke prints before it waits.
+ * B657a. Smoke waits for the pushed HEAD. A commit the ignore step will not
+ * build fails at once, naming that HEAD, instead of passing on an older sha.
  */
 export function deployableSmokeTarget({ head, commits } = {}) {
   const list = Array.isArray(commits) ? commits : [];
-  const headSha = String(head || list[0]?.sha || "");
-  const target = list.find((row) => Array.isArray(row?.files) && row.files.some(pathIsDeployable));
-  if (!target || !target.sha) return { sha: "", head: headSha, skipped: false, line: "" };
-  if (target.sha === headSha) return { sha: target.sha, head: headSha, skipped: false, line: "" };
-  return {
-    sha: target.sha,
-    head: headSha,
-    skipped: true,
-    line: `SMOKE target ${target.sha} (HEAD ${headSha} has no deployable changes)`,
-  };
+  const headSha = String(head || "");
+  if (!headSha) return { sha: "", head: "", skipped: false, line: "", fail: "SMOKE NOT OK /api/health no local sha" };
+  const headRow = list.find((row) => row?.sha === headSha);
+  const files = Array.isArray(headRow?.files) ? headRow.files : null;
+  if (files && !files.some(pathIsDeployable)) {
+    return {
+      sha: headSha,
+      head: headSha,
+      skipped: true,
+      line: "",
+      fail: `SMOKE NOT OK /api/health HEAD ${headSha} has no deployable changes, so preview will not show it`,
+    };
+  }
+  return { sha: headSha, head: headSha, skipped: false, line: "", fail: "" };
 }
 
 export function methodFor(rel) {
@@ -189,14 +193,17 @@ async function main() {
     process.exit(1);
   }
   const target = deployableSmokeTarget({ head, commits: recentCommitFiles() });
+  if (target.fail) {
+    process.stdout.write(`${target.fail}\n`);
+    process.exit(1);
+  }
   if (!target.sha) {
     process.stdout.write("SMOKE NOT OK /api/health no deployable commit\n");
     process.exit(1);
   }
-  if (target.line) process.stdout.write(`${target.line}\n`);
   const health = await waitForCommit(base, target.sha);
   if (health.commit !== target.sha) {
-    process.stdout.write(`SMOKE NOT OK /api/health ${health.commit || health.status || "timeout"}\n`);
+    process.stdout.write(`SMOKE NOT OK /api/health preview shows ${health.commit || "no commit"} and HEAD ${target.sha} did not arrive\n`);
     process.exit(1);
   }
   const routes = listSmokeRoutes(ROOT);

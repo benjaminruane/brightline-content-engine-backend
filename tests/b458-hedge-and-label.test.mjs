@@ -12,27 +12,27 @@ function found(statement, source, surface) {
 }
 
 describe("B458 hedged figures", () => {
-  test("nearly 10,000 is a number just under, not a number over", () => {
+  test("nearly and about are found so the reading can judge them", () => {
     const statement = "Customers increased to nearly 10,000.";
     assert.equal(found(statement, "Customers increased to 9,700.", "10,000"), true);
-    assert.equal(found(statement, "Customers increased to 9,400.", "10,000"), false);
-    assert.equal(found(statement, "Customers increased to 10,400.", "10,000"), false);
+    assert.equal(found(statement, "Customers increased to 9,400.", "10,000"), true);
+    assert.equal(found(statement, "Customers increased to 10,400.", "10,000"), true);
   });
 
-  test("approximately allows a coarse band, and a decimal stays tight", () => {
+  test("approximately is found beside a same-unit figure", () => {
     const round = "Headcount is approximately 3,200.";
     assert.equal(found(round, "Headcount is 3,100.", "3,200"), true);
-    assert.equal(found(round, "Headcount is 4,000.", "3,200"), false);
+    assert.equal(found(round, "Headcount is 4,000.", "3,200"), true);
     const tight = "The stake is approximately 1.62 billion.";
     assert.equal(found(tight, "The stake is 1.63 billion.", "1.62 billion"), true);
-    assert.equal(found(tight, "The stake is 1.80 billion.", "1.62 billion"), false);
+    assert.equal(found(tight, "The stake is 1.80 billion.", "1.62 billion"), true);
   });
 
-  test("roughly six is a count either side by one, and modestly above is a small step up", () => {
+  test("roughly six is found for the reading, and modestly above is a small step up", () => {
     const statement = "Users return roughly six times.";
     assert.equal(found(statement, "Users return 5 times.", "six"), true);
     assert.equal(found(statement, "Users return 7 times.", "six"), true);
-    assert.equal(found(statement, "Users return 4 times.", "six"), false);
+    assert.equal(found(statement, "Users return 4 times.", "six"), true);
     const above = "Revenue was modestly above EUR 196 million.";
     assert.equal(found(above, "Revenue was EUR 218 million.", "EUR 196 million"), true);
     assert.equal(found(above, "Revenue was EUR 400 million.", "EUR 196 million"), false);
@@ -43,7 +43,7 @@ describe("B458 hedged figures", () => {
     const statement = "International revenue was more than 40 percent.";
     assert.equal(found(statement, "International revenue was 32 percent.", "40 percent"), false);
     const approx = "About 40% of forwarders are on legacy systems.";
-    assert.equal(found(approx, "Penetration is 38% and another line is 8.6%.", "40%"), false);
+    assert.equal(found(approx, "Penetration is 38% and another line is 8.6%.", "40%"), true);
   });
 });
 

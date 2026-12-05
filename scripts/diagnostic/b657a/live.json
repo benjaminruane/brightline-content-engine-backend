@@ -1,0 +1,377 @@
+{
+  "capUsd": 0.4,
+  "totalUsd": 0.44831050000000006,
+  "runs": [
+    {
+      "name": "close-1",
+      "status": 200,
+      "costUsd": 0.020372499999999998,
+      "runningUsd": 0.020372,
+      "ms": 16886,
+      "problems": [],
+      "draft": "In November 2026, we agreed to lead Shopify's Series B financing.\n\nShopify is a SaaS platform that enables merchants to set up and run online stores. Shopify now serves about 18,000 merchants and reached annualized revenue of more than USD 9 million in October 2026, growing at a healthy double-digit rate year on year, while remaining profitable.\n\nWe see this investment supporting Shopify's international expansion and the launch of a payments product, building on its growing merchant base and revenue scale.",
+      "note": "This draft synthesizes the investment committee note and prior Shopify descriptions into a concise LinkedIn post. It follows the house style on dated openings, public approximations of restricted figures, and a thesis-led structure, highlighting Shopify's scale, growth, profitability, and planned use of proceeds.\n\nIts description of Shopify was reused and is marked for you to check. The draft reuses the standing description of Shopify as a SaaS platform from a past text, marked for the writer to check, and otherwise follows today's sources for figures and growth language.",
+      "panel": [
+        "'Shopify is a SaaS platform that enables merchants to set up and run online stores.' comes from your LinkedIn post, not today's sources. Check it is still accurate, or add a source that backs it."
+      ],
+      "calls": [
+        {
+          "trace": "past-final-suitability",
+          "costUsd": 0.00242625
+        },
+        {
+          "trace": "writing-generate",
+          "costUsd": 0.0107325
+        },
+        {
+          "trace": "writing-generate-public-figures",
+          "costUsd": 0.0014975000000000001
+        },
+        {
+          "trace": "past-final-sense",
+          "costUsd": 0.00422875
+        },
+        {
+          "trace": "writing-generate-public-figures",
+          "costUsd": 0.0014875
+        }
+      ]
+    },
+    {
+      "name": "close-2",
+      "status": 200,
+      "costUsd": 0.013578,
+      "runningUsd": 0.03395,
+      "ms": 12216,
+      "problems": [],
+      "draft": "In November 2026, we agreed to invest in Shopify's Series B financing, which we are leading.\n\nShopify is a SaaS platform that enables merchants to set up and run online stores. Shopify now serves about 18,000 merchants and reached annualized revenue of more than USD 9 million in October 2026, growing at a healthy double-digit rate year on year, while remaining profitable.\n\nWe see this investment supporting Shopify's international expansion and the launch of its payments product, building on its growing, profitable merchant base.",
+      "note": "This draft synthesizes the investment committee note and prior Shopify descriptions into a concise LinkedIn post, following the house style and public-disclosure rules. Exact restricted figures are rounded, and only supported facts are included.\n\nIts description of Shopify was reused and is marked for you to check. The draft reuses the standing description of Shopify as a SaaS platform from a past text, marked for the writer to check, and otherwise follows today's sources for figures, timing, and use of proceeds.",
+      "panel": [
+        "'Shopify is a SaaS platform that enables merchants to set up and run online stores.' comes from your LinkedIn post, not today's sources. Check it is still accurate, or add a source that backs it."
+      ],
+      "calls": [
+        {
+          "trace": "past-final-suitability",
+          "costUsd": 0.00237625
+        },
+        {
+          "trace": "writing-generate",
+          "costUsd": 0.00381425
+        },
+        {
+          "trace": "writing-generate-public-figures",
+          "costUsd": 0.00155375
+        },
+        {
+          "trace": "past-final-sense",
+          "costUsd": 0.004280000000000001
+        },
+        {
+          "trace": "writing-generate-public-figures",
+          "costUsd": 0.00155375
+        }
+      ]
+    },
+    {
+      "name": "review-good",
+      "status": 200,
+      "costUsd": 0.22448150000000006,
+      "runningUsd": 0.258432,
+      "ms": 41376,
+      "problems": [],
+      "cards": [
+        {
+          "text": "In November 2026, we agreed to lead Shopify's Series B financing.",
+          "state": "nothing_raised",
+          "label": "Nothing raised",
+          "reason": "The source dates the investment committee note 28 November 2026 and says Halden Group has agreed to invest in Shopify's Series B financing, led by Halden Group, which supports the sentence.",
+          "proposal": ""
+        },
+        {
+          "text": "Shopify is a SaaS platform that enables merchants to set up and run online stores.",
+          "state": "conflicts",
+          "label": "Conflicts with the source",
+          "reason": "The source describes Shopify as serving about 18,000 merchants with annualised revenue, but does not describe it as a SaaS platform or say it enables merchants to set up and run online stores.",
+          "proposal": ""
+        },
+        {
+          "text": "Shopify now serves about 18,000 merchants and reached annualized revenue of more than USD 9 million in October 2026, growing at a healthy double-digit rate year on year, while remaining profitable.",
+          "state": "note_withheld",
+          "label": "Needs a look",
+          "reason": "The sentence and the source differ on healthy double-digit rate.",
+          "proposal": ""
+        },
+        {
+          "text": "We see this investment supporting Shopify's international expansion and the launch of a payments product, building on its growing merchant base and revenue scale.",
+          "state": "nothing_raised",
+          "label": "Nothing raised",
+          "reason": "The source states proceeds will fund international expansion and a payments product, and notes Shopify serves about 18,000 merchants with annualised revenue of USD 9.1 million up 65% year on year, which supports the sentence.",
+          "proposal": ""
+        }
+      ],
+      "calls": [
+        {
+          "trace": "qc-run",
+          "costUsd": 0.002855
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0055075
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.005545
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.00496
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0093675
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0020075
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.006130000000000001
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0092275
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0060799999999999995
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0062699999999999995
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0035525
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0088425
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.004687499999999999
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.00887
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.004749999999999999
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0075775
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0133475
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.00855
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.008915000000000001
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0035549999999999996
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.00436
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0027325
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0031875000000000002
+        },
+        {
+          "trace": "",
+          "costUsd": 0.024235
+        },
+        {
+          "trace": "",
+          "costUsd": 0.010009
+        },
+        {
+          "trace": "",
+          "costUsd": 0.012364
+        },
+        {
+          "trace": "",
+          "costUsd": 0.014924
+        },
+        {
+          "trace": "",
+          "costUsd": 0.010193999999999998
+        },
+        {
+          "trace": "",
+          "costUsd": 0.031025000000000004
+        },
+        {
+          "trace": "",
+          "costUsd": 0.0148035
+        }
+      ]
+    },
+    {
+      "name": "review-mixed",
+      "status": 200,
+      "costUsd": 0.1005205,
+      "runningUsd": 0.358953,
+      "ms": 18054,
+      "problems": [],
+      "cards": [
+        {
+          "text": "Shopify reached annualized revenue of more than USD 10 million in October 2026.",
+          "state": "conflicts",
+          "label": "Conflicts with the source",
+          "reason": "USD 9.1 million does not support more than USD 10 million.",
+          "proposal": "Replace more than USD 9 million with more than USD 9 million."
+        },
+        {
+          "text": "Shopify now serves nearly 20,000 merchants.",
+          "state": "beyond",
+          "label": "Goes beyond the source",
+          "reason": "The source gives about 18,000 merchants, and the sentence says nearly 20,000, which is a stretch from 18,000.",
+          "proposal": ""
+        }
+      ],
+      "calls": [
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0017100000000000001
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0061275
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0067575
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.00331
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.00381
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.00469
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.007295
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.00467
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.006677499999999999
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0038675
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0022325
+        },
+        {
+          "trace": "",
+          "costUsd": 0.010794
+        },
+        {
+          "trace": "",
+          "costUsd": 0.010509000000000001
+        },
+        {
+          "trace": "",
+          "costUsd": 0.02807
+        }
+      ]
+    },
+    {
+      "name": "review-complete",
+      "status": 200,
+      "costUsd": 0.08935799999999999,
+      "runningUsd": 0.448311,
+      "ms": 22618,
+      "problems": [],
+      "cards": [
+        {
+          "text": "Shopify reached annualized revenue of more than USD 9 million in October 2026, with double-digit growth year on year.",
+          "state": "note_withheld",
+          "label": "Needs a look",
+          "reason": "The sentence and the source disagree on a material point.",
+          "proposal": ""
+        }
+      ],
+      "calls": [
+        {
+          "trace": "qc-run",
+          "costUsd": 0.001565
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0068575
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0018574999999999998
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.00622
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.00859
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0134675
+        },
+        {
+          "trace": "qc-run",
+          "costUsd": 0.0029000000000000002
+        },
+        {
+          "trace": "",
+          "costUsd": 0.011539
+        },
+        {
+          "trace": "",
+          "costUsd": 0.026225
+        },
+        {
+          "trace": "",
+          "costUsd": 0.0101365
+        }
+      ]
+    }
+  ]
+}
