@@ -1,0 +1,409 @@
+{
+  "capUsd": 0.1,
+  "totalUsd": 0.013978850000000001,
+  "stopped": "",
+  "runs": [
+    {
+      "fixture": "shopify",
+      "pass": 1,
+      "draft": "Pleased to support Shopify again with a USD 8 million direct investment in its Series B at a USD 40 million pre-money valuation. Shopify now serves about 18,000 merchants and reached annualised revenue of USD 9.1 million in October 2026, up 65 percent and already profitable. Our capital will help fund international expansion and the development of a new payments product alongside the team’s continued focus on scaling responsibly.",
+      "relation": [
+        {
+          "reviewId": "commentary",
+          "relation": "same",
+          "because": "Halden Group invested in Shopify's Series B, which is a continuation of investment in the same company."
+        },
+        {
+          "reviewId": "post",
+          "relation": "same",
+          "because": "Halden Group's investment in Shopify's Series B follows the earlier Series A investment, maintaining the same context of funding."
+        }
+      ],
+      "panel": [
+        "Halden Group invested in Shopify's Series B, which is a continuation of investment in the same company.",
+        "Halden Group's investment in Shopify's Series B follows the earlier Series A investment, maintaining the same context of funding."
+      ],
+      "sensePass": true,
+      "senseLine": "",
+      "senseRecorded": [],
+      "redrafted": false,
+      "leaks": [],
+      "methodologySection": "Borrowed the structure, tone, and phrasing from Reporting commentary and LinkedIn post. Set aside figures and descriptions those texts add beyond today's sources. Halden Group invested in Shopify's Series B, which is a continuation of investment in the same company.",
+      "methodologyNote": "I used the note dated 28 November 2026 as the sole source. All figures, dates, company metrics, and use-of-proceeds details in the draft are taken directly from that note. I borrowed structure, ordering of topics, tone, and recurring phrasing from the referenced past finals, but did not reuse or import any of their factual content.\n\nBorrowed the structure, tone, and phrasing from Reporting commentary and LinkedIn post. Set aside figures and descriptions those texts add beyond today's sources. Halden Group invested in Shopify's Series B, which is a continuation of investment in the same company.",
+      "steps": [
+        {
+          "name": "start",
+          "costUsd": 0,
+          "ms": 0
+        },
+        {
+          "name": "suitability",
+          "costUsd": 0.00012705,
+          "ms": 1959
+        },
+        {
+          "name": "draft",
+          "costUsd": 0.00254455,
+          "ms": 4507
+        },
+        {
+          "name": "sense",
+          "costUsd": 0.00265495,
+          "ms": 5546
+        }
+      ],
+      "costUsd": 0.00265495,
+      "byModel": {
+        "openai/gpt-4o-mini-2024-07-18": {
+          "calls": 2,
+          "inputTokens": 1071,
+          "cachedInputTokens": 0,
+          "outputTokens": 128,
+          "costUsd": 0.00023745,
+          "unpricedCalls": 0
+        },
+        "openai/gpt-5.1-2025-11-13": {
+          "calls": 1,
+          "inputTokens": 510,
+          "cachedInputTokens": 0,
+          "outputTokens": 178,
+          "costUsd": 0.0024175,
+          "unpricedCalls": 0
+        }
+      },
+      "unpricedCalls": 0,
+      "ms": 5546
+    },
+    {
+      "fixture": "shopify",
+      "pass": 2,
+      "draft": "Halden Group is pleased to back Shopify again, investing USD 8 million in its Series B at a USD 40 million pre-money valuation. Shopify now serves about 18,000 merchants and reached annualised revenue of USD 9.1 million in October 2026, up 65 percent and already profitable. The new capital will support international expansion and the launch of a payments product, deepening Shopify’s ability to serve merchants globally.",
+      "relation": [
+        {
+          "reviewId": "commentary",
+          "relation": "same",
+          "because": "Halden Group invested in Shopify's Series B, which is a new investment similar to the earlier Series A investment."
+        },
+        {
+          "reviewId": "post",
+          "relation": "same",
+          "because": "Halden Group's investment in Shopify's Series B is a new investment similar to the earlier Series A investment."
+        }
+      ],
+      "panel": [
+        "Halden Group invested in Shopify's Series B, which is a new investment similar to the earlier Series A investment.",
+        "Halden Group's investment in Shopify's Series B is a new investment similar to the earlier Series A investment."
+      ],
+      "sensePass": true,
+      "senseLine": "",
+      "senseRecorded": [],
+      "redrafted": false,
+      "leaks": [],
+      "methodologySection": "Borrowed the structure, tone, and phrasing from Reporting commentary and LinkedIn post. Set aside figures and descriptions those texts add beyond today's sources. Halden Group invested in Shopify's Series B, which is a new investment similar to the earlier Series A investment.",
+      "methodologyNote": "All figures, dates, company metrics, and use of proceeds are taken directly from the 28 November 2026 note. The LinkedIn post’s structure and tone are adapted from the referenced past finals, but no additional facts or external context were introduced beyond today’s source.\n\nBorrowed the structure, tone, and phrasing from Reporting commentary and LinkedIn post. Set aside figures and descriptions those texts add beyond today's sources. Halden Group invested in Shopify's Series B, which is a new investment similar to the earlier Series A investment.",
+      "steps": [
+        {
+          "name": "start",
+          "costUsd": 0,
+          "ms": 0
+        },
+        {
+          "name": "suitability",
+          "costUsd": 0.00012705,
+          "ms": 1534
+        },
+        {
+          "name": "draft",
+          "costUsd": 0.00238455,
+          "ms": 3786
+        },
+        {
+          "name": "sense",
+          "costUsd": 0.0024951,
+          "ms": 4721
+        }
+      ],
+      "costUsd": 0.0024951,
+      "byModel": {
+        "openai/gpt-4o-mini-2024-07-18": {
+          "calls": 2,
+          "inputTokens": 1072,
+          "cachedInputTokens": 0,
+          "outputTokens": 128,
+          "costUsd": 0.00023759999999999997,
+          "unpricedCalls": 0
+        },
+        "openai/gpt-5.1-2025-11-13": {
+          "calls": 1,
+          "inputTokens": 510,
+          "cachedInputTokens": 0,
+          "outputTokens": 162,
+          "costUsd": 0.0022575,
+          "unpricedCalls": 0
+        }
+      },
+      "unpricedCalls": 0,
+      "ms": 4721
+    },
+    {
+      "fixture": "abc",
+      "pass": 1,
+      "draft": "In the quarter to 30 June 2026, ABC Ltd’s valuation fell 8 percent. The strategy remains unchanged over the period. No warehouses were added during the quarter, and the portfolio composition is therefore stable. The valuation movement reflects market conditions over the period rather than any shift in approach. We continue to monitor performance closely while maintaining the existing strategic direction and asset base through this phase.",
+      "relation": [
+        {
+          "reviewId": "q2",
+          "relation": "opposite",
+          "because": "A valuation fell against a valuation rose."
+        }
+      ],
+      "panel": [
+        "A valuation fell against a valuation rose."
+      ],
+      "sensePass": true,
+      "senseLine": "",
+      "senseRecorded": [],
+      "redrafted": false,
+      "leaks": [],
+      "methodologySection": "Borrowed the order of topics from Q2 investor letter. Set aside the wording. A valuation fell against a valuation rose. Figures, dates, names, and descriptions still come from today's sources.",
+      "methodologyNote": "I used only the supplied source for all figures, dates, names, and factual statements. I followed the past final solely for the order of topics (valuation, strategy, assets), while changing the direction of valuation movement as required. No additional data, assumptions, or external information were introduced beyond the provided text.\n\nBorrowed the order of topics from Q2 investor letter. Set aside the wording. A valuation fell against a valuation rose. Figures, dates, names, and descriptions still come from today's sources.",
+      "steps": [
+        {
+          "name": "start",
+          "costUsd": 0,
+          "ms": 0
+        },
+        {
+          "name": "suitability",
+          "costUsd": 0.00005984999999999999,
+          "ms": 976
+        },
+        {
+          "name": "draft",
+          "costUsd": 0.0020336,
+          "ms": 3315
+        },
+        {
+          "name": "sense",
+          "costUsd": 0.0021236,
+          "ms": 4401
+        }
+      ],
+      "costUsd": 0.0021236,
+      "byModel": {
+        "openai/gpt-4o-mini-2024-07-18": {
+          "calls": 2,
+          "inputTokens": 755,
+          "cachedInputTokens": 0,
+          "outputTokens": 61,
+          "costUsd": 0.00014984999999999998,
+          "unpricedCalls": 0
+        },
+        "openai/gpt-5.1-2025-11-13": {
+          "calls": 1,
+          "inputTokens": 307,
+          "cachedInputTokens": 0,
+          "outputTokens": 159,
+          "costUsd": 0.00197375,
+          "unpricedCalls": 0
+        }
+      },
+      "unpricedCalls": 0,
+      "ms": 4401
+    },
+    {
+      "fixture": "abc",
+      "pass": 2,
+      "draft": "In the quarter to 30 June 2026, ABC Ltd’s valuation fell 8 percent. The strategy remains unchanged over the period. No warehouses were added during the quarter. The valuation movement will be monitored closely while maintaining the existing strategic approach. The company continues to focus on disciplined execution within the current portfolio configuration, with no expansion in warehouse assets over the quarter to 30 June 2026.",
+      "relation": [
+        {
+          "reviewId": "q2",
+          "relation": "opposite",
+          "because": "A valuation fell against a valuation rose."
+        }
+      ],
+      "panel": [
+        "A valuation fell against a valuation rose."
+      ],
+      "sensePass": true,
+      "senseLine": "",
+      "senseRecorded": [],
+      "redrafted": false,
+      "leaks": [],
+      "methodologySection": "Borrowed the order of topics from Q2 investor letter. Set aside the wording. A valuation fell against a valuation rose. Figures, dates, names, and descriptions still come from today's sources.",
+      "methodologyNote": "I used only the supplied source describing ABC Ltd’s 8 percent valuation fall in the quarter to 30 June 2026, the unchanged strategy, and the absence of new warehouses. I followed the topic order from the referenced past final (valuation, strategy, portfolio) without reusing any of its wording or importing additional facts.\n\nBorrowed the order of topics from Q2 investor letter. Set aside the wording. A valuation fell against a valuation rose. Figures, dates, names, and descriptions still come from today's sources.",
+      "steps": [
+        {
+          "name": "start",
+          "costUsd": 0,
+          "ms": 0
+        },
+        {
+          "name": "suitability",
+          "costUsd": 0.00005984999999999999,
+          "ms": 1229
+        },
+        {
+          "name": "draft",
+          "costUsd": 0.0020936,
+          "ms": 4172
+        },
+        {
+          "name": "sense",
+          "costUsd": 0.0021839000000000003,
+          "ms": 5458
+        }
+      ],
+      "costUsd": 0.0021839000000000003,
+      "byModel": {
+        "openai/gpt-4o-mini-2024-07-18": {
+          "calls": 2,
+          "inputTokens": 757,
+          "cachedInputTokens": 0,
+          "outputTokens": 61,
+          "costUsd": 0.00015015,
+          "unpricedCalls": 0
+        },
+        "openai/gpt-5.1-2025-11-13": {
+          "calls": 1,
+          "inputTokens": 307,
+          "cachedInputTokens": 0,
+          "outputTokens": 165,
+          "costUsd": 0.00203375,
+          "unpricedCalls": 0
+        }
+      },
+      "unpricedCalls": 0,
+      "ms": 5458
+    },
+    {
+      "fixture": "clean",
+      "pass": 1,
+      "draft": "Northwind delivered solid progress in the quarter to 30 June 2026. Revenue rose 10 percent, reflecting steady execution and disciplined focus. We expanded our operational footprint by adding two warehouses, supporting future growth and service levels. Our strategy is unchanged, and we continue to prioritize sustainable, profitable expansion while maintaining operational resilience. We remain focused on consistent performance and careful investment to support long-term value creation for all stakeholders.",
+      "relation": [
+        {
+          "reviewId": "q1",
+          "relation": "same",
+          "because": "Northwind revenue rose 10 percent in both quarters and the firm added two warehouses."
+        }
+      ],
+      "panel": [
+        "The text provided structure, tone, and phrasing that influenced the draft."
+      ],
+      "sensePass": true,
+      "senseLine": "",
+      "senseRecorded": [],
+      "redrafted": false,
+      "leaks": [],
+      "methodologySection": "Borrowed the structure, tone, and phrasing from Q1 investor letter. Set aside figures and descriptions those texts add beyond today's sources. Northwind revenue rose 10 percent in both quarters and the firm added two warehouses.",
+      "methodologyNote": "I used only the provided source describing Northwind’s revenue growth, the quarter ending 30 June 2026, the addition of two warehouses, and the unchanged strategy. I then applied the tone, sequencing, and general style cues from the referenced past investor letter, without importing any additional facts or descriptions beyond today’s source.\n\nBorrowed the structure, tone, and phrasing from Q1 investor letter. Set aside figures and descriptions those texts add beyond today's sources. Northwind revenue rose 10 percent in both quarters and the firm added two warehouses.",
+      "steps": [
+        {
+          "name": "start",
+          "costUsd": 0,
+          "ms": 0
+        },
+        {
+          "name": "suitability",
+          "costUsd": 0.00006494999999999999,
+          "ms": 1063
+        },
+        {
+          "name": "draft",
+          "costUsd": 0.00213745,
+          "ms": 3339
+        },
+        {
+          "name": "sense",
+          "costUsd": 0.00223915,
+          "ms": 4541
+        }
+      ],
+      "costUsd": 0.00223915,
+      "byModel": {
+        "openai/gpt-4o-mini-2024-07-18": {
+          "calls": 2,
+          "inputTokens": 767,
+          "cachedInputTokens": 0,
+          "outputTokens": 86,
+          "costUsd": 0.00016664999999999998,
+          "unpricedCalls": 0
+        },
+        "openai/gpt-5.1-2025-11-13": {
+          "calls": 1,
+          "inputTokens": 322,
+          "cachedInputTokens": 0,
+          "outputTokens": 167,
+          "costUsd": 0.0020725,
+          "unpricedCalls": 0
+        }
+      },
+      "unpricedCalls": 0,
+      "ms": 4541
+    },
+    {
+      "fixture": "clean",
+      "pass": 2,
+      "draft": "Northwind delivered solid progress in the quarter to 30 June 2026, with revenue rising 10 percent. We also expanded our operational footprint by adding two warehouses, supporting continued growth and service reliability. Our strategy is unchanged, and we remain focused on disciplined execution against our existing priorities. Looking ahead, we will continue to build on this momentum while maintaining our emphasis on operational efficiency and consistent performance.",
+      "relation": [
+        {
+          "reviewId": "q1",
+          "relation": "same",
+          "because": "Northwind revenue rose 10 percent in both quarters and the firm added two warehouses."
+        }
+      ],
+      "panel": [
+        "The structure, tone, and phrasing from the past final were used as a reference for the draft."
+      ],
+      "sensePass": true,
+      "senseLine": "",
+      "senseRecorded": [],
+      "redrafted": false,
+      "leaks": [],
+      "methodologySection": "Borrowed the structure, tone, and phrasing from Q1 investor letter. Set aside figures and descriptions those texts add beyond today's sources. Northwind revenue rose 10 percent in both quarters and the firm added two warehouses.",
+      "methodologyNote": "I used only the provided source on Northwind’s quarter to 30 June 2026. All figures, dates, events, and factual descriptions (revenue growth, period, warehouse additions, and unchanged strategy) are taken directly from that source. The structure, ordering of topics, and tone were adapted from the referenced past final, without importing any new facts.\n\nBorrowed the structure, tone, and phrasing from Q1 investor letter. Set aside figures and descriptions those texts add beyond today's sources. Northwind revenue rose 10 percent in both quarters and the firm added two warehouses.",
+      "steps": [
+        {
+          "name": "start",
+          "costUsd": 0,
+          "ms": 0
+        },
+        {
+          "name": "suitability",
+          "costUsd": 0.00006494999999999999,
+          "ms": 2721
+        },
+        {
+          "name": "draft",
+          "costUsd": 0.00217745,
+          "ms": 5096
+        },
+        {
+          "name": "sense",
+          "costUsd": 0.00228215,
+          "ms": 6404
+        }
+      ],
+      "costUsd": 0.00228215,
+      "byModel": {
+        "openai/gpt-4o-mini-2024-07-18": {
+          "calls": 2,
+          "inputTokens": 763,
+          "cachedInputTokens": 0,
+          "outputTokens": 92,
+          "costUsd": 0.00016964999999999998,
+          "unpricedCalls": 0
+        },
+        "openai/gpt-5.1-2025-11-13": {
+          "calls": 1,
+          "inputTokens": 322,
+          "cachedInputTokens": 0,
+          "outputTokens": 171,
+          "costUsd": 0.0021125000000000002,
+          "unpricedCalls": 0
+        }
+      },
+      "unpricedCalls": 0,
+      "ms": 6404
+    }
+  ]
+}

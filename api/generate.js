@@ -764,6 +764,7 @@ Return ONLY JSON:
         account,
         body,
         textType: eventType,
+        outputType,
         investments: Array.isArray(body.investments) ? body.investments : [],
         sources: safeSources,
         dates: houseStyle?.dates,
@@ -919,6 +920,7 @@ Return ONLY JSON:
         methodologyNote,
         begun: pastBegun,
         sources: safeSources,
+        transactionDate: safeTransactionDate,
         callModel: callPastModel,
         redraft: async ({ draft, reasons, lookAt, block }) => {
           const retry = await callLLM({

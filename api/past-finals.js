@@ -35,9 +35,10 @@ async function handler(req, res) {
     const candidates = await loadPastFinalCandidates(sql, account.accountId, houseStyle?.dates);
     const selfId = queryValue(req, "reviewId");
     const textType = queryValue(req, "textType");
+    const outputType = queryValue(req, "outputType");
     const investments = queryValue(req, "investment").split(",").map((name) => name.trim()).filter(Boolean);
     const finals = candidates.filter((row) => row.final === true && row.reviewId !== selfId);
-    const selected = selectPastFinals({ candidates: finals, selfId, textType, investments });
+    const selected = selectPastFinals({ candidates: finals, selfId, textType, investments, outputType });
     return res.status(200).json({
       selected: selected.map(publicFinal),
       available: finals.map(publicFinal),

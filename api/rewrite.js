@@ -813,6 +813,7 @@ Return ONLY valid JSON with no markdown or extra text:
         account,
         body,
         textType: eventType,
+        outputType,
         investments: Array.isArray(body.investments) ? body.investments : [],
         sources,
         dates: houseStyle?.dates,
@@ -892,6 +893,7 @@ Return ONLY valid JSON with no markdown or extra text:
         methodologyNote,
         begun: pastBegun,
         sources,
+        transactionDate,
         callModel: callPastModel,
         redraft: async ({ draft, reasons, lookAt, block }) => {
           const again = await draftFromPrompt(redraftMessages({
