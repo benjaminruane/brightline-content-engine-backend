@@ -83,28 +83,16 @@ describe("B660g evidence check", () => {
   assert.deepEqual(kept, [{ code: "missing_source_fact", which: "EUR 35 million" }]);
 });
 
-  it("the check prompt asks for the evidence, and a press release is laid out from fields", () => {
-  const prompt = senseMessages({
-    draft: "In November 2026, Halden Group completed the sale.",
-    sourcesText: "gross multiple of 2.1x",
-    finals: [],
-    candidates: [],
-    movementOnly: true,
-    wordLimit: 0,
-  });
-  assert.match(prompt[0].content, /facts lists each distinct fact/);
-  assert.match(prompt[0].content, /gross primary returns for gross multiple/);
-  assert.match(prompt[0].content, /repeats lists information/);
-  assert.match(prompt[1].content, /movement only/);
+  it("a press release is laid out from fields, and carry-over guidance still names the description", () => {
   const norvane = senseMessages({
     draft: "Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.",
     sourcesText: "The investment was revalued upward by 7%.",
     finals: [{ reviewId: "norvane", investments: ["Norvane Health"], relation: "same", text: "Dear investor, Norvane Health, a provider of outpatient physiotherapy clinics in the Netherlands and Belgium, was revalued upward by 9%." }],
     candidates: [],
-    movementOnly: true,
     investment: "Norvane Health",
   });
   assert.match(norvane[1].content, /Allowed carry-over: Norvane Health is a provider of outpatient physiotherapy clinics/);
+  assert.doesNotMatch(norvane[0].content, /facts lists each distinct fact/);
   const brief = outputTypeGuidance[OUTPUT_TYPE.PRESS_RELEASE].structure.join("\n");
   assert.match(brief, /\[QUOTE:/);
   assert.match(brief, /\[BOILERPLATE:/);
@@ -121,37 +109,24 @@ describe("B660g evidence check", () => {
   assert.match(laid, /EUR 35 million/);
 });
 
-  it("a missing fact in the evidence redrafts once, with no past text", async () => {
+  it("with no past text, the first draft stands and no judgement call runs", async () => {
   let calls = 0;
+  const draft = "Halden Group has agreed to invest in Brightwell Dental.";
   const finished = await completePastFinals({
-    draft: "Halden Group has agreed to invest in Brightwell Dental.",
+    draft,
     methodologyNote: "From the source.",
     begun: { block: "", choice: { mode: "default" }, selected: [], usable: [], dropped: [] },
     sources: [{ text: "Halden Group announces a EUR 35 million investment in Brightwell Dental." }],
     houseStyle: { spelling: "US", quotes: "single" },
     callModel: async () => {
       calls += 1;
-      return {
-        text: JSON.stringify({
-          pass: true,
-          lookAt: "",
-          reasons: [],
-          facts: [{ fact: "EUR 35 million", present: false }],
-          sentences: [{ sentence: "Halden Group has agreed to invest in Brightwell Dental.", support: "sources", words: "" }],
-          repeats: [],
-          resultingAmounts: [],
-          failures: [],
-          carried: [],
-          finals: [],
-        }),
-      };
+      return { text: "{}" };
     },
-    redraft: async () => "Halden Group has agreed to invest EUR 35 million in Brightwell Dental.",
   });
-  assert.equal(calls, 1);
-  assert.equal(finished.pastFinals.redrafted, true);
-  assert.equal(finished.pastFinals.checks.some((item) => item.code === "missing_source_fact" && /35/.test(item.which)), true);
-  assert.equal(finished.draft, "Halden Group has agreed to invest EUR 35 million in Brightwell Dental.");
+  assert.equal(calls, 0);
+  assert.equal(finished.pastFinals.redrafted, false);
+  assert.deepEqual(finished.pastFinals.checks, []);
+  assert.equal(finished.draft, draft);
   assert.equal(finished.pastFinals.usage.length, 0);
   });
 });

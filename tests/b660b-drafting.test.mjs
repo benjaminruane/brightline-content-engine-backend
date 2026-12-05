@@ -91,16 +91,16 @@ describe("B660b standing description kept and marked", () => {
 });
 
 describe("B660b source facts and past-text names", () => {
-  it("instructs the sense check to keep every source fact and not invent fillers", () => {
+  it("instructs the judgement call to list standing descriptions as carry-overs", () => {
     const prompt = senseMessages({
       draft: "In Q3 2026 the fund fell 4.8%.",
       sourcesText: HARROW,
       finals: [{ reviewId: "h", title: "reporting commentary", text: "Harrow Peak Growth Fund II is a European growth equity fund." }],
       candidates: [],
     });
-    assert.match(prompt[0].content, /Keep each fact today's sources state/);
-    assert.match(prompt[0].content, /Do not invent a filler/);
     assert.match(prompt[0].content, /standing description of what the company or fund is/);
+    assert.match(prompt[0].content, /carried lists each assertion/);
+    assert.doesNotMatch(prompt[0].content, /failures lists/);
   });
 
   it("names the past text from its output type, not the freeform title", () => {
@@ -173,7 +173,7 @@ describe("B660b panel instruction and structured verdict labels", () => {
     assert.equal(wordingOnly.sentenceLabel, "Conflicts with the source");
   });
 
-  it("skips a second sense call after redraft", async () => {
+  it("runs one judgement call and does not redraft (B660i)", async () => {
     let senseCalls = 0;
     const past = {
       reviewId: "q2",
@@ -201,20 +201,15 @@ describe("B660b panel instruction and structured verdict labels", () => {
         senseCalls += 1;
         return {
           text: JSON.stringify({
-            pass: false,
-            lookAt: `The draft adds an opinion the sources do not state: "${invented}"`,
-            reasons: ["Remove the opinion."],
             carried: [{ sentence: past.text, reviewId: "q2" }],
             methodologySection: "Followed the letter.",
             finals: [{ reviewId: "q2", explanation: "Your investor letter was followed." }],
           }),
         };
       },
-      redraft: async ({ draft }) => draft.replace(invented, "").replace(/[ ]{2,}/g, " ").trim(),
     });
     assert.equal(senseCalls, 1);
-    assert.equal(finished.redrafted, true);
-    assert.equal(finished.draft.includes(invented), false);
-    assert.match(finished.draft, /physiotherapy|rose 7%/);
+    assert.equal(finished.redrafted, false);
+    assert.match(finished.draft, /rose 7%/);
   });
 });

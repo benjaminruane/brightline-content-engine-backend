@@ -149,7 +149,7 @@ test("a vague sense failure on the same situation passes, and a borrowed descrip
     methodologyNote: "The draft uses only the figures, dates, and names from today's sources.",
     begun,
     sources: [{ text: "Halden Group invests USD 8 million in Shopify." }],
-    callModel: async () => ({ text: JSON.stringify({ pass: false, lookAt: "the tone", reasons: ["tone"], methodologySection: "" }) }),
+    callModel: async () => ({ text: JSON.stringify({ carried: [], methodologySection: "", finals: [{ reviewId: "q2", explanation: "Your Shopify LinkedIn post was followed." }] }) }),
     redraft: async () => {
       redrafts += 1;
       return "Should not run.";
@@ -158,7 +158,7 @@ test("a vague sense failure on the same situation passes, and a borrowed descrip
   assert.equal(redrafts, 0);
   assert.equal(clean.pastFinals.senseLine, "");
   assert.equal(clean.pastFinals.senseLine.includes("Read this draft against today's sources"), false);
-  assert.deepEqual(clean.pastFinals.senseRecorded, ["tone"]);
+  assert.deepEqual(clean.pastFinals.senseRecorded, []);
   assert.match(clean.methodologyNote, /The draft follows your Shopify LinkedIn post \(Final, 4 December 2026\)/);
   assert.equal(clean.pastFinals.methodologyFallback, false);
   assert.equal(/accurac/i.test(clean.methodologyNote), false);

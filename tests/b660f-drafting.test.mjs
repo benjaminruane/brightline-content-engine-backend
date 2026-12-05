@@ -1,12 +1,12 @@
 /**
  * B660f. Past texts are chosen only for the same investment.
- * After the draft, one check and at most one redraft. No sentence is rewritten in code.
+ * B660i: no automatic redraft. No sentence is rewritten in code.
  */
 import assert from "node:assert/strict";
 import { describe, it } from "vitest";
 import { DRAFT_FACTS_LINE } from "../lib/style-guide/principles.mjs";
 import { pastFinalGuidance, resolveSelection, selectPastFinals } from "../lib/past-finals.mjs";
-import { completePastFinals, redraftMessages } from "../lib/past-finals-draft.mjs";
+import { completePastFinals } from "../lib/past-finals-draft.mjs";
 
 function final(overrides) {
   return {
@@ -79,7 +79,7 @@ describe("B660f same investment and one check", () => {
     assert.doesNotMatch(cross, /Place this once/);
   });
 
-  it("does not edit the draft, and redrafts once when the check names a failure", async () => {
+  it("does not edit the draft and never redrafts", async () => {
     const past = final({ relation: "same" });
     const begun = { block: "Past finals", choice: { mode: "default" }, selected: [past], usable: [past], dropped: [] };
     const draft = "Harrow Peak Growth Fund II is a growth-focused private equity fund. Net asset value fell 4.8% to EUR 392 million.";
@@ -93,48 +93,12 @@ describe("B660f same investment and one check", () => {
       houseStyle: { spelling: "US", quotes: "single", resultingValues: "movement" },
       callModel: async () => {
         calls += 1;
-        return { text: JSON.stringify({ pass: true, lookAt: "", reasons: [], failures: [], carried: [], methodologySection: "Followed the commentary.", finals: [{ reviewId: "q2", explanation: "Your reporting commentary was followed." }] }) };
+        return { text: JSON.stringify({ carried: [], methodologySection: "Followed the commentary.", finals: [{ reviewId: "q2", explanation: "Your reporting commentary was followed." }] }) };
       },
-      redraft: async () => "Should not run.",
     });
     assert.equal(calls, 1);
     assert.equal(quiet.redrafted, false);
     assert.deepEqual(quiet.pastFinals.checks, []);
     assert.equal(quiet.draft, draft);
-
-    let redrafts = 0;
-    let seen = "";
-    const fixed = await completePastFinals({
-      draft,
-      methodologyNote: "From the report.",
-      begun,
-      sources: [{ text: "Net asset value fell 4.8% to EUR 392 million." }],
-      investment: "Harrow Peak Growth Fund II",
-      callModel: async () => ({
-        text: JSON.stringify({
-          pass: false,
-          lookAt: "",
-          reasons: [],
-          failures: [{ code: "news_not_first" }, { code: "resulting_amount_shown", which: "EUR 392 million" }],
-          carried: [],
-          methodologySection: "Followed the commentary.",
-          finals: [{ reviewId: "q2", explanation: "Your reporting commentary was followed." }],
-        }),
-      }),
-      redraft: async ({ failures }) => {
-        redrafts += 1;
-        seen = failures.map((item) => item.code).join(",");
-        return "In the third quarter of 2026, net asset value fell 4.8%.";
-      },
-    });
-    assert.equal(calls, 1);
-    assert.equal(redrafts, 1);
-    assert.equal(seen, "news_not_first,resulting_amount_shown");
-    assert.equal(fixed.pastFinals.redrafted, true);
-    assert.equal(fixed.draft, "In the third quarter of 2026, net asset value fell 4.8%.");
-    assert.equal(fixed.pastFinals.checks.length, 2);
-    const messages = redraftMessages({ draft, failures: fixed.pastFinals.checks, sourcesText: "Net asset value fell 4.8%." });
-    assert.match(messages[1].content, /news_not_first/);
-    assert.match(messages[0].content, /Fix only the named failures/);
   });
 });

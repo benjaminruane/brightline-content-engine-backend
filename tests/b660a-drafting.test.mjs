@@ -41,7 +41,7 @@ describe("B660a principle, not a phrase list", () => {
     assert.match(shown, /to EUR 62 million/);
   });
 
-  it("removes an unseen opinion the sense check names, and keeps a supported fact", async () => {
+  it("keeps the first draft wording; Review is the check (B660i)", async () => {
     const news = "Norvane Health was revalued upward by 7% in the third quarter of 2026.";
     const past = {
       reviewId: "q2",
@@ -65,25 +65,19 @@ describe("B660a principle, not a phrase list", () => {
       houseStyle: { spelling: "US", quotes: "single" },
       callModel: async () => ({
         text: JSON.stringify({
-          pass: false,
-          lookAt: `The draft adds an opinion the sources do not state: "${INVENTED}"`,
-          reasons: ["Remove the opinion the sources do not state."],
           carried: [],
-          methodologySection: "This draft followed the structure of the investor letter and left out an opinion the sources do not state.",
+          methodologySection: "This draft followed the structure of the investor letter.",
           finals: [{ reviewId: "q2", explanation: "Your investor letter told the same kind of story, so its structure was followed." }],
         }),
       }),
-      redraft: async ({ failures }) => {
-        assert.equal(failures.some((item) => item.code === "unsupported_assertion"), true);
-        return news;
-      },
     });
-    assert.equal(finished.draft.includes(INVENTED), false);
+    assert.equal(finished.redrafted, false);
     assert.match(finished.draft, /revalued upward by 7%/);
+    assert.match(finished.draft, new RegExp(INVENTED.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
     const prompt = senseMessages({ draft: INVENTED, sourcesText: NORVANE, finals: [past], candidates: [] });
-    assert.match(prompt[0].content, /opinion, a characterisation, or a causal link/);
+    assert.match(prompt[0].content, /carried lists each assertion/);
     assert.match(prompt[0].content, /even if the words differ/);
-    assert.equal(/working with management\|near-term priorities/.test(prompt[0].content), false);
+    assert.doesNotMatch(prompt[0].content, /failures lists/);
   });
 });
 
@@ -127,7 +121,7 @@ describe("B660a marks by meaning", () => {
     assert.equal(fundMark.marks.length, 1);
   });
 
-  it("removes a past clinic count today's sources do not state, and still marks the description", async () => {
+  it("marks the standing description and leaves draft wording to Review (B660i)", async () => {
     const description = "Norvane Health runs outpatient physiotherapy clinics in the Netherlands and Belgium.";
     const past = {
       reviewId: "q2",
@@ -151,24 +145,17 @@ describe("B660a marks by meaning", () => {
       houseStyle: { spelling: "US", quotes: "single" },
       callModel: async () => ({
         text: JSON.stringify({
-          pass: true,
-          lookAt: "",
-          reasons: [],
-          failures: [{ code: "unsupported_assertion", which: "At 30 June 2026 the company operated 64 clinics." }],
           carried: [{ sentence: description, reviewId: "q2" }],
           methodologySection: "This draft followed the structure of the investor letter and kept the description the memo does not state.",
           finals: [{ reviewId: "q2", explanation: "Your investor letter told the same kind of story, so its structure was followed." }],
         }),
       }),
-      redraft: async () => "Norvane Health's valuation rose 7%. Norvane Health runs outpatient physiotherapy clinics in the Netherlands and Belgium.",
     });
-    assert.equal(finished.draft.includes("64"), false);
-    assert.equal(/30 June 2026/.test(finished.draft), false);
+    assert.equal(finished.redrafted, false);
     assert.match(finished.draft, /rose 7%/);
     assert.match(finished.draft, /physiotherapy clinics/);
     const phrases = finished.pastFinals.leaks.map((item) => item.phrase).join(" ");
     assert.match(phrases, /physiotherapy/);
-    assert.equal(phrases.includes("64"), false);
   });
 });
 

@@ -41,7 +41,7 @@ import { appendContextSourceLine } from "../lib/prompt-library/compose.mjs";
 import { pastFinalsRequested } from "../lib/past-finals.mjs";
 import { draftingTextWithoutPlaceholders, pressModelFields } from "../lib/press-dateline.mjs";
 import { referenceDateForDraft } from "../lib/text-tags.mjs";
-import { appendPastFinalBlock, beginPastFinals, completePastFinals, redraftMessages } from "../lib/past-finals-draft.mjs";
+import { appendPastFinalBlock, beginPastFinals, completePastFinals } from "../lib/past-finals-draft.mjs";
 import { applyPlaceholderGuard } from "../lib/prompt-library/placeholder-guard.mjs";
 import { resolveAuthoringOrganisationName } from "../lib/qc/first-person-actor.mjs";
 import {
@@ -915,24 +915,8 @@ Return ONLY valid JSON with no markdown or extra text:
         sources,
         transactionDate,
         investment,
-        priorDraft: text,
-        instruction: rewriteInstructions,
-        wordLimit: effectiveMaxWords,
         houseStyle,
         callModel: callPastModel,
-        redraft: async ({ draft, reasons, lookAt, block, failures }) => {
-          const again = await draftFromPrompt(redraftMessages({
-            draft,
-            sourcesText: sources.map((row) => (typeof row?.text === "string" ? row.text : "")).filter(Boolean).join("\n\n"),
-            reasons,
-            lookAt,
-            block,
-            failures,
-            instruction: rewriteInstructions,
-            press: outputType === "PRESS_RELEASE",
-          })[1].content);
-          return again.finalDraftText;
-        },
       });
       if (finished) {
         finalDraftText = finished.draft;

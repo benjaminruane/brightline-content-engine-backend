@@ -1,0 +1,286 @@
+{
+  "spent": 0.10391599999999998,
+  "stamp": "15bdc8f6610b659e",
+  "totalPass": 111,
+  "totalMax": 120,
+  "byCase": {
+    "exit": {
+      "n": 3,
+      "pass": 18,
+      "max": 24,
+      "avgCost": 0.00431,
+      "avgMs": 2245,
+      "costs": [
+        0.007193,
+        0.002909,
+        0.002829
+      ],
+      "ms": [
+        2103,
+        2405,
+        2226
+      ]
+    },
+    "harrow": {
+      "n": 3,
+      "pass": 21,
+      "max": 24,
+      "avgCost": 0.009231,
+      "avgMs": 6362,
+      "costs": [
+        0.01364,
+        0.006227,
+        0.007825
+      ],
+      "ms": [
+        8521,
+        5343,
+        5223
+      ]
+    },
+    "norvane-rewrite": {
+      "n": 3,
+      "pass": 24,
+      "max": 24,
+      "avgCost": 0.008073,
+      "avgMs": 5880,
+      "costs": [
+        0.008549,
+        0.008486,
+        0.007185
+      ],
+      "ms": [
+        7106,
+        5635,
+        4898
+      ]
+    },
+    "norvane": {
+      "n": 3,
+      "pass": 24,
+      "max": 24,
+      "avgCost": 0.009467,
+      "avgMs": 5890,
+      "costs": [
+        0.014275,
+        0.007669,
+        0.006458
+      ],
+      "ms": [
+        6439,
+        5476,
+        5754
+      ]
+    },
+    "press": {
+      "n": 3,
+      "pass": 24,
+      "max": 24,
+      "avgCost": 0.003557,
+      "avgMs": 1583,
+      "costs": [
+        0.006917,
+        0.001877,
+        0.001877
+      ],
+      "ms": [
+        1466,
+        1939,
+        1344
+      ]
+    }
+  },
+  "misses": [
+    {
+      "pass": 1,
+      "name": "exit",
+      "rule": "R3",
+      "detail": {
+        "pass": false,
+        "missing": [
+          "strategic buyer"
+        ]
+      }
+    },
+    {
+      "pass": 1,
+      "name": "exit",
+      "rule": "R4",
+      "detail": {
+        "pass": false,
+        "quotes": [
+          "gross primary returns"
+        ]
+      }
+    },
+    {
+      "pass": 1,
+      "name": "harrow",
+      "rule": "R4",
+      "detail": {
+        "pass": false,
+        "quotes": [
+          "portfolio company"
+        ]
+      }
+    },
+    {
+      "pass": 2,
+      "name": "exit",
+      "rule": "R3",
+      "detail": {
+        "pass": false,
+        "missing": [
+          "strategic buyer"
+        ]
+      }
+    },
+    {
+      "pass": 2,
+      "name": "exit",
+      "rule": "R4",
+      "detail": {
+        "pass": false,
+        "quotes": [
+          "gross primary returns"
+        ]
+      }
+    },
+    {
+      "pass": 2,
+      "name": "harrow",
+      "rule": "R4",
+      "detail": {
+        "pass": false,
+        "quotes": [
+          "portfolio company"
+        ]
+      }
+    },
+    {
+      "pass": 3,
+      "name": "exit",
+      "rule": "R3",
+      "detail": {
+        "pass": false,
+        "missing": [
+          "strategic buyer"
+        ]
+      }
+    },
+    {
+      "pass": 3,
+      "name": "exit",
+      "rule": "R4",
+      "detail": {
+        "pass": false,
+        "quotes": [
+          "gross primary returns"
+        ]
+      }
+    },
+    {
+      "pass": 3,
+      "name": "harrow",
+      "rule": "R4",
+      "detail": {
+        "pass": false,
+        "quotes": [
+          "Harrow Peak Growth Fund II is a growth equity fund."
+        ]
+      }
+    }
+  ],
+  "draftCost": [
+    {
+      "name": "exit",
+      "pass": 1,
+      "cost": 0.007193,
+      "ms": 2103
+    },
+    {
+      "name": "harrow",
+      "pass": 1,
+      "cost": 0.009397,
+      "ms": 2915
+    },
+    {
+      "name": "norvane-rewrite",
+      "pass": 1,
+      "cost": 0.005155,
+      "ms": 3444
+    },
+    {
+      "name": "norvane",
+      "pass": 1,
+      "cost": 0.009699,
+      "ms": 2558
+    },
+    {
+      "name": "press",
+      "pass": 1,
+      "cost": 0.006917,
+      "ms": 1466
+    },
+    {
+      "name": "exit",
+      "pass": 2,
+      "cost": 0.002909,
+      "ms": 2405
+    },
+    {
+      "name": "harrow",
+      "pass": 2,
+      "cost": 0.003026,
+      "ms": 2095
+    },
+    {
+      "name": "norvane-rewrite",
+      "pass": 2,
+      "cost": 0.005,
+      "ms": 2493
+    },
+    {
+      "name": "norvane",
+      "pass": 2,
+      "cost": 0.003071,
+      "ms": 2235
+    },
+    {
+      "name": "press",
+      "pass": 2,
+      "cost": 0.001877,
+      "ms": 1939
+    },
+    {
+      "name": "exit",
+      "pass": 3,
+      "cost": 0.002829,
+      "ms": 2226
+    },
+    {
+      "name": "harrow",
+      "pass": 3,
+      "cost": 0.0031,
+      "ms": 2161
+    },
+    {
+      "name": "norvane-rewrite",
+      "pass": 3,
+      "cost": 0.003748,
+      "ms": 2248
+    },
+    {
+      "name": "norvane",
+      "pass": 3,
+      "cost": 0.003051,
+      "ms": 2446
+    },
+    {
+      "name": "press",
+      "pass": 3,
+      "cost": 0.001877,
+      "ms": 1344
+    }
+  ]
+}

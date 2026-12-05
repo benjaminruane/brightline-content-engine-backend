@@ -50,7 +50,7 @@ import { beginRequestBudget, FUNCTION_MAX_DURATION_MS } from "../lib/qc/request-
 import { sourcesForPrompt } from "../lib/source-role.mjs";
 import { draftErrorFromProvider, sourcesForDraftPrompt } from "../lib/draft-sources.mjs";
 import { pastFinalsRequested } from "../lib/past-finals.mjs";
-import { appendPastFinalBlock, beginPastFinals, completePastFinals, redraftMessages } from "../lib/past-finals-draft.mjs";
+import { appendPastFinalBlock, beginPastFinals, completePastFinals } from "../lib/past-finals-draft.mjs";
 
 // ------------------------------------------------------------------
 // CORS
@@ -946,32 +946,6 @@ ${returnShape}
         investment: safeInvestment,
         houseStyle,
         callModel: callPastModel,
-        redraft: async ({ draft, reasons, lookAt, block, failures }) => {
-          const retry = await callLLM({
-            provider: modelConfig.provider,
-            model: modelId,
-            temperature: 0.2,
-            messages: redraftMessages({
-              draft,
-              sourcesText: sourceText,
-              reasons,
-              lookAt,
-              block,
-              failures,
-              instruction: "",
-              press: pressRelease,
-            }),
-            traceName: "writing-generate-past-final",
-            spanName: "writing-generate-past-final",
-            metadata: { route: "generate" },
-          });
-          const parsedRetry = safeJsonParse(retry?.text || "");
-          const laid = pressRelease ? pressModelFields(parsedRetry) : "";
-          if (pressRelease && !laid) console.error("[generate] press redraft did not return a headline and a body");
-          const next = laid || (parsedRetry && typeof parsedRetry.draftText === "string" ? parsedRetry.draftText : "");
-          if (!next.trim()) return "";
-          return draftHouseStyleReport(next, houseOpts).text;
-        },
       });
       if (finished) {
         currentDraftText = finished.draft;

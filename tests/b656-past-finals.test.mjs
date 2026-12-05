@@ -140,7 +140,7 @@ test("leak check flags a past-final detail that today's sources do not have", ()
   assert.equal(detailKeysIn("30 June 2026")[0].key, detailKeysIn("30 Jun 2026")[0].key);
 });
 
-test("sense check redrafts once, and a second failure leaves one line", async () => {
+test("judgement call keeps the draft and never redrafts (B660i)", async () => {
   const section = "Past texts used: Q2 investor letter, Final, as at 30 June 2026. Borrowed the order of topics and the opening on strategy. Set aside its phrasing on valuation, because Q2 described a rise and this quarter shows a decline in the figures.";
   let senseCalls = 0;
   let redrafts = 0;
@@ -151,53 +151,33 @@ test("sense check redrafts once, and a second failure leaves one line", async ()
     usable: [final({ relation: "opposite" })],
     dropped: [],
   };
-  const callModel = async ({ traceName }) => {
-    senseCalls += 1;
-    if (senseCalls === 1) {
-      return { text: JSON.stringify({ pass: false, lookAt: "The tone is still too bright.", reasons: ["too bright"], methodologySection: section, finals: [] }) };
-    }
-    return {
-      text: JSON.stringify({
-        pass: true,
-        lookAt: "",
-        reasons: [],
-        methodologySection: section,
-        finals: [{ reviewId: "q2", use: "layout", explanation: "Q2 described a rise; this quarter shows a decline, so only its layout was used." }],
-      }),
-    };
-  };
   const passed = await completePastFinals({
     draft: "Valuation rose sharply.",
     methodologyNote: "The sources were the quarterly pack.",
     begun,
     sources: [{ text: "Valuation fell." }],
-    callModel,
+    callModel: async () => {
+      senseCalls += 1;
+      return {
+        text: JSON.stringify({
+          carried: [],
+          methodologySection: section,
+          finals: [{ reviewId: "q2", explanation: "Q2 described a rise; this quarter shows a decline, so only its layout was used." }],
+        }),
+      };
+    },
     redraft: async () => {
       redrafts += 1;
       return "Valuation fell in the quarter.";
     },
   });
-  assert.equal(redrafts, 1);
-  // B660b: one sense call; after redraft the first reading's panel lines are kept when present.
+  assert.equal(redrafts, 0);
   assert.equal(senseCalls, 1);
   assert.equal(passed.pastFinals.senseLine, "");
-  assert.equal(passed.draft, "Valuation fell in the quarter.");
+  assert.equal(passed.redrafted, false);
+  assert.equal(passed.draft, "Valuation rose sharply.");
   assert.ok(passed.methodologyNote.startsWith("The sources were the quarterly pack."));
   assert.ok(countNoteWords(section) >= 30 && countNoteWords(section) <= 55);
-
-  senseCalls = 0;
-  const failed = await completePastFinals({
-    draft: "Valuation rose sharply.",
-    methodologyNote: "The sources were the quarterly pack.",
-    begun,
-    sources: [{ text: "Valuation fell." }],
-    callModel: async () => ({ text: JSON.stringify({ pass: false, lookAt: "Look at the valuation tone.", reasons: ["tone"], methodologySection: section, finals: [{ reviewId: "q2", use: "layout", explanation: "Q2 described a rise; this quarter shows a decline, so only its layout was used." }] }) }),
-    redraft: async () => "Still too bright.",
-  });
-  // B660b: after redraft, named lookAt is cleared without a second sense call.
-  assert.equal(failed.pastFinals.senseLine, "");
-  assert.equal(failed.redrafted, true);
-  assert.equal(failed.draft, "Still too bright.");
 });
 
 test("the methodology section is absent when no past final was used, and a long one is cut to 40 words", () => {

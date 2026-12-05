@@ -206,7 +206,8 @@ describe("B660d rewrite, panel, and review", () => {
     assert.match(restored, /Patient volumes rose 10% year on year/);
     assert.match(restored, /68 clinics\.$/);
     const prompt = senseMessages({ draft: after, sourcesText: NORVANE_SRC, finals: [], candidates: [] });
-    assert.match(prompt[0].content, /first sentence after any greeting/);
+    assert.match(prompt[0].content, /carried lists each assertion/);
+    assert.match(DRAFT_FACTS_LINE, /first sentence after any greeting/);
     assert.match(DRAFT_FACTS_LINE, /different company supplies structure and tone only/);
   });
 

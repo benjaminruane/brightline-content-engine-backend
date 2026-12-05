@@ -135,7 +135,8 @@ test("the sense prompt tells the judge that overlaps are not findings", () => {
   });
   const system = messages[0].content;
   assert.match(system, /candidates only/);
-  assert.match(system, /exactly as written/);
+  assert.match(system, /draft's exact sentence/);
+  assert.match(system, /does not ask for a redraft/);
   assert.match(messages[1].content, /in november 2026 we agreed/);
   assert.match(messages[1].content, /not findings/);
 });
