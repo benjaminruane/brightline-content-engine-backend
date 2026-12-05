@@ -90,9 +90,9 @@ test("a reused description is marked, and editing the sentence clears it", async
     redraft: async () => "Should not run.",
   });
   const message = finished.pastFinals.leaks.find((item) => String(item.key).startsWith("description:")).message;
-  assert.equal(message, `"${description}" comes from your Shopify linkedin post (Final, 30 November 2026), not today's sources. Check it is still accurate, or add a source that backs it.`);
+  assert.equal(message, `"${description}" comes from your Shopify LinkedIn post (Final, 30 November 2026), not today's sources. Check it is still accurate, or add a source that backs it.`);
   assert.equal(/only today's sources/.test(finished.methodologyNote), false);
-  assert.match(finished.methodologyNote, /The draft follows your Shopify linkedin post \(Final, 30 November 2026\)/);
+  assert.match(finished.methodologyNote, /The draft follows your Shopify LinkedIn post \(Final, 30 November 2026\)/);
   assert.equal(/accurac/i.test(finished.methodologyNote), false);
   const { leaksStillInDraft } = await import("../lib/past-finals.mjs");
   assert.equal(leaksStillInDraft("Halden Group has agreed to invest.", finished.pastFinals.leaks).some((item) => String(item.key).startsWith("description:")), false);
@@ -137,7 +137,7 @@ test("a source-only claim is removed, and the most recent past text is named", a
   assert.match(finished.methodologyNote, /The round is the Series B/);
   assert.match(finished.methodologyNote, /The draft follows your/);
   assert.doesNotMatch(finished.methodologyNote, /was carried over and is marked/);
-  assert.match(finished.pastFinals.leaks[0].message, /linkedin post/i);
+  assert.match(finished.pastFinals.leaks[0].message, /LinkedIn post/i);
   const commentaryLine = finished.pastFinals.usage.find((item) => item.reviewId === "commentary").explanation;
   assert.equal(/standing description|description of/i.test(commentaryLine), false);
   assert.match(finished.pastFinals.usage.find((item) => item.reviewId === "post").explanation, /a sentence from it was carried over/);
@@ -310,7 +310,7 @@ test("the real generate request marks a description and loads the account house 
   assert.equal(mark.phrase, description);
   assert.equal(mark.title, "LinkedIn post");
   assert.match(mark.message, new RegExp(`"${description.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}"`));
-  assert.match(mark.message, /linkedin post/i);
+  assert.match(mark.message, /LinkedIn post/i);
   assert.equal(/5 million|25 million|10,000|Series A/.test(res.body.draftText), false);
   assert.equal(/only today's sources/.test(res.body.methodologyNote), false);
   assert.match(res.body.methodologyNote, /synthesizes/);

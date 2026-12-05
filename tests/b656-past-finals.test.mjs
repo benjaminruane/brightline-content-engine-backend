@@ -197,7 +197,7 @@ test("sense check redrafts once, and a second failure leaves one line", async ()
   // B660b: after redraft, named lookAt is cleared without a second sense call.
   assert.equal(failed.pastFinals.senseLine, "");
   assert.equal(failed.redrafted, true);
-  assert.equal(failed.draft, "Still too bright.");
+  assert.equal(failed.draft, "Valuation fell. Still too bright.");
 });
 
 test("the methodology section is absent when no past final was used, and a long one is cut to 40 words", () => {

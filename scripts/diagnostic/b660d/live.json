@@ -1,0 +1,27 @@
+{
+  "capUsd": 0.1,
+  "spentUsd": 0.085903,
+  "roundSpentUsd": 0.008265,
+  "round": 2,
+  "cacheOn": true,
+  "stamp": "15bdc8f6610b659e",
+  "runs": [
+    {
+      "name": "harrow",
+      "pass": true,
+      "status": 200,
+      "error": "",
+      "costUsd": 0.008265,
+      "runningUsd": 0.008265,
+      "ms": 8057,
+      "draft": "In the third quarter of 2026, the valuation of Harrow Peak Growth Fund II fell 4.8%, mainly due to a markdown at portfolio company Calder Systems after a delayed product launch. No new investments were made and no distributions were paid in the quarter. Net IRR since inception was 12.3%. Meridal Foods, another portfolio company, continued to trade in line with plan.",
+      "panel": [
+        "Only the order of topics was taken from your Harrow Peak Growth Fund II reporting commentary (Final, 30 June 2026), because the news runs the other way."
+      ],
+      "leaks": [],
+      "senseLine": "",
+      "methodologyNote": "This commentary was created from the restricted quarterly report for Harrow Peak Growth Fund II as at 30 September 2026. It synthesizes the source into a concise narrative focused on the direction of the valuation move, the named driver at Calder Systems, and other explicit fund-level updates. The draft follows the required structure, wording constraints, and public-figure rules, and omits cash amounts and unstated opinions.\n\nThe draft follows your Harrow Peak Growth Fund II reporting commentary (Final, 30 June 2026).",
+      "problems": []
+    }
+  ]
+}

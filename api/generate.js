@@ -940,6 +940,7 @@ Return ONLY JSON:
         begun: pastBegun,
         sources: safeSources,
         transactionDate: safeTransactionDate,
+        investment: safeInvestment,
         houseStyle,
         callModel: callPastModel,
         redraft: async ({ draft, reasons, lookAt, block }) => {
@@ -1011,6 +1012,7 @@ Return ONLY JSON:
 
     const finalStyle = draftHouseStyleReport(currentDraftText, houseOpts);
     currentDraftText = finalStyle.text;
+    if (outputType === "PRESS_RELEASE") currentDraftText = separatePressReleaseHeadline(currentDraftText);
     styleFixes.push(...finalStyle.fired);
     const citations = extractCitations(currentDraftText);
     const usedReferenceIds = citations.filter((id) => 

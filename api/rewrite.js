@@ -718,7 +718,7 @@ async function handler(req, res) {
 
     // A5.13 HARD RULE: Prompt must use normalized instructions only. Raw instructions must never reach the model.
     const rewriteWinsLine =
-      "User rewrite instructions are authoritative and override base guidance if they conflict (advisory conflicts may be reported, but do not block). Follow the instruction in full, including a request about structure. When the instruction says what the draft ends with, the last sentence is that point. When it says to leave something out, that thing is absent.";
+      "User rewrite instructions are authoritative and override base guidance if they conflict (advisory conflicts may be reported, but do not block). Follow the instruction in full, including a request about structure. When the instruction says what the draft ends with, the last sentence is that point. When it says to leave something out, that thing is absent. An instruction does not drop a fact today's sources state unless it names that fact as something to leave out.";
 
     const promptBody = isLengthOnly
       ? `LENGTH-ONLY REWRITE: Change only the length, to the single length stated in the base guidance. Do not add new facts, change the tone beyond what the length requires, or add sections. Do not drop an essential point. Say it more briefly.
@@ -910,6 +910,10 @@ Return ONLY valid JSON with no markdown or extra text:
         begun: pastBegun,
         sources,
         transactionDate,
+        investment,
+        priorDraft: text,
+        instruction: rewriteInstructions,
+        wordLimit: effectiveMaxWords,
         houseStyle,
         callModel: callPastModel,
         redraft: async ({ draft, reasons, lookAt, block }) => {
