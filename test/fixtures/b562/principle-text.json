@@ -11,7 +11,7 @@
   },
   {
     "id": "only_what_sources_support",
-    "text": "State only what today's sources support. Connective wording is fine. Do not add a fact, a plan, a priority, a characterisation, or a capability the sources do not state. An instruction to cover priorities, plans, outlook, or value creation applies only where today's sources state that point. Do not write it in general terms. A carried-over assertion from a past text is marked for the writer. Keep source detail the writer can edit away, inside the length limit. Add a closing sentence only when it adds something the sources support.",
+    "text": "State only what today's sources support. Connective wording is fine. Do not add a fact, a plan, a priority, an opinion, a characterisation, a causal link, or a capability the sources do not state. An instruction to cover priorities, plans, outlook, or value creation applies only where today's sources state that point. Do not write it in general terms. A carried-over assertion from a past text is marked for the writer. Keep each fact today's sources state unless the length limit forces a cut. Add a closing sentence only when it adds something the sources support.",
     "example": "The company opened four new clinics in the quarter and now operates 68 clinics."
   },
   {
