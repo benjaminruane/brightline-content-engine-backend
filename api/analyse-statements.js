@@ -408,6 +408,9 @@ async function handler(req, res) {
       {
         statements,
         sources,
+        draftText,
+        ...(Array.isArray(body?.reuseSpans) ? { reuseSpans: body.reuseSpans } : {}),
+        ...(Array.isArray(body?.reuseFinals) ? { reuseFinals: body.reuseFinals } : {}),
         ...(pipelineResult?.reading ? { reading: pipelineResult.reading } : {}),
         meta: {
           reviewOptions: effectiveReviewOptions,
