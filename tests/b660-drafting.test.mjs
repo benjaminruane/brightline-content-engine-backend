@@ -27,7 +27,7 @@ import {
   styleNotice,
 } from "../lib/past-finals.mjs";
 
-const STAMP = "073295c50d379d88";
+const STAMP = "cbaba80fd202a6dc";
 
 describe("B660 reference date", () => {
   it("uses an as-at date, then a transaction quarter-end, then the latest date", () => {

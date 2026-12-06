@@ -62,7 +62,7 @@ When the statement does NOT tie a figure or metric to a period, omit periodAsses
 
 After populating periodAssessment, apply these routing rules:
 
-- Statement period and source period both stated and different → `conflicting`; name both periods in the explanation.
+- Statement period and source period both stated and different → `no_support`. A figure for a different period is not a contradiction. Name both periods. Say the source does not speak to the period the sentence states. A sentence about the source starts with The source. Do not call the source It.
 - Source reports the figure but states no period for it (sourcePeriod null) → `partially_confirmed`: name the figure as confirmed and the period as unconfirmed.
 - Periods match, or the statement makes no period claim → period does not block `confirmed`; assess remaining frame dimensions normally.
 

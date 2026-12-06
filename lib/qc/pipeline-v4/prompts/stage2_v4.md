@@ -9,7 +9,7 @@ Return ONLY a JSON object:
   },
   "classification": "<one of the four values below>",
   "passage": "<verbatim excerpt from the source>",
-  "explanation": "<one to two sentences; refer to the draft as the sentence, not the statement>"
+  "explanation": "<one to two sentences; refer to the draft as the sentence, not the statement. A sentence about the source starts with The source. Do not call the source It.>"
 }
 
 Include periodAssessment only when the statement ties a figure or metric to a period, or names a vintage/acquisition/investment year; omit it or set period fields to null otherwise.
@@ -143,7 +143,7 @@ Different metric frames for two numbers (lease-roll percent vs reversion percent
 
 Frame and period
 Populate periodAssessment before choosing classification when a figure or vintage is time-tied.
-Same metric, same frame, both periods stated and different → conflicting.
+Same metric, same frame, both periods stated and different → no_support. A figure for a different period is not a contradiction. Name both periods, and say the source does not speak to the period the sentence states.
 Source reports the figure with no period (sourcePeriod null) → partially_confirmed.
 Vintage/acquisition year vs operating/reporting year → partially_confirmed.
 Periods match, or the statement makes no period claim → period does not block confirmed.

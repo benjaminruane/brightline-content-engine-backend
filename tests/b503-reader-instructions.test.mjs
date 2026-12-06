@@ -42,7 +42,7 @@ test("the reading-note schema has the bucket and completion enums", () => {
   assert.equal(schema.properties.disputedIndices.items.type, "integer");
   assert.equal(schema.properties.documentValues.items.properties.document.type, "string");
   assert.equal(schema.properties.documentValues.items.properties.value.type, "string");
-  assert.deepEqual(schema.required, ["bucket", "note", "completion", "disputedIndices", "documentValues"]);
+  assert.deepEqual(schema.required, ["bucket", "note", "completion", "disputedIndices", "documentValues", "statementPeriod", "sourcePeriod"]);
 });
 
 test("a quote of the statement is not an endorsement, and the note's own voice still is", () => {

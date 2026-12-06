@@ -634,12 +634,12 @@ describe("B48 prompt anchors", () => {
     const prompt = (
       await readFile(path.join(__dirname, "../lib/qc/pipeline-v4/prompts/stage2_v4.md"), "utf8")
     ).trim();
-    // B456 took the reader account out of this prompt. The fixtures 01-20 pass is the gate.
+    // B456 took the reader account out of this prompt. B677 retargets a different period to no_support.
     assert.equal(
       hashPromptContent(prompt),
-      "36d4da56d9d3c6fe825296f73f315ceef47b9c41833c8365f933345c63aca87d"
+      "874820890c3f87e5d2b486b36354a212b56ca9e2246f4e59f52681db9b296049"
     );
-    assert.equal(prompt.length, 14332);
+    assert.equal(prompt.length, 14555);
     assert.match(prompt, /Frame and period priority/);
     assert.match(prompt, /Evaluative claims/);
     assert.match(

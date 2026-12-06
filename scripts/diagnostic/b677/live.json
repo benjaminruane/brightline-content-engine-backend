@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "error": "",
+  "statusCode": 200,
+  "durationMs": 22590,
+  "spend": {
+    "calls": 6,
+    "inputTokens": 16669,
+    "cachedInputTokens": 2819,
+    "outputTokens": 1158,
+    "costUsd": 0.083262,
+    "unpricedCalls": 0,
+    "unpricedModels": [],
+    "byModel": {
+      "openai/gpt-4o-2024-08-06": {
+        "calls": 3,
+        "inputTokens": 4895,
+        "cachedInputTokens": 0,
+        "outputTokens": 274,
+        "costUsd": 0.014977500000000001,
+        "unpricedCalls": 0
+      },
+      "anthropic/claude-opus-4-7": {
+        "calls": 3,
+        "inputTokens": 11774,
+        "cachedInputTokens": 2819,
+        "outputTokens": 884,
+        "costUsd": 0.0682845,
+        "unpricedCalls": 0
+      }
+    }
+  },
+  "statements": [
+    {
+      "text": "In the second quarter of 2026, Harrow Peak Growth Fund II's net asset value rose 6.2% to EUR 412 million, reflecting valuation uplifts at Calder Systems and Meridal Foods.",
+      "sentenceState": "beyond",
+      "sentenceLabel": "Carried over from your final text of 30 June 2026, not in today's sources",
+      "shownReason": "The source reports Q3 2026 figures for Harrow Peak Growth Fund II, with NAV falling 4.8% to EUR 392 million due to a markdown at Calder Systems, and does not speak to Q2 2026 figures or valuation uplifts at Calder Systems and Meridal Foods. The source does not speak to the period the sentence states.",
+      "statementPeriod": "Q2 2026",
+      "sourcePeriod": "Q3 2026",
+      "bucket": "beyond",
+      "sourceStance": "silent",
+      "setBy": {
+        "branch": "reasonAgrees",
+        "source": "exitGate",
+        "prior": "conflicts"
+      }
+    }
+  ]
+}

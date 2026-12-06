@@ -19,7 +19,7 @@ import { completePastFinals, senseMessages } from "../lib/past-finals-draft.mjs"
 import { carriedOverCountLine, summariseReview } from "../lib/qc/review-summary.mjs";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
-const STAMP = "073295c50d379d88";
+const STAMP = "cbaba80fd202a6dc";
 const DATE = "30 November 2026";
 const SENTENCE = "Alpha kept the twelve percent stake.";
 const FINAL_TEXT = "Alpha kept the twelve percent stake. The fund opened in 2019.";
@@ -392,7 +392,7 @@ describe("B675 past-text explanation lines", () => {
 });
 
 describe("B675 pipeline stamp", () => {
-  it("stays put because the label step is outside the stamped files", () => {
+  it("records the current pipeline stamp", () => {
     assert.equal(reviewContentStamp(), STAMP);
   });
 });

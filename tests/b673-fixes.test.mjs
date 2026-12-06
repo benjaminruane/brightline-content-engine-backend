@@ -12,7 +12,7 @@ import { applyExitGate } from "../lib/qc/exit-gate.mjs";
 import { reviewContentStamp } from "../lib/examples/review-stamp.mjs";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
-const STAMP_BEFORE = "073295c50d379d88";
+const STAMP_BEFORE = "cbaba80fd202a6dc";
 
 const MERIDIAN = "The fund is targeting EUR 1.2 billion of commitments, with a hard cap of EUR 1.5 billion, and a 3% GP commitment funded in cash.";
 const MERIDIAN_SOURCE = "Meridian Fund V is targeting EUR 1.2 billion of commitments, with a hard cap of EUR 1.5 billion, and a 3% GP commitment funded in cash.";
@@ -157,13 +157,14 @@ describe("B673 the card shows the whole reader note", () => {
       readingNote: { bucket: "beyond", text: note },
     });
     assert.match(out.shownReason, /first close is expected Q3 2026/);
-    assert.match(out.shownReason, /does not describe activity in Q4 2026/);
+    assert.match(out.shownReason, /The source does not describe activity in Q4 2026/);
+    assert.equal(out.shownReason.includes("It does not describe"), false);
     assert.match(out.shownReason, /evidence check notes/);
   });
 });
 
 describe("B673 pipeline stamp", () => {
-  it("is unchanged because the card rules sit outside the stamp roots", () => {
+  it("records the current pipeline stamp", () => {
     assert.equal(reviewContentStamp(), STAMP_BEFORE);
   });
 });
