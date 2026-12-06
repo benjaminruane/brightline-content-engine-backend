@@ -40,6 +40,7 @@ import { splitMethodologyOutput } from "../lib/prompt-library/methodology-note.m
 import { appendContextSourceLine } from "../lib/prompt-library/compose.mjs";
 import { pastFinalsRequested } from "../lib/past-finals.mjs";
 import { draftingTextWithoutPlaceholders, ensurePressLayout, pressModelFields } from "../lib/press-dateline.mjs";
+import { EMPTY_DRAFT_MESSAGE, isEmptyModelDraft, pressFieldsIncomplete } from "../lib/draft-empty.mjs";
 import { referenceDateForDraft } from "../lib/text-tags.mjs";
 import { appendPastFinalBlock, beginPastFinals, completePastFinals } from "../lib/past-finals-draft.mjs";
 import { applyPlaceholderGuard } from "../lib/prompt-library/placeholder-guard.mjs";
@@ -878,21 +879,38 @@ Return ONLY valid JSON with no markdown or extra text:
       const match = raw.match(codeFence);
       if (match) raw = match[1].trim();
       const parsed = safeJsonParse(raw) || {};
-      const laid = outputType === "PRESS_RELEASE" ? pressModelFields(parsed) : "";
-      if (outputType === "PRESS_RELEASE" && !laid) console.error("[rewrite] press release did not return a headline and a body");
+      const pressRelease = outputType === "PRESS_RELEASE";
+      const laid = pressRelease ? pressModelFields(parsed) : "";
+      if (pressRelease && pressFieldsIncomplete(parsed)) {
+        console.error("[rewrite] press release did not return a headline and a body");
+      }
       let draft = laid || (typeof parsed.draftText === "string" ? parsed.draftText.trim() : "");
       const used = extractSourcesUsedRows(draft, sources);
       const splitDraft = splitMethodologyOutput(stripSourcesUsedBlock(draft));
       draft = applyDraftHouseStyle(splitDraft.commentary, houseOpts);
+      const needsRetry = isEmptyModelDraft(draft)
+        || (pressRelease && pressFieldsIncomplete(parsed));
       return {
         finalDraftText: draft,
         methodologyNote: applyDraftHouseStyle(splitDraft.methodologyNote, houseOpts),
         sourcesUsedRows: used,
         parsed,
+        needsRetry,
+        empty: isEmptyModelDraft(draft),
       };
     }
 
     let produced = await draftFromPrompt(prompt);
+    if (produced.needsRetry) {
+      console.error("[rewrite] empty model output; retrying once");
+      const retried = await draftFromPrompt(prompt);
+      if (!retried.needsRetry || (!retried.empty && produced.empty) || !retried.empty) {
+        produced = retried;
+      }
+      if (produced.empty) {
+        console.error("[rewrite] empty model output after retry");
+      }
+    }
     const firstUnchanged = rewriteTextUnchanged(produced.finalDraftText, text);
     const firstOff = lengthTarget != null
       && produced.finalDraftText
@@ -960,16 +978,16 @@ Return ONLY valid JSON with no markdown or extra text:
     }
     await populateSourceUsageSummaries(req, sourcesUsedRows, finalDraftText);
 
-    if (!finalDraftText || typeof finalDraftText !== "string") {
+    if (isEmptyModelDraft(finalDraftText)) {
       await reportRouteFailure({
         account,
         route: "rewrite",
         req,
         status: 500,
-        error: "Rewrite produced empty draftText",
+        error: EMPTY_DRAFT_MESSAGE,
         startedAt: routeStartedAt,
       });
-      return res.status(500).json({ ok: false, error: "Rewrite produced empty draftText" });
+      return res.status(500).json({ ok: false, error: EMPTY_DRAFT_MESSAGE });
     }
 
     const guarded = applyPlaceholderGuard(finalDraftText, text, "Rewrite");

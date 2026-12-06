@@ -55,6 +55,7 @@ async function main() {
   const { resolveStyleChoices, STYLE_CHOICE_DEFAULTS } = await import("../../../lib/style-guide/render.mjs");
   const { modelLengthLimit } = await import("../../../lib/prompt-library/outputTypeGuidance.js");
   const { draftingTextWithoutPlaceholders, pressModelFields, ensurePressLayout } = await import("../../../lib/press-dateline.mjs");
+  const { isEmptyModelDraft, pressFieldsIncomplete } = await import("../../../lib/draft-empty.mjs");
   const { draftHouseStyleReport } = await import("../../../lib/qc/draft-house-style.mjs");
   const { splitMethodologyOutput } = await import("../../../lib/prompt-library/methodology-note.mjs");
   const { sourcesForPrompt } = await import("../../../lib/source-role.mjs");
@@ -417,7 +418,7 @@ ${returnShape}
           ];
         }
 
-        const draftCall = await billedCall({
+        const draftArgs = {
           provider: modelConfig.provider,
           model: modelConfig.model,
           temperature: 0.2,
@@ -425,14 +426,25 @@ ${returnShape}
           traceName: job.kind === "rewrite" ? "writing-rewrite" : "writing-generate",
           spanName: job.kind === "rewrite" ? "writing-rewrite" : "writing-generate",
           metadata: { route: job.kind, diagnostic: "b660h" },
-        });
+        };
+        let draftCall = await billedCall(draftArgs);
         record.calls.push({ role: "drafting", ...draftCall });
-
-        const parsed = safeJsonParse(draftCall.responseText) || {};
+        let parsed = safeJsonParse(draftCall.responseText) || {};
+        let fromFields = pressRelease ? pressModelFields(parsed) : "";
+        let rawDraft = fromFields || (typeof parsed.draftText === "string" ? parsed.draftText : "");
+        let needsEmptyRetry = isEmptyModelDraft(rawDraft)
+          || (pressRelease && pressFieldsIncomplete(parsed));
+        record.emptyDraftRetry = false;
+        if (needsEmptyRetry) {
+          record.emptyDraftRetry = true;
+          draftCall = await billedCall(draftArgs);
+          record.calls.push({ role: "drafting-empty-retry", ...draftCall });
+          parsed = safeJsonParse(draftCall.responseText) || {};
+          fromFields = pressRelease ? pressModelFields(parsed) : "";
+          rawDraft = fromFields || (typeof parsed.draftText === "string" ? parsed.draftText : "");
+        }
         const rawHeadline = typeof parsed.headline === "string" ? parsed.headline : "";
         const rawBody = typeof parsed.body === "string" ? parsed.body : "";
-        const fromFields = pressRelease ? pressModelFields(parsed) : "";
-        let rawDraft = fromFields || (typeof parsed.draftText === "string" ? parsed.draftText : "");
         const splitDraft = splitMethodologyOutput(rawDraft);
         const houseOpts = {
           outputType,
@@ -450,6 +462,9 @@ ${returnShape}
           record.laidOutPress = firstDraft;
         }
         record.firstDraft = firstDraft;
+        if (isEmptyModelDraft(firstDraft)) {
+          throw new Error("empty draft after retry");
+        }
 
         // Past-text judgement only when a same-investment past text is usable.
         let senseCall = null;

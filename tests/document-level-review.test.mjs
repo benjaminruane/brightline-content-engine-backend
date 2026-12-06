@@ -39,15 +39,17 @@ function emptyCard() {
 }
 
 describe("B275 document-level editorial review", () => {
-  test("C3 document-level rules are materiality, first-use jargon, and voice throughout", () => {
+  test("C3 document-level rules are materiality, repeated information, first-use jargon, and voice throughout", () => {
     assert.deepEqual(DOCUMENT_LEVEL_EDITORIAL_RULE_IDS, [
       "materiality",
+      "repeated_information",
       "audience_calibration_jargon",
       "voice_consistency",
     ]);
     const local = sentenceLocalEditorialRules(editorialRules).map((r) => r.id);
     assert.equal(local.includes("narrative_coherence"), true);
     assert.equal(local.includes("materiality"), false);
+    assert.equal(local.includes("repeated_information"), false);
     assert.equal(local.includes("voice_consistency"), false);
     assert.equal(documentLevelEditorialRules(editorialRules).map((r) => r.id).includes("narrative_coherence"), false);
   });

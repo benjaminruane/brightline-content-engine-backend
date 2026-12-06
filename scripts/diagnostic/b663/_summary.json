@@ -1,0 +1,11 @@
+{
+  "stamp": "073295c50d379d88",
+  "stampBefore": "8799f27268a838d4",
+  "stampAfter": "073295c50d379d88",
+  "spentUsd": 0.133607,
+  "capUsd": 0.15,
+  "stopped": "approaching cap USD 0.15",
+  "emptyDraftRetries": 1,
+  "emptyFinals": 0,
+  "harrowFundTypeSentences": 0
+}

@@ -36,6 +36,7 @@ import { buildBasePrompt } from "../lib/prompt-library/index.js";
 import { DRAFT_FACTS_LINE, fullDate } from "../lib/style-guide/principles.mjs";
 import { lengthAllowanceWords, lengthFloorWords, outputTypeWordCeiling, sourcesCannotSupportLength } from "../lib/prompt-library/outputTypeGuidance.js";
 import { draftingTextWithoutPlaceholders, ensurePressLayout, omitDatelineWhenSourceHasBoth, pressModelFields } from "../lib/press-dateline.mjs";
+import { EMPTY_DRAFT_MESSAGE, isEmptyModelDraft, pressFieldsIncomplete } from "../lib/draft-empty.mjs";
 import { referenceDateForDraft } from "../lib/text-tags.mjs";
 import { draftHouseStyleReport } from "../lib/qc/draft-house-style.mjs";
 import { settlePublicDraft } from "../lib/style-guide/public-figures.mjs";
@@ -792,34 +793,56 @@ ${returnShape}
       userPrompt = appendPastFinalBlock(userPrompt, pastBegun?.block);
     }
 
-    const completion = await callLLM({
-      provider: modelConfig.provider,
-      model: modelId,
-      temperature: 0.2,
-      messages: [
-        { role: "system", content: systemContent },
-        { role: "user", content: userPrompt },
-      ],
-      traceName: "writing-generate",
-      spanName: "writing-generate",
-      metadata: { route: "generate" },
-    });
+    const draftMessages = [
+      { role: "system", content: systemContent },
+      { role: "user", content: userPrompt },
+    ];
+    async function callGenerateOnce() {
+      const completion = await callLLM({
+        provider: modelConfig.provider,
+        model: modelId,
+        temperature: 0.2,
+        messages: draftMessages,
+        traceName: "writing-generate",
+        spanName: "writing-generate",
+        metadata: { route: "generate" },
+      });
 
-    if (diagVerbose) {
-      const rid = req?.body?.rid ?? req?.headers?.["x-request-id"] ?? null;
-      const usage = completion?.usage;
-      if (usage != null) {
-        console.log("[DIAG][OPENAI_USAGE]", { rid, route: "generate", model: completion?.model ?? null, prompt_tokens: usage.inputTokens ?? null, completion_tokens: usage.outputTokens ?? null, total_tokens: (Number(usage.inputTokens) || 0) + (Number(usage.outputTokens) || 0) });
-      } else {
-        console.log("[DIAG][OPENAI_USAGE]", { rid, route: "generate", model: completion?.model ?? null, prompt_tokens: null, completion_tokens: null, total_tokens: null, usageMissing: true });
+      if (diagVerbose) {
+        const rid = req?.body?.rid ?? req?.headers?.["x-request-id"] ?? null;
+        const usage = completion?.usage;
+        if (usage != null) {
+          console.log("[DIAG][OPENAI_USAGE]", { rid, route: "generate", model: completion?.model ?? null, prompt_tokens: usage.inputTokens ?? null, completion_tokens: usage.outputTokens ?? null, total_tokens: (Number(usage.inputTokens) || 0) + (Number(usage.outputTokens) || 0) });
+        } else {
+          console.log("[DIAG][OPENAI_USAGE]", { rid, route: "generate", model: completion?.model ?? null, prompt_tokens: null, completion_tokens: null, total_tokens: null, usageMissing: true });
+        }
       }
+
+      const raw = completion?.text || "";
+      const parsed = safeJsonParse(raw) || {};
+      const fromFields = pressRelease ? pressModelFields(parsed) : "";
+      if (pressRelease && pressFieldsIncomplete(parsed)) {
+        console.error("[generate] press release did not return a headline and a body");
+      }
+      const text = fromFields || (typeof parsed.draftText === "string" ? parsed.draftText : "");
+      const needsRetry = isEmptyModelDraft(text)
+        || (pressRelease && pressFieldsIncomplete(parsed));
+      return { parsed, text, needsRetry, empty: isEmptyModelDraft(text) };
     }
 
-    const raw = completion?.text || "";
-    const parsed = safeJsonParse(raw) || {};
-    const fromFields = pressRelease ? pressModelFields(parsed) : "";
-    if (pressRelease && !fromFields) console.error("[generate] press release did not return a headline and a body");
-    const rawDraftText = fromFields || (typeof parsed.draftText === "string" ? parsed.draftText : "");
+    let firstDraft = await callGenerateOnce();
+    if (firstDraft.needsRetry) {
+      console.error("[generate] empty model output; retrying once");
+      const retried = await callGenerateOnce();
+      if (!retried.needsRetry || (!retried.empty && firstDraft.empty) || !retried.empty) {
+        firstDraft = retried;
+      }
+      if (firstDraft.empty) {
+        console.error("[generate] empty model output after retry");
+      }
+    }
+    const parsed = firstDraft.parsed;
+    const rawDraftText = firstDraft.text;
     const sourcesUsedRows = extractSourcesUsedRows(rawDraftText, safeSources);
     const splitDraft = splitMethodologyOutput(stripSourcesUsedBlock(rawDraftText));
     const houseOpts = {
@@ -965,18 +988,18 @@ ${returnShape}
       }
     }
 
-    if (!currentDraftText.trim()) {
+    if (isEmptyModelDraft(currentDraftText)) {
       await reportRouteFailure({
         account,
         route: "generate",
         req,
         status: 500,
-        error: "Draft could not be generated. Please try again, or provide more notes and/or sources.",
+        error: EMPTY_DRAFT_MESSAGE,
         startedAt: routeStartedAt,
       });
       return res.status(500).json({
         ok: false,
-        error: "Draft could not be generated. Please try again, or provide more notes and/or sources.",
+        error: EMPTY_DRAFT_MESSAGE,
       });
     }
 

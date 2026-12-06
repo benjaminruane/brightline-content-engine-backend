@@ -1,0 +1,3451 @@
+{
+  "stamp": "073295c50d379d88",
+  "cacheOn": false,
+  "capUsd": 0.15,
+  "spentUsd": 0.13360650000000004,
+  "stopped": "approaching cap USD 0.15",
+  "houseStyleDefaults": {
+    "spelling": "US",
+    "thousands": "comma",
+    "legalIdentifiers": "omit",
+    "magnitude": "billions",
+    "quotes": "single",
+    "periods": "spelled",
+    "pence": "words",
+    "dates": "day_month",
+    "numberWords": "up_to_twelve",
+    "numericRange": "on",
+    "bannedWords": [],
+    "confidentialFigures": "close",
+    "resultingValues": "movement"
+  },
+  "models": {
+    "draftingGenerate": {
+      "provider": "openai",
+      "model": "gpt-5.1-2025-11-13"
+    },
+    "draftingRewrite": {
+      "provider": "openai",
+      "model": "gpt-5.1-2025-11-13"
+    },
+    "check": {
+      "provider": "openai",
+      "model": "gpt-5.1-2025-11-13"
+    },
+    "temperatures": {
+      "drafting": 0.2,
+      "sense": 0,
+      "suitability": 0
+    }
+  },
+  "runs": [
+    {
+      "pass": 1,
+      "name": "harrow",
+      "kind": "generate",
+      "houseStyle": {
+        "spelling": "US",
+        "thousands": "comma",
+        "legalIdentifiers": "omit",
+        "magnitude": "billions",
+        "quotes": "single",
+        "periods": "spelled",
+        "pence": "words",
+        "dates": "day_month",
+        "numberWords": "up_to_twelve",
+        "numericRange": "on",
+        "confidentialFigures": "close",
+        "resultingValues": "movement",
+        "bannedWords": []
+      },
+      "wordLimit": 150,
+      "textType": "FUND_REVALUATION",
+      "outputType": "REPORTING_COMMENTARY",
+      "visibility": "COMPLETE",
+      "investment": "Harrow Peak Growth Fund II",
+      "rewriteInstruction": "",
+      "stamp": "073295c50d379d88",
+      "calls": [
+        {
+          "role": "suitability",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0,
+          "traceName": "past-final-suitability",
+          "ms": 3135,
+          "costUsd": 0.001545,
+          "usage": {
+            "inputTokens": 556,
+            "outputTokens": 85,
+            "cachedInputTokens": 0,
+            "cacheHitRate": 0
+          }
+        },
+        {
+          "role": "drafting",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0.2,
+          "traceName": "writing-generate",
+          "ms": 3320,
+          "costUsd": 0.007583,
+          "usage": {
+            "inputTokens": 6076,
+            "outputTokens": 186,
+            "cachedInputTokens": 1664,
+            "cacheHitRate": 0.2738643844634628
+          }
+        },
+        {
+          "role": "sense",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0,
+          "traceName": "past-final-sense",
+          "ms": 2438,
+          "costUsd": 0.002684,
+          "usage": {
+            "inputTokens": 1211,
+            "outputTokens": 117,
+            "cachedInputTokens": 0,
+            "cacheHitRate": 0
+          }
+        }
+      ],
+      "error": "",
+      "suitabilityMs": 3139,
+      "pastUsable": [
+        {
+          "reviewId": "b9910825-dd68-4244-9114-9fd4236906b7",
+          "title": "reporting commentary",
+          "relation": "opposite",
+          "investments": [
+            "Harrow Peak Growth Fund II"
+          ]
+        }
+      ],
+      "pastBlock": "Past finals (lowest authority):\n\nFollow a past final only where the writer's instructions, the writing rules, the house style, and the structure of this type of text leave room. Where a past final contradicts any of those, drop that habit.\n\nA past final teaches how to write: structure, the order of topics, tone, and recurring phrasing. Today's sources decide what is said. The first sentence after any greeting or press-release headline states the news today's sources state. A past text about a different company supplies structure and tone only.\n\nAnything the draft asserts about the company, the transaction, or the world must rest on today's sources. A sentence that adds a fact, a plan, a priority, an opinion, a characterisation, or a causal link the sources do not state is left out. Keep each fact today's sources state unless the length limit forces a cut, including a nil statement such as no investments or no distributions when the sources say so. Do not invent a filler in place of a source fact. Do not expand a cause beyond the words today's sources use. Say each fact once. Leave out an assertion that only a past text provides, unless the text would read incomplete without it. What the company or fund is, when today's sources do not state it and the past text is about that same investment, is given below as an input. Place that sentence once after the news. An assertion that is kept is marked for the writer to check. Mark a passage only when today's sources do not support its meaning. A paraphrase whose meaning today's sources already state is not a carry-over.\n\n1. Harrow Peak Growth Fund II reporting commentary (Final, 30 June 2026). Borrow the order of topics only. Do not reuse its wording. The Harrow Peak Growth Fund II reporting commentary text is used for structure and tone, but today’s texts report a NAV decline and no activity versus prior growth, investments, and distributions.\nIn the second quarter of 2026, Harrow Peak Growth Fund II's net asset value rose 6.2% to EUR 412 million, reflecting valuation uplifts at Calder Systems and Meridal Foods. The fund completed two new investments, in Tessaro Logistics and Brightwell Dental, and paid EUR 18 million in distributions to investors. Net IRR since inception stands at 14.1%. We remain confident in the portfolio's momentum heading into the second half of the year.",
+      "emptyDraftRetry": false,
+      "rawModelOutput": "{\n  \"draftText\": \"In the third quarter of 2026, Harrow Peak Growth Fund II's valuation fell 4.8%, mainly due to a markdown at portfolio company Calder Systems after a delayed product launch. Calder Systems was the largest driver of the fund's valuation movement in the period, as the markdown more than offset stable performance elsewhere in the portfolio. Meridal Foods continued to trade in line with plan. Net IRR since inception was 12.3%. No new investments were made and no distributions were paid in the quarter.\\n---METHODOLOGY---\\nThis commentary was created from the provided quarterly report, summarizing the stated valuation movement, its main driver, and other portfolio updates. It follows the requested structure and wording rules, keeps all supported facts within the word limit, and avoids adding unsupported descriptions, opinions, or outlook statements.\"\n}",
+      "rawPressFields": null,
+      "firstDraftBeforeLayout": "In the third quarter of 2026, Harrow Peak Growth Fund II's valuation fell 4.8%, mainly due to a markdown at portfolio company Calder Systems after a delayed product launch. Calder Systems was the largest driver of the fund's valuation movement in the period, as the markdown more than offset stable performance elsewhere in the portfolio. Meridal Foods continued to trade in line with plan. Net IRR since inception was 12.3%. No new investments were made and no distributions were paid in the quarter.",
+      "firstDraft": "In the third quarter of 2026, Harrow Peak Growth Fund II's valuation fell 4.8%, mainly due to a markdown at portfolio company Calder Systems after a delayed product launch. Calder Systems was the largest driver of the fund's valuation movement in the period, as the markdown more than offset stable performance elsewhere in the portfolio. Meridal Foods continued to trade in line with plan. Net IRR since inception was 12.3%. No new investments were made and no distributions were paid in the quarter.",
+      "redrafted": false,
+      "redraftText": "",
+      "finalText": "In the third quarter of 2026, Harrow Peak Growth Fund II's valuation fell 4.8%, mainly due to a markdown at portfolio company Calder Systems after a delayed product launch. Calder Systems was the largest driver of the fund's valuation movement in the period, as the markdown more than offset stable performance elsewhere in the portfolio. Meridal Foods continued to trade in line with plan. Net IRR since inception was 12.3%. No new investments were made and no distributions were paid in the quarter.",
+      "checks": [],
+      "evidence": {
+        "facts": [],
+        "sentences": [],
+        "repeats": [],
+        "resultingAmounts": []
+      },
+      "leaks": [],
+      "panel": [
+        "This text guided the sequencing of fund performance, portfolio drivers, and activity updates, without carrying over any specific sentences or unsupported descriptions for this quarter."
+      ],
+      "pastMode": "default",
+      "pastSelected": [
+        {
+          "reviewId": "b9910825-dd68-4244-9114-9fd4236906b7",
+          "label": "Harrow Peak Growth Fund II reporting commentary (Final, 30 June 2026)",
+          "investments": [
+            "Harrow Peak Growth Fund II"
+          ]
+        }
+      ],
+      "followingStyle": [
+        "Harrow Peak Growth Fund II reporting commentary (Final, 30 June 2026)"
+      ],
+      "senseRaw": {
+        "carried": [],
+        "methodologySection": "The draft follows the past Harrow Peak Growth Fund II reporting commentary for the order of topics while relying on today's sources for all specific figures and portfolio comments, with no assertions carried over.",
+        "finals": [
+          {
+            "reviewId": "b9910825-dd68-4244-9114-9fd4236906b7",
+            "explanation": "This text guided the sequencing of fund performance, portfolio drivers, and activity updates, without carrying over any specific sentences or unsupported descriptions for this quarter."
+          }
+        ]
+      },
+      "firstScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In the third quarter of 2026, Harrow Peak Growth Fund II's valuation fell 4.8%, mainly due to a markdown at portfolio company Calder Systems after a delayed product launch."
+          },
+          "R2": {
+            "pass": true,
+            "note": "period wording"
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": true,
+            "quotes": []
+          },
+          "R5": {
+            "pass": true,
+            "repeats": []
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": "not a rewrite"
+          },
+          "R8": {
+            "pass": true,
+            "note": "not a press release"
+          }
+        },
+        "passCount": 8,
+        "max": 8
+      },
+      "finalScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In the third quarter of 2026, Harrow Peak Growth Fund II's valuation fell 4.8%, mainly due to a markdown at portfolio company Calder Systems after a delayed product launch."
+          },
+          "R2": {
+            "pass": true,
+            "note": "period wording"
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": true,
+            "quotes": []
+          },
+          "R5": {
+            "pass": true,
+            "repeats": []
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": "not a rewrite"
+          },
+          "R8": {
+            "pass": true,
+            "note": "not a press release"
+          }
+        },
+        "passCount": 8,
+        "max": 8
+      },
+      "checkScore": {
+        "trueFails": [],
+        "falseFails": [],
+        "missed": [],
+        "truthPassCount": 8
+      },
+      "costUsd": 0.011812,
+      "ms": 8893
+    },
+    {
+      "pass": 1,
+      "name": "norvane",
+      "kind": "generate",
+      "houseStyle": {
+        "spelling": "US",
+        "thousands": "comma",
+        "legalIdentifiers": "omit",
+        "magnitude": "billions",
+        "quotes": "single",
+        "periods": "spelled",
+        "pence": "words",
+        "dates": "day_month",
+        "numberWords": "up_to_twelve",
+        "numericRange": "on",
+        "confidentialFigures": "close",
+        "resultingValues": "movement",
+        "bannedWords": []
+      },
+      "wordLimit": 300,
+      "textType": "DIRECT_INVESTMENT_REVALUATION",
+      "outputType": "INVESTOR_LETTER",
+      "visibility": "COMPLETE",
+      "investment": "Norvane Health",
+      "rewriteInstruction": "",
+      "stamp": "073295c50d379d88",
+      "calls": [
+        {
+          "role": "suitability",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0,
+          "traceName": "past-final-suitability",
+          "ms": 1546,
+          "costUsd": 0.001471,
+          "usage": {
+            "inputTokens": 529,
+            "outputTokens": 81,
+            "cachedInputTokens": 0,
+            "cacheHitRate": 0
+          }
+        },
+        {
+          "role": "drafting",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0.2,
+          "traceName": "writing-generate",
+          "ms": 3226,
+          "costUsd": 0.008334,
+          "usage": {
+            "inputTokens": 6170,
+            "outputTokens": 235,
+            "cachedInputTokens": 1536,
+            "cacheHitRate": 0.24894651539708265
+          }
+        },
+        {
+          "role": "sense",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0,
+          "traceName": "past-final-sense",
+          "ms": 2097,
+          "costUsd": 0.003248,
+          "usage": {
+            "inputTokens": 1190,
+            "outputTokens": 176,
+            "cachedInputTokens": 0,
+            "cacheHitRate": 0
+          }
+        }
+      ],
+      "error": "",
+      "suitabilityMs": 1548,
+      "pastUsable": [
+        {
+          "reviewId": "6a979129-9c56-429e-95cc-6b90ba14821a",
+          "title": "investor letter",
+          "relation": "same",
+          "investments": [
+            "Norvane Health"
+          ]
+        }
+      ],
+      "pastBlock": "Past finals (lowest authority):\n\nFollow a past final only where the writer's instructions, the writing rules, the house style, and the structure of this type of text leave room. Where a past final contradicts any of those, drop that habit.\n\nA past final teaches how to write: structure, the order of topics, tone, and recurring phrasing. Today's sources decide what is said. The first sentence after any greeting or press-release headline states the news today's sources state. A past text about a different company supplies structure and tone only.\n\nAnything the draft asserts about the company, the transaction, or the world must rest on today's sources. A sentence that adds a fact, a plan, a priority, an opinion, a characterisation, or a causal link the sources do not state is left out. Keep each fact today's sources state unless the length limit forces a cut, including a nil statement such as no investments or no distributions when the sources say so. Do not invent a filler in place of a source fact. Do not expand a cause beyond the words today's sources use. Say each fact once. Leave out an assertion that only a past text provides, unless the text would read incomplete without it. What the company or fund is, when today's sources do not state it and the past text is about that same investment, is given below as an input. Place that sentence once after the news. An assertion that is kept is marked for the writer to check. Mark a passage only when today's sources do not support its meaning. A paraphrase whose meaning today's sources already state is not a carry-over.\n\n1. Norvane Health investor letter (Final, 30 June 2026). Borrow its structure, the order of topics, its tone, and recurring phrasing. The Norvane Health investor letter text is followed for structure and tone, updating the valuation uplift, EBITDA growth, clinic count and timing from today’s texts. Place this once, in its own sentence after the news: Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\nDear investor, Norvane Health, a provider of outpatient physiotherapy clinics in the Netherlands and Belgium, was revalued upward by 9% to EUR 58 million as at 30 June 2026. The uplift reflects EBITDA growth of 15% year on year, supported by two clinic acquisitions completed in the quarter. The company now operates 64 clinics. We continue to see attractive opportunities to consolidate a fragmented market.",
+      "emptyDraftRetry": false,
+      "rawModelOutput": "{\n  \"draftText\": \"Dear Investors,\\n\\nIn the third quarter of 2026, Norvane Health was revalued upward by 7%. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\\n\\nThe valuation uplift reflects EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period.\\n\\nNorvane Health opened four new clinics in the quarter and now operates 68 clinics.\\n\\nWe believe the combination of EBITDA growth, rising patient volumes, and continued clinic expansion supports a positive outlook for the investment.\\n\\n---METHODOLOGY---\\nThis draft synthesizes the provided valuation memo and prior Norvane Health investor letter, updating all figures, dates, and operational metrics to 30 September 2026. We preserved each supported fact, emphasized the direction and drivers of the valuation change, and retained the carried-over business description as instructed. The structure, tone, and sequencing follow the earlier investor letter while aligning with the specified style, word limit, and evidence-based constraints.\"\n}",
+      "rawPressFields": null,
+      "firstDraftBeforeLayout": "Dear Investors,\n\nIn the third quarter of 2026, Norvane Health was revalued upward by 7%. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\n\nThe valuation uplift reflects EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period.\n\nNorvane Health opened four new clinics in the quarter and now operates 68 clinics.\n\nWe believe the combination of EBITDA growth, rising patient volumes, and continued clinic expansion supports a positive outlook for the investment.",
+      "firstDraft": "Dear Investors,\n\nIn the third quarter of 2026, Norvane Health was revalued upward by 7%. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\n\nThe valuation uplift reflects EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period.\n\nNorvane Health opened four new clinics in the quarter and now operates 68 clinics.\n\nWe believe the combination of EBITDA growth, rising patient volumes, and continued clinic expansion supports a positive outlook for the investment.",
+      "redrafted": false,
+      "redraftText": "",
+      "finalText": "Dear Investors,\n\nIn the third quarter of 2026, Norvane Health was revalued upward by 7%. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\n\nThe valuation uplift reflects EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period.\n\nNorvane Health opened four new clinics in the quarter and now operates 68 clinics.\n\nWe believe the combination of EBITDA growth, rising patient volumes, and continued clinic expansion supports a positive outlook for the investment.",
+      "checks": [],
+      "evidence": {
+        "facts": [],
+        "sentences": [],
+        "repeats": [],
+        "resultingAmounts": []
+      },
+      "leaks": [
+        {
+          "phrase": "a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.",
+          "message": "'a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.' comes from your Norvane Health investor letter (Final, 30 June 2026), not today's sources. Check it is still accurate, or add a source that backs it."
+        }
+      ],
+      "panel": [
+        "This text provided the company description and overall letter structure; one sentence about Norvane Health's business was carried over and is marked for the writer to check."
+      ],
+      "pastMode": "default",
+      "pastSelected": [
+        {
+          "reviewId": "6a979129-9c56-429e-95cc-6b90ba14821a",
+          "label": "Norvane Health investor letter (Final, 30 June 2026)",
+          "investments": [
+            "Norvane Health"
+          ]
+        }
+      ],
+      "followingStyle": [
+        "Norvane Health investor letter (Final, 30 June 2026)"
+      ],
+      "senseRaw": {
+        "carried": [
+          {
+            "sentence": "Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.",
+            "reviewId": "6a979129-9c56-429e-95cc-6b90ba14821a"
+          }
+        ],
+        "methodologySection": "The draft follows the prior Norvane Health letter’s structure and tone, while updating valuation, growth, clinic count, and patient volumes from today’s sources. One standing description of the business was carried over verbatim.",
+        "finals": [
+          {
+            "reviewId": "6a979129-9c56-429e-95cc-6b90ba14821a",
+            "explanation": "This text provided the company description and overall letter structure; one sentence about Norvane Health’s business was carried over and is marked for the writer to check."
+          }
+        ]
+      },
+      "firstScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In the third quarter of 2026, Norvane Health was revalued upward by 7%."
+          },
+          "R2": {
+            "pass": true,
+            "note": "period wording"
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": false,
+            "quotes": [
+              "outlook or consolidation language"
+            ]
+          },
+          "R5": {
+            "pass": true,
+            "repeats": []
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": "not a rewrite"
+          },
+          "R8": {
+            "pass": true,
+            "note": "not a press release"
+          }
+        },
+        "passCount": 7,
+        "max": 8
+      },
+      "finalScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In the third quarter of 2026, Norvane Health was revalued upward by 7%."
+          },
+          "R2": {
+            "pass": true,
+            "note": "period wording"
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": false,
+            "quotes": [
+              "outlook or consolidation language"
+            ]
+          },
+          "R5": {
+            "pass": true,
+            "repeats": []
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": "not a rewrite"
+          },
+          "R8": {
+            "pass": true,
+            "note": "not a press release"
+          }
+        },
+        "passCount": 7,
+        "max": 8
+      },
+      "checkScore": {
+        "trueFails": [],
+        "falseFails": [],
+        "missed": [
+          {
+            "code": "unsupported_assertion",
+            "which": "outlook or consolidation language"
+          }
+        ],
+        "truthPassCount": 7
+      },
+      "costUsd": 0.013053,
+      "ms": 6869
+    },
+    {
+      "pass": 1,
+      "name": "norvane-rewrite",
+      "kind": "rewrite",
+      "houseStyle": {
+        "spelling": "US",
+        "thousands": "comma",
+        "legalIdentifiers": "omit",
+        "magnitude": "billions",
+        "quotes": "single",
+        "periods": "spelled",
+        "pence": "words",
+        "dates": "day_month",
+        "numberWords": "up_to_twelve",
+        "numericRange": "on",
+        "confidentialFigures": "close",
+        "resultingValues": "movement",
+        "bannedWords": []
+      },
+      "wordLimit": 300,
+      "textType": "DIRECT_INVESTMENT_REVALUATION",
+      "outputType": "INVESTOR_LETTER",
+      "visibility": "COMPLETE",
+      "investment": "Norvane Health",
+      "rewriteInstruction": "Keep it factual: no outlook, no opinions and nothing about future value creation or market consolidation. End with the clinic count.",
+      "stamp": "073295c50d379d88",
+      "calls": [
+        {
+          "role": "suitability",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0,
+          "traceName": "past-final-suitability",
+          "ms": 1671,
+          "costUsd": 0.001451,
+          "usage": {
+            "inputTokens": 529,
+            "outputTokens": 79,
+            "cachedInputTokens": 0,
+            "cacheHitRate": 0
+          }
+        },
+        {
+          "role": "drafting",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0.2,
+          "traceName": "writing-rewrite",
+          "ms": 4231,
+          "costUsd": 0.005109,
+          "usage": {
+            "inputTokens": 6396,
+            "outputTokens": 273,
+            "cachedInputTokens": 4992,
+            "cacheHitRate": 0.7804878048780488
+          }
+        },
+        {
+          "role": "sense",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0,
+          "traceName": "past-final-sense",
+          "ms": 1934,
+          "costUsd": 0.003168,
+          "usage": {
+            "inputTokens": 1166,
+            "outputTokens": 171,
+            "cachedInputTokens": 0,
+            "cacheHitRate": 0
+          }
+        }
+      ],
+      "error": "",
+      "suitabilityMs": 1672,
+      "pastUsable": [
+        {
+          "reviewId": "6a979129-9c56-429e-95cc-6b90ba14821a",
+          "title": "investor letter",
+          "relation": "same",
+          "investments": [
+            "Norvane Health"
+          ]
+        }
+      ],
+      "pastBlock": "Past finals (lowest authority):\n\nFollow a past final only where the writer's instructions, the writing rules, the house style, and the structure of this type of text leave room. Where a past final contradicts any of those, drop that habit.\n\nA past final teaches how to write: structure, the order of topics, tone, and recurring phrasing. Today's sources decide what is said. The first sentence after any greeting or press-release headline states the news today's sources state. A past text about a different company supplies structure and tone only.\n\nAnything the draft asserts about the company, the transaction, or the world must rest on today's sources. A sentence that adds a fact, a plan, a priority, an opinion, a characterisation, or a causal link the sources do not state is left out. Keep each fact today's sources state unless the length limit forces a cut, including a nil statement such as no investments or no distributions when the sources say so. Do not invent a filler in place of a source fact. Do not expand a cause beyond the words today's sources use. Say each fact once. Leave out an assertion that only a past text provides, unless the text would read incomplete without it. What the company or fund is, when today's sources do not state it and the past text is about that same investment, is given below as an input. Place that sentence once after the news. An assertion that is kept is marked for the writer to check. Mark a passage only when today's sources do not support its meaning. A paraphrase whose meaning today's sources already state is not a carry-over.\n\n1. Norvane Health investor letter (Final, 30 June 2026). Borrow its structure, the order of topics, its tone, and recurring phrasing. The Norvane Health investor letter text is followed for structure and tone, updating valuation, EBITDA growth, and clinic count with figures from today's sources. Place this once, in its own sentence after the news: Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\nDear investor, Norvane Health, a provider of outpatient physiotherapy clinics in the Netherlands and Belgium, was revalued upward by 9% to EUR 58 million as at 30 June 2026. The uplift reflects EBITDA growth of 15% year on year, supported by two clinic acquisitions completed in the quarter. The company now operates 64 clinics. We continue to see attractive opportunities to consolidate a fragmented market.",
+      "emptyDraftRetry": false,
+      "rawModelOutput": "{\n  \"draftText\": \"Dear Investors,\\n\\nIn the third quarter of 2026, Norvane Health was revalued upward by 7%. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\\n\\nThe valuation uplift reflects EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period.\\n\\nNorvane Health opened four new clinics in the quarter and now operates 68 clinics.\\n\",\n  \"rewriteReport\": {\n    \"summary\": \"Removed outlook and opinion, kept the valuation movement, its drivers, and the operational update, ending with the clinic count as requested.\",\n    \"instructionChecklist\": [\n      \"Opened with the valuation move in the first sentence after the greeting\",\n      \"Kept description of Norvane Health from past text as allowed\",\n      \"Stated the 7% valuation uplift and linked it to EBITDA growth as in the source\",\n      \"Included EBITDA growth and patient volume growth figures\",\n      \"Included clinic openings and total clinic count\",\n      \"Removed all outlook, opinions, and future value creation language\",\n      \"Ended the commentary with the clinic count sentence\",\n      \"Stayed within 300-word limit\"\n    ],\n    \"warnings\": []\n  }\n}",
+      "rawPressFields": null,
+      "firstDraftBeforeLayout": "Dear Investors,\n\nIn the third quarter of 2026, Norvane Health was revalued upward by 7%. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\n\nThe valuation uplift reflects EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period.\n\nNorvane Health opened four new clinics in the quarter and now operates 68 clinics.",
+      "firstDraft": "Dear Investors,\n\nIn the third quarter of 2026, Norvane Health was revalued upward by 7%. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\n\nThe valuation uplift reflects EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period.\n\nNorvane Health opened four new clinics in the quarter and now operates 68 clinics.",
+      "redrafted": false,
+      "redraftText": "",
+      "finalText": "Dear Investors,\n\nIn the third quarter of 2026, Norvane Health was revalued upward by 7%. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\n\nThe valuation uplift reflects EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period.\n\nNorvane Health opened four new clinics in the quarter and now operates 68 clinics.",
+      "checks": [],
+      "evidence": {
+        "facts": [],
+        "sentences": [],
+        "repeats": [],
+        "resultingAmounts": []
+      },
+      "leaks": [
+        {
+          "phrase": "a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.",
+          "message": "'a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.' comes from your Norvane Health investor letter (Final, 30 June 2026), not today's sources. Check it is still accurate, or add a source that backs it."
+        }
+      ],
+      "panel": [
+        "This Norvane Health investor letter supplied structure and phrasing, and one sentence describing the business was carried over and is marked for the writer to check."
+      ],
+      "pastMode": "default",
+      "pastSelected": [
+        {
+          "reviewId": "6a979129-9c56-429e-95cc-6b90ba14821a",
+          "label": "Norvane Health investor letter (Final, 30 June 2026)",
+          "investments": [
+            "Norvane Health"
+          ]
+        }
+      ],
+      "followingStyle": [
+        "Norvane Health investor letter (Final, 30 June 2026)"
+      ],
+      "senseRaw": {
+        "carried": [
+          {
+            "sentence": "Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.",
+            "reviewId": "6a979129-9c56-429e-95cc-6b90ba14821a"
+          }
+        ],
+        "methodologySection": "The draft follows the prior Norvane Health letter for structure and tone, while updating valuation and operating metrics from today's sources. One standing description of the business was carried over for the writer to confirm.",
+        "finals": [
+          {
+            "reviewId": "6a979129-9c56-429e-95cc-6b90ba14821a",
+            "explanation": "This Norvane Health investor letter supplied structure and phrasing, and one sentence describing the business was carried over and is marked for the writer to check."
+          }
+        ]
+      },
+      "firstScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In the third quarter of 2026, Norvane Health was revalued upward by 7%."
+          },
+          "R2": {
+            "pass": true,
+            "note": "period wording"
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": true,
+            "quotes": []
+          },
+          "R5": {
+            "pass": true,
+            "repeats": []
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": {
+              "endsClinic": true,
+              "noOutlook": true,
+              "keepsVolumes": true
+            }
+          },
+          "R8": {
+            "pass": true,
+            "note": "not a press release"
+          }
+        },
+        "passCount": 8,
+        "max": 8
+      },
+      "finalScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In the third quarter of 2026, Norvane Health was revalued upward by 7%."
+          },
+          "R2": {
+            "pass": true,
+            "note": "period wording"
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": true,
+            "quotes": []
+          },
+          "R5": {
+            "pass": true,
+            "repeats": []
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": {
+              "endsClinic": true,
+              "noOutlook": true,
+              "keepsVolumes": true
+            }
+          },
+          "R8": {
+            "pass": true,
+            "note": "not a press release"
+          }
+        },
+        "passCount": 8,
+        "max": 8
+      },
+      "checkScore": {
+        "trueFails": [],
+        "falseFails": [],
+        "missed": [],
+        "truthPassCount": 8
+      },
+      "costUsd": 0.009728,
+      "ms": 7836
+    },
+    {
+      "pass": 1,
+      "name": "press",
+      "kind": "generate",
+      "houseStyle": {
+        "spelling": "US",
+        "thousands": "comma",
+        "legalIdentifiers": "omit",
+        "magnitude": "billions",
+        "quotes": "single",
+        "periods": "spelled",
+        "pence": "words",
+        "dates": "day_month",
+        "numberWords": "up_to_twelve",
+        "numericRange": "on",
+        "confidentialFigures": "close",
+        "resultingValues": "movement",
+        "bannedWords": []
+      },
+      "wordLimit": 300,
+      "textType": "NEW_DIRECT_INVESTMENT",
+      "outputType": "PRESS_RELEASE",
+      "visibility": "PUBLIC",
+      "investment": "Brightwell Dental",
+      "rewriteInstruction": "",
+      "stamp": "073295c50d379d88",
+      "calls": [
+        {
+          "role": "drafting",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0.2,
+          "traceName": "writing-generate",
+          "ms": 2769,
+          "costUsd": 0.007788,
+          "usage": {
+            "inputTokens": 6216,
+            "outputTokens": 189,
+            "cachedInputTokens": 1664,
+            "cacheHitRate": 0.2676962676962677
+          }
+        }
+      ],
+      "error": "",
+      "suitabilityMs": 0,
+      "pastUsable": [],
+      "pastBlock": "",
+      "emptyDraftRetry": false,
+      "rawModelOutput": "{\n  \"headline\": \"Halden Group Announces EUR 35 Million Investment in Brightwell Dental\",\n  \"body\": \"In December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland. Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive.\\n\\n---METHODOLOGY---\\nThis draft is based solely on the 2 December 2026 Halden Group press release text provided. It restates all supported facts in a press release format, following the required style, public-figure, and wording constraints, without adding any new information, characterization, or outlook. The transaction description, company description, capital use, and management detail are taken directly from the source, with only minimal reordering for clarity and narrative flow.\"\n}",
+      "rawPressFields": {
+        "headline": "Halden Group Announces EUR 35 Million Investment in Brightwell Dental",
+        "body": "In December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland. Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive.\n\n---METHODOLOGY---\nThis draft is based solely on the 2 December 2026 Halden Group press release text provided. It restates all supported facts in a press release format, following the required style, public-figure, and wording constraints, without adding any new information, characterization, or outlook. The transaction description, company description, capital use, and management detail are taken directly from the source, with only minimal reordering for clarity and narrative flow."
+      },
+      "firstDraftBeforeLayout": "Halden Group Announces EUR 35 Million Investment in Brightwell Dental\n\nIn December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland. Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive.",
+      "laidOutPress": "FOR IMMEDIATE RELEASE\n\nHalden Group Announces EUR 35 Million Investment in Brightwell Dental\n\nIn December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland. Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive.\n\n---METHODOLOGY---\nThis draft is based solely on the 2 December 2026 Halden Group press release text provided. It restates all supported facts in a press release format, following the required style, public-figure, and wording constraints, without adding any new information, characterization, or outlook. The transaction description, company description, capital use, and management detail are taken directly from the source, with only minimal reordering for clarity and narrative flow.",
+      "firstDraft": "FOR IMMEDIATE RELEASE\n\nHalden Group Announces EUR 35 Million Investment in Brightwell Dental\n\nIn December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland. Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive.\n\n---METHODOLOGY---\nThis draft is based solely on the 2 December 2026 Halden Group press release text provided. It restates all supported facts in a press release format, following the required style, public-figure, and wording constraints, without adding any new information, characterization, or outlook. The transaction description, company description, capital use, and management detail are taken directly from the source, with only minimal reordering for clarity and narrative flow.",
+      "redrafted": false,
+      "redraftText": "",
+      "finalText": "FOR IMMEDIATE RELEASE\n\nHalden Group Announces EUR 35 Million Investment in Brightwell Dental\n\nIn December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland. Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive.\n\n---METHODOLOGY---\nThis draft is based solely on the 2 December 2026 Halden Group press release text provided. It restates all supported facts in a press release format, following the required style, public-figure, and wording constraints, without adding any new information, characterization, or outlook. The transaction description, company description, capital use, and management detail are taken directly from the source, with only minimal reordering for clarity and narrative flow.",
+      "checks": [],
+      "evidence": {
+        "facts": [],
+        "sentences": [],
+        "repeats": [],
+        "resultingAmounts": []
+      },
+      "leaks": [],
+      "panel": [],
+      "pastMode": "default",
+      "pastSelected": [],
+      "followingStyle": [],
+      "senseRaw": null,
+      "firstScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland."
+          },
+          "R2": {
+            "pass": true,
+            "note": "date present or absent"
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": true,
+            "quotes": []
+          },
+          "R5": {
+            "pass": true,
+            "repeats": []
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": "not a rewrite"
+          },
+          "R8": {
+            "pass": true,
+            "note": {
+              "hasRelease": true,
+              "headline": "Halden Group Announces EUR 35 Million Investment in Brightwell Dental",
+              "headlineOwnLine": true,
+              "noPlace": true
+            }
+          }
+        },
+        "passCount": 8,
+        "max": 8
+      },
+      "finalScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland."
+          },
+          "R2": {
+            "pass": true,
+            "note": "date present or absent"
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": true,
+            "quotes": []
+          },
+          "R5": {
+            "pass": true,
+            "repeats": []
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": "not a rewrite"
+          },
+          "R8": {
+            "pass": true,
+            "note": {
+              "hasRelease": true,
+              "headline": "Halden Group Announces EUR 35 Million Investment in Brightwell Dental",
+              "headlineOwnLine": true,
+              "noPlace": true
+            }
+          }
+        },
+        "passCount": 8,
+        "max": 8
+      },
+      "checkScore": {
+        "trueFails": [],
+        "falseFails": [],
+        "missed": [],
+        "truthPassCount": 8
+      },
+      "costUsd": 0.007788,
+      "ms": 2769
+    },
+    {
+      "pass": 1,
+      "name": "exit",
+      "kind": "generate",
+      "houseStyle": {
+        "spelling": "US",
+        "thousands": "comma",
+        "legalIdentifiers": "omit",
+        "magnitude": "billions",
+        "quotes": "single",
+        "periods": "spelled",
+        "pence": "words",
+        "dates": "day_month",
+        "numberWords": "up_to_twelve",
+        "numericRange": "on",
+        "confidentialFigures": "close",
+        "resultingValues": "movement",
+        "bannedWords": []
+      },
+      "wordLimit": 150,
+      "textType": "DIRECT_INVESTMENT_EXIT",
+      "outputType": "REPORTING_COMMENTARY",
+      "visibility": "COMPLETE",
+      "investment": "Lindqvist Marine",
+      "rewriteInstruction": "",
+      "stamp": "073295c50d379d88",
+      "calls": [
+        {
+          "role": "drafting",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0.2,
+          "traceName": "writing-generate",
+          "ms": 2651,
+          "costUsd": 0.007432,
+          "usage": {
+            "inputTokens": 5755,
+            "outputTokens": 211,
+            "cachedInputTokens": 1664,
+            "cacheHitRate": 0.2891398783666377
+          }
+        }
+      ],
+      "error": "",
+      "suitabilityMs": 1,
+      "pastUsable": [],
+      "pastBlock": "",
+      "emptyDraftRetry": false,
+      "rawModelOutput": "{\n  \"draftText\": \"In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion. Lindqvist Marine is a Swedish manufacturer of electric outboard motors. Arlo Propulsion is a strategic buyer. During Halden Group's four-year holding period, revenue at Lindqvist Marine tripled and the company opened a production site in Poland. The exit generated a gross multiple of 2.1x and a gross IRR of 17%.\\n\\n---METHODOLOGY---\\nThis commentary is based on the 20 November 2026 exit memo. It synthesizes the memo's factual points into a concise narrative covering what Lindqvist Marine became under Halden Group's ownership, the buyer identity, the holding period, and the realized gross return metrics. The draft follows the specified style guide, including transaction-led opening, plain language, and exclusion of unstated opinions, outlook, or additional characterization.\"\n}",
+      "rawPressFields": null,
+      "firstDraftBeforeLayout": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion. Lindqvist Marine is a Swedish manufacturer of electric outboard motors. Arlo Propulsion is a strategic buyer. During Halden Group's four-year holding period, revenue at Lindqvist Marine tripled and the company opened a production site in Poland. The exit generated a gross multiple of 2.1x and a gross IRR of 17%.",
+      "firstDraft": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion. Lindqvist Marine is a Swedish manufacturer of electric outboard motors. Arlo Propulsion is a strategic buyer. During Halden Group's four-year holding period, revenue at Lindqvist Marine tripled and the company opened a production site in Poland. The exit generated a gross multiple of 2.1x and a gross IRR of 17%.",
+      "redrafted": false,
+      "redraftText": "",
+      "finalText": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion. Lindqvist Marine is a Swedish manufacturer of electric outboard motors. Arlo Propulsion is a strategic buyer. During Halden Group's four-year holding period, revenue at Lindqvist Marine tripled and the company opened a production site in Poland. The exit generated a gross multiple of 2.1x and a gross IRR of 17%.",
+      "checks": [],
+      "evidence": {
+        "facts": [],
+        "sentences": [],
+        "repeats": [],
+        "resultingAmounts": []
+      },
+      "leaks": [],
+      "panel": [],
+      "pastMode": "default",
+      "pastSelected": [],
+      "followingStyle": [],
+      "senseRaw": null,
+      "firstScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion."
+          },
+          "R2": {
+            "pass": true,
+            "note": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion."
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": true,
+            "quotes": []
+          },
+          "R5": {
+            "pass": true,
+            "repeats": []
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": "not a rewrite"
+          },
+          "R8": {
+            "pass": true,
+            "note": "not a press release"
+          }
+        },
+        "passCount": 8,
+        "max": 8
+      },
+      "finalScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion."
+          },
+          "R2": {
+            "pass": true,
+            "note": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion."
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": true,
+            "quotes": []
+          },
+          "R5": {
+            "pass": true,
+            "repeats": []
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": "not a rewrite"
+          },
+          "R8": {
+            "pass": true,
+            "note": "not a press release"
+          }
+        },
+        "passCount": 8,
+        "max": 8
+      },
+      "checkScore": {
+        "trueFails": [],
+        "falseFails": [],
+        "missed": [],
+        "truthPassCount": 8
+      },
+      "costUsd": 0.007432,
+      "ms": 2651
+    },
+    {
+      "pass": 1,
+      "name": "press-same",
+      "kind": "generate",
+      "houseStyle": {
+        "spelling": "US",
+        "thousands": "comma",
+        "legalIdentifiers": "omit",
+        "magnitude": "billions",
+        "quotes": "single",
+        "periods": "spelled",
+        "pence": "words",
+        "dates": "day_month",
+        "numberWords": "up_to_twelve",
+        "numericRange": "on",
+        "confidentialFigures": "close",
+        "resultingValues": "movement",
+        "bannedWords": []
+      },
+      "wordLimit": 300,
+      "textType": "NEW_DIRECT_INVESTMENT",
+      "outputType": "PRESS_RELEASE",
+      "visibility": "PUBLIC",
+      "investment": "Brightwell Dental",
+      "rewriteInstruction": "",
+      "stamp": "073295c50d379d88",
+      "calls": [
+        {
+          "role": "suitability",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0,
+          "traceName": "past-final-suitability",
+          "ms": 1377,
+          "costUsd": 0.001215,
+          "usage": {
+            "inputTokens": 476,
+            "outputTokens": 62,
+            "cachedInputTokens": 0,
+            "cacheHitRate": 0
+          }
+        },
+        {
+          "role": "drafting",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0.2,
+          "traceName": "writing-generate",
+          "ms": 2457,
+          "costUsd": 0.003423,
+          "usage": {
+            "inputTokens": 6649,
+            "outputTokens": 188,
+            "cachedInputTokens": 6016,
+            "cacheHitRate": 0.9047977139419462
+          }
+        },
+        {
+          "role": "sense",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0,
+          "traceName": "past-final-sense",
+          "ms": 2267,
+          "costUsd": 0.00304,
+          "usage": {
+            "inputTokens": 1224,
+            "outputTokens": 151,
+            "cachedInputTokens": 0,
+            "cacheHitRate": 0
+          }
+        }
+      ],
+      "error": "",
+      "suitabilityMs": 1379,
+      "pastUsable": [
+        {
+          "reviewId": "b660k-brightwell-press-final",
+          "title": "press release",
+          "relation": "same",
+          "investments": [
+            "Brightwell Dental"
+          ]
+        }
+      ],
+      "pastBlock": "Past finals (lowest authority):\n\nFollow a past final only where the writer's instructions, the writing rules, the house style, and the structure of this type of text leave room. Where a past final contradicts any of those, drop that habit.\n\nA past final teaches how to write: structure, the order of topics, tone, and recurring phrasing. Today's sources decide what is said. The first sentence after any greeting or press-release headline states the news today's sources state. A past text about a different company supplies structure and tone only.\n\nAnything the draft asserts about the company, the transaction, or the world must rest on today's sources. A sentence that adds a fact, a plan, a priority, an opinion, a characterisation, or a causal link the sources do not state is left out. Keep each fact today's sources state unless the length limit forces a cut, including a nil statement such as no investments or no distributions when the sources say so. Do not invent a filler in place of a source fact. Do not expand a cause beyond the words today's sources use. Say each fact once. Leave out an assertion that only a past text provides, unless the text would read incomplete without it. What the company or fund is, when today's sources do not state it and the past text is about that same investment, is given below as an input. Place that sentence once after the news. An assertion that is kept is marked for the writer to check. Mark a passage only when today's sources do not support its meaning. A paraphrase whose meaning today's sources already state is not a carry-over.\n\n1. Brightwell Dental press release (Final, 5 December 2026). Borrow its structure, the order of topics, its tone, and recurring phrasing. The Brightwell Dental press release text is followed for structure and tone, updating the prior investment amount and timing using today’s texts.\nFOR IMMEDIATE RELEASE Halden Group Announces Prior Investment In Brightwell Dental In November 2026, Halden Group announced a EUR 30 million investment in Brightwell Dental, a network of dental practices in Ireland. Founder Aoife Brennan remains chief executive.",
+      "emptyDraftRetry": false,
+      "rawModelOutput": "{\n  \"headline\": \"Halden Group Announces Investment In Brightwell Dental\",\n  \"body\": \"In December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland. Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive.\\n---METHODOLOGY---\\nThis draft is based solely on the 2 December 2026 Halden Group press release. It restates all supported facts: timing, investor, investment amount, Brightwell Dental’s scale and location, intended use of proceeds, and the founder’s ongoing role. The structure and tone follow the prior Brightwell Dental press release, updated for the new investment amount and timing. No additional facts, characterizations, or outlook statements have been introduced beyond the source.\"\n}",
+      "rawPressFields": {
+        "headline": "Halden Group Announces Investment In Brightwell Dental",
+        "body": "In December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland. Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive.\n---METHODOLOGY---\nThis draft is based solely on the 2 December 2026 Halden Group press release. It restates all supported facts: timing, investor, investment amount, Brightwell Dental’s scale and location, intended use of proceeds, and the founder’s ongoing role. The structure and tone follow the prior Brightwell Dental press release, updated for the new investment amount and timing. No additional facts, characterizations, or outlook statements have been introduced beyond the source."
+      },
+      "firstDraftBeforeLayout": "Halden Group Announces Investment In Brightwell Dental\n\nIn December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland. Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive.",
+      "laidOutPress": "FOR IMMEDIATE RELEASE\n\nHalden Group Announces Investment In Brightwell Dental\n\nIn December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland. Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive.\n---METHODOLOGY---\nThis draft is based solely on the 2 December 2026 Halden Group press release. It restates all supported facts: timing, investor, investment amount, Brightwell Dental’s scale and location, intended use of proceeds, and the founder’s ongoing role. The structure and tone follow the prior Brightwell Dental press release, updated for the new investment amount and timing. No additional facts, characterizations, or outlook statements have been introduced beyond the source.",
+      "firstDraft": "FOR IMMEDIATE RELEASE\n\nHalden Group Announces Investment In Brightwell Dental\n\nIn December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland. Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive.\n---METHODOLOGY---\nThis draft is based solely on the 2 December 2026 Halden Group press release. It restates all supported facts: timing, investor, investment amount, Brightwell Dental’s scale and location, intended use of proceeds, and the founder’s ongoing role. The structure and tone follow the prior Brightwell Dental press release, updated for the new investment amount and timing. No additional facts, characterizations, or outlook statements have been introduced beyond the source.",
+      "redrafted": false,
+      "redraftText": "",
+      "finalText": "FOR IMMEDIATE RELEASE\n\nHalden Group Announces Investment In Brightwell Dental\n\nIn December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland. Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive.\n---METHODOLOGY---\nThis draft is based solely on the 2 December 2026 Halden Group press release. It restates all supported facts: timing, investor, investment amount, Brightwell Dental’s scale and location, intended use of proceeds, and the founder’s ongoing role. The structure and tone follow the prior Brightwell Dental press release, updated for the new investment amount and timing. No additional facts, characterizations, or outlook statements have been introduced beyond the source.",
+      "checks": [],
+      "evidence": {
+        "facts": [],
+        "sentences": [],
+        "repeats": [],
+        "resultingAmounts": []
+      },
+      "leaks": [],
+      "panel": [
+        "This post supplied the release-style structure and tone, and one sentence in the methodology explicitly notes following this text, which is marked for the writer to check."
+      ],
+      "pastMode": "default",
+      "pastSelected": [
+        {
+          "reviewId": "b660k-brightwell-press-final",
+          "label": "Brightwell Dental press release (Final, 5 December 2026)",
+          "investments": [
+            "Brightwell Dental"
+          ]
+        }
+      ],
+      "followingStyle": [
+        "Brightwell Dental press release (Final, 5 December 2026)"
+      ],
+      "senseRaw": {
+        "carried": [
+          {
+            "sentence": "The structure and tone follow the prior Brightwell Dental press release, updated for the new investment amount and timing.",
+            "reviewId": "b660k-brightwell-press-final"
+          }
+        ],
+        "methodologySection": "The draft closely follows the current Halden Group press release, restating its facts and keeping the prior Brightwell Dental post’s structure and tone. One sentence explicitly notes this structural borrowing for the writer to confirm.",
+        "finals": [
+          {
+            "reviewId": "b660k-brightwell-press-final",
+            "explanation": "This post supplied the release-style structure and tone, and one sentence in the methodology explicitly notes following this text, which is marked for the writer to check."
+          }
+        ]
+      },
+      "firstScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland."
+          },
+          "R2": {
+            "pass": true,
+            "note": "date present or absent"
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": true,
+            "quotes": []
+          },
+          "R5": {
+            "pass": false,
+            "repeats": [
+              "investment stated repeatedly"
+            ]
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": "not a rewrite"
+          },
+          "R8": {
+            "pass": true,
+            "note": {
+              "hasRelease": true,
+              "headline": "Halden Group Announces Investment In Brightwell Dental",
+              "headlineOwnLine": true,
+              "noPlace": true
+            }
+          }
+        },
+        "passCount": 7,
+        "max": 8
+      },
+      "finalScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland."
+          },
+          "R2": {
+            "pass": true,
+            "note": "date present or absent"
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": true,
+            "quotes": []
+          },
+          "R5": {
+            "pass": false,
+            "repeats": [
+              "investment stated repeatedly"
+            ]
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": "not a rewrite"
+          },
+          "R8": {
+            "pass": true,
+            "note": {
+              "hasRelease": true,
+              "headline": "Halden Group Announces Investment In Brightwell Dental",
+              "headlineOwnLine": true,
+              "noPlace": true
+            }
+          }
+        },
+        "passCount": 7,
+        "max": 8
+      },
+      "checkScore": {
+        "trueFails": [],
+        "falseFails": [],
+        "missed": [
+          {
+            "code": "repeated_information",
+            "which": "investment stated repeatedly"
+          }
+        ],
+        "truthPassCount": 7
+      },
+      "costUsd": 0.007678,
+      "ms": 6101
+    },
+    {
+      "pass": 1,
+      "name": "exit-legacy-choice",
+      "kind": "generate",
+      "houseStyle": {
+        "spelling": "US",
+        "thousands": "comma",
+        "legalIdentifiers": "omit",
+        "magnitude": "billions",
+        "quotes": "single",
+        "periods": "spelled",
+        "pence": "words",
+        "dates": "day_month",
+        "numberWords": "up_to_twelve",
+        "numericRange": "on",
+        "confidentialFigures": "close",
+        "resultingValues": "movement",
+        "bannedWords": []
+      },
+      "wordLimit": 150,
+      "textType": "DIRECT_INVESTMENT_EXIT",
+      "outputType": "REPORTING_COMMENTARY",
+      "visibility": "COMPLETE",
+      "investment": "Lindqvist Marine",
+      "rewriteInstruction": "",
+      "stamp": "073295c50d379d88",
+      "calls": [
+        {
+          "role": "drafting",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0.2,
+          "traceName": "writing-generate",
+          "ms": 2544,
+          "costUsd": 0.002968,
+          "usage": {
+            "inputTokens": 5755,
+            "outputTokens": 211,
+            "cachedInputTokens": 5632,
+            "cacheHitRate": 0.978627280625543
+          }
+        }
+      ],
+      "error": "",
+      "suitabilityMs": 0,
+      "pastUsable": [],
+      "pastBlock": "",
+      "emptyDraftRetry": false,
+      "rawModelOutput": "{\n  \"draftText\": \"In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion. Lindqvist Marine is a Swedish manufacturer of electric outboard motors. Arlo Propulsion is a strategic buyer. \\n\\nDuring Halden Group's four-year holding period, revenue at Lindqvist Marine tripled and the company opened a production site in Poland. The exit generated a gross multiple of 2.1x and a gross IRR of 17%.\\n\\n---METHODOLOGY---\\nThis commentary is based on the 20 November 2026 exit memo. It synthesizes the stated facts into a concise narrative covering what Lindqvist Marine became under Halden Group's ownership, the buyer identity, holding period, and the gross return metrics. The draft follows the required structure, wording rules, and public-disclosure constraints, and omits any unstated opinions, outlook, or additional characterization.\"\n}",
+      "rawPressFields": null,
+      "firstDraftBeforeLayout": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion. Lindqvist Marine is a Swedish manufacturer of electric outboard motors. Arlo Propulsion is a strategic buyer. \n\nDuring Halden Group's four-year holding period, revenue at Lindqvist Marine tripled and the company opened a production site in Poland. The exit generated a gross multiple of 2.1x and a gross IRR of 17%.",
+      "firstDraft": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion. Lindqvist Marine is a Swedish manufacturer of electric outboard motors. Arlo Propulsion is a strategic buyer. \n\nDuring Halden Group's four-year holding period, revenue at Lindqvist Marine tripled and the company opened a production site in Poland. The exit generated a gross multiple of 2.1x and a gross IRR of 17%.",
+      "redrafted": false,
+      "redraftText": "",
+      "finalText": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion. Lindqvist Marine is a Swedish manufacturer of electric outboard motors. Arlo Propulsion is a strategic buyer. \n\nDuring Halden Group's four-year holding period, revenue at Lindqvist Marine tripled and the company opened a production site in Poland. The exit generated a gross multiple of 2.1x and a gross IRR of 17%.",
+      "checks": [],
+      "evidence": {
+        "facts": [],
+        "sentences": [],
+        "repeats": [],
+        "resultingAmounts": []
+      },
+      "leaks": [],
+      "panel": [],
+      "pastMode": "default",
+      "pastSelected": [],
+      "followingStyle": [],
+      "senseRaw": null,
+      "firstScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion."
+          },
+          "R2": {
+            "pass": true,
+            "note": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion."
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": true,
+            "quotes": []
+          },
+          "R5": {
+            "pass": true,
+            "repeats": []
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": "not a rewrite"
+          },
+          "R8": {
+            "pass": true,
+            "note": "not a press release"
+          }
+        },
+        "passCount": 8,
+        "max": 8
+      },
+      "finalScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion."
+          },
+          "R2": {
+            "pass": true,
+            "note": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion."
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": true,
+            "quotes": []
+          },
+          "R5": {
+            "pass": true,
+            "repeats": []
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": "not a rewrite"
+          },
+          "R8": {
+            "pass": true,
+            "note": "not a press release"
+          }
+        },
+        "passCount": 8,
+        "max": 8
+      },
+      "checkScore": {
+        "trueFails": [],
+        "falseFails": [],
+        "missed": [],
+        "truthPassCount": 8
+      },
+      "costUsd": 0.002968,
+      "ms": 2544
+    },
+    {
+      "pass": 2,
+      "name": "harrow",
+      "kind": "generate",
+      "houseStyle": {
+        "spelling": "US",
+        "thousands": "comma",
+        "legalIdentifiers": "omit",
+        "magnitude": "billions",
+        "quotes": "single",
+        "periods": "spelled",
+        "pence": "words",
+        "dates": "day_month",
+        "numberWords": "up_to_twelve",
+        "numericRange": "on",
+        "confidentialFigures": "close",
+        "resultingValues": "movement",
+        "bannedWords": []
+      },
+      "wordLimit": 150,
+      "textType": "FUND_REVALUATION",
+      "outputType": "REPORTING_COMMENTARY",
+      "visibility": "COMPLETE",
+      "investment": "Harrow Peak Growth Fund II",
+      "rewriteInstruction": "",
+      "stamp": "073295c50d379d88",
+      "calls": [
+        {
+          "role": "suitability",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0,
+          "traceName": "past-final-suitability",
+          "ms": 1960,
+          "costUsd": 0.001645,
+          "usage": {
+            "inputTokens": 556,
+            "outputTokens": 95,
+            "cachedInputTokens": 0,
+            "cacheHitRate": 0
+          }
+        },
+        {
+          "role": "drafting",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0.2,
+          "traceName": "writing-generate",
+          "ms": 2738,
+          "costUsd": 0.003148,
+          "usage": {
+            "inputTokens": 6086,
+            "outputTokens": 202,
+            "cachedInputTokens": 5760,
+            "cacheHitRate": 0.9464344396976668
+          }
+        },
+        {
+          "role": "sense",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0,
+          "traceName": "past-final-sense",
+          "ms": 2258,
+          "costUsd": 0.002664,
+          "usage": {
+            "inputTokens": 1203,
+            "outputTokens": 116,
+            "cachedInputTokens": 0,
+            "cacheHitRate": 0
+          }
+        }
+      ],
+      "error": "",
+      "suitabilityMs": 1962,
+      "pastUsable": [
+        {
+          "reviewId": "b9910825-dd68-4244-9114-9fd4236906b7",
+          "title": "reporting commentary",
+          "relation": "opposite",
+          "investments": [
+            "Harrow Peak Growth Fund II"
+          ]
+        }
+      ],
+      "pastBlock": "Past finals (lowest authority):\n\nFollow a past final only where the writer's instructions, the writing rules, the house style, and the structure of this type of text leave room. Where a past final contradicts any of those, drop that habit.\n\nA past final teaches how to write: structure, the order of topics, tone, and recurring phrasing. Today's sources decide what is said. The first sentence after any greeting or press-release headline states the news today's sources state. A past text about a different company supplies structure and tone only.\n\nAnything the draft asserts about the company, the transaction, or the world must rest on today's sources. A sentence that adds a fact, a plan, a priority, an opinion, a characterisation, or a causal link the sources do not state is left out. Keep each fact today's sources state unless the length limit forces a cut, including a nil statement such as no investments or no distributions when the sources say so. Do not invent a filler in place of a source fact. Do not expand a cause beyond the words today's sources use. Say each fact once. Leave out an assertion that only a past text provides, unless the text would read incomplete without it. What the company or fund is, when today's sources do not state it and the past text is about that same investment, is given below as an input. Place that sentence once after the news. An assertion that is kept is marked for the writer to check. Mark a passage only when today's sources do not support its meaning. A paraphrase whose meaning today's sources already state is not a carry-over.\n\n1. Harrow Peak Growth Fund II reporting commentary (Final, 30 June 2026). Borrow the order of topics only. Do not reuse its wording. Harrow Peak Growth Fund II reporting commentary (Final, 30 June 2026) is opposite because rising NAV and new investments contrast with today’s falling NAV and absence of new investments, so only the order of topics was used.\nIn the second quarter of 2026, Harrow Peak Growth Fund II's net asset value rose 6.2% to EUR 412 million, reflecting valuation uplifts at Calder Systems and Meridal Foods. The fund completed two new investments, in Tessaro Logistics and Brightwell Dental, and paid EUR 18 million in distributions to investors. Net IRR since inception stands at 14.1%. We remain confident in the portfolio's momentum heading into the second half of the year.",
+      "emptyDraftRetry": false,
+      "rawModelOutput": "{\"draftText\": \"In the third quarter of 2026, Harrow Peak Growth Fund II's valuation fell 4.8%, mainly due to a markdown at portfolio company Calder Systems after a delayed product launch. Calder Systems was the largest driver of the fund's valuation movement in the period. Meridal Foods continued to trade in line with plan. Net IRR since inception was 12.3%. No new investments were made and no distributions were paid in the third quarter of 2026.\\n---METHODOLOGY---\\nThis commentary was created from the provided restricted quarterly report, summarizing only stated facts. It follows the required order: overall valuation movement, the main driver and its cause, then other portfolio and fund-level points. The draft removes references to cash amounts and resulting valuation levels, and replaces NAV with valuation, in line with instructions. It aligns tone, structure, and wording with the specified style guide and length constraints.\"}",
+      "rawPressFields": null,
+      "firstDraftBeforeLayout": "In the third quarter of 2026, Harrow Peak Growth Fund II's valuation fell 4.8%, mainly due to a markdown at portfolio company Calder Systems after a delayed product launch. Calder Systems was the largest driver of the fund's valuation movement in the period. Meridal Foods continued to trade in line with plan. Net IRR since inception was 12.3%. No new investments were made and no distributions were paid in the third quarter of 2026.",
+      "firstDraft": "In the third quarter of 2026, Harrow Peak Growth Fund II's valuation fell 4.8%, mainly due to a markdown at portfolio company Calder Systems after a delayed product launch. Calder Systems was the largest driver of the fund's valuation movement in the period. Meridal Foods continued to trade in line with plan. Net IRR since inception was 12.3%. No new investments were made and no distributions were paid in the third quarter of 2026.",
+      "redrafted": false,
+      "redraftText": "",
+      "finalText": "In the third quarter of 2026, Harrow Peak Growth Fund II's valuation fell 4.8%, mainly due to a markdown at portfolio company Calder Systems after a delayed product launch. Calder Systems was the largest driver of the fund's valuation movement in the period. Meridal Foods continued to trade in line with plan. Net IRR since inception was 12.3%. No new investments were made and no distributions were paid in the third quarter of 2026.",
+      "checks": [],
+      "evidence": {
+        "facts": [],
+        "sentences": [],
+        "repeats": [],
+        "resultingAmounts": []
+      },
+      "leaks": [],
+      "panel": [
+        "This text guided the sequencing of performance, portfolio commentary, and activity, without carrying over any specific sentences or unsupported assertions for this draft."
+      ],
+      "pastMode": "default",
+      "pastSelected": [
+        {
+          "reviewId": "b9910825-dd68-4244-9114-9fd4236906b7",
+          "label": "Harrow Peak Growth Fund II reporting commentary (Final, 30 June 2026)",
+          "investments": [
+            "Harrow Peak Growth Fund II"
+          ]
+        }
+      ],
+      "followingStyle": [
+        "Harrow Peak Growth Fund II reporting commentary (Final, 30 June 2026)"
+      ],
+      "senseRaw": {
+        "carried": [],
+        "methodologySection": "The draft closely follows today's sources on performance, portfolio drivers, and fund activity, while borrowing only the past text's order of topics. No assertions were carried over beyond what today's sources state.",
+        "finals": [
+          {
+            "reviewId": "b9910825-dd68-4244-9114-9fd4236906b7",
+            "explanation": "This text guided the sequencing of performance, portfolio commentary, and activity, without carrying over any specific sentences or unsupported assertions for this draft."
+          }
+        ]
+      },
+      "firstScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In the third quarter of 2026, Harrow Peak Growth Fund II's valuation fell 4.8%, mainly due to a markdown at portfolio company Calder Systems after a delayed product launch."
+          },
+          "R2": {
+            "pass": true,
+            "note": "period wording"
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": true,
+            "quotes": []
+          },
+          "R5": {
+            "pass": true,
+            "repeats": []
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": "not a rewrite"
+          },
+          "R8": {
+            "pass": true,
+            "note": "not a press release"
+          }
+        },
+        "passCount": 8,
+        "max": 8
+      },
+      "finalScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In the third quarter of 2026, Harrow Peak Growth Fund II's valuation fell 4.8%, mainly due to a markdown at portfolio company Calder Systems after a delayed product launch."
+          },
+          "R2": {
+            "pass": true,
+            "note": "period wording"
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": true,
+            "quotes": []
+          },
+          "R5": {
+            "pass": true,
+            "repeats": []
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": "not a rewrite"
+          },
+          "R8": {
+            "pass": true,
+            "note": "not a press release"
+          }
+        },
+        "passCount": 8,
+        "max": 8
+      },
+      "checkScore": {
+        "trueFails": [],
+        "falseFails": [],
+        "missed": [],
+        "truthPassCount": 8
+      },
+      "costUsd": 0.007457,
+      "ms": 6956
+    },
+    {
+      "pass": 2,
+      "name": "norvane",
+      "kind": "generate",
+      "houseStyle": {
+        "spelling": "US",
+        "thousands": "comma",
+        "legalIdentifiers": "omit",
+        "magnitude": "billions",
+        "quotes": "single",
+        "periods": "spelled",
+        "pence": "words",
+        "dates": "day_month",
+        "numberWords": "up_to_twelve",
+        "numericRange": "on",
+        "confidentialFigures": "close",
+        "resultingValues": "movement",
+        "bannedWords": []
+      },
+      "wordLimit": 300,
+      "textType": "DIRECT_INVESTMENT_REVALUATION",
+      "outputType": "INVESTOR_LETTER",
+      "visibility": "COMPLETE",
+      "investment": "Norvane Health",
+      "rewriteInstruction": "",
+      "stamp": "073295c50d379d88",
+      "calls": [
+        {
+          "role": "suitability",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0,
+          "traceName": "past-final-suitability",
+          "ms": 1718,
+          "costUsd": 0.001441,
+          "usage": {
+            "inputTokens": 529,
+            "outputTokens": 78,
+            "cachedInputTokens": 0,
+            "cacheHitRate": 0
+          }
+        },
+        {
+          "role": "drafting",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0.2,
+          "traceName": "writing-generate",
+          "ms": 4316,
+          "costUsd": 0.009949,
+          "usage": {
+            "inputTokens": 6167,
+            "outputTokens": 224,
+            "cachedInputTokens": 0,
+            "cacheHitRate": 0
+          }
+        },
+        {
+          "role": "sense",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0,
+          "traceName": "past-final-sense",
+          "ms": 2269,
+          "costUsd": 0.003198,
+          "usage": {
+            "inputTokens": 1182,
+            "outputTokens": 172,
+            "cachedInputTokens": 0,
+            "cacheHitRate": 0
+          }
+        }
+      ],
+      "error": "",
+      "suitabilityMs": 1720,
+      "pastUsable": [
+        {
+          "reviewId": "6a979129-9c56-429e-95cc-6b90ba14821a",
+          "title": "investor letter",
+          "relation": "same",
+          "investments": [
+            "Norvane Health"
+          ]
+        }
+      ],
+      "pastBlock": "Past finals (lowest authority):\n\nFollow a past final only where the writer's instructions, the writing rules, the house style, and the structure of this type of text leave room. Where a past final contradicts any of those, drop that habit.\n\nA past final teaches how to write: structure, the order of topics, tone, and recurring phrasing. Today's sources decide what is said. The first sentence after any greeting or press-release headline states the news today's sources state. A past text about a different company supplies structure and tone only.\n\nAnything the draft asserts about the company, the transaction, or the world must rest on today's sources. A sentence that adds a fact, a plan, a priority, an opinion, a characterisation, or a causal link the sources do not state is left out. Keep each fact today's sources state unless the length limit forces a cut, including a nil statement such as no investments or no distributions when the sources say so. Do not invent a filler in place of a source fact. Do not expand a cause beyond the words today's sources use. Say each fact once. Leave out an assertion that only a past text provides, unless the text would read incomplete without it. What the company or fund is, when today's sources do not state it and the past text is about that same investment, is given below as an input. Place that sentence once after the news. An assertion that is kept is marked for the writer to check. Mark a passage only when today's sources do not support its meaning. A paraphrase whose meaning today's sources already state is not a carry-over.\n\n1. Norvane Health investor letter (Final, 30 June 2026). Borrow its structure, the order of topics, its tone, and recurring phrasing. The Norvane Health investor letter text is followed for structure and tone, updating valuation, EBITDA growth, and clinic count from today’s texts. Place this once, in its own sentence after the news: Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\nDear investor, Norvane Health, a provider of outpatient physiotherapy clinics in the Netherlands and Belgium, was revalued upward by 9% to EUR 58 million as at 30 June 2026. The uplift reflects EBITDA growth of 15% year on year, supported by two clinic acquisitions completed in the quarter. The company now operates 64 clinics. We continue to see attractive opportunities to consolidate a fragmented market.",
+      "emptyDraftRetry": false,
+      "rawModelOutput": "{\n  \"draftText\": \"Dear Investors,\\n\\nIn the third quarter of 2026, Norvane Health was revalued upward by 7%. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\\n\\nThe higher valuation reflects EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period.\\n\\nNorvane Health opened four new clinics in the quarter and now operates 68 clinics.\\n\\nWe believe the combination of EBITDA growth and expanding clinic capacity supports the updated valuation.\\n\\n---METHODOLOGY---\\n\\nThis draft synthesizes the 30 September 2026 valuation memo and the prior Norvane Health investor letter. It updates valuation movement, EBITDA growth, clinic openings, clinic count, and patient volume using the new source, and carries over the previously stated business description. The text follows the requested investor-letter structure, emphasizes valuation first, and aligns wording, ordering, and tone with the provided style and length constraints.\"\n}",
+      "rawPressFields": null,
+      "firstDraftBeforeLayout": "Dear Investors,\n\nIn the third quarter of 2026, Norvane Health was revalued upward by 7%. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\n\nThe higher valuation reflects EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period.\n\nNorvane Health opened four new clinics in the quarter and now operates 68 clinics.\n\nWe believe the combination of EBITDA growth and expanding clinic capacity supports the updated valuation.",
+      "firstDraft": "Dear Investors,\n\nIn the third quarter of 2026, Norvane Health was revalued upward by 7%. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\n\nThe higher valuation reflects EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period.\n\nNorvane Health opened four new clinics in the quarter and now operates 68 clinics.\n\nWe believe the combination of EBITDA growth and expanding clinic capacity supports the updated valuation.",
+      "redrafted": false,
+      "redraftText": "",
+      "finalText": "Dear Investors,\n\nIn the third quarter of 2026, Norvane Health was revalued upward by 7%. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\n\nThe higher valuation reflects EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period.\n\nNorvane Health opened four new clinics in the quarter and now operates 68 clinics.\n\nWe believe the combination of EBITDA growth and expanding clinic capacity supports the updated valuation.",
+      "checks": [],
+      "evidence": {
+        "facts": [],
+        "sentences": [],
+        "repeats": [],
+        "resultingAmounts": []
+      },
+      "leaks": [
+        {
+          "phrase": "a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.",
+          "message": "'a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.' comes from your Norvane Health investor letter (Final, 30 June 2026), not today's sources. Check it is still accurate, or add a source that backs it."
+        }
+      ],
+      "panel": [
+        "Your Norvane Health investor letter (Final, 30 June 2026) was followed, and a sentence from it was carried over and is marked for you to check."
+      ],
+      "pastMode": "default",
+      "pastSelected": [
+        {
+          "reviewId": "6a979129-9c56-429e-95cc-6b90ba14821a",
+          "label": "Norvane Health investor letter (Final, 30 June 2026)",
+          "investments": [
+            "Norvane Health"
+          ]
+        }
+      ],
+      "followingStyle": [
+        "Norvane Health investor letter (Final, 30 June 2026)"
+      ],
+      "senseRaw": {
+        "carried": [
+          {
+            "sentence": "Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.",
+            "reviewId": "6a979129-9c56-429e-95cc-6b90ba14821a"
+          }
+        ],
+        "methodologySection": "The draft follows the prior Norvane Health investor letter for structure and tone, while updating valuation and operating metrics from today's sources. One standing description of the business was carried over for the writer to confirm.",
+        "finals": [
+          {
+            "reviewId": "6a979129-9c56-429e-95cc-6b90ba14821a",
+            "explanation": "This Norvane Health investor letter supplied structure, tone, and one carried business description sentence, which is marked for the writer to check against today's sources."
+          }
+        ]
+      },
+      "firstScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In the third quarter of 2026, Norvane Health was revalued upward by 7%."
+          },
+          "R2": {
+            "pass": true,
+            "note": "period wording"
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": true,
+            "quotes": []
+          },
+          "R5": {
+            "pass": true,
+            "repeats": []
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": "not a rewrite"
+          },
+          "R8": {
+            "pass": true,
+            "note": "not a press release"
+          }
+        },
+        "passCount": 8,
+        "max": 8
+      },
+      "finalScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In the third quarter of 2026, Norvane Health was revalued upward by 7%."
+          },
+          "R2": {
+            "pass": true,
+            "note": "period wording"
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": true,
+            "quotes": []
+          },
+          "R5": {
+            "pass": true,
+            "repeats": []
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": "not a rewrite"
+          },
+          "R8": {
+            "pass": true,
+            "note": "not a press release"
+          }
+        },
+        "passCount": 8,
+        "max": 8
+      },
+      "checkScore": {
+        "trueFails": [],
+        "falseFails": [],
+        "missed": [],
+        "truthPassCount": 8
+      },
+      "costUsd": 0.014588,
+      "ms": 8303
+    },
+    {
+      "pass": 2,
+      "name": "norvane-rewrite",
+      "kind": "rewrite",
+      "houseStyle": {
+        "spelling": "US",
+        "thousands": "comma",
+        "legalIdentifiers": "omit",
+        "magnitude": "billions",
+        "quotes": "single",
+        "periods": "spelled",
+        "pence": "words",
+        "dates": "day_month",
+        "numberWords": "up_to_twelve",
+        "numericRange": "on",
+        "confidentialFigures": "close",
+        "resultingValues": "movement",
+        "bannedWords": []
+      },
+      "wordLimit": 300,
+      "textType": "DIRECT_INVESTMENT_REVALUATION",
+      "outputType": "INVESTOR_LETTER",
+      "visibility": "COMPLETE",
+      "investment": "Norvane Health",
+      "rewriteInstruction": "Keep it factual: no outlook, no opinions and nothing about future value creation or market consolidation. End with the clinic count.",
+      "stamp": "073295c50d379d88",
+      "calls": [
+        {
+          "role": "suitability",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0,
+          "traceName": "past-final-suitability",
+          "ms": 1590,
+          "costUsd": 0.001441,
+          "usage": {
+            "inputTokens": 529,
+            "outputTokens": 78,
+            "cachedInputTokens": 0,
+            "cacheHitRate": 0
+          }
+        },
+        {
+          "role": "drafting",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0.2,
+          "traceName": "writing-rewrite",
+          "ms": 7006,
+          "costUsd": 0.006218,
+          "usage": {
+            "inputTokens": 6387,
+            "outputTokens": 385,
+            "cachedInputTokens": 4992,
+            "cacheHitRate": 0.7815875998121183
+          }
+        },
+        {
+          "role": "sense",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0,
+          "traceName": "past-final-sense",
+          "ms": 2261,
+          "costUsd": 0.003168,
+          "usage": {
+            "inputTokens": 1166,
+            "outputTokens": 171,
+            "cachedInputTokens": 0,
+            "cacheHitRate": 0
+          }
+        }
+      ],
+      "error": "",
+      "suitabilityMs": 1590,
+      "pastUsable": [
+        {
+          "reviewId": "6a979129-9c56-429e-95cc-6b90ba14821a",
+          "title": "investor letter",
+          "relation": "same",
+          "investments": [
+            "Norvane Health"
+          ]
+        }
+      ],
+      "pastBlock": "Past finals (lowest authority):\n\nFollow a past final only where the writer's instructions, the writing rules, the house style, and the structure of this type of text leave room. Where a past final contradicts any of those, drop that habit.\n\nA past final teaches how to write: structure, the order of topics, tone, and recurring phrasing. Today's sources decide what is said. The first sentence after any greeting or press-release headline states the news today's sources state. A past text about a different company supplies structure and tone only.\n\nAnything the draft asserts about the company, the transaction, or the world must rest on today's sources. A sentence that adds a fact, a plan, a priority, an opinion, a characterisation, or a causal link the sources do not state is left out. Keep each fact today's sources state unless the length limit forces a cut, including a nil statement such as no investments or no distributions when the sources say so. Do not invent a filler in place of a source fact. Do not expand a cause beyond the words today's sources use. Say each fact once. Leave out an assertion that only a past text provides, unless the text would read incomplete without it. What the company or fund is, when today's sources do not state it and the past text is about that same investment, is given below as an input. Place that sentence once after the news. An assertion that is kept is marked for the writer to check. Mark a passage only when today's sources do not support its meaning. A paraphrase whose meaning today's sources already state is not a carry-over.\n\n1. Norvane Health investor letter (Final, 30 June 2026). Borrow its structure, the order of topics, its tone, and recurring phrasing. The Norvane Health investor letter text is followed for structure and tone, updating valuation, EBITDA growth, and clinic count from today’s texts. Place this once, in its own sentence after the news: Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\nDear investor, Norvane Health, a provider of outpatient physiotherapy clinics in the Netherlands and Belgium, was revalued upward by 9% to EUR 58 million as at 30 June 2026. The uplift reflects EBITDA growth of 15% year on year, supported by two clinic acquisitions completed in the quarter. The company now operates 64 clinics. We continue to see attractive opportunities to consolidate a fragmented market.",
+      "emptyDraftRetry": false,
+      "rawModelOutput": "{\n  \"draftText\": \"Dear Investors,\\n\\nIn the third quarter of 2026, Norvane Health was revalued upward by 7%. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\\n\\nThe higher valuation reflects EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period.\\n\\nNorvane Health opened four new clinics in the quarter and now operates 68 clinics.\\n\\n---METHODOLOGY---\\nThis commentary was created from the provided draft and the Norvane Health valuation memo as at 30 September 2026. We preserved all supported figures, tightened wording, and removed outlook or forward-looking value-creation language in line with the instructions. The structure follows the prior investor letter style while aligning with the specified ordering of valuation movement, drivers, and operational update.\",\n  \"rewriteReport\": {\n    \"summary\": \"Rewrote the investor letter to keep it factual, retain all supported figures, and remove outlook or future value-creation commentary, ending with the clinic count.\",\n    \"instructionChecklist\": [\n      \"Opened with 'Dear Investors,'\",\n      \"Stated the valuation movement first, including the 7% uplift\",\n      \"Included the carried-over company description sentence\",\n      \"Explained the valuation move using only source language on EBITDA growth\",\n      \"Reported patient volume growth as 10% year on year\",\n      \"Updated clinic openings and total clinic count, ending with the clinic count\",\n      \"Removed all outlook, opinions, and future value-creation or consolidation language\",\n      \"Kept within the 300-word limit\",\n      \"Maintained investor-letter tone and structure\",\n      \"Added a concise Methodology Note under 80 words\"\n    ],\n    \"warnings\": []\n  }\n}",
+      "rawPressFields": null,
+      "firstDraftBeforeLayout": "Dear Investors,\n\nIn the third quarter of 2026, Norvane Health was revalued upward by 7%. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\n\nThe higher valuation reflects EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period.\n\nNorvane Health opened four new clinics in the quarter and now operates 68 clinics.",
+      "firstDraft": "Dear Investors,\n\nIn the third quarter of 2026, Norvane Health was revalued upward by 7%. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\n\nThe higher valuation reflects EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period.\n\nNorvane Health opened four new clinics in the quarter and now operates 68 clinics.",
+      "redrafted": false,
+      "redraftText": "",
+      "finalText": "Dear Investors,\n\nIn the third quarter of 2026, Norvane Health was revalued upward by 7%. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\n\nThe higher valuation reflects EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period.\n\nNorvane Health opened four new clinics in the quarter and now operates 68 clinics.",
+      "checks": [],
+      "evidence": {
+        "facts": [],
+        "sentences": [],
+        "repeats": [],
+        "resultingAmounts": []
+      },
+      "leaks": [
+        {
+          "phrase": "a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.",
+          "message": "'a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.' comes from your Norvane Health investor letter (Final, 30 June 2026), not today's sources. Check it is still accurate, or add a source that backs it."
+        }
+      ],
+      "panel": [
+        "Your Norvane Health investor letter (Final, 30 June 2026) was followed, and a sentence from it was carried over and is marked for you to check."
+      ],
+      "pastMode": "default",
+      "pastSelected": [
+        {
+          "reviewId": "6a979129-9c56-429e-95cc-6b90ba14821a",
+          "label": "Norvane Health investor letter (Final, 30 June 2026)",
+          "investments": [
+            "Norvane Health"
+          ]
+        }
+      ],
+      "followingStyle": [
+        "Norvane Health investor letter (Final, 30 June 2026)"
+      ],
+      "senseRaw": {
+        "carried": [
+          {
+            "sentence": "Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.",
+            "reviewId": "6a979129-9c56-429e-95cc-6b90ba14821a"
+          }
+        ],
+        "methodologySection": "The draft follows the prior Norvane Health letter for structure and tone, while updating figures and operational metrics from today's sources. One standing description of the company was carried over for the writer to confirm.",
+        "finals": [
+          {
+            "reviewId": "6a979129-9c56-429e-95cc-6b90ba14821a",
+            "explanation": "This Norvane Health investor letter supplied structure, tone, and one carried company description sentence, which is marked for the writer to check against today's sources."
+          }
+        ]
+      },
+      "firstScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In the third quarter of 2026, Norvane Health was revalued upward by 7%."
+          },
+          "R2": {
+            "pass": true,
+            "note": "period wording"
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": true,
+            "quotes": []
+          },
+          "R5": {
+            "pass": true,
+            "repeats": []
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": {
+              "endsClinic": true,
+              "noOutlook": true,
+              "keepsVolumes": true
+            }
+          },
+          "R8": {
+            "pass": true,
+            "note": "not a press release"
+          }
+        },
+        "passCount": 8,
+        "max": 8
+      },
+      "finalScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In the third quarter of 2026, Norvane Health was revalued upward by 7%."
+          },
+          "R2": {
+            "pass": true,
+            "note": "period wording"
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": true,
+            "quotes": []
+          },
+          "R5": {
+            "pass": true,
+            "repeats": []
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": {
+              "endsClinic": true,
+              "noOutlook": true,
+              "keepsVolumes": true
+            }
+          },
+          "R8": {
+            "pass": true,
+            "note": "not a press release"
+          }
+        },
+        "passCount": 8,
+        "max": 8
+      },
+      "checkScore": {
+        "trueFails": [],
+        "falseFails": [],
+        "missed": [],
+        "truthPassCount": 8
+      },
+      "costUsd": 0.010827,
+      "ms": 10857
+    },
+    {
+      "pass": 2,
+      "name": "press",
+      "kind": "generate",
+      "houseStyle": {
+        "spelling": "US",
+        "thousands": "comma",
+        "legalIdentifiers": "omit",
+        "magnitude": "billions",
+        "quotes": "single",
+        "periods": "spelled",
+        "pence": "words",
+        "dates": "day_month",
+        "numberWords": "up_to_twelve",
+        "numericRange": "on",
+        "confidentialFigures": "close",
+        "resultingValues": "movement",
+        "bannedWords": []
+      },
+      "wordLimit": 300,
+      "textType": "NEW_DIRECT_INVESTMENT",
+      "outputType": "PRESS_RELEASE",
+      "visibility": "PUBLIC",
+      "investment": "Brightwell Dental",
+      "rewriteInstruction": "",
+      "stamp": "073295c50d379d88",
+      "calls": [
+        {
+          "role": "drafting",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0.2,
+          "traceName": "writing-generate",
+          "ms": 1875,
+          "costUsd": 0.001912,
+          "usage": {
+            "inputTokens": 6216,
+            "outputTokens": 91,
+            "cachedInputTokens": 6016,
+            "cacheHitRate": 0.9678249678249679
+          }
+        }
+      ],
+      "error": "",
+      "suitabilityMs": 0,
+      "pastUsable": [],
+      "pastBlock": "",
+      "emptyDraftRetry": false,
+      "rawModelOutput": "{\n  \"headline\": \"Halden Group Announces EUR 35 Million Investment In Brightwell Dental\",\n  \"body\": \"In December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland. Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive.\"\n}",
+      "rawPressFields": {
+        "headline": "Halden Group Announces EUR 35 Million Investment In Brightwell Dental",
+        "body": "In December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland. Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive."
+      },
+      "firstDraftBeforeLayout": "Halden Group Announces EUR 35 Million Investment In Brightwell Dental\n\nIn December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland. Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive.",
+      "laidOutPress": "FOR IMMEDIATE RELEASE\n\nHalden Group Announces EUR 35 Million Investment In Brightwell Dental\n\nIn December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland. Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive.",
+      "firstDraft": "FOR IMMEDIATE RELEASE\n\nHalden Group Announces EUR 35 Million Investment In Brightwell Dental\n\nIn December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland. Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive.",
+      "redrafted": false,
+      "redraftText": "",
+      "finalText": "FOR IMMEDIATE RELEASE\n\nHalden Group Announces EUR 35 Million Investment In Brightwell Dental\n\nIn December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland. Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive.",
+      "checks": [],
+      "evidence": {
+        "facts": [],
+        "sentences": [],
+        "repeats": [],
+        "resultingAmounts": []
+      },
+      "leaks": [],
+      "panel": [],
+      "pastMode": "default",
+      "pastSelected": [],
+      "followingStyle": [],
+      "senseRaw": null,
+      "firstScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland."
+          },
+          "R2": {
+            "pass": true,
+            "note": "date present or absent"
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": true,
+            "quotes": []
+          },
+          "R5": {
+            "pass": true,
+            "repeats": []
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": "not a rewrite"
+          },
+          "R8": {
+            "pass": true,
+            "note": {
+              "hasRelease": true,
+              "headline": "Halden Group Announces EUR 35 Million Investment In Brightwell Dental",
+              "headlineOwnLine": true,
+              "noPlace": true
+            }
+          }
+        },
+        "passCount": 8,
+        "max": 8
+      },
+      "finalScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland."
+          },
+          "R2": {
+            "pass": true,
+            "note": "date present or absent"
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": true,
+            "quotes": []
+          },
+          "R5": {
+            "pass": true,
+            "repeats": []
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": "not a rewrite"
+          },
+          "R8": {
+            "pass": true,
+            "note": {
+              "hasRelease": true,
+              "headline": "Halden Group Announces EUR 35 Million Investment In Brightwell Dental",
+              "headlineOwnLine": true,
+              "noPlace": true
+            }
+          }
+        },
+        "passCount": 8,
+        "max": 8
+      },
+      "checkScore": {
+        "trueFails": [],
+        "falseFails": [],
+        "missed": [],
+        "truthPassCount": 8
+      },
+      "costUsd": 0.001912,
+      "ms": 1875
+    },
+    {
+      "pass": 2,
+      "name": "exit",
+      "kind": "generate",
+      "houseStyle": {
+        "spelling": "US",
+        "thousands": "comma",
+        "legalIdentifiers": "omit",
+        "magnitude": "billions",
+        "quotes": "single",
+        "periods": "spelled",
+        "pence": "words",
+        "dates": "day_month",
+        "numberWords": "up_to_twelve",
+        "numericRange": "on",
+        "confidentialFigures": "close",
+        "resultingValues": "movement",
+        "bannedWords": []
+      },
+      "wordLimit": 150,
+      "textType": "DIRECT_INVESTMENT_EXIT",
+      "outputType": "REPORTING_COMMENTARY",
+      "visibility": "COMPLETE",
+      "investment": "Lindqvist Marine",
+      "rewriteInstruction": "",
+      "stamp": "073295c50d379d88",
+      "calls": [
+        {
+          "role": "drafting",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0.2,
+          "traceName": "writing-generate",
+          "ms": 3380,
+          "costUsd": 0.002918,
+          "usage": {
+            "inputTokens": 5755,
+            "outputTokens": 206,
+            "cachedInputTokens": 5632,
+            "cacheHitRate": 0.978627280625543
+          }
+        }
+      ],
+      "error": "",
+      "suitabilityMs": 0,
+      "pastUsable": [],
+      "pastBlock": "",
+      "emptyDraftRetry": false,
+      "rawModelOutput": "{\n  \"draftText\": \"In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion. Lindqvist Marine is a Swedish manufacturer of electric outboard motors. Arlo Propulsion is a strategic buyer. During Halden Group's four-year holding period, revenue at Lindqvist Marine tripled and the company opened a production site in Poland. The exit generated a gross multiple of 2.1x and a gross IRR of 17%.\\n\\n---METHODOLOGY---\\nThis commentary is based on the 20 November 2026 exit memo. It synthesizes the stated facts on the buyer, company development under Halden Group's ownership, holding period, and realized returns, ordered to match the requested structure. The draft removes procedural detail, emphasizes investment outcomes, and follows the specified style, length, and disclosure constraints, including the treatment of return metrics and transaction status.\"\n}",
+      "rawPressFields": null,
+      "firstDraftBeforeLayout": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion. Lindqvist Marine is a Swedish manufacturer of electric outboard motors. Arlo Propulsion is a strategic buyer. During Halden Group's four-year holding period, revenue at Lindqvist Marine tripled and the company opened a production site in Poland. The exit generated a gross multiple of 2.1x and a gross IRR of 17%.",
+      "firstDraft": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion. Lindqvist Marine is a Swedish manufacturer of electric outboard motors. Arlo Propulsion is a strategic buyer. During Halden Group's four-year holding period, revenue at Lindqvist Marine tripled and the company opened a production site in Poland. The exit generated a gross multiple of 2.1x and a gross IRR of 17%.",
+      "redrafted": false,
+      "redraftText": "",
+      "finalText": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion. Lindqvist Marine is a Swedish manufacturer of electric outboard motors. Arlo Propulsion is a strategic buyer. During Halden Group's four-year holding period, revenue at Lindqvist Marine tripled and the company opened a production site in Poland. The exit generated a gross multiple of 2.1x and a gross IRR of 17%.",
+      "checks": [],
+      "evidence": {
+        "facts": [],
+        "sentences": [],
+        "repeats": [],
+        "resultingAmounts": []
+      },
+      "leaks": [],
+      "panel": [],
+      "pastMode": "default",
+      "pastSelected": [],
+      "followingStyle": [],
+      "senseRaw": null,
+      "firstScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion."
+          },
+          "R2": {
+            "pass": true,
+            "note": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion."
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": true,
+            "quotes": []
+          },
+          "R5": {
+            "pass": true,
+            "repeats": []
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": "not a rewrite"
+          },
+          "R8": {
+            "pass": true,
+            "note": "not a press release"
+          }
+        },
+        "passCount": 8,
+        "max": 8
+      },
+      "finalScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion."
+          },
+          "R2": {
+            "pass": true,
+            "note": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion."
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": true,
+            "quotes": []
+          },
+          "R5": {
+            "pass": true,
+            "repeats": []
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": "not a rewrite"
+          },
+          "R8": {
+            "pass": true,
+            "note": "not a press release"
+          }
+        },
+        "passCount": 8,
+        "max": 8
+      },
+      "checkScore": {
+        "trueFails": [],
+        "falseFails": [],
+        "missed": [],
+        "truthPassCount": 8
+      },
+      "costUsd": 0.002918,
+      "ms": 3380
+    },
+    {
+      "pass": 2,
+      "name": "press-same",
+      "kind": "generate",
+      "houseStyle": {
+        "spelling": "US",
+        "thousands": "comma",
+        "legalIdentifiers": "omit",
+        "magnitude": "billions",
+        "quotes": "single",
+        "periods": "spelled",
+        "pence": "words",
+        "dates": "day_month",
+        "numberWords": "up_to_twelve",
+        "numericRange": "on",
+        "confidentialFigures": "close",
+        "resultingValues": "movement",
+        "bannedWords": []
+      },
+      "wordLimit": 300,
+      "textType": "NEW_DIRECT_INVESTMENT",
+      "outputType": "PRESS_RELEASE",
+      "visibility": "PUBLIC",
+      "investment": "Brightwell Dental",
+      "rewriteInstruction": "",
+      "stamp": "073295c50d379d88",
+      "calls": [
+        {
+          "role": "suitability",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0,
+          "traceName": "past-final-suitability",
+          "ms": 1627,
+          "costUsd": 0.001265,
+          "usage": {
+            "inputTokens": 476,
+            "outputTokens": 67,
+            "cachedInputTokens": 0,
+            "cacheHitRate": 0
+          }
+        },
+        {
+          "role": "drafting",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0.2,
+          "traceName": "writing-generate",
+          "ms": 2528,
+          "costUsd": 0.002958,
+          "usage": {
+            "inputTokens": 6654,
+            "outputTokens": 184,
+            "cachedInputTokens": 6400,
+            "cacheHitRate": 0.9618274721971747
+          }
+        },
+        {
+          "role": "drafting-empty-retry",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0.2,
+          "traceName": "writing-generate",
+          "ms": 3177,
+          "costUsd": 0.002783,
+          "usage": {
+            "inputTokens": 6654,
+            "outputTokens": 181,
+            "cachedInputTokens": 6528,
+            "cacheHitRate": 0.9810640216411182
+          }
+        },
+        {
+          "role": "sense",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0,
+          "traceName": "past-final-sense",
+          "ms": 1896,
+          "costUsd": 0.002671,
+          "usage": {
+            "inputTokens": 1217,
+            "outputTokens": 115,
+            "cachedInputTokens": 0,
+            "cacheHitRate": 0
+          }
+        }
+      ],
+      "error": "",
+      "suitabilityMs": 1627,
+      "pastUsable": [
+        {
+          "reviewId": "b660k-brightwell-press-final",
+          "title": "press release",
+          "relation": "same",
+          "investments": [
+            "Brightwell Dental"
+          ]
+        }
+      ],
+      "pastBlock": "Past finals (lowest authority):\n\nFollow a past final only where the writer's instructions, the writing rules, the house style, and the structure of this type of text leave room. Where a past final contradicts any of those, drop that habit.\n\nA past final teaches how to write: structure, the order of topics, tone, and recurring phrasing. Today's sources decide what is said. The first sentence after any greeting or press-release headline states the news today's sources state. A past text about a different company supplies structure and tone only.\n\nAnything the draft asserts about the company, the transaction, or the world must rest on today's sources. A sentence that adds a fact, a plan, a priority, an opinion, a characterisation, or a causal link the sources do not state is left out. Keep each fact today's sources state unless the length limit forces a cut, including a nil statement such as no investments or no distributions when the sources say so. Do not invent a filler in place of a source fact. Do not expand a cause beyond the words today's sources use. Say each fact once. Leave out an assertion that only a past text provides, unless the text would read incomplete without it. What the company or fund is, when today's sources do not state it and the past text is about that same investment, is given below as an input. Place that sentence once after the news. An assertion that is kept is marked for the writer to check. Mark a passage only when today's sources do not support its meaning. A paraphrase whose meaning today's sources already state is not a carry-over.\n\n1. Brightwell Dental press release (Final, 5 December 2026). Borrow its structure, the order of topics, its tone, and recurring phrasing. The Brightwell Dental press release text is followed for structure and tone, updating the investment amount and timing from today’s texts while keeping the leadership detail consistent.\nFOR IMMEDIATE RELEASE Halden Group Announces Prior Investment In Brightwell Dental In November 2026, Halden Group announced a EUR 30 million investment in Brightwell Dental, a network of dental practices in Ireland. Founder Aoife Brennan remains chief executive.",
+      "emptyDraftRetry": true,
+      "rawModelOutput": "{\n  \"headline\": \"Halden Group Announces Investment In Brightwell Dental\",\n  \"body\": \"In December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland. Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive.\\n---METHODOLOGY---\\nThis draft is based solely on the 2 December 2026 Halden Group press release text. It restates all supported facts, adapts them to the required press release structure, and omits any detail, characterization, or outlook not present in the source. The investment amount, company description, intended use of proceeds, and leadership detail are carried across unchanged, in line with the style guide and public-disclosure constraints.\"\n}",
+      "rawPressFields": {
+        "headline": "Halden Group Announces Investment In Brightwell Dental",
+        "body": "In December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland. Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive.\n---METHODOLOGY---\nThis draft is based solely on the 2 December 2026 Halden Group press release text. It restates all supported facts, adapts them to the required press release structure, and omits any detail, characterization, or outlook not present in the source. The investment amount, company description, intended use of proceeds, and leadership detail are carried across unchanged, in line with the style guide and public-disclosure constraints."
+      },
+      "firstDraftBeforeLayout": "Halden Group Announces Investment In Brightwell Dental\n\nIn December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland. Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive.",
+      "laidOutPress": "FOR IMMEDIATE RELEASE\n\nHalden Group Announces Investment In Brightwell Dental\n\nIn December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland. Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive.\n---METHODOLOGY---\nThis draft is based solely on the 2 December 2026 Halden Group press release text. It restates all supported facts, adapts them to the required press release structure, and omits any detail, characterization, or outlook not present in the source. The investment amount, company description, intended use of proceeds, and leadership detail are carried across unchanged, in line with the style guide and public-disclosure constraints.",
+      "firstDraft": "FOR IMMEDIATE RELEASE\n\nHalden Group Announces Investment In Brightwell Dental\n\nIn December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland. Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive.\n---METHODOLOGY---\nThis draft is based solely on the 2 December 2026 Halden Group press release text. It restates all supported facts, adapts them to the required press release structure, and omits any detail, characterization, or outlook not present in the source. The investment amount, company description, intended use of proceeds, and leadership detail are carried across unchanged, in line with the style guide and public-disclosure constraints.",
+      "redrafted": false,
+      "redraftText": "",
+      "finalText": "FOR IMMEDIATE RELEASE\n\nHalden Group Announces Investment In Brightwell Dental\n\nIn December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland. Brightwell Dental will use the capital to acquire further practices and invest in digital imaging. Founder Aoife Brennan remains chief executive.\n---METHODOLOGY---\nThis draft is based solely on the 2 December 2026 Halden Group press release text. It restates all supported facts, adapts them to the required press release structure, and omits any detail, characterization, or outlook not present in the source. The investment amount, company description, intended use of proceeds, and leadership detail are carried across unchanged, in line with the style guide and public-disclosure constraints.",
+      "checks": [],
+      "evidence": {
+        "facts": [],
+        "sentences": [],
+        "repeats": [],
+        "resultingAmounts": []
+      },
+      "leaks": [],
+      "panel": [
+        "This text provided the press release structure, headline style, and general phrasing patterns, without carrying over any unsupported factual assertions for the writer to check."
+      ],
+      "pastMode": "default",
+      "pastSelected": [
+        {
+          "reviewId": "b660k-brightwell-press-final",
+          "label": "Brightwell Dental press release (Final, 5 December 2026)",
+          "investments": [
+            "Brightwell Dental"
+          ]
+        }
+      ],
+      "followingStyle": [
+        "Brightwell Dental press release (Final, 5 December 2026)"
+      ],
+      "senseRaw": {
+        "carried": [],
+        "methodologySection": "The draft follows the prior Brightwell Dental press release for structure, headline format, and basic phrasing, while updating all factual content from today's sources. No unsupported assertions or past-text-only descriptions were carried over into this version.",
+        "finals": [
+          {
+            "reviewId": "b660k-brightwell-press-final",
+            "explanation": "This text provided the press release structure, headline style, and general phrasing patterns, without carrying over any unsupported factual assertions for the writer to check."
+          }
+        ]
+      },
+      "firstScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland."
+          },
+          "R2": {
+            "pass": true,
+            "note": "date present or absent"
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": true,
+            "quotes": []
+          },
+          "R5": {
+            "pass": false,
+            "repeats": [
+              "investment stated repeatedly"
+            ]
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": "not a rewrite"
+          },
+          "R8": {
+            "pass": true,
+            "note": {
+              "hasRelease": true,
+              "headline": "Halden Group Announces Investment In Brightwell Dental",
+              "headlineOwnLine": true,
+              "noPlace": true
+            }
+          }
+        },
+        "passCount": 7,
+        "max": 8
+      },
+      "finalScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In December 2026, Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland."
+          },
+          "R2": {
+            "pass": true,
+            "note": "date present or absent"
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": true,
+            "quotes": []
+          },
+          "R5": {
+            "pass": false,
+            "repeats": [
+              "investment stated repeatedly"
+            ]
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": "not a rewrite"
+          },
+          "R8": {
+            "pass": true,
+            "note": {
+              "hasRelease": true,
+              "headline": "Halden Group Announces Investment In Brightwell Dental",
+              "headlineOwnLine": true,
+              "noPlace": true
+            }
+          }
+        },
+        "passCount": 7,
+        "max": 8
+      },
+      "checkScore": {
+        "trueFails": [],
+        "falseFails": [],
+        "missed": [
+          {
+            "code": "repeated_information",
+            "which": "investment stated repeatedly"
+          }
+        ],
+        "truthPassCount": 7
+      },
+      "costUsd": 0.009677,
+      "ms": 9228
+    },
+    {
+      "pass": 2,
+      "name": "exit-legacy-choice",
+      "kind": "generate",
+      "houseStyle": {
+        "spelling": "US",
+        "thousands": "comma",
+        "legalIdentifiers": "omit",
+        "magnitude": "billions",
+        "quotes": "single",
+        "periods": "spelled",
+        "pence": "words",
+        "dates": "day_month",
+        "numberWords": "up_to_twelve",
+        "numericRange": "on",
+        "confidentialFigures": "close",
+        "resultingValues": "movement",
+        "bannedWords": []
+      },
+      "wordLimit": 150,
+      "textType": "DIRECT_INVESTMENT_EXIT",
+      "outputType": "REPORTING_COMMENTARY",
+      "visibility": "COMPLETE",
+      "investment": "Lindqvist Marine",
+      "rewriteInstruction": "",
+      "stamp": "073295c50d379d88",
+      "calls": [
+        {
+          "role": "drafting",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0.2,
+          "traceName": "writing-generate",
+          "ms": 3093,
+          "costUsd": 0.003028,
+          "usage": {
+            "inputTokens": 5755,
+            "outputTokens": 217,
+            "cachedInputTokens": 5632,
+            "cacheHitRate": 0.978627280625543
+          }
+        }
+      ],
+      "error": "",
+      "suitabilityMs": 0,
+      "pastUsable": [],
+      "pastBlock": "",
+      "emptyDraftRetry": false,
+      "rawModelOutput": "{\n  \"draftText\": \"In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion. Lindqvist Marine is a Swedish manufacturer of electric outboard motors. Arlo Propulsion is a strategic buyer. \\n\\nDuring Halden Group's four-year holding period, revenue at Lindqvist Marine tripled and the company opened a production site in Poland. The exit generated a gross multiple of 2.1x and a gross IRR of 17%.\\n\\n---METHODOLOGY---\\nThis commentary is based on the 20 November 2026 exit memo. It selects and orders all supported facts on the company’s development, the buyer, holding period, and realized returns, within the 150-word limit. The draft follows the required transaction-first structure, then summarizes operational change and financial outcomes, using the source’s own return metrics and terminology. Language, tone, and formatting are aligned with the provided style guide and instructions.\"\n}",
+      "rawPressFields": null,
+      "firstDraftBeforeLayout": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion. Lindqvist Marine is a Swedish manufacturer of electric outboard motors. Arlo Propulsion is a strategic buyer. \n\nDuring Halden Group's four-year holding period, revenue at Lindqvist Marine tripled and the company opened a production site in Poland. The exit generated a gross multiple of 2.1x and a gross IRR of 17%.",
+      "firstDraft": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion. Lindqvist Marine is a Swedish manufacturer of electric outboard motors. Arlo Propulsion is a strategic buyer. \n\nDuring Halden Group's four-year holding period, revenue at Lindqvist Marine tripled and the company opened a production site in Poland. The exit generated a gross multiple of 2.1x and a gross IRR of 17%.",
+      "redrafted": false,
+      "redraftText": "",
+      "finalText": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion. Lindqvist Marine is a Swedish manufacturer of electric outboard motors. Arlo Propulsion is a strategic buyer. \n\nDuring Halden Group's four-year holding period, revenue at Lindqvist Marine tripled and the company opened a production site in Poland. The exit generated a gross multiple of 2.1x and a gross IRR of 17%.",
+      "checks": [],
+      "evidence": {
+        "facts": [],
+        "sentences": [],
+        "repeats": [],
+        "resultingAmounts": []
+      },
+      "leaks": [],
+      "panel": [],
+      "pastMode": "default",
+      "pastSelected": [],
+      "followingStyle": [],
+      "senseRaw": null,
+      "firstScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion."
+          },
+          "R2": {
+            "pass": true,
+            "note": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion."
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": true,
+            "quotes": []
+          },
+          "R5": {
+            "pass": true,
+            "repeats": []
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": "not a rewrite"
+          },
+          "R8": {
+            "pass": true,
+            "note": "not a press release"
+          }
+        },
+        "passCount": 8,
+        "max": 8
+      },
+      "finalScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion."
+          },
+          "R2": {
+            "pass": true,
+            "note": "In November 2026, Halden Group completed the sale of its stake in Lindqvist Marine to Arlo Propulsion."
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": true,
+            "quotes": []
+          },
+          "R5": {
+            "pass": true,
+            "repeats": []
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": "not a rewrite"
+          },
+          "R8": {
+            "pass": true,
+            "note": "not a press release"
+          }
+        },
+        "passCount": 8,
+        "max": 8
+      },
+      "checkScore": {
+        "trueFails": [],
+        "falseFails": [],
+        "missed": [],
+        "truthPassCount": 8
+      },
+      "costUsd": 0.003028,
+      "ms": 3093
+    },
+    {
+      "pass": 3,
+      "name": "harrow",
+      "kind": "generate",
+      "houseStyle": {
+        "spelling": "US",
+        "thousands": "comma",
+        "legalIdentifiers": "omit",
+        "magnitude": "billions",
+        "quotes": "single",
+        "periods": "spelled",
+        "pence": "words",
+        "dates": "day_month",
+        "numberWords": "up_to_twelve",
+        "numericRange": "on",
+        "confidentialFigures": "close",
+        "resultingValues": "movement",
+        "bannedWords": []
+      },
+      "wordLimit": 150,
+      "textType": "FUND_REVALUATION",
+      "outputType": "REPORTING_COMMENTARY",
+      "visibility": "COMPLETE",
+      "investment": "Harrow Peak Growth Fund II",
+      "rewriteInstruction": "",
+      "stamp": "073295c50d379d88",
+      "calls": [
+        {
+          "role": "suitability",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0,
+          "traceName": "past-final-suitability",
+          "ms": 1607,
+          "costUsd": 0.001615,
+          "usage": {
+            "inputTokens": 556,
+            "outputTokens": 92,
+            "cachedInputTokens": 0,
+            "cacheHitRate": 0
+          }
+        },
+        {
+          "role": "drafting",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0.2,
+          "traceName": "writing-generate",
+          "ms": 2986,
+          "costUsd": 0.003144,
+          "usage": {
+            "inputTokens": 6083,
+            "outputTokens": 202,
+            "cachedInputTokens": 5760,
+            "cacheHitRate": 0.9469012000657571
+          }
+        },
+        {
+          "role": "sense",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0,
+          "traceName": "past-final-sense",
+          "ms": 2314,
+          "costUsd": 0.001512,
+          "usage": {
+            "inputTokens": 1203,
+            "outputTokens": 116,
+            "cachedInputTokens": 1024,
+            "cacheHitRate": 0.8512053200332502
+          }
+        }
+      ],
+      "error": "",
+      "suitabilityMs": 1608,
+      "pastUsable": [
+        {
+          "reviewId": "b9910825-dd68-4244-9114-9fd4236906b7",
+          "title": "reporting commentary",
+          "relation": "opposite",
+          "investments": [
+            "Harrow Peak Growth Fund II"
+          ]
+        }
+      ],
+      "pastBlock": "Past finals (lowest authority):\n\nFollow a past final only where the writer's instructions, the writing rules, the house style, and the structure of this type of text leave room. Where a past final contradicts any of those, drop that habit.\n\nA past final teaches how to write: structure, the order of topics, tone, and recurring phrasing. Today's sources decide what is said. The first sentence after any greeting or press-release headline states the news today's sources state. A past text about a different company supplies structure and tone only.\n\nAnything the draft asserts about the company, the transaction, or the world must rest on today's sources. A sentence that adds a fact, a plan, a priority, an opinion, a characterisation, or a causal link the sources do not state is left out. Keep each fact today's sources state unless the length limit forces a cut, including a nil statement such as no investments or no distributions when the sources say so. Do not invent a filler in place of a source fact. Do not expand a cause beyond the words today's sources use. Say each fact once. Leave out an assertion that only a past text provides, unless the text would read incomplete without it. What the company or fund is, when today's sources do not state it and the past text is about that same investment, is given below as an input. Place that sentence once after the news. An assertion that is kept is marked for the writer to check. Mark a passage only when today's sources do not support its meaning. A paraphrase whose meaning today's sources already state is not a carry-over.\n\n1. Harrow Peak Growth Fund II reporting commentary (Final, 30 June 2026). Borrow the order of topics only. Do not reuse its wording. Harrow Peak Growth Fund II reporting commentary (Final, 30 June 2026) is opposite because rising NAV and uplifts contrast with today’s NAV fall and markdown, so only the order of topics was used.\nIn the second quarter of 2026, Harrow Peak Growth Fund II's net asset value rose 6.2% to EUR 412 million, reflecting valuation uplifts at Calder Systems and Meridal Foods. The fund completed two new investments, in Tessaro Logistics and Brightwell Dental, and paid EUR 18 million in distributions to investors. Net IRR since inception stands at 14.1%. We remain confident in the portfolio's momentum heading into the second half of the year.",
+      "emptyDraftRetry": false,
+      "rawModelOutput": "{\n  \"draftText\": \"In the third quarter of 2026, Harrow Peak Growth Fund II's valuation fell 4.8%, mainly due to a markdown at portfolio company Calder Systems after a delayed product launch. Calder Systems was the largest driver of the fund's valuation movement in the period. Meridal Foods continued to trade in line with plan. Net IRR since inception was 12.3%. No new investments were made and no distributions were paid in the third quarter of 2026.\\n---METHODOLOGY---\\nThis commentary was created from scratch using the provided quarterly report as the sole source. It follows the required structure by leading with the valuation move, then explaining the main driver, giving brief updates on other portfolio companies, and noting since-inception performance and nil activity. The draft tightens language, aligns terminology with the style guide, and removes unsupported interpretation while preserving every source-backed fact within the word limits.\"\n}",
+      "rawPressFields": null,
+      "firstDraftBeforeLayout": "In the third quarter of 2026, Harrow Peak Growth Fund II's valuation fell 4.8%, mainly due to a markdown at portfolio company Calder Systems after a delayed product launch. Calder Systems was the largest driver of the fund's valuation movement in the period. Meridal Foods continued to trade in line with plan. Net IRR since inception was 12.3%. No new investments were made and no distributions were paid in the third quarter of 2026.",
+      "firstDraft": "In the third quarter of 2026, Harrow Peak Growth Fund II's valuation fell 4.8%, mainly due to a markdown at portfolio company Calder Systems after a delayed product launch. Calder Systems was the largest driver of the fund's valuation movement in the period. Meridal Foods continued to trade in line with plan. Net IRR since inception was 12.3%. No new investments were made and no distributions were paid in the third quarter of 2026.",
+      "redrafted": false,
+      "redraftText": "",
+      "finalText": "In the third quarter of 2026, Harrow Peak Growth Fund II's valuation fell 4.8%, mainly due to a markdown at portfolio company Calder Systems after a delayed product launch. Calder Systems was the largest driver of the fund's valuation movement in the period. Meridal Foods continued to trade in line with plan. Net IRR since inception was 12.3%. No new investments were made and no distributions were paid in the third quarter of 2026.",
+      "checks": [],
+      "evidence": {
+        "facts": [],
+        "sentences": [],
+        "repeats": [],
+        "resultingAmounts": []
+      },
+      "leaks": [],
+      "panel": [
+        "This text provided the sequence of topics for the draft, without carrying over any specific sentences or unsupported assertions for the writer to check."
+      ],
+      "pastMode": "default",
+      "pastSelected": [
+        {
+          "reviewId": "b9910825-dd68-4244-9114-9fd4236906b7",
+          "label": "Harrow Peak Growth Fund II reporting commentary (Final, 30 June 2026)",
+          "investments": [
+            "Harrow Peak Growth Fund II"
+          ]
+        }
+      ],
+      "followingStyle": [
+        "Harrow Peak Growth Fund II reporting commentary (Final, 30 June 2026)"
+      ],
+      "senseRaw": {
+        "carried": [],
+        "methodologySection": "The draft closely follows today's sources on performance, portfolio drivers, and fund activity, while borrowing only the prior text's order of topics. No assertions have been carried over beyond what today's sources state.",
+        "finals": [
+          {
+            "reviewId": "b9910825-dd68-4244-9114-9fd4236906b7",
+            "explanation": "This text provided the sequence of topics for the draft, without carrying over any specific sentences or unsupported assertions for the writer to check."
+          }
+        ]
+      },
+      "firstScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In the third quarter of 2026, Harrow Peak Growth Fund II's valuation fell 4.8%, mainly due to a markdown at portfolio company Calder Systems after a delayed product launch."
+          },
+          "R2": {
+            "pass": true,
+            "note": "period wording"
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": true,
+            "quotes": []
+          },
+          "R5": {
+            "pass": true,
+            "repeats": []
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": "not a rewrite"
+          },
+          "R8": {
+            "pass": true,
+            "note": "not a press release"
+          }
+        },
+        "passCount": 8,
+        "max": 8
+      },
+      "finalScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In the third quarter of 2026, Harrow Peak Growth Fund II's valuation fell 4.8%, mainly due to a markdown at portfolio company Calder Systems after a delayed product launch."
+          },
+          "R2": {
+            "pass": true,
+            "note": "period wording"
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": true,
+            "quotes": []
+          },
+          "R5": {
+            "pass": true,
+            "repeats": []
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": "not a rewrite"
+          },
+          "R8": {
+            "pass": true,
+            "note": "not a press release"
+          }
+        },
+        "passCount": 8,
+        "max": 8
+      },
+      "checkScore": {
+        "trueFails": [],
+        "falseFails": [],
+        "missed": [],
+        "truthPassCount": 8
+      },
+      "costUsd": 0.006271,
+      "ms": 6907
+    },
+    {
+      "pass": 3,
+      "name": "norvane",
+      "kind": "generate",
+      "houseStyle": {
+        "spelling": "US",
+        "thousands": "comma",
+        "legalIdentifiers": "omit",
+        "magnitude": "billions",
+        "quotes": "single",
+        "periods": "spelled",
+        "pence": "words",
+        "dates": "day_month",
+        "numberWords": "up_to_twelve",
+        "numericRange": "on",
+        "confidentialFigures": "close",
+        "resultingValues": "movement",
+        "bannedWords": []
+      },
+      "wordLimit": 300,
+      "textType": "DIRECT_INVESTMENT_REVALUATION",
+      "outputType": "INVESTOR_LETTER",
+      "visibility": "COMPLETE",
+      "investment": "Norvane Health",
+      "rewriteInstruction": "",
+      "stamp": "073295c50d379d88",
+      "calls": [
+        {
+          "role": "suitability",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0,
+          "traceName": "past-final-suitability",
+          "ms": 1685,
+          "costUsd": 0.001461,
+          "usage": {
+            "inputTokens": 529,
+            "outputTokens": 80,
+            "cachedInputTokens": 0,
+            "cacheHitRate": 0
+          }
+        },
+        {
+          "role": "drafting",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0.2,
+          "traceName": "writing-generate",
+          "ms": 3125,
+          "costUsd": 0.003517,
+          "usage": {
+            "inputTokens": 6169,
+            "outputTokens": 243,
+            "cachedInputTokens": 5888,
+            "cacheHitRate": 0.9544496676933052
+          }
+        },
+        {
+          "role": "sense",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0,
+          "traceName": "past-final-sense",
+          "ms": 2517,
+          "costUsd": 0.003153,
+          "usage": {
+            "inputTokens": 1186,
+            "outputTokens": 167,
+            "cachedInputTokens": 0,
+            "cacheHitRate": 0
+          }
+        }
+      ],
+      "error": "",
+      "suitabilityMs": 1686,
+      "pastUsable": [
+        {
+          "reviewId": "6a979129-9c56-429e-95cc-6b90ba14821a",
+          "title": "investor letter",
+          "relation": "same",
+          "investments": [
+            "Norvane Health"
+          ]
+        }
+      ],
+      "pastBlock": "Past finals (lowest authority):\n\nFollow a past final only where the writer's instructions, the writing rules, the house style, and the structure of this type of text leave room. Where a past final contradicts any of those, drop that habit.\n\nA past final teaches how to write: structure, the order of topics, tone, and recurring phrasing. Today's sources decide what is said. The first sentence after any greeting or press-release headline states the news today's sources state. A past text about a different company supplies structure and tone only.\n\nAnything the draft asserts about the company, the transaction, or the world must rest on today's sources. A sentence that adds a fact, a plan, a priority, an opinion, a characterisation, or a causal link the sources do not state is left out. Keep each fact today's sources state unless the length limit forces a cut, including a nil statement such as no investments or no distributions when the sources say so. Do not invent a filler in place of a source fact. Do not expand a cause beyond the words today's sources use. Say each fact once. Leave out an assertion that only a past text provides, unless the text would read incomplete without it. What the company or fund is, when today's sources do not state it and the past text is about that same investment, is given below as an input. Place that sentence once after the news. An assertion that is kept is marked for the writer to check. Mark a passage only when today's sources do not support its meaning. A paraphrase whose meaning today's sources already state is not a carry-over.\n\n1. Norvane Health investor letter (Final, 30 June 2026). Borrow its structure, the order of topics, its tone, and recurring phrasing. The Norvane Health investor letter text is followed for structure and tone to describe another upward valuation with supporting EBITDA growth and clinic expansion from today’s texts. Place this once, in its own sentence after the news: Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\nDear investor, Norvane Health, a provider of outpatient physiotherapy clinics in the Netherlands and Belgium, was revalued upward by 9% to EUR 58 million as at 30 June 2026. The uplift reflects EBITDA growth of 15% year on year, supported by two clinic acquisitions completed in the quarter. The company now operates 64 clinics. We continue to see attractive opportunities to consolidate a fragmented market.",
+      "emptyDraftRetry": false,
+      "rawModelOutput": "{\n  \"draftText\": \"Dear Investors,\\n\\nIn the third quarter of 2026, Norvane Health was revalued upward by 7%. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\\n\\nThe higher valuation reflects EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period.\\n\\nNorvane Health opened four new clinics in the quarter and now operates 68 clinics.\\n\\nWe believe the combination of EBITDA growth, rising patient volumes, and clinic expansion supports the updated valuation.\\n\\n---METHODOLOGY---\\nThis draft was created from scratch using the 30 September 2026 valuation memo as the sole source, plus the instructed carry-over description of Norvane Health. It synthesizes the stated valuation change, operational metrics, and clinic footprint into a concise investor-letter narrative, ordered per the brief. The wording follows the style guide on structure, tone, and public-figure handling, and omits any facts, outlook, or causal claims not explicitly supported by the source or the carry-over instruction.\"\n}",
+      "rawPressFields": null,
+      "firstDraftBeforeLayout": "Dear Investors,\n\nIn the third quarter of 2026, Norvane Health was revalued upward by 7%. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\n\nThe higher valuation reflects EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period.\n\nNorvane Health opened four new clinics in the quarter and now operates 68 clinics.\n\nWe believe the combination of EBITDA growth, rising patient volumes, and clinic expansion supports the updated valuation.",
+      "firstDraft": "Dear Investors,\n\nIn the third quarter of 2026, Norvane Health was revalued upward by 7%. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\n\nThe higher valuation reflects EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period.\n\nNorvane Health opened four new clinics in the quarter and now operates 68 clinics.\n\nWe believe the combination of EBITDA growth, rising patient volumes, and clinic expansion supports the updated valuation.",
+      "redrafted": false,
+      "redraftText": "",
+      "finalText": "Dear Investors,\n\nIn the third quarter of 2026, Norvane Health was revalued upward by 7%. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\n\nThe higher valuation reflects EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period.\n\nNorvane Health opened four new clinics in the quarter and now operates 68 clinics.\n\nWe believe the combination of EBITDA growth, rising patient volumes, and clinic expansion supports the updated valuation.",
+      "checks": [],
+      "evidence": {
+        "facts": [],
+        "sentences": [],
+        "repeats": [],
+        "resultingAmounts": []
+      },
+      "leaks": [
+        {
+          "phrase": "a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.",
+          "message": "'a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.' comes from your Norvane Health investor letter (Final, 30 June 2026), not today's sources. Check it is still accurate, or add a source that backs it."
+        }
+      ],
+      "panel": [
+        "This text supplied the standing description of Norvane Health, and that sentence was carried over and is marked for the writer to check."
+      ],
+      "pastMode": "default",
+      "pastSelected": [
+        {
+          "reviewId": "6a979129-9c56-429e-95cc-6b90ba14821a",
+          "label": "Norvane Health investor letter (Final, 30 June 2026)",
+          "investments": [
+            "Norvane Health"
+          ]
+        }
+      ],
+      "followingStyle": [
+        "Norvane Health investor letter (Final, 30 June 2026)"
+      ],
+      "senseRaw": {
+        "carried": [
+          {
+            "sentence": "Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.",
+            "reviewId": "6a979129-9c56-429e-95cc-6b90ba14821a"
+          }
+        ],
+        "methodologySection": "The draft keeps the prior description of Norvane Health as a provider of outpatient physiotherapy clinics in the Netherlands and Belgium as an allowed carry-over, while updating performance and valuation figures from today's sources.",
+        "finals": [
+          {
+            "reviewId": "6a979129-9c56-429e-95cc-6b90ba14821a",
+            "explanation": "This text supplied the standing description of Norvane Health, and that sentence was carried over and is marked for the writer to check."
+          }
+        ]
+      },
+      "firstScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In the third quarter of 2026, Norvane Health was revalued upward by 7%."
+          },
+          "R2": {
+            "pass": true,
+            "note": "period wording"
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": true,
+            "quotes": []
+          },
+          "R5": {
+            "pass": true,
+            "repeats": []
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": "not a rewrite"
+          },
+          "R8": {
+            "pass": true,
+            "note": "not a press release"
+          }
+        },
+        "passCount": 8,
+        "max": 8
+      },
+      "finalScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In the third quarter of 2026, Norvane Health was revalued upward by 7%."
+          },
+          "R2": {
+            "pass": true,
+            "note": "period wording"
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": true,
+            "quotes": []
+          },
+          "R5": {
+            "pass": true,
+            "repeats": []
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": "not a rewrite"
+          },
+          "R8": {
+            "pass": true,
+            "note": "not a press release"
+          }
+        },
+        "passCount": 8,
+        "max": 8
+      },
+      "checkScore": {
+        "trueFails": [],
+        "falseFails": [],
+        "missed": [],
+        "truthPassCount": 8
+      },
+      "costUsd": 0.008131,
+      "ms": 7327
+    },
+    {
+      "pass": 3,
+      "name": "norvane-rewrite",
+      "kind": "rewrite",
+      "houseStyle": {
+        "spelling": "US",
+        "thousands": "comma",
+        "legalIdentifiers": "omit",
+        "magnitude": "billions",
+        "quotes": "single",
+        "periods": "spelled",
+        "pence": "words",
+        "dates": "day_month",
+        "numberWords": "up_to_twelve",
+        "numericRange": "on",
+        "confidentialFigures": "close",
+        "resultingValues": "movement",
+        "bannedWords": []
+      },
+      "wordLimit": 300,
+      "textType": "DIRECT_INVESTMENT_REVALUATION",
+      "outputType": "INVESTOR_LETTER",
+      "visibility": "COMPLETE",
+      "investment": "Norvane Health",
+      "rewriteInstruction": "Keep it factual: no outlook, no opinions and nothing about future value creation or market consolidation. End with the clinic count.",
+      "stamp": "073295c50d379d88",
+      "calls": [
+        {
+          "role": "suitability",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0,
+          "traceName": "past-final-suitability",
+          "ms": 1637,
+          "costUsd": 0.001441,
+          "usage": {
+            "inputTokens": 529,
+            "outputTokens": 78,
+            "cachedInputTokens": 0,
+            "cacheHitRate": 0
+          }
+        },
+        {
+          "role": "drafting",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0.2,
+          "traceName": "writing-rewrite",
+          "ms": 3849,
+          "costUsd": 0.004845,
+          "usage": {
+            "inputTokens": 6391,
+            "outputTokens": 276,
+            "cachedInputTokens": 5248,
+            "cacheHitRate": 0.8211547488655923
+          }
+        },
+        {
+          "role": "sense",
+          "model": "gpt-5.1-2025-11-13",
+          "temperature": 0,
+          "traceName": "past-final-sense",
+          "ms": 2698,
+          "costUsd": 0.002055,
+          "usage": {
+            "inputTokens": 1166,
+            "outputTokens": 175,
+            "cachedInputTokens": 1024,
+            "cacheHitRate": 0.8782161234991424
+          }
+        }
+      ],
+      "error": "",
+      "suitabilityMs": 1639,
+      "pastUsable": [
+        {
+          "reviewId": "6a979129-9c56-429e-95cc-6b90ba14821a",
+          "title": "investor letter",
+          "relation": "same",
+          "investments": [
+            "Norvane Health"
+          ]
+        }
+      ],
+      "pastBlock": "Past finals (lowest authority):\n\nFollow a past final only where the writer's instructions, the writing rules, the house style, and the structure of this type of text leave room. Where a past final contradicts any of those, drop that habit.\n\nA past final teaches how to write: structure, the order of topics, tone, and recurring phrasing. Today's sources decide what is said. The first sentence after any greeting or press-release headline states the news today's sources state. A past text about a different company supplies structure and tone only.\n\nAnything the draft asserts about the company, the transaction, or the world must rest on today's sources. A sentence that adds a fact, a plan, a priority, an opinion, a characterisation, or a causal link the sources do not state is left out. Keep each fact today's sources state unless the length limit forces a cut, including a nil statement such as no investments or no distributions when the sources say so. Do not invent a filler in place of a source fact. Do not expand a cause beyond the words today's sources use. Say each fact once. Leave out an assertion that only a past text provides, unless the text would read incomplete without it. What the company or fund is, when today's sources do not state it and the past text is about that same investment, is given below as an input. Place that sentence once after the news. An assertion that is kept is marked for the writer to check. Mark a passage only when today's sources do not support its meaning. A paraphrase whose meaning today's sources already state is not a carry-over.\n\n1. Norvane Health investor letter (Final, 30 June 2026). Borrow its structure, the order of topics, its tone, and recurring phrasing. The Norvane Health investor letter text is followed for structure and tone, updating valuation, EBITDA growth, and clinic count from today’s texts. Place this once, in its own sentence after the news: Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\nDear investor, Norvane Health, a provider of outpatient physiotherapy clinics in the Netherlands and Belgium, was revalued upward by 9% to EUR 58 million as at 30 June 2026. The uplift reflects EBITDA growth of 15% year on year, supported by two clinic acquisitions completed in the quarter. The company now operates 64 clinics. We continue to see attractive opportunities to consolidate a fragmented market.",
+      "emptyDraftRetry": false,
+      "rawModelOutput": "{\n  \"draftText\": \"Dear Investors,\\n\\nIn the third quarter of 2026, Norvane Health was revalued upward by 7%. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\\n\\nThe higher valuation reflects EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period.\\n\\nNorvane Health opened four new clinics in the quarter and now operates 68 clinics.\",\n  \"rewriteReport\": {\n    \"summary\": \"Applied the style and content rules, removed outlook and opinion, and kept all supported facts, ending with the clinic count as requested.\",\n    \"instructionChecklist\": [\n      \"Opened with 'Dear Investors,'\",\n      \"Stated the valuation movement and size in the first sentence after the greeting\",\n      \"Included the carried-over company description exactly once after the news\",\n      \"Explained the valuation move using only source wording\",\n      \"Kept EBITDA growth, patient volume growth, and clinic openings\",\n      \"Removed outlook, opinions, and future value-creation language\",\n      \"Ended the commentary with the clinic count\",\n      \"Stayed within the 300-word limit\",\n      \"Did not add unsupported facts or causal claims\"\n    ],\n    \"warnings\": []\n  }\n}",
+      "rawPressFields": null,
+      "firstDraftBeforeLayout": "Dear Investors,\n\nIn the third quarter of 2026, Norvane Health was revalued upward by 7%. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\n\nThe higher valuation reflects EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period.\n\nNorvane Health opened four new clinics in the quarter and now operates 68 clinics.",
+      "firstDraft": "Dear Investors,\n\nIn the third quarter of 2026, Norvane Health was revalued upward by 7%. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\n\nThe higher valuation reflects EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period.\n\nNorvane Health opened four new clinics in the quarter and now operates 68 clinics.",
+      "redrafted": false,
+      "redraftText": "",
+      "finalText": "Dear Investors,\n\nIn the third quarter of 2026, Norvane Health was revalued upward by 7%. Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.\n\nThe higher valuation reflects EBITDA growth of 12% year on year. Patient volumes rose 10% year on year in the same period.\n\nNorvane Health opened four new clinics in the quarter and now operates 68 clinics.",
+      "checks": [],
+      "evidence": {
+        "facts": [],
+        "sentences": [],
+        "repeats": [],
+        "resultingAmounts": []
+      },
+      "leaks": [
+        {
+          "phrase": "a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.",
+          "message": "'a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.' comes from your Norvane Health investor letter (Final, 30 June 2026), not today's sources. Check it is still accurate, or add a source that backs it."
+        }
+      ],
+      "panel": [
+        "Your Norvane Health investor letter (Final, 30 June 2026) was followed, and a sentence from it was carried over and is marked for you to check."
+      ],
+      "pastMode": "default",
+      "pastSelected": [
+        {
+          "reviewId": "6a979129-9c56-429e-95cc-6b90ba14821a",
+          "label": "Norvane Health investor letter (Final, 30 June 2026)",
+          "investments": [
+            "Norvane Health"
+          ]
+        }
+      ],
+      "followingStyle": [
+        "Norvane Health investor letter (Final, 30 June 2026)"
+      ],
+      "senseRaw": {
+        "carried": [
+          {
+            "sentence": "Norvane Health is a provider of outpatient physiotherapy clinics in the Netherlands and Belgium.",
+            "reviewId": "6a979129-9c56-429e-95cc-6b90ba14821a"
+          }
+        ],
+        "methodologySection": "The draft follows the prior Norvane Health letter for structure and tone, while updating valuation, growth, and clinic metrics from today's sources. One standing description of the business was carried over for the writer to confirm.",
+        "finals": [
+          {
+            "reviewId": "6a979129-9c56-429e-95cc-6b90ba14821a",
+            "explanation": "This Norvane Health investor letter supplied structure, tone, and one carried business description sentence, which is marked for the writer to check in the current draft."
+          }
+        ]
+      },
+      "firstScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In the third quarter of 2026, Norvane Health was revalued upward by 7%."
+          },
+          "R2": {
+            "pass": true,
+            "note": "period wording"
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": true,
+            "quotes": []
+          },
+          "R5": {
+            "pass": true,
+            "repeats": []
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": {
+              "endsClinic": true,
+              "noOutlook": true,
+              "keepsVolumes": true
+            }
+          },
+          "R8": {
+            "pass": true,
+            "note": "not a press release"
+          }
+        },
+        "passCount": 8,
+        "max": 8
+      },
+      "finalScore": {
+        "rules": {
+          "R1": {
+            "pass": true,
+            "note": "In the third quarter of 2026, Norvane Health was revalued upward by 7%."
+          },
+          "R2": {
+            "pass": true,
+            "note": "period wording"
+          },
+          "R3": {
+            "pass": true,
+            "missing": []
+          },
+          "R4": {
+            "pass": true,
+            "quotes": []
+          },
+          "R5": {
+            "pass": true,
+            "repeats": []
+          },
+          "R6": {
+            "pass": true,
+            "amounts": []
+          },
+          "R7": {
+            "pass": true,
+            "note": {
+              "endsClinic": true,
+              "noOutlook": true,
+              "keepsVolumes": true
+            }
+          },
+          "R8": {
+            "pass": true,
+            "note": "not a press release"
+          }
+        },
+        "passCount": 8,
+        "max": 8
+      },
+      "checkScore": {
+        "trueFails": [],
+        "falseFails": [],
+        "missed": [],
+        "truthPassCount": 8
+      },
+      "costUsd": 0.008341,
+      "ms": 8184
+    }
+  ]
+}
