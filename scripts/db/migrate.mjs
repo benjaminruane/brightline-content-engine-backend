@@ -4,6 +4,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { neon } from "@neondatabase/serverless";
 import { splitSqlStatements } from "../../lib/db/sql-statements.mjs";
+import { printDatabaseTarget, wantsProductionDb } from "../../lib/db/local-target.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const MIGRATIONS_DIR = path.join(ROOT, "db/migrations");
@@ -73,10 +74,27 @@ export async function applyMigrations(sql, { label, log = console.log, files = m
 }
 
 /**
- * Production first. A missing preview URL is one warning and exit 0.
- * A preview failure is reported after production has already been applied.
+ * B670. Default is preview only. USE_PRODUCTION_DB=1 runs production then preview
+ * (the pre-B670 ship path). A missing preview URL with production on is one warning
+ * and exit 0. A preview failure after production is reported.
  */
-export async function runMigrations({ productionUrl, previewUrl, connect, log = console.log, warn = console.error, apply = applyMigrations }) {
+export async function runMigrations({
+  productionUrl,
+  previewUrl,
+  includeProduction = false,
+  connect,
+  log = console.log,
+  warn = console.error,
+  apply = applyMigrations,
+}) {
+  if (!includeProduction) {
+    if (!previewUrl) {
+      warn(PREVIEW_URL_MISSING);
+      return { exitCode: 1, previewSkipped: true };
+    }
+    await apply(connect(previewUrl), { label: "preview", log });
+    return { exitCode: 0, previewSkipped: false };
+  }
   if (!productionUrl) {
     warn("DATABASE_URL_UNPOOLED is unset");
     return { exitCode: 1, previewSkipped: true };
@@ -98,9 +116,12 @@ export async function runMigrations({ productionUrl, previewUrl, connect, log = 
 async function main() {
   const fileText = readEnvFile(path.join(ROOT, ".env.local"));
   const { production, preview } = migrationUrls({ fileText });
+  const includeProduction = wantsProductionDb();
+  printDatabaseTarget(includeProduction ? "production then preview" : "preview");
   const result = await runMigrations({
     productionUrl: production,
     previewUrl: preview,
+    includeProduction,
     connect: (url) => neon(url),
   });
   process.exit(result.exitCode);

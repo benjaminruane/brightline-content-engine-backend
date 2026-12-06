@@ -96,6 +96,7 @@ async function handler(req, res) {
       state,
       accountId: account.accountId,
       preserveUpdatedAt: true,
+      existingRow: row,
     });
     if (saved?.ok === false) return res.status(404).json({ error: saved.reason || "not_found" });
     const synced = await syncTextTags(sql, {

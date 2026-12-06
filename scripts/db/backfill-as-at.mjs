@@ -2,8 +2,9 @@
  * B655a. Propose an as-at date for each existing text from its sources.
  * Does not change updated_at. A date set by hand stays. A second run adds nothing.
  *
+ *   node scripts/db/backfill-as-at.mjs            # preview (B670 default)
  *   node scripts/db/backfill-as-at.mjs preview
- *   node scripts/db/backfill-as-at.mjs production
+ *   node scripts/db/backfill-as-at.mjs production # or USE_PRODUCTION_DB=1
  */
 import { readFileSync } from "node:fs";
 import path from "node:path";
@@ -11,6 +12,7 @@ import { fileURLToPath } from "node:url";
 import { neon } from "@neondatabase/serverless";
 import { envValue } from "./migrate.mjs";
 import { backfillAsAtDates } from "../../lib/text-tags.mjs";
+import { printDatabaseTarget, wantsProductionDb } from "../../lib/db/local-target.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 
@@ -22,10 +24,14 @@ function urlFor(target) {
 }
 
 async function main() {
-  const target = process.argv[2];
+  const arg = process.argv[2];
+  const target = arg === "production" || arg === "preview"
+    ? arg
+    : (wantsProductionDb() ? "production" : "preview");
+  printDatabaseTarget(target);
   const url = urlFor(target);
   if (!url) {
-    console.error(`as-at backfill: no database url for ${target || "(missing target)"}`);
+    console.error(`as-at backfill: no database url for ${target}`);
     process.exit(1);
   }
   const sql = neon(url);

@@ -3,8 +3,9 @@
  * into that text's first Investment tag. Safe to run more than once.
  * Does not run the other migrations. Does not change updated_at.
  *
+ *   node scripts/db/backfill-text-tags.mjs            # preview (B670 default)
  *   node scripts/db/backfill-text-tags.mjs preview
- *   node scripts/db/backfill-text-tags.mjs production
+ *   node scripts/db/backfill-text-tags.mjs production # or USE_PRODUCTION_DB=1
  */
 import { readFileSync } from "node:fs";
 import path from "node:path";
@@ -12,6 +13,7 @@ import { fileURLToPath } from "node:url";
 import { neon } from "@neondatabase/serverless";
 import { applyMigrations, envValue } from "./migrate.mjs";
 import { backfillAccountTags } from "../../lib/text-tags.mjs";
+import { printDatabaseTarget, wantsProductionDb } from "../../lib/db/local-target.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 
@@ -23,10 +25,14 @@ function urlFor(target) {
 }
 
 async function main() {
-  const target = process.argv[2];
+  const arg = process.argv[2];
+  const target = arg === "production" || arg === "preview"
+    ? arg
+    : (wantsProductionDb() ? "production" : "preview");
+  printDatabaseTarget(target);
   const url = urlFor(target);
   if (!url) {
-    console.error(`backfill: no database url for ${target || "(missing target)"}`);
+    console.error(`backfill: no database url for ${target}`);
     process.exit(1);
   }
   const sql = neon(url);

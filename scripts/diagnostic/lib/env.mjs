@@ -2,12 +2,19 @@ import { readFileSync, existsSync } from "node:fs";
 import path from "node:path";
 import { REPO_ROOT } from "./paths.mjs";
 import { applyDiagnosticDiskCache, forceLiveMeasurementCacheOff } from "./llm-cache-disk.mjs";
+import {
+  printDatabaseTarget,
+  resolveRouteDatabaseUrl,
+  resolveScriptDatabaseUrl,
+  wantsProductionDb,
+} from "../../../lib/db/local-target.mjs";
 
 /**
  * Load KEY=VALUE lines from .env.local / .env (no dependency). Does not override existing env.
  * Diagnostic scripts then pick up the disk LLM cache unless liveMeasurement is set.
+ * B670. After load, point DATABASE_URL at preview unless USE_PRODUCTION_DB=1, and print the target.
  *
- * @param {{ liveMeasurement?: boolean }} [options]
+ * @param {{ liveMeasurement?: boolean, scriptDb?: boolean }} [options]
  */
 export function loadLocalEnvFiles(options = {}) {
   for (const name of [".env.local", ".env"]) {
@@ -32,6 +39,16 @@ export function loadLocalEnvFiles(options = {}) {
       }
     }
   }
+  const resolved = options.scriptDb === true
+    ? resolveScriptDatabaseUrl(process.env)
+    : resolveRouteDatabaseUrl(process.env);
+  if (resolved.url && !wantsProductionDb()) {
+    process.env.DATABASE_URL = resolved.url;
+    if (options.scriptDb === true) {
+      process.env.DATABASE_URL_UNPOOLED = resolved.url;
+    }
+  }
+  printDatabaseTarget(resolved.label);
   if (options.liveMeasurement === true) {
     forceLiveMeasurementCacheOff();
     return;

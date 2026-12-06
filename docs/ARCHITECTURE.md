@@ -208,7 +208,7 @@ Neon Postgres in AWS Europe Central 1 (Frankfurt), matching Vercel `fra1`. Repo 
 
 `owner_key` (`x-owner-key` header) stops one browser reading another browser's row. It is not authentication.
 
-Pooled `DATABASE_URL` for routes. Unpooled `DATABASE_URL_UNPOOLED` for migrations (`npm run db:migrate`).
+Pooled `DATABASE_URL` for routes on Vercel. Unpooled `DATABASE_URL_UNPOOLED` for production migrations. Local routes, diagnostics, and `npm run db:migrate` default to the preview branch (`PREVIEW_DATABASE_URL` or `PREVIEW_DATABASE_URL_UNPOOLED`); set `USE_PRODUCTION_DB=1` for production (B670).
 
 `getSql` names three states, not two (**B330**). `DB_NOT_CONFIGURED` is an absent
 `DATABASE_URL`. `DB_UNREACHABLE` is a present URL that refuses, which previously surfaced

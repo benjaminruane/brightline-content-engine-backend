@@ -47,18 +47,21 @@ BRIGHTLINE_EDITORIAL_REVIEW=1
 
 ### Database
 
-Neon Postgres 18 (Frankfurt). Two connection strings, both set in the Vercel backend project. Never log either value.
+Neon Postgres 18 (Frankfurt). Connection strings live in the Vercel backend project and in local `.env.local`. Never log either value.
 
-- `DATABASE_URL`: pooled (`-pooler` hostname). Used by `api/review-state.js`.
-- `DATABASE_URL_UNPOOLED`: direct connection to production. Used by `npm run db:migrate`.
-- `PREVIEW_DATABASE_URL_UNPOOLED`: direct connection to the preview branch. `npm run db:migrate` applies the same files there after production.
+- `DATABASE_URL`: pooled (`-pooler` hostname). Used by routes on Vercel, and by local only when `USE_PRODUCTION_DB=1`.
+- `DATABASE_URL_UNPOOLED`: direct connection to production.
+- `PREVIEW_DATABASE_URL` (optional) or `PREVIEW_DATABASE_URL_UNPOOLED`: preview branch. **Local default (B670).**
+
+Local backend, diagnostics, live measures, backfills, and `npm run db:migrate` use the **preview** branch by default and print `[database] using preview` at start. Point them at production only with `USE_PRODUCTION_DB=1` (or an explicit `production` argv on backfills). Deployed Vercel production and preview keep the environment's own `DATABASE_URL`.
 
 ```bash
 npx vercel env pull .env.local
-npm run db:migrate
+npm run db:migrate                 # preview only
+USE_PRODUCTION_DB=1 npm run db:migrate   # production then preview
 ```
 
-`npm run db:migrate` is `node --env-file-if-exists=.env.local scripts/db/migrate.mjs`. `.env.local` is gitignored and wins over the ambient shell. The script reads every `db/migrations/*.sql` file in filename order and executes each against `DATABASE_URL_UNPOOLED`, then against `PREVIEW_DATABASE_URL_UNPOOLED`. If the preview variable is missing, it prints one warning and does not fail the production run. Migrations are idempotent (`IF NOT EXISTS`); re-running is safe. No dotenv package: local Node must be 20.18+ or 22+.
+`npm run db:migrate` is `node --env-file-if-exists=.env.local scripts/db/migrate.mjs`. `.env.local` is gitignored and wins over the ambient shell. Without `USE_PRODUCTION_DB=1` it applies every `db/migrations/*.sql` file to `PREVIEW_DATABASE_URL_UNPOOLED` only. With the flag it applies production first, then preview (a missing preview URL warns and does not fail production). Migrations are idempotent (`IF NOT EXISTS`); re-running is safe. No dotenv package: local Node must be 20.18+ or 22+.
 
 **Rehearsal rule:** migration `001` ran against the empty production database. From migration `002` onward, create a Neon branch first, run the migration there, then run it on production. Neon's free plan retains only 6 hours of restore history; a branch is the safety net, not that window.
 

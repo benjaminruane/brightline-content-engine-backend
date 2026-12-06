@@ -6,6 +6,7 @@ import { getSql, respondIfDbFailure } from "../lib/db/client.mjs";
 import {
   MAX_STATE_BYTES,
   deleteReviewState,
+  fetchRow,
   loadReviewState,
   saveReviewState,
   validateOwnerKey,
@@ -135,15 +136,24 @@ async function handler(req, res) {
     }
 
     if (req.method === "POST") {
-      const loaded = await loadReviewState(sql, { reviewId, ownerKey, accountId: scopedAccountId });
-      if (loaded && loaded.ok === false && loaded.reason === "not_found") {
-        return res.status(404).json({ error: "not_found" });
+      // B670. One full-state read for the save guard; pass the row into saveReviewState.
+      const row = await fetchRow(sql, reviewId);
+      if (row) {
+        if (scopedAccountId) {
+          const storedAccount = row.account_id ?? row.accountId ?? null;
+          if (storedAccount && storedAccount !== scopedAccountId) {
+            return res.status(404).json({ error: "not_found" });
+          }
+          if (!storedAccount && (row.owner_key ?? row.ownerKey) !== ownerKey) {
+            return res.status(404).json({ error: "not_found" });
+          }
+        } else if ((row.owner_key ?? row.ownerKey) !== ownerKey) {
+          return res.status(403).json({ error: "owner_mismatch" });
+        }
       }
-      if (loaded && loaded.ok === false && loaded.reason === "owner_mismatch") {
-        return res.status(403).json({ error: "owner_mismatch" });
-      }
+      const storedState = row?.state ?? null;
       let events = [];
-      if (loaded && loaded.ok !== false && loaded.state) {
+      if (storedState) {
         try {
           events = await listTextStatusEvents(sql, { reviewId, ownerKey, accountId: scopedAccountId });
         } catch (err) {
@@ -151,7 +161,7 @@ async function handler(req, res) {
           if (!missingStatusTable(err)) return res.status(500).json({ error: "text_status_unreadable" });
         }
       }
-      const prepared = prepareIncomingSave(loaded?.state, await stateWithStoredSourceText(body.state), events);
+      const prepared = prepareIncomingSave(storedState, await stateWithStoredSourceText(body.state), events);
       if (!prepared.ok) {
         return res.status(409).json({ error: prepared.error, fields: prepared.fields || [] });
       }
@@ -162,6 +172,7 @@ async function handler(req, res) {
         state,
         accountId: scopedAccountId,
         preserveUpdatedAt: body.preserveUpdatedAt === true,
+        existingRow: row,
       });
       if (result.ok === false && result.reason === "too_large") {
         return res.status(413).json({

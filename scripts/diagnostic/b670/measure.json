@@ -1,0 +1,41 @@
+{
+  "measuredAt": "2026-12-06T05:52:07.362Z",
+  "production": {
+    "label": "production",
+    "largestAccountId": "user_3MG60WNB0lXe0FALo55suBD6Hze",
+    "accountRows": 41,
+    "accountStateBytes": 22671621,
+    "pastFinals": {
+      "accountId": "user_3MG60WNB0lXe0FALo55suBD6Hze",
+      "rowCountBefore": 41,
+      "rowCountAfter": 0,
+      "bytesBefore": 11005580,
+      "bytesAfter": 2
+    },
+    "autosave": {
+      "reviewId": "d6186ea7-2bbe-4fc5-8084-959e01563cb8",
+      "stateBytes": 2231483,
+      "bytesReadBefore": 4394198,
+      "bytesReadAfter": 2197099
+    }
+  },
+  "preview": {
+    "label": "preview",
+    "largestAccountId": "user_3MEXd29Q5DiKgX1ExsWZy0HcYtW",
+    "accountRows": 99,
+    "accountStateBytes": 43765870,
+    "pastFinals": {
+      "accountId": "user_3MEXd29Q5DiKgX1ExsWZy0HcYtW",
+      "rowCountBefore": 99,
+      "rowCountAfter": 5,
+      "bytesBefore": 26424631,
+      "bytesAfter": 6165
+    },
+    "autosave": {
+      "reviewId": "7dec7005-9893-4457-ac40-fccc062a0139",
+      "stateBytes": 3936856,
+      "bytesReadBefore": 7512496,
+      "bytesReadAfter": 3756248
+    }
+  }
+}

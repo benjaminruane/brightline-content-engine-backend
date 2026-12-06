@@ -3,8 +3,9 @@
  * One read of each row, then a write of the list columns. No model call.
  * Does not delete a row and does not change review_state.updated_at.
  *
+ *   node scripts/db/backfill-assessment-label.mjs            # preview (B670 default)
  *   node scripts/db/backfill-assessment-label.mjs preview
- *   node scripts/db/backfill-assessment-label.mjs production
+ *   node scripts/db/backfill-assessment-label.mjs production # or USE_PRODUCTION_DB=1
  */
 import { readFileSync } from "node:fs";
 import path from "node:path";
@@ -13,6 +14,7 @@ import { neon } from "@neondatabase/serverless";
 import { envValue } from "./migrate.mjs";
 import { listTextStatusEventsForAccount } from "../../lib/db/text-status-events.mjs";
 import { projectTextList, recordTextList } from "../../lib/text-list-meta.mjs";
+import { printDatabaseTarget, wantsProductionDb } from "../../lib/db/local-target.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 
@@ -24,10 +26,14 @@ function urlFor(target) {
 }
 
 async function main() {
-  const target = process.argv[2];
+  const arg = process.argv[2];
+  const target = arg === "production" || arg === "preview"
+    ? arg
+    : (wantsProductionDb() ? "production" : "preview");
+  printDatabaseTarget(target);
   const url = urlFor(target);
   if (!url) {
-    console.error(`backfill: no database url for ${target || "(missing target)"}`);
+    console.error(`backfill: no database url for ${target}`);
     process.exit(1);
   }
   const sql = neon(url);

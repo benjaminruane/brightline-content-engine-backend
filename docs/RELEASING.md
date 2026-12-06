@@ -44,7 +44,7 @@ In the Vercel project, open Deployments, find the previous Production deployment
 
 Previews use their own database branch, `preview/main`, copied from production. They do not share the production database.
 
-`npm run db:migrate` applies the migration files to production (`DATABASE_URL_UNPOOLED`) and then to the preview branch (`PREVIEW_DATABASE_URL_UNPOOLED`). Both values are read from `.env.local`. If the preview variable is missing, the script prints one warning and does not fail the production run.
+`npm run db:migrate` defaults to the preview branch (`PREVIEW_DATABASE_URL_UNPOOLED`) and prints which database it uses (B670). For a production ship, run `USE_PRODUCTION_DB=1 npm run db:migrate`, which applies production (`DATABASE_URL_UNPOOLED`) and then preview. Both values are read from `.env.local`. If the preview variable is missing when production is included, the script prints one warning and does not fail the production run.
 
 Migrations stay add-only. A migration that renames, drops, or rewrites a column would break whichever lane is still on the old code. Health applies a missing additive migration on production. It does not apply a migration that is not additive.
 

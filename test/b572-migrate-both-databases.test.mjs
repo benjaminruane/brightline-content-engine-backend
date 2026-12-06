@@ -1,6 +1,7 @@
 /**
- * B572. Migrations go to production, then the preview branch.
- * A missing preview URL warns and does not fail production.
+ * B572. With USE_PRODUCTION_DB=1 (includeProduction), migrations go to production,
+ * then the preview branch. B670 defaults migrate to preview only.
+ * A missing preview URL warns and does not fail production when production is included.
  * A preview that is behind is a ship warning and does not block.
  * No model call.
  */
@@ -44,12 +45,13 @@ test("the env file wins, and a quoted value is unwrapped", () => {
   assert.equal(fallback.preview, "");
 });
 
-test("production is migrated first, and a missing preview URL does not fail it", async () => {
+test("production is migrated first when included, and a missing preview URL does not fail it", async () => {
   const order = [];
   const warnings = [];
   const skipped = await runMigrations({
     productionUrl: "postgres://production",
     previewUrl: "",
+    includeProduction: true,
     connect(url) {
       return { url };
     },
@@ -68,6 +70,7 @@ test("production is migrated first, and a missing preview URL does not fail it",
   const missingProduction = await runMigrations({
     productionUrl: "",
     previewUrl: "postgres://preview",
+    includeProduction: true,
     connect() {
       throw new Error("should not connect");
     },
@@ -86,6 +89,7 @@ test("a preview failure is reported after production has been applied", async ()
   const result = await runMigrations({
     productionUrl: "postgres://production",
     previewUrl: "postgres://preview",
+    includeProduction: true,
     connect(url) {
       return { url };
     },
@@ -101,6 +105,25 @@ test("a preview failure is reported after production has been applied", async ()
   assert.deepEqual(order, ["production", "preview"]);
   assert.equal(result.exitCode, 1);
   assert.deepEqual(warnings, ["preview refused"]);
+});
+
+test("B670 default migrate is preview only", async () => {
+  const order = [];
+  const result = await runMigrations({
+    productionUrl: "postgres://production",
+    previewUrl: "postgres://preview",
+    includeProduction: false,
+    connect(url) {
+      return { url };
+    },
+    log() {},
+    warn() {},
+    async apply(sql, { label }) {
+      order.push(`${label}:${sql.url}`);
+    },
+  });
+  assert.equal(result.exitCode, 0);
+  assert.deepEqual(order, ["preview:postgres://preview"]);
 });
 
 test("schema lines name both databases, and a behind preview does not block", () => {
