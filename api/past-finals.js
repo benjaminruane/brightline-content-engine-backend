@@ -4,7 +4,7 @@ import { rememberAccount, requireAccount } from "../lib/auth/require-account.mjs
 import { getSql, respondIfDbFailure } from "../lib/db/client.mjs";
 import { styleForRequest } from "../lib/style-guide/request-style.mjs";
 import { loadPastFinalCandidates } from "../lib/past-finals-draft.mjs";
-import { publicFinal, selectPastFinals } from "../lib/past-finals.mjs";
+import { libraryFromCandidates, publicFinal, selectPastFinals } from "../lib/past-finals.mjs";
 
 function queryValue(req, key) {
   const raw = req?.query?.[key];
@@ -20,7 +20,7 @@ async function handler(req, res) {
   if (!account) return;
   rememberAccount(account);
   if (req.method !== "GET") return res.status(405).json({ error: "Method not allowed" });
-  if (!account.accountId) return res.status(200).json({ selected: [], available: [] });
+  if (!account.accountId) return res.status(200).json({ selected: [], available: [], library: [] });
 
   let sql;
   try {
@@ -42,6 +42,7 @@ async function handler(req, res) {
     return res.status(200).json({
       selected: selected.map(publicFinal),
       available: finals.map(publicFinal),
+      library: libraryFromCandidates(finals),
     });
   } catch (err) {
     console.error("[past-finals] the list was not read", err?.message || err);
