@@ -40,11 +40,11 @@ test("Harbourline after B598: S1 green, S5 names 30 September, S12 keeps EUR 678
   assert.match(proposal, /30 June 2026/);
 });
 
-test("stripInternalVoice removes evidence-check sentences", () => {
+test("stripInternalVoice keeps the reader's evidence-check sentence", () => {
   const raw = "The press release supports the sentence. The evidence check notes a later distribution notice reporting completion.";
   const out = stripInternalVoice(raw);
   assert.match(out, /press release supports/i);
-  assert.doesNotMatch(out, /evidence check/i);
+  assert.match(out, /evidence check notes a later distribution notice/);
 });
 
 test("no left-for-caller-to-enrich path remains in b595 guard source", () => {

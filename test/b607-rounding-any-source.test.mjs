@@ -27,6 +27,7 @@ test("Ostara S4 cites only the fact sheet but two disagreeing sources ask instea
     // Model cites only the fact sheet.
     shownReason: "The fact sheet states total commitments as EUR 1.2 billion, while the sentence says EUR 1.3 billion.",
     sourceCorpus,
+    proposalSources: fixture.sources,
     conflictProposal: {
       proposedChange: "Replace 'EUR 1.3 billion' with 'EUR 1.2 billion'.",
       resultingSentence: "Total commitments were EUR 1.2 billion.",
@@ -50,6 +51,7 @@ test("when one source supports by rounding, never propose the other source figur
     statementVerdict: { state: "conflicts" },
     shownReason: "The fact sheet gives EUR 1.2 billion and the quarterly report gives EUR 1.25 billion.",
     sourceCorpus,
+    proposalSources: fixture.sources,
     suggestedImprovement: "Total commitments were EUR 1.2 billion.",
     conflictProposal: {
       proposedChange: "Replace 'EUR 1.3 billion' with 'EUR 1.2 billion'.",

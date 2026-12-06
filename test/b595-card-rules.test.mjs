@@ -90,7 +90,7 @@ test("today resolves to the draft dateline before comparison", () => {
 
 test("one stamped reason; scrub drops the statement and internal noise", () => {
   assert.equal(scrubUserReason("The statement is broader than the source."), "The sentence is broader than the source.");
-  assert.equal(scrubUserReason("The evidence check stopped short. The date matches."), "The date matches.");
+  assert.equal(scrubUserReason("The evidence check stopped short. The date matches."), "The evidence check stopped short. The date matches.");
   const face = finaliseShownReason({
     evidenceSummary: "The statement conflicts with the source on the date.",
     matchExplanations: [{ explanation: "The source supports the sentence." }],
