@@ -1,8 +1,9 @@
 import assert from "node:assert/strict";
 import { afterEach, describe, test, vi } from "vitest";
 import reviewHandler from "../api/review-state.js";
-import reviewsHandler from "../api/reviews.js";
-import { LIST_REVIEWS_SQL, draftTitle } from "../lib/db/accounts.mjs";
+import textExcerptHandler from "../api/text-excerpt.js";
+import { draftTitle } from "../lib/db/accounts.mjs";
+import { TEXT_EXCERPT_SQL } from "../lib/text-excerpt.mjs";
 import { setSqlOverrideForTests } from "../lib/db/client.mjs";
 import { setSessionReaderForTests } from "../lib/auth/require-account.mjs";
 
@@ -68,16 +69,12 @@ function createStore() {
         if (row.account_id === params[1] || row.account_id == null) reviews.delete(params[0]);
         return [];
       }
-      if (sql.includes("draft_head")) {
-        return [...reviews.values()]
-          .filter((row) => row.account_id === params[0])
-          .map((row) => ({
-            review_id: row.review_id,
-            draft_head: String(row.state?.draftText || "").trim().slice(0, 61),
-            word_count: String(row.state?.draftText || "").trim().split(/\s+/).filter(Boolean).length,
-            text_type: row.state?.scenario || "",
-            updated_at: row.updated_at,
-          }));
+      if (text === TEXT_EXCERPT_SQL) {
+        const row = [...reviews.values()].find(
+          (item) => item.review_id === params[0] && item.account_id === params[1],
+        );
+        if (!row) return [];
+        return [{ excerpt: String(row.state?.draftText || "").trim().slice(0, 300) }];
       }
       throw new Error(sql);
     },
@@ -100,18 +97,15 @@ describe("B521 review scoping", () => {
     setSqlOverrideForTests(null);
   });
 
-  test("the title keeps a whole word and the list query does not load the snapshot", () => {
+  test("the title keeps a whole word", () => {
     assert.equal(draftTitle(""), "Untitled text");
     assert.equal(draftTitle("  A short note.  "), "A short note.");
     const words = "alpha beta gamma delta epsilon zeta eta theta iota kappa lambda";
     assert.equal(draftTitle(words), "alpha beta gamma delta epsilon zeta eta theta iota kappa");
     assert.equal(draftTitle("x".repeat(70)), "x".repeat(60));
-    assert.equal(/\bselect\s+state\b/i.test(LIST_REVIEWS_SQL), false);
-    assert.equal(LIST_REVIEWS_SQL.includes("state->>'draftText'"), true);
-    assert.equal(LIST_REVIEWS_SQL.includes("account_id = $1"), true);
   });
 
-  test("account A cannot read, write, list or delete account B's text", async () => {
+  test("account A cannot read, write, excerpt or delete account B's text", async () => {
     vi.stubEnv("AUTH_MODE", "on");
     const store = createStore();
     setSqlOverrideForTests(store);
@@ -144,20 +138,20 @@ describe("B521 review scoping", () => {
     assert.equal(remove.statusCode, 404);
     assert.equal(store.reviews.has("review_b_01"), true);
 
-    const list = mockRes();
-    await reviewsHandler(req("GET", "aaa"), list);
-    assert.equal(list.statusCode, 200);
-    assert.deepEqual(list.body.reviews, []);
+    const foreignExcerpt = mockRes();
+    await textExcerptHandler(req("GET", "aaa", { query: { reviewId: "review_b_01" } }), foreignExcerpt);
+    assert.equal(foreignExcerpt.statusCode, 404);
 
     const own = mockRes();
     await reviewHandler(req("POST", "aaa", {
       body: { reviewId: "review_a_01", state: { draftText: "Ada wrote this.", scenario: "NEW_DIRECT_INVESTMENT" } },
     }), own);
     assert.equal(own.statusCode, 200);
-    const ownList = mockRes();
-    await reviewsHandler(req("GET", "aaa"), ownList);
-    assert.equal(ownList.body.reviews.length, 1);
-    assert.equal(ownList.body.reviews[0].reviewId, "review_a_01");
-    assert.equal(ownList.body.reviews[0].title, "Ada wrote this.");
+
+    const ownExcerpt = mockRes();
+    await textExcerptHandler(req("GET", "aaa", { query: { reviewId: "review_a_01" } }), ownExcerpt);
+    assert.equal(ownExcerpt.statusCode, 200);
+    assert.equal(ownExcerpt.body.reviewId, "review_a_01");
+    assert.equal(ownExcerpt.body.excerpt, "Ada wrote this.");
   });
 });

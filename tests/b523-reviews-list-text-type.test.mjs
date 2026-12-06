@@ -1,13 +1,12 @@
 /**
- * B523. The texts list reports the scenario that was saved.
- * A blank scenario is no type.
+ * B523. A saved scenario is the list type. A blank scenario is no type.
+ * B676. The old reviews-list SQL is gone; listedTextType still shapes labels.
  */
 import assert from "node:assert/strict";
 import { test } from "vitest";
-import { LIST_REVIEWS_SQL, listedTextType } from "../lib/db/accounts.mjs";
+import { listedTextType } from "../lib/db/accounts.mjs";
 
 test("a saved scenario is the list type, and a blank one is none", () => {
-  assert.equal(LIST_REVIEWS_SQL.includes("state->>'scenario'"), true);
   assert.equal(listedTextType("FUND_CAPITAL_CALL"), "FUND_CAPITAL_CALL");
   assert.equal(listedTextType("NEW_DIRECT_INVESTMENT"), "NEW_DIRECT_INVESTMENT");
   assert.equal(listedTextType(""), null);
