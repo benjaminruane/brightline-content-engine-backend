@@ -23,7 +23,6 @@ const WITH_EXAMPLE = [
   "defined_term_capitalisation",
   "year_on_year",
   "general_partner",
-  "returns_form",
   "deal_word",
   "active_voice_preference",
   "hyperbole_vs_qualitative",

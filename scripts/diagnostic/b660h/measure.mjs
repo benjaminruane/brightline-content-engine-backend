@@ -12,6 +12,7 @@ import { loadLocalEnvFiles } from "../lib/env.mjs";
 import {
   HARROW_SOURCE, NORVANE_SOURCE, PRESS_SOURCE, EXIT_SOURCE, REWRITE_INSTRUCTION,
   HARROW_FINAL, NORVANE_FINAL, SHOPIFY_REPORT, SHOPIFY_POST, OSTRAVA_FINAL,
+  BRIGHTWELL_PRESS_FINAL,
   source, sqlFinal,
 } from "./fixtures.mjs";
 import { scoreDraft, scoreCheck } from "./score.mjs";
@@ -53,7 +54,7 @@ async function main() {
   const { DRAFT_FACTS_LINE } = await import("../../../lib/style-guide/principles.mjs");
   const { resolveStyleChoices, STYLE_CHOICE_DEFAULTS } = await import("../../../lib/style-guide/render.mjs");
   const { modelLengthLimit } = await import("../../../lib/prompt-library/outputTypeGuidance.js");
-  const { draftingTextWithoutPlaceholders, pressModelFields, layOutPressRelease } = await import("../../../lib/press-dateline.mjs");
+  const { draftingTextWithoutPlaceholders, pressModelFields, ensurePressLayout } = await import("../../../lib/press-dateline.mjs");
   const { draftHouseStyleReport } = await import("../../../lib/qc/draft-house-style.mjs");
   const { splitMethodologyOutput } = await import("../../../lib/prompt-library/methodology-note.mjs");
   const { sourcesForPrompt } = await import("../../../lib/source-role.mjs");
@@ -165,6 +166,35 @@ async function main() {
         investments: ["Lindqvist Marine"],
         sources: source(EXIT_SOURCE, "restricted"),
         pastFinals: { mode: "default" },
+      },
+    },
+    {
+      name: "press-same",
+      kind: "generate",
+      finals: [BRIGHTWELL_PRESS_FINAL],
+      body: {
+        eventType: "NEW_DIRECT_INVESTMENT",
+        outputType: "press_release",
+        visibility: "public",
+        investment: "Brightwell Dental",
+        investments: ["Brightwell Dental"],
+        sources: source(PRESS_SOURCE, "published_external"),
+        pastFinals: { mode: "default" },
+      },
+    },
+    {
+      name: "exit-legacy-choice",
+      kind: "generate",
+      finals: [OSTRAVA_FINAL],
+      body: {
+        eventType: "DIRECT_INVESTMENT_EXIT",
+        outputType: "reporting_commentary",
+        visibility: "complete",
+        investment: "Lindqvist Marine",
+        investments: ["Lindqvist Marine"],
+        sources: source(EXIT_SOURCE, "restricted"),
+        // Pre-B660f automatic cross-company pick stored as chosen without writerPicked.
+        pastFinals: { mode: "chosen", reviewIds: [OSTRAVA_FINAL.reviewId], writerPicked: false },
       },
     },
   ];
@@ -415,12 +445,9 @@ ${returnShape}
         record.rawModelOutput = draftCall.responseText;
         record.rawPressFields = pressRelease ? { headline: rawHeadline, body: rawBody } : null;
         record.firstDraftBeforeLayout = firstDraft;
-        if (pressRelease && fromFields) {
-          record.laidOutPress = fromFields;
-          firstDraft = fromFields;
-        } else if (pressRelease && !fromFields) {
-          record.laidOutPress = layOutPressRelease({ headline: rawHeadline, body: rawBody || firstDraft });
-          firstDraft = record.laidOutPress;
+        if (pressRelease) {
+          firstDraft = ensurePressLayout(parsed, firstDraft || rawBody || rawHeadline);
+          record.laidOutPress = firstDraft;
         }
         record.firstDraft = firstDraft;
 
@@ -450,7 +477,8 @@ ${returnShape}
           },
         });
 
-        const finalText = finished?.draft || firstDraft;
+        let finalText = finished?.draft || firstDraft;
+        if (pressRelease) finalText = ensurePressLayout(parsed, finalText);
         const past = finished?.pastFinals || {};
         record.redrafted = false;
         record.redraftText = "";
@@ -459,6 +487,13 @@ ${returnShape}
         record.evidence = past.evidence || null;
         record.leaks = (past.leaks || []).map((item) => ({ phrase: item.phrase, message: item.message }));
         record.panel = (past.usage || []).map((item) => item.explanation).filter(Boolean);
+        record.pastMode = past.mode || "";
+        record.pastSelected = (past.selected || []).map((row) => ({
+          reviewId: row.reviewId,
+          label: row.label || row.title || "",
+          investments: row.investments || [],
+        }));
+        record.followingStyle = (past.selected || []).map((row) => row.label || row.title || "").filter(Boolean);
         record.senseRaw = senseCall ? safeJsonParse(senseCall.responseText) : null;
         record.senseMessages = senseCall?.messages || null;
         record.draftingMessages = draftingMessages;
@@ -472,9 +507,9 @@ ${returnShape}
           })
           : null;
 
-        const firstScore = scoreDraft(job.name, firstDraft, record.leaks);
-        const finalScore = scoreDraft(job.name, finalText, record.leaks);
-        const checkScore = scoreCheck(job.name, firstDraft, record.checks, record.leaks);
+        const firstScore = scoreDraft(job.name, firstDraft, record.leaks, houseStyle);
+        const finalScore = scoreDraft(job.name, finalText, record.leaks, houseStyle);
+        const checkScore = scoreCheck(job.name, firstDraft, record.checks, record.leaks, houseStyle);
         record.firstScore = firstScore;
         record.finalScore = finalScore;
         record.checkScore = checkScore;

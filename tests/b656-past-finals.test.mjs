@@ -84,7 +84,7 @@ test("a marked final with an open red card is readable, and its marked text is k
 test("None and a missing request leave the draft prompt unchanged", () => {
   assert.equal(pastFinalsRequested({}), false);
   assert.equal(pastFinalsRequested({ pastFinals: { mode: "none" } }), true);
-  assert.deepEqual(choiceFromBody({ pastFinals: { mode: "none" } }), { mode: "none", reviewIds: [] });
+  assert.deepEqual(choiceFromBody({ pastFinals: { mode: "none" } }), { mode: "none", reviewIds: [], writerPicked: false });
   const base = "INSTRUCTIONS:\nMake the close shorter\n\nSOURCES:\nToday";
   assert.equal(appendPastFinalBlock(base, ""), base);
   assert.equal(appendPastFinalBlock(base, "   "), base);

@@ -39,7 +39,7 @@ import { styleForRequest } from "../lib/style-guide/request-style.mjs";
 import { splitMethodologyOutput } from "../lib/prompt-library/methodology-note.mjs";
 import { appendContextSourceLine } from "../lib/prompt-library/compose.mjs";
 import { pastFinalsRequested } from "../lib/past-finals.mjs";
-import { draftingTextWithoutPlaceholders, pressModelFields } from "../lib/press-dateline.mjs";
+import { draftingTextWithoutPlaceholders, ensurePressLayout, pressModelFields } from "../lib/press-dateline.mjs";
 import { referenceDateForDraft } from "../lib/text-tags.mjs";
 import { appendPastFinalBlock, beginPastFinals, completePastFinals } from "../lib/past-finals-draft.mjs";
 import { applyPlaceholderGuard } from "../lib/prompt-library/placeholder-guard.mjs";
@@ -955,6 +955,9 @@ Return ONLY valid JSON with no markdown or extra text:
     if (settledRewrite.text) finalDraftText = applyDraftHouseStyle(settledRewrite.text, houseOpts);
     publicFigureNote = settledRewrite.note;
     const parsed = produced.parsed;
+    if (outputType === "PRESS_RELEASE") {
+      finalDraftText = ensurePressLayout(parsed, finalDraftText);
+    }
     await populateSourceUsageSummaries(req, sourcesUsedRows, finalDraftText);
 
     if (!finalDraftText || typeof finalDraftText !== "string") {

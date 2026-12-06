@@ -35,7 +35,7 @@ import {
 import { buildBasePrompt } from "../lib/prompt-library/index.js";
 import { DRAFT_FACTS_LINE, fullDate } from "../lib/style-guide/principles.mjs";
 import { lengthAllowanceWords, lengthFloorWords, outputTypeWordCeiling, sourcesCannotSupportLength } from "../lib/prompt-library/outputTypeGuidance.js";
-import { draftingTextWithoutPlaceholders, omitDatelineWhenSourceHasBoth, pressModelFields } from "../lib/press-dateline.mjs";
+import { draftingTextWithoutPlaceholders, ensurePressLayout, omitDatelineWhenSourceHasBoth, pressModelFields } from "../lib/press-dateline.mjs";
 import { referenceDateForDraft } from "../lib/text-tags.mjs";
 import { draftHouseStyleReport } from "../lib/qc/draft-house-style.mjs";
 import { settlePublicDraft } from "../lib/style-guide/public-figures.mjs";
@@ -980,6 +980,10 @@ ${returnShape}
       });
     }
 
+    if (pressRelease) {
+      currentDraftText = ensurePressLayout(parsed, currentDraftText);
+    }
+
     const guardedGenerate = applyPlaceholderGuard(currentDraftText, "", "Generate");
     if (!guardedGenerate.accepted) {
       console.error("[generate] placeholder in the draft", unexpectedPlaceholders(currentDraftText));
@@ -992,6 +996,9 @@ ${returnShape}
 
     const finalStyle = draftHouseStyleReport(currentDraftText, houseOpts);
     currentDraftText = finalStyle.text;
+    if (pressRelease) {
+      currentDraftText = ensurePressLayout(parsed, currentDraftText);
+    }
     styleFixes.push(...finalStyle.fired);
     const citations = extractCitations(currentDraftText);
     const usedReferenceIds = citations.filter((id) => 

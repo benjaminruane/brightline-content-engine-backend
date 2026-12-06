@@ -96,10 +96,6 @@
     "rule": "Write public market comparables, not listed comparables."
   },
   {
-    "id": "returns_form",
-    "rule": "State a return as gross or net, then the multiple and the IRR, in that shape."
-  },
-  {
     "id": "deal_word",
     "rule": "Do not write deal. Write transaction or investment."
   },

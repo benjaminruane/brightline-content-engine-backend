@@ -28,18 +28,17 @@ describe("B537 length ceiling and Other update", () => {
     assert.equal(typed.includes("100 to 150"), false);
   });
 
-  test("optional points wait until the essentials are covered", () => {
+  test("exit outlines order topics and do not mark source facts optional", () => {
     const exit = buildBasePrompt({
       eventType: "DIRECT_INVESTMENT_EXIT",
       outputType: "investor_letter",
       visibility: "complete",
     });
-    assert.equal(
-      exit.basePromptText.includes(
-        "Where space allows. These points are optional. Include one only when the essentials are covered and room remains. Omit every one of them if including it would pass 300 words. Do not write a section called where space allows."
-      ),
-      true
-    );
+    assert.equal(exit.basePromptText.includes("Where space allows"), false);
+    assert.equal(exit.basePromptText.includes("These points are optional"), false);
+    assert.equal(exit.basePromptText.includes("Cover, in this order:"), true);
+    assert.equal(exit.basePromptText.includes("the buyer, with every description today's sources give for that buyer"), true);
+    assert.equal(exit.basePromptText.includes("Keep each source fact unless the word limit forces a cut"), true);
     const direct = buildBasePrompt({
       eventType: "NEW_DIRECT_INVESTMENT",
       outputType: "investor_letter",

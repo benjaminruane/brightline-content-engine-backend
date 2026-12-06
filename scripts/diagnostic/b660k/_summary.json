@@ -1,0 +1,442 @@
+{
+  "stamp": "8799f27268a838d4",
+  "stampBefore": "15bdc8f6610b659e",
+  "stampAfter": "8799f27268a838d4",
+  "cacheOn": false,
+  "capUsd": 0.15,
+  "spentUsd": 0.1374505,
+  "stopped": "approaching cap USD 0.15",
+  "cases": [
+    {
+      "name": "harrow",
+      "n": 3,
+      "passSum": 21,
+      "max": 24,
+      "avgUsd": 0.010467
+    },
+    {
+      "name": "norvane",
+      "n": 3,
+      "passSum": 22,
+      "max": 24,
+      "avgUsd": 0.010735
+    },
+    {
+      "name": "norvane-rewrite",
+      "n": 2,
+      "passSum": 16,
+      "max": 16,
+      "avgUsd": 0.013065
+    },
+    {
+      "name": "press",
+      "n": 2,
+      "passSum": 12,
+      "max": 16,
+      "avgUsd": 0.005306
+    },
+    {
+      "name": "exit",
+      "n": 2,
+      "passSum": 14,
+      "max": 16,
+      "avgUsd": 0.00592
+    },
+    {
+      "name": "press-same",
+      "n": 2,
+      "passSum": 15,
+      "max": 16,
+      "avgUsd": 0.007596
+    },
+    {
+      "name": "exit-legacy-choice",
+      "n": 2,
+      "passSum": 14,
+      "max": 16,
+      "avgUsd": 0.005034
+    }
+  ],
+  "runs": [
+    {
+      "pass": 1,
+      "name": "harrow",
+      "finalPass": 7,
+      "costUsd": 0.015182,
+      "ms": 9755,
+      "pastMode": "default",
+      "selected": [
+        {
+          "reviewId": "b9910825-dd68-4244-9114-9fd4236906b7",
+          "label": "Harrow Peak Growth Fund II reporting commentary (Final, 30 June 2026)",
+          "investments": [
+            "Harrow Peak Growth Fund II"
+          ]
+        }
+      ],
+      "panel": [
+        "Only the order of topics was taken from your Harrow Peak Growth Fund II reporting commentary (Final, 30 June 2026), because the news runs the other way."
+      ],
+      "fails": [
+        {
+          "rule": "R4",
+          "detail": [
+            "Harrow Peak Growth Fund II is a growth-focused private equity fund."
+          ]
+        }
+      ]
+    },
+    {
+      "pass": 1,
+      "name": "norvane",
+      "finalPass": 8,
+      "costUsd": 0.014692,
+      "ms": 7453,
+      "pastMode": "default",
+      "selected": [
+        {
+          "reviewId": "6a979129-9c56-429e-95cc-6b90ba14821a",
+          "label": "Norvane Health investor letter (Final, 30 June 2026)",
+          "investments": [
+            "Norvane Health"
+          ]
+        }
+      ],
+      "panel": [
+        "Your Norvane Health investor letter (Final, 30 June 2026) was followed, and a sentence from it was carried over and is marked for you to check."
+      ],
+      "fails": []
+    },
+    {
+      "pass": 1,
+      "name": "norvane-rewrite",
+      "finalPass": 8,
+      "costUsd": 0.016321,
+      "ms": 8112,
+      "pastMode": "default",
+      "selected": [
+        {
+          "reviewId": "6a979129-9c56-429e-95cc-6b90ba14821a",
+          "label": "Norvane Health investor letter (Final, 30 June 2026)",
+          "investments": [
+            "Norvane Health"
+          ]
+        }
+      ],
+      "panel": [
+        "This Norvane Health letter supplied the company description sentence, which was carried over and is marked for the writer to check, and also informed the draft's structure and tone."
+      ],
+      "fails": []
+    },
+    {
+      "pass": 1,
+      "name": "press",
+      "finalPass": 8,
+      "costUsd": 0.007761,
+      "ms": 3087,
+      "pastMode": "default",
+      "selected": [],
+      "panel": [],
+      "fails": []
+    },
+    {
+      "pass": 1,
+      "name": "exit",
+      "finalPass": 7,
+      "costUsd": 0.009101,
+      "ms": 2677,
+      "pastMode": "default",
+      "selected": [],
+      "panel": [],
+      "fails": [
+        {
+          "rule": "R3",
+          "detail": [
+            "strategic buyer"
+          ]
+        }
+      ]
+    },
+    {
+      "pass": 1,
+      "name": "press-same",
+      "finalPass": 7,
+      "costUsd": 0.008349,
+      "ms": 7332,
+      "pastMode": "default",
+      "selected": [
+        {
+          "reviewId": "b660k-brightwell-press-final",
+          "label": "Brightwell Dental press release (Final, 5 December 2026)",
+          "investments": [
+            "Brightwell Dental"
+          ]
+        }
+      ],
+      "panel": [
+        "Your Brightwell Dental press release (Final, 5 December 2026) told the same kind of story, so its structure and tone were followed."
+      ],
+      "fails": [
+        {
+          "rule": "R5",
+          "detail": {
+            "pass": false,
+            "repeats": [
+              "investment stated repeatedly"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "pass": 1,
+      "name": "exit-legacy-choice",
+      "finalPass": 7,
+      "costUsd": 0.007269,
+      "ms": 3296,
+      "pastMode": "default",
+      "selected": [],
+      "panel": [],
+      "fails": [
+        {
+          "rule": "R3",
+          "detail": [
+            "strategic buyer"
+          ]
+        }
+      ]
+    },
+    {
+      "pass": 2,
+      "name": "harrow",
+      "finalPass": 7,
+      "costUsd": 0.008068,
+      "ms": 6502,
+      "pastMode": "default",
+      "selected": [
+        {
+          "reviewId": "b9910825-dd68-4244-9114-9fd4236906b7",
+          "label": "Harrow Peak Growth Fund II reporting commentary (Final, 30 June 2026)",
+          "investments": [
+            "Harrow Peak Growth Fund II"
+          ]
+        }
+      ],
+      "panel": [
+        "Only the order of topics was taken from your Harrow Peak Growth Fund II reporting commentary (Final, 30 June 2026), because the news runs the other way."
+      ],
+      "fails": [
+        {
+          "rule": "R4",
+          "detail": [
+            "Harrow Peak Growth Fund II is a growth-focused private equity fund."
+          ]
+        }
+      ]
+    },
+    {
+      "pass": 2,
+      "name": "norvane",
+      "finalPass": 7,
+      "costUsd": 0.009312,
+      "ms": 8278,
+      "pastMode": "default",
+      "selected": [
+        {
+          "reviewId": "6a979129-9c56-429e-95cc-6b90ba14821a",
+          "label": "Norvane Health investor letter (Final, 30 June 2026)",
+          "investments": [
+            "Norvane Health"
+          ]
+        }
+      ],
+      "panel": [
+        "This text guided the letter's structure and tone, and one sentence describing Norvane Health was carried over and is marked for the writer to check."
+      ],
+      "fails": [
+        {
+          "rule": "R4",
+          "detail": [
+            "outlook or consolidation language"
+          ]
+        }
+      ]
+    },
+    {
+      "pass": 2,
+      "name": "norvane-rewrite",
+      "finalPass": 8,
+      "costUsd": 0.00981,
+      "ms": 6792,
+      "pastMode": "default",
+      "selected": [
+        {
+          "reviewId": "6a979129-9c56-429e-95cc-6b90ba14821a",
+          "label": "Norvane Health investor letter (Final, 30 June 2026)",
+          "investments": [
+            "Norvane Health"
+          ]
+        }
+      ],
+      "panel": [
+        "This Norvane Health investor letter supplied structure and phrasing, and one sentence describing the business was carried over and is marked for the writer to check."
+      ],
+      "fails": []
+    },
+    {
+      "pass": 2,
+      "name": "press",
+      "finalPass": 4,
+      "costUsd": 0.002851,
+      "ms": 2304,
+      "pastMode": "default",
+      "selected": [],
+      "panel": [],
+      "fails": [
+        {
+          "rule": "R1",
+          "detail": {
+            "pass": false,
+            "note": ""
+          }
+        },
+        {
+          "rule": "R2",
+          "detail": "date present or absent"
+        },
+        {
+          "rule": "R3",
+          "detail": [
+            "EUR 35 million",
+            "48 practices",
+            "Aoife Brennan",
+            "digital imaging",
+            "acquire further practices"
+          ]
+        },
+        {
+          "rule": "R8",
+          "detail": {
+            "hasRelease": false,
+            "headline": "",
+            "headlineOwnLine": false,
+            "noPlace": true
+          }
+        }
+      ]
+    },
+    {
+      "pass": 2,
+      "name": "exit",
+      "finalPass": 7,
+      "costUsd": 0.002739,
+      "ms": 2721,
+      "pastMode": "default",
+      "selected": [],
+      "panel": [],
+      "fails": [
+        {
+          "rule": "R3",
+          "detail": [
+            "strategic buyer"
+          ]
+        }
+      ]
+    },
+    {
+      "pass": 2,
+      "name": "press-same",
+      "finalPass": 8,
+      "costUsd": 0.006843,
+      "ms": 6387,
+      "pastMode": "default",
+      "selected": [
+        {
+          "reviewId": "b660k-brightwell-press-final",
+          "label": "Brightwell Dental press release (Final, 5 December 2026)",
+          "investments": [
+            "Brightwell Dental"
+          ]
+        }
+      ],
+      "panel": [
+        "This text provided the press-release headline style and opening structure, which the draft reused while updating the investment amount, timing, and practice count to match today's sources."
+      ],
+      "fails": []
+    },
+    {
+      "pass": 2,
+      "name": "exit-legacy-choice",
+      "finalPass": 7,
+      "costUsd": 0.002799,
+      "ms": 2538,
+      "pastMode": "default",
+      "selected": [],
+      "panel": [],
+      "fails": [
+        {
+          "rule": "R3",
+          "detail": [
+            "strategic buyer"
+          ]
+        }
+      ]
+    },
+    {
+      "pass": 3,
+      "name": "harrow",
+      "finalPass": 7,
+      "costUsd": 0.008152,
+      "ms": 6661,
+      "pastMode": "default",
+      "selected": [
+        {
+          "reviewId": "b9910825-dd68-4244-9114-9fd4236906b7",
+          "label": "Harrow Peak Growth Fund II reporting commentary (Final, 30 June 2026)",
+          "investments": [
+            "Harrow Peak Growth Fund II"
+          ]
+        }
+      ],
+      "panel": [
+        "Only the order of topics was taken from your Harrow Peak Growth Fund II reporting commentary (Final, 30 June 2026), because the news runs the other way."
+      ],
+      "fails": [
+        {
+          "rule": "R4",
+          "detail": [
+            "Harrow Peak Growth Fund II is a growth equity fund."
+          ]
+        }
+      ]
+    },
+    {
+      "pass": 3,
+      "name": "norvane",
+      "finalPass": 7,
+      "costUsd": 0.0082,
+      "ms": 6165,
+      "pastMode": "default",
+      "selected": [
+        {
+          "reviewId": "6a979129-9c56-429e-95cc-6b90ba14821a",
+          "label": "Norvane Health investor letter (Final, 30 June 2026)",
+          "investments": [
+            "Norvane Health"
+          ]
+        }
+      ],
+      "panel": [
+        "Your Norvane Health investor letter (Final, 30 June 2026) was followed, and a sentence from it was carried over and is marked for you to check."
+      ],
+      "fails": [
+        {
+          "rule": "R4",
+          "detail": [
+            "outlook or consolidation language"
+          ]
+        }
+      ]
+    }
+  ]
+}

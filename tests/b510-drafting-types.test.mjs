@@ -37,8 +37,8 @@ const MUST_COVER = {
   DIRECT_INVESTMENT_EXIT: [
     "what the company became under the firm's ownership",
     "what the firm got out of it",
-    "buyer",
-    "returns achieved, with gross or net stated as the source states it",
+    "the buyer, with every description today's sources give for that buyer",
+    "returns achieved, in the source's own terms, with gross or net as the source states it",
     "holding period",
     "status (agreed or completed) exactly as the source states it",
     "any reinvestment",

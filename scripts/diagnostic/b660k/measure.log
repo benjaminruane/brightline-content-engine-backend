@@ -1,0 +1,66 @@
+stamp 8799f27268a838d4
+cache OFF
+cap USD 0.15; passes 3
+[langfuse] sdk=@langfuse/tracing@6.1.1 ingestion=otlp/v4 host=cloud.langfuse.com release=unset environment=developmemnt
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+[past-finals] a candidate was not listed, so it is marked
+pass 1 harrow first=7/8 final=7/8 sense=yes leaks=0 USD 0.015182 9755ms
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+pass 1 norvane first=8/8 final=8/8 sense=yes leaks=1 USD 0.014692 7453ms
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+[past-finals] methodology note described something absent from the draft
+pass 1 norvane-rewrite first=8/8 final=8/8 sense=yes leaks=1 USD 0.016321 8112ms
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+pass 1 press first=8/8 final=8/8 sense=no leaks=0 USD 0.007761 3087ms
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+pass 1 exit first=7/8 final=7/8 sense=no leaks=0 USD 0.009101 2677ms
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+[past-finals] a candidate was not listed, so it is marked
+pass 1 press-same first=7/8 final=7/8 sense=yes leaks=0 USD 0.008349 7332ms
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+pass 1 exit-legacy-choice first=7/8 final=7/8 sense=no leaks=0 USD 0.007269 3296ms
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+[past-finals] a candidate was not listed, so it is marked
+pass 2 harrow first=7/8 final=7/8 sense=yes leaks=0 USD 0.008068 6502ms
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+pass 2 norvane first=7/8 final=7/8 sense=yes leaks=1 USD 0.009312 8278ms
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+pass 2 norvane-rewrite first=8/8 final=8/8 sense=yes leaks=1 USD 0.00981 6792ms
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+[press] headline or body was missing
+[press] headline or body was missing
+pass 2 press first=4/8 final=4/8 sense=no leaks=0 USD 0.002851 2304ms
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+pass 2 exit first=7/8 final=7/8 sense=no leaks=0 USD 0.002739 2721ms
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+[past-finals] a candidate was not listed, so it is marked
+pass 2 press-same first=8/8 final=8/8 sense=yes leaks=0 USD 0.006843 6387ms
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+pass 2 exit-legacy-choice first=7/8 final=7/8 sense=no leaks=0 USD 0.002799 2538ms
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+[past-finals] a candidate was not listed, so it is marked
+pass 3 harrow first=7/8 final=7/8 sense=yes leaks=0 USD 0.008152 6661ms
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+[REQUEST_BUDGET] no budget context; falling back to 6000ms total wait
+[past-finals] methodology note described something absent from the draft
+pass 3 norvane first=7/8 final=7/8 sense=yes leaks=1 USD 0.0082 6165ms
+spent USD 0.137451 stopped=approaching cap USD 0.15

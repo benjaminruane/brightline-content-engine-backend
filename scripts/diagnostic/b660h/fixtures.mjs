@@ -67,6 +67,25 @@ export const OSTRAVA_FINAL = {
   markedAt: "2026-12-04T00:00:00.000Z",
 };
 
+/** Same-investment Brightwell press final for B660k press-same case. */
+export const BRIGHTWELL_PRESS_FINAL_TEXT = `FOR IMMEDIATE RELEASE
+
+Halden Group Announces Prior Investment In Brightwell Dental
+
+In November 2026, Halden Group announced a EUR 30 million investment in Brightwell Dental, a network of dental practices in Ireland. Founder Aoife Brennan remains chief executive.`;
+
+export const BRIGHTWELL_PRESS_FINAL = {
+  reviewId: "b660k-brightwell-press-final",
+  title: "press release",
+  text: BRIGHTWELL_PRESS_FINAL_TEXT,
+  textType: "NEW_DIRECT_INVESTMENT",
+  outputType: "press_release",
+  outputLabel: "Press release",
+  investments: ["Brightwell Dental"],
+  asAt: "",
+  markedAt: "2026-12-05T12:00:00.000Z",
+};
+
 export function source(text, publicationState) {
   return [{
     id: "src-1",
