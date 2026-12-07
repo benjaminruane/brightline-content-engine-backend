@@ -2,8 +2,8 @@
 
 Catch: 13 of 13 labelled faulty sentences. Group A: 11 of 11.
 Clean-text false flags: 0. Corpus cards labelled confirmed that are now red or amber: 10.
-Stability against b503: 70 of 288 labels differ.
-Stability against B682: 25 of 288 labels differ.
+Stability against b503: 68 of 288 labels differ.
+Stability against B682: 23 of 288 labels differ.
 Cost: route USD 0.0000, list USD 0. Calls 0. Unpriced 0. Cap USD 5. No card needed a model call.
 Duration: 0.4 seconds.
 Tokens: input 0, cached input 0, output 0.
@@ -113,7 +113,7 @@ None.
 
 The previous label is the sentence label stored on the b503 card. For 08:3, 12:1, 14:3, 14:8 and 24:6 the previous label is the B519 recompute, Needs a look.
 
-Differ: 70. B683 B519: 13. B683 dated figure: 1. B683 status: 7. B683 label: 5. B679: 39. B677: 0. Refused note: 5. Unexplained: 0.
+Differ: 68. B683 B519: 13. B683 dated figure: 1. B683 status: 5. B683 label: 5. B679: 39. B677: 0. Refused note: 5. Unexplained: 0.
 
 - 19:7 Not in the source -> Nothing raised (B683 label)
   Drift Logistics, our 2024 third-party logistics investment, faces a softer parcel volume environment (European parcel volumes down 3 percent year-on-year); the Company has neverthe...
@@ -153,8 +153,6 @@ Differ: 70. B683 B519: 13. B683 dated figure: 1. B683 status: 7. B683 label: 5. 
   The workflows where this will hit hardest share three characteristics: they're high-volume and labour-intensive; they're largely deterministic at the level of individual decisions;...
 - 08:0 Conflicts with the source -> Needs a look (B683 status)
   We are writing to inform you of a new investment in Helvetia Precision Components (the "Company"), a Zurich-headquartered manufacturer of high-precision machined components for the...
-- 08:2 Conflicts with the source -> Needs a look (B683 status)
-  We have invested EUR 480 million of equity for a 78% controlling stake, with the founding Schiller family and management retaining the balance.
 - 08:3 Needs a look -> Nothing raised (B679)
   The Company's competitive position is exceptional.
 - 08:9 Goes beyond the source -> Nothing raised (B679)
@@ -205,8 +203,6 @@ Differ: 70. B683 B519: 13. B683 dated figure: 1. B683 status: 7. B683 label: 5. 
   We will provide further detail when the work is sufficiently advanced.
 - 15:0 Conflicts with the source -> Goes beyond the source (B679)
   We are writing to inform you of a new investment in Casa Verde Group (the "Company"), a Milan-headquartered premium European homeware and kitchenware specialist.
-- 15:2 Conflicts with the source -> Needs a look (B683 status)
-  We have invested EUR 720 million of equity for an 84% stake.
 - 15:9 Goes beyond the source -> Nothing raised (B679)
   Continued own-brand penetration uplift - own-brand share has grown from 38% in 2020 to 54% in 2025, with continued runway to 70% contributing material gross margin expansion.
 - 15:11 Conflicts with the source -> Nothing raised (B679)
@@ -258,7 +254,7 @@ Differ: 70. B683 B519: 13. B683 dated figure: 1. B683 status: 7. B683 label: 5. 
 
 ## Stability against B682
 
-Differ: 25. B683 B519: 14. B683 dated figure: 1. B683 status: 7. B683 label: 2. B679: 1. B677: 0. Refused note: 0. Unexplained: 0.
+Differ: 23. B683 B519: 14. B683 dated figure: 1. B683 status: 5. B683 label: 2. B679: 1. B677: 0. Refused note: 0. Unexplained: 0.
 
 - 01:11 Not in the source -> Nothing raised (B683 label)
   We recommend approval.
@@ -268,8 +264,6 @@ Differ: 25. B683 B519: 14. B683 dated figure: 1. B683 status: 7. B683 label: 2. 
   We have committed USD 10 million in the Company's Series A at a pre-money valuation of USD 40 million, for approximately 20% on a fully-diluted basis.
 - 08:0 Conflicts with the source -> Needs a look (B683 status)
   We are writing to inform you of a new investment in Helvetia Precision Components (the "Company"), a Zurich-headquartered manufacturer of high-precision machined components for the...
-- 08:2 Conflicts with the source -> Needs a look (B683 status)
-  We have invested EUR 480 million of equity for a 78% controlling stake, with the founding Schiller family and management retaining the balance.
 - 08:17 Not in the source -> Nothing raised (B683 label)
   We are confident in the team and the opportunity, and we look forward to providing further updates as the hold progresses.
 - 11:7 Nothing raised -> Needs a look (B683 B519)
@@ -288,8 +282,6 @@ Differ: 25. B683 B519: 14. B683 dated figure: 1. B683 status: 7. B683 label: 2. 
   We expect to bring a specific potential investment to consider over the coming months.
 - 14:12 Nothing raised -> Needs a look (B683 B519)
   We will provide further detail when the work is sufficiently advanced.
-- 15:2 Conflicts with the source -> Needs a look (B683 status)
-  We have invested EUR 720 million of equity for an 84% stake.
 - 15:17 Nothing raised -> Needs a look (B683 B519)
   The UK and Nordic launches are the largest single contributor to growth.
 - 15:19 Nothing raised -> Needs a look (B683 B519)
