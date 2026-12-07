@@ -5,7 +5,7 @@ Clean-text false flags: 0. Corpus cards labelled confirmed that are now red or a
 Stability against b503: 70 of 288 labels differ.
 Stability against B682: 25 of 288 labels differ.
 Cost: route USD 0.0000, list USD 0. Calls 0. Unpriced 0. Cap USD 5. No card needed a model call.
-Duration: 0.5 seconds.
+Duration: 0.4 seconds.
 Tokens: input 0, cached input 0, output 0.
 Pipeline stamp: 6ceab9e3db509787. Expected 6ceab9e3db509787. It matches.
 Replay: today's exit gate on the stored B682 cards, with each fixture's source text attached. The B682 pass is the cache. Spend at the start of the run was reset.
