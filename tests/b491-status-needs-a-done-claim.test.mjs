@@ -33,8 +33,8 @@ test("pending has no effect unless the statement says the deal is done", () => {
   }
   for (const statement of [NEW_INVESTMENT, COMMITTED, INVESTED, COMPLETION, HOLDS]) {
     const row = card(statement, "pending");
-    assert.equal(completionEffect(row), "conflicts", statement);
-    assert.equal(shownState(row), "conflicts", statement);
+    assert.equal(completionEffect(row), "", statement);
+    assert.equal(shownState(row), "nothing_raised", statement);
   }
 });
 
@@ -43,8 +43,8 @@ test("predates has no effect on a value sentence and is light when the deal is d
   assert.equal(completionEffect(quiet), "");
   assert.equal(shownState(quiet), "nothing_raised");
   const done = card(INVESTED, "predates");
-  assert.equal(completionEffect(done), "beyond");
-  assert.equal(shownState(done), "beyond");
+  assert.equal(completionEffect(done), "");
+  assert.equal(shownState(done), "nothing_raised");
 });
 
 test("a loud base state stays loud with or without the gate", () => {
@@ -53,9 +53,9 @@ test("a loud base state stays loud with or without the gate", () => {
   const light = card(INVESTED, "predates", "conflicts");
   assert.equal(completionEffect(blocked), "");
   assert.equal(shownState(blocked), "conflicts");
-  assert.equal(completionEffect(allowed), "conflicts");
+  assert.equal(completionEffect(allowed), "");
   assert.equal(shownState(allowed), "conflicts");
-  assert.equal(completionEffect(light), "beyond");
+  assert.equal(completionEffect(light), "");
   assert.equal(shownState(light), "conflicts");
 });
 

@@ -24,15 +24,15 @@ function withCompletion(row, completion) {
   return { ...row, readingNote: { ...(row.readingNote || {}), completion } };
 }
 
-test("pending gives demands and predates gives light", () => {
-  const pending = withCompletion(card("04", 0), "pending");
-  assert.equal(shownState(pending), "conflicts");
-  assert.equal(shownLabel(pending), "Conflicts with the source");
-  assert.equal(shownTier(shownState(pending)), "demands");
-  const predates = withCompletion(card("04", 0), "predates");
-  assert.equal(shownState(predates), "beyond");
-  assert.equal(shownLabel(predates), "Goes beyond the source");
-  assert.equal(shownTier(shownState(predates)), "light");
+test("a judge bucket keeps its colour when completion is set", () => {
+  const base = card("04", 0);
+  const pending = withCompletion(base, "pending");
+  const predates = withCompletion(base, "predates");
+  assert.equal(shownState(pending), shownState(base));
+  assert.equal(shownLabel(pending), shownLabel(base));
+  assert.equal(shownState(predates), shownState(base));
+  assert.equal(shownLabel(predates), shownLabel(base));
+  assert.equal(shownTier(shownState(pending)), shownTier(shownState(base)));
 });
 
 test("a card loud for another reason stays loud", () => {

@@ -1,0 +1,176 @@
+{
+  "ok": true,
+  "error": "",
+  "statusCode": 200,
+  "durationMs": 75277,
+  "spend": {
+    "calls": 70,
+    "inputTokens": 459217,
+    "cachedInputTokens": 250332,
+    "outputTokens": 9245,
+    "costUsd": 0.9597805,
+    "unpricedCalls": 0,
+    "unpricedModels": [],
+    "byModel": {
+      "openai/gpt-4o-2024-08-06": {
+        "calls": 56,
+        "inputTokens": 298497,
+        "cachedInputTokens": 116736,
+        "outputTokens": 4939,
+        "costUsd": 0.6497125,
+        "unpricedCalls": 0
+      },
+      "anthropic/claude-opus-4-7": {
+        "calls": 14,
+        "inputTokens": 160720,
+        "cachedInputTokens": 133596,
+        "outputTokens": 4306,
+        "costUsd": 0.310068,
+        "unpricedCalls": 0
+      }
+    }
+  },
+  "pipelineStamp": "",
+  "statements": [
+    {
+      "index": 1,
+      "text": "In May 2026, ClearPoint Neuro reported its financial results for the first quarter of 2026.",
+      "sentenceState": "nothing_raised",
+      "sentenceLabel": "Nothing raised",
+      "shownReason": "The source is a press release dated May 13, 2026 from ClearPoint Neuro reporting financial results for the first quarter ended March 31, 2026, in line with the sentence.",
+      "bucket": "none",
+      "completion": "none",
+      "statusNeedsConfirm": false,
+      "setBy": {
+        "branch": "reader",
+        "source": "judge"
+      }
+    },
+    {
+      "index": 2,
+      "text": "The company delivered 43% year-on-year growth in revenue to USD 12.1 million, driven by an expansion of the activated installed base to more than 175 global centers and ongoing integration of the recently-acquired IRRAflow product portfolio.",
+      "sentenceState": "beyond",
+      "sentenceLabel": "Goes beyond the source",
+      "shownReason": "The source gives 43% overall growth to $12.1 million in Q1 2026, an installed base of over 175 global centers, and ongoing IRRAflow integration, in line with those parts of the sentence. The source does not attribute the revenue growth to the installed base expansion or the IRRAflow integration as drivers; it names IRRAflow revenue of $2.3 million and 16% organic growth but does not frame the installed base expansion as a cause of the 43% figure.",
+      "bucket": "beyond",
+      "completion": "none",
+      "statusNeedsConfirm": false,
+      "setBy": {
+        "branch": "reader",
+        "source": "judge"
+      }
+    },
+    {
+      "index": 3,
+      "text": "Organic growth amounted to 16% year on year (25% for devices), while the gross margin expanded to 64% over the period on account of lower allowances for excess and obsolete inventory.",
+      "sentenceState": "nothing_raised",
+      "sentenceLabel": "Nothing raised",
+      "shownReason": "The source states 16% total organic growth, 25% organic growth in devices, and gross margin expansion to 64% primarily due to lower excess and obsolete inventory, in line with the sentence. \"Allowances for excess and obsolete inventory\" is the same claim as \"excess and obsolete inventory\" in other words.",
+      "bucket": "none",
+      "completion": "none",
+      "statusNeedsConfirm": false,
+      "setBy": {
+        "branch": "reader",
+        "source": "judge"
+      }
+    },
+    {
+      "index": 4,
+      "text": "Topline growth was driven by the neurosurgery navigation, therapy and access division, which achieved an 80% increase in revenue to USD 5.9 million, benefitting from contributions from the IRRAflow product line and the 3.0 operating room navigation software.",
+      "sentenceState": "nothing_raised",
+      "sentenceLabel": "Nothing raised",
+      "shownReason": "The source states that neurosurgery navigation, therapy and access revenue increased 80% to $5.9 million for Q1 2026, driven by additional IRRAflow product sales and the introduction of the 3.0 operating room navigation software, which supports the sentence.",
+      "bucket": "none",
+      "completion": "none",
+      "statusNeedsConfirm": false,
+      "setBy": {
+        "branch": "reader",
+        "source": "judge"
+      }
+    },
+    {
+      "index": 5,
+      "text": "Capital equipment and software revenue increased by 177% from a low base due to an increase in placements of ClearPoint navigation capital and software, IRRAflow control units, and Prism laser units.",
+      "sentenceState": "nothing_raised",
+      "sentenceLabel": "Nothing raised",
+      "shownReason": "The source states capital equipment and software revenue increased 177% to $1.4 million from $0.5 million due to an increase in placements of ClearPoint navigation capital and software, IRRAflow control units, and Prism laser units, in line with the sentence.",
+      "bucket": "none",
+      "completion": "none",
+      "statusNeedsConfirm": false,
+      "setBy": {
+        "branch": "reader",
+        "source": "judge"
+      }
+    },
+    {
+      "index": 6,
+      "text": "Meanwhile, biologics and drug delivery revenue was broadly flat compared with the prior year.",
+      "sentenceState": "nothing_raised",
+      "sentenceLabel": "Nothing raised",
+      "shownReason": "The source states biologics and drug delivery revenue increased slightly to $4.8 million from $4.7 million year-over-year, which supports the sentence's characterization of broadly flat.",
+      "bucket": "none",
+      "completion": "none",
+      "statusNeedsConfirm": false,
+      "setBy": {
+        "branch": "reader",
+        "source": "judge"
+      }
+    },
+    {
+      "index": 7,
+      "text": "Meanwhile, the company continues to progress its clinical trial program, which now covers more than 60 active biopharma partners.",
+      "sentenceState": "nothing_raised",
+      "sentenceLabel": "Nothing raised",
+      "shownReason": "The sentence states that the company is progressing its clinical trial program with more than 60 active biopharma partners.",
+      "bucket": "none",
+      "completion": "none",
+      "statusNeedsConfirm": false,
+      "setBy": {
+        "branch": "reader",
+        "source": "judge"
+      }
+    },
+    {
+      "index": 8,
+      "text": "Notably, FDA clearance was received and first clinical procedures completed utilizing the company's Velocity Alpha MR High Speed Surgical Drill System.",
+      "sentenceState": "nothing_raised",
+      "sentenceLabel": "Craft notes or cautions",
+      "shownReason": "The source confirms that FDA clearance was received and the first clinical procedure was completed using the Velocity Alpha MR High Speed Surgical Drill System, matching the sentence.",
+      "bucket": "wording",
+      "completion": "none",
+      "statusNeedsConfirm": false,
+      "setBy": {
+        "branch": "reader",
+        "source": "judge"
+      }
+    },
+    {
+      "index": 9,
+      "text": "Elsewhere, Health Canada issued a medical device license for the ClearPoint Neuro Navigation System, which covers both MRI-guidance and iCT guidance workflows, while the first commercial drug delivery case utilizing ClearPoint technology was completed in the Asia-Pacific region.",
+      "sentenceState": "nothing_raised",
+      "sentenceLabel": "Nothing raised",
+      "shownReason": "The source states ClearPoint received a Medical Device License from Health Canada for the ClearPoint Neuro Navigation System covering both MRI-guidance and iCT guidance workflows, and reports completion of the first commercial drug delivery case using ClearPoint technology in the Asia-Pacific region, in line with the sentence.",
+      "bucket": "none",
+      "completion": "none",
+      "statusNeedsConfirm": false,
+      "setBy": {
+        "branch": "reader",
+        "source": "judge"
+      }
+    },
+    {
+      "index": 10,
+      "text": "The company provided updated revenue guidance of USD 52-56 million for 2026.",
+      "sentenceState": "beyond",
+      "sentenceLabel": "Goes beyond the source",
+      "shownReason": "The source states the Company estimates revenue in 2026 to be between $52.0 million and $56.0 million, which matches the range in the sentence. The source does not describe this as updated guidance, and nothing in the source indicates a prior figure was revised.",
+      "bucket": "beyond",
+      "completion": "none",
+      "statusNeedsConfirm": false,
+      "setBy": {
+        "branch": "reader",
+        "source": "judge"
+      }
+    }
+  ]
+}

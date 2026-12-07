@@ -234,8 +234,8 @@ describe("B402 reading contract", () => {
     assert.equal(applied.displayVerdict, "conflict");
     assert.equal(applied.factualBadge, false);
     assert.equal(applied.statement, "HICL grew.");
-    assert.equal(applied.sentenceState, "note_withheld");
-    assert.equal(applied.sentenceLabel, "Needs a look");
+    assert.equal(applied.sentenceState, "nothing_raised");
+    assert.equal(applied.sentenceLabel, "Nothing raised");
     assert.equal(other.readingFacts, undefined);
     assert.equal(other.sentenceState, undefined);
   });

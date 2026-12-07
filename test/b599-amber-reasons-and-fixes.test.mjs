@@ -27,8 +27,8 @@ test("Harbourline after B598: S1 green, S5 names 30 September, S12 keeps EUR 678
   assert.match(s1.shownReason || "", /supports/i);
   assert.doesNotMatch(s1.shownReason || "", /Needs a look against the source/i);
 
-  assert.equal(s5.sentenceLabel, "Needs a look");
-  assert.match(s5.shownReason || "", /30 September 2026/);
+  assert.equal(s5.sentenceLabel, "Nothing raised");
+  assert.equal(s5.statusDependent, true);
   assert.doesNotMatch(s5.shownReason || "", /evidence check/i);
 
   assert.equal(s12.sentenceLabel, "Conflicts with the source");
@@ -40,11 +40,11 @@ test("Harbourline after B598: S1 green, S5 names 30 September, S12 keeps EUR 678
   assert.match(proposal, /30 June 2026/);
 });
 
-test("stripInternalVoice keeps the reader's evidence-check sentence", () => {
+test("stripInternalVoice drops a process sentence and keeps the source sentence", () => {
   const raw = "The press release supports the sentence. The evidence check notes a later distribution notice reporting completion.";
   const out = stripInternalVoice(raw);
   assert.match(out, /press release supports/i);
-  assert.match(out, /evidence check notes a later distribution notice/);
+  assert.doesNotMatch(out, /evidence check/);
 });
 
 test("no left-for-caller-to-enrich path remains in b595 guard source", () => {

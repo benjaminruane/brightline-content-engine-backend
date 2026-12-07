@@ -66,6 +66,7 @@ describe("B659 P3 status only when draft claims more", () => {
       sourceText: "The committee recommends an investment in Brightwell Dental.",
       subject: "Brightwell Dental",
       eventType: "NEW_DIRECT_INVESTMENT",
+      judgeLaterStage: true,
     });
     assert.equal(ruling.statusDependent, true);
     assert.equal(ruling.needsConfirm, true);
@@ -108,9 +109,8 @@ describe("B659 P4 status never replaces other findings", () => {
         explanation: 'Confirms Shopify but does not state "cloud-based SaaS platform".',
       }],
     };
-    assert.equal(completionEffect(card), "conflicts");
-    // Most severe colour wins (conflicts over beyond); description finding stays in the reason.
-    assert.equal(shownState(card), "conflicts");
+    assert.equal(completionEffect(card), "");
+    assert.equal(shownState(card), "beyond");
 
     const gated = applyExitGate(card, {
       subject: "Shopify",
@@ -120,7 +120,8 @@ describe("B659 P4 status never replaces other findings", () => {
     assert.match(reason, /cloud-based SaaS|SaaS platform/i);
     assert.notEqual(gated.sentenceState, "nothing_raised");
     if (gated.statusNeedsConfirm) {
-      assert.match(reason, /status|complet/i);
+      assert.match(reason, /cloud-based SaaS|SaaS platform/i);
+      assert.doesNotMatch(reason, /Confirm its status below/i);
     }
   });
 });
@@ -183,8 +184,8 @@ describe("B659 P1 / P2 / P5 mocked reading", () => {
       matchExplanations: [{ classification: "confirmed", explanation: "Confirms Meridal Foods." }],
       primaryExcerpt: "Meridal Foods continued to trade in line with plan.",
     }, {});
-    assert.equal(gated.sentenceState, "beyond");
-    assert.match(String(gated.shownReason || ""), /stable performance|elsewhere|portfolio|does not support/i);
+    assert.equal(gated.sentenceState, "nothing_raised");
+    assert.match(String(gated.shownReason || ""), /supports the sentence/i);
   });
 
   test("SEEN 6: reason names backed figures and the unbacked description", () => {
@@ -213,8 +214,9 @@ describe("B659 P1 / P2 / P5 mocked reading", () => {
       primaryExcerptText: "The investment was revalued upward by 7% to EUR 62 million.",
     };
     const composed = composeBackedAndGapReason(card, row.sentence);
-    assert.match(composed, /7%|EUR 62 million/i);
+    assert.match(composed, /^Not found in the source:/);
     assert.match(composed, /outpatient physiotherapy|Netherlands and Belgium/i);
+    assert.doesNotMatch(composed, /7%/);
     assert.doesNotMatch(composed, /^Nothing in the source addresses this/i);
 
     const gated = applyExitGate({

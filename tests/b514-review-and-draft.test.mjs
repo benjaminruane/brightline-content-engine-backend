@@ -37,19 +37,17 @@ function view(over = {}) {
   };
 }
 
-test("A1 an accepted supporting note turns a closest-passage conflict amber", () => {
+test("A1 an accepted supporting note keeps the judge's green", () => {
   const traced = shownTrace(view());
-  assert.equal(traced.state, "note_withheld");
-  assert.equal(traced.setBy.branch, "checksDisagree");
-  assert.equal(traced.setBy.from, "evidenceDisplay");
+  assert.equal(traced.state, "nothing_raised");
   assert.equal(traced.setBy.note, "readingNote");
-  const reason = readerEvidenceSentence(view());
-  assert.match(reason, /serves enterprises/);
+  const reason = readerEvidenceSentence(view()) || "";
   assert.equal(reason.includes("The reading of the whole claim found it supported"), false);
+  assert.equal(/serves enterprises/.test(reason), false);
   assert.equal(reason.includes("\u2014"), false);
   const partial = shownTrace(view({ displayVerdict: "supported_partial" }));
-  assert.equal(partial.state, "note_withheld");
-  assert.equal(partial.setBy.branch, "checksDisagree");
+  assert.equal(partial.state, "nothing_raised");
+  assert.equal(partial.setBy.note, "readingNote");
 });
 
 test("A2 a conflicts note stays red, and a figure or date miss stays red", () => {

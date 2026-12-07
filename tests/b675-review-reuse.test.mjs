@@ -19,7 +19,7 @@ import { completePastFinals, senseMessages } from "../lib/past-finals-draft.mjs"
 import { carriedOverCountLine, summariseReview } from "../lib/qc/review-summary.mjs";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
-const STAMP = "cbaba80fd202a6dc";
+const STAMP = "6ceab9e3db509787";
 const DATE = "30 November 2026";
 const SENTENCE = "Alpha kept the twelve percent stake.";
 const FINAL_TEXT = "Alpha kept the twelve percent stake. The fund opened in 2019.";
@@ -173,10 +173,11 @@ describe("B675 carried-over label", () => {
     assert.equal(partOut.sentenceLabel, "Goes beyond the source");
   });
 
-  it("keeps a partial card partial, and joins a caution note", () => {
+  it("keeps a partial card partial when the judge did not call it an absence, and joins a caution note", () => {
     const partial = applyExitGate(silentBeyond({
       sentenceState: "partial",
       statementVerdict: { state: "partial", tier: "light" },
+      readingNote: { sourceStance: "silent" },
     }), {
       draftText: SENTENCE,
       reuseSpans: verified(SENTENCE, spans),

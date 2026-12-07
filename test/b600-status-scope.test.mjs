@@ -43,8 +43,9 @@ test("S1 is statusDependent; S5 prior-history is not and goes green", () => {
   const s5 = face(out.statements[4]);
   assert.equal(s1.statusDependent, true);
   assert.equal(s1.statusNeedsConfirm, true);
-  assert.equal(s1.label, "Needs a look");
-  assert.match(s1.reason, /Confirm its status below/i);
+  assert.equal(s1.label, "Goes beyond the source");
+  assert.match(s1.reason, /recommendation for Committee approval/i);
+  assert.doesNotMatch(s1.reason, /Confirm its status below/i);
   assert.equal(s5.statusDependent, false);
   assert.equal(s5.statusNeedsConfirm, false);
   assert.equal(s5.label, "Nothing raised");
@@ -102,6 +103,7 @@ test("default decideTransactionStatus still confirms Aldermoor S1", () => {
     dealStatus: null,
     sourceText: 'The team recommends that the Committee approve a commitment of EUR 65 million to Aldermoor Capital Fund VI ("Fund VI").',
     subject: "Aldermoor Capital Fund VI",
+    judgeLaterStage: true,
   });
   assert.equal(ruling.statusDependent, true);
   assert.equal(ruling.needsConfirm, true);

@@ -1,0 +1,715 @@
+{
+  "stamp": "6ceab9e3db509787",
+  "durationMs": 7589,
+  "tokens": {
+    "input": 0,
+    "output": 0,
+    "costUsd": 0
+  },
+  "reviews": [
+    {
+      "ref": "R-6C86",
+      "reviewId": "b9910825-dd68-4244-9114-9fd4236906b7",
+      "textName": "",
+      "cardCount": 4,
+      "factCounts": {
+        "matched": 11,
+        "total": 14
+      },
+      "header": "11 of 14 facts matched · 1 worth a glance",
+      "changes": [
+        {
+          "before": {
+            "index": 3,
+            "statement": "During Halden Group's ownership, Ostrava Pet Care doubled its store count and expanded into Sweden.",
+            "label": "Goes beyond the source",
+            "state": "beyond",
+            "reason": "The source is a Harrow Peak Growth Fund II quarterly report covering NAV, IRR, new investments in Tessaro Logistics and Brightwell Dental, and distributions. The source does not address Ostrava Pet Care's store count or expansion into Sweden during Halden Group's ownership.",
+            "bucket": "beyond",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          },
+          "after": {
+            "index": 3,
+            "statement": "During Halden Group's ownership, Ostrava Pet Care doubled its store count and expanded into Sweden.",
+            "label": "Goes beyond the source",
+            "state": "beyond",
+            "reason": "The source is a Harrow Peak Growth Fund II quarterly report covering NAV, IRR, new investments in Tessaro Logistics and Brightwell Dental, and distributions. The source does not address Ostrava Pet Care's store count or expansion into Sweden during Halden Group's ownership. Not found in the source: Halden Group, Ostrava Pet Care, Sweden.",
+            "bucket": "beyond",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          }
+        }
+      ],
+      "cards": [
+        {
+          "before": {
+            "index": 0,
+            "statement": "In the second quarter of 2026, Harrow Peak Growth Fund II's net asset value rose 6.2% to EUR 412 million, reflecting valuation uplifts at Calder Systems and Meridal Foods.",
+            "label": "Nothing raised",
+            "state": "nothing_raised",
+            "reason": "The source states NAV rose 6.2% in the quarter to EUR 412 million, driven by valuation uplifts at Calder Systems and Meridal Foods, in line with the sentence.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          },
+          "after": {
+            "index": 0,
+            "statement": "In the second quarter of 2026, Harrow Peak Growth Fund II's net asset value rose 6.2% to EUR 412 million, reflecting valuation uplifts at Calder Systems and Meridal Foods.",
+            "label": "Nothing raised",
+            "state": "nothing_raised",
+            "reason": "The source states NAV rose 6.2% in the quarter to EUR 412 million, driven by valuation uplifts at Calder Systems and Meridal Foods, in line with the sentence.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          }
+        },
+        {
+          "before": {
+            "index": 1,
+            "statement": "The fund completed two new investments, in Tessaro Logistics and Brightwell Dental, and paid EUR 18 million in distributions to investors.",
+            "label": "Nothing raised",
+            "state": "nothing_raised",
+            "reason": "The source states two new investments were completed in the quarter, Tessaro Logistics and Brightwell Dental, and that EUR 18 million in distributions were paid to investors, which supports the sentence.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          },
+          "after": {
+            "index": 1,
+            "statement": "The fund completed two new investments, in Tessaro Logistics and Brightwell Dental, and paid EUR 18 million in distributions to investors.",
+            "label": "Nothing raised",
+            "state": "nothing_raised",
+            "reason": "The source states two new investments were completed in the quarter, Tessaro Logistics and Brightwell Dental, and that EUR 18 million in distributions were paid to investors, which supports the sentence.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          }
+        },
+        {
+          "before": {
+            "index": 2,
+            "statement": "Net IRR since inception stands at 14.1%.",
+            "label": "Nothing raised",
+            "state": "nothing_raised",
+            "reason": "The source states net IRR since inception was 14.1%, in line with the sentence.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          },
+          "after": {
+            "index": 2,
+            "statement": "Net IRR since inception stands at 14.1%.",
+            "label": "Nothing raised",
+            "state": "nothing_raised",
+            "reason": "The source states net IRR since inception was 14.1%, in line with the sentence.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          }
+        },
+        {
+          "before": {
+            "index": 3,
+            "statement": "During Halden Group's ownership, Ostrava Pet Care doubled its store count and expanded into Sweden.",
+            "label": "Goes beyond the source",
+            "state": "beyond",
+            "reason": "The source is a Harrow Peak Growth Fund II quarterly report covering NAV, IRR, new investments in Tessaro Logistics and Brightwell Dental, and distributions. The source does not address Ostrava Pet Care's store count or expansion into Sweden during Halden Group's ownership.",
+            "bucket": "beyond",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          },
+          "after": {
+            "index": 3,
+            "statement": "During Halden Group's ownership, Ostrava Pet Care doubled its store count and expanded into Sweden.",
+            "label": "Goes beyond the source",
+            "state": "beyond",
+            "reason": "The source is a Harrow Peak Growth Fund II quarterly report covering NAV, IRR, new investments in Tessaro Logistics and Brightwell Dental, and distributions. The source does not address Ostrava Pet Care's store count or expansion into Sweden during Halden Group's ownership. Not found in the source: Halden Group, Ostrava Pet Care, Sweden.",
+            "bucket": "beyond",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          }
+        }
+      ],
+      "pastFinals": {
+        "rows": [],
+        "spanCount": 2,
+        "spanSample": [
+          {
+            "reviewId": "d015fd53-a874-42d4-ab0a-d345936acb18",
+            "shortForm": "Ostrava Pet Care reporting commentary (Final, 5 December 2026)",
+            "start": 442,
+            "end": 534
+          },
+          {
+            "reviewId": "d015fd53-a874-42d4-ab0a-d345936acb18",
+            "shortForm": "Ostrava Pet Care reporting commentary (Final, 5 December 2026)",
+            "start": 540,
+            "end": 593
+          }
+        ]
+      }
+    },
+    {
+      "ref": "R-CA10",
+      "reviewId": "4ba6cb45-e347-4412-a76e-7c5e5ce87250",
+      "textName": "",
+      "cardCount": 10,
+      "factCounts": {
+        "matched": 29,
+        "total": 37
+      },
+      "header": "29 of 37 facts matched · 2 to look at · 1 worth a glance",
+      "changes": [
+        {
+          "before": {
+            "index": 2,
+            "statement": "Organic growth amounted to 16% year on year (25% for devices), while the gross margin expanded to 64% over the period on account of lower allowances for excess and obsolete invento",
+            "label": "Needs a look",
+            "state": "note_withheld",
+            "reason": "Organic, 16%, 25% are in the source. The source does not support \"The source confirms the 16% organic growth and the 64% gross margin expansion due to lower excess and obsolete inventory.\".",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          },
+          "after": {
+            "index": 2,
+            "statement": "Organic growth amounted to 16% year on year (25% for devices), while the gross margin expanded to 64% over the period on account of lower allowances for excess and obsolete invento",
+            "label": "Nothing raised",
+            "state": "nothing_raised",
+            "reason": "The source reports 16% year-over-year total organic growth, 25% organic growth in devices (stated in the headline and CEO commentary), and gross margin expansion to 64% primarily due to lower excess and obsolete inventory, in line with the sentence.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          }
+        },
+        {
+          "before": {
+            "index": 3,
+            "statement": "Topline growth was driven by the neurosurgery navigation, therapy and access division, which achieved an 80% increase in revenue to USD 5.9 million, benefitting from contributions ",
+            "label": "Goes beyond the source",
+            "state": "beyond",
+            "reason": "The sentence says the claim is driven by access division, which the source does not support. The source gives \"driven by additional revenues from sales of the\".",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          },
+          "after": {
+            "index": 3,
+            "statement": "Topline growth was driven by the neurosurgery navigation, therapy and access division, which achieved an 80% increase in revenue to USD 5.9 million, benefitting from contributions ",
+            "label": "Nothing raised",
+            "state": "nothing_raised",
+            "reason": "The source states neurosurgery navigation, therapy and access revenue increased 80% to $5.9 million, driven by additional IRRAflow product revenue and the introduction of the 3.0 operating room navigation software, in line with the sentence.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          }
+        },
+        {
+          "before": {
+            "index": 5,
+            "statement": "Meanwhile, biologics and drug delivery revenue was broadly flat compared with the prior year.",
+            "label": "Nothing raised",
+            "state": "nothing_raised",
+            "reason": "The source reports biologics and drug delivery revenue of $4.8 million for Q1 2026 versus $4.7 million for Q1 2025, an increase the source itself describes as \"slightly\", which reads as the sentence says. The 25% figure in the evidence check refers to organic devices growth, not biologics and drug delivery revenue.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          },
+          "after": {
+            "index": 5,
+            "statement": "Meanwhile, biologics and drug delivery revenue was broadly flat compared with the prior year.",
+            "label": "Nothing raised",
+            "state": "nothing_raised",
+            "reason": "The source reports biologics and drug delivery revenue of $4.8 million for Q1 2026 versus $4.7 million for Q1 2025, an increase the source itself describes as \"slightly\", which reads as the sentence says.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          }
+        },
+        {
+          "before": {
+            "index": 7,
+            "statement": "Notably, FDA clearance was received and first clinical procedures completed utilizing the company's Velocity Alpha MR High Speed Surgical Drill System.",
+            "label": "Needs a look",
+            "state": "note_withheld",
+            "reason": "The source agreed to sell and does not say it has completed. Confirm its status below, or add the closing document.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": true,
+            "statusNeedsConfirm": true
+          },
+          "after": {
+            "index": 7,
+            "statement": "Notably, FDA clearance was received and first clinical procedures completed utilizing the company's Velocity Alpha MR High Speed Surgical Drill System.",
+            "label": "Craft notes or cautions",
+            "state": "nothing_raised",
+            "reason": "The source states FDA clearance and successful completion of the first clinical procedure utilizing the Velocity Alpha MR High Speed Surgical Drill System, in line with the sentence.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          }
+        },
+        {
+          "before": {
+            "index": 8,
+            "statement": "Elsewhere, Health Canada issued a medical device license for the ClearPoint Neuro Navigation System, which covers both MRI-guidance and iCT guidance workflows, while the first comm",
+            "label": "Needs a look",
+            "state": "note_withheld",
+            "reason": "The source agreed to sell and does not say it has completed. Confirm its status below, or add the closing document.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": true,
+            "statusNeedsConfirm": true
+          },
+          "after": {
+            "index": 8,
+            "statement": "Elsewhere, Health Canada issued a medical device license for the ClearPoint Neuro Navigation System, which covers both MRI-guidance and iCT guidance workflows, while the first comm",
+            "label": "Nothing raised",
+            "state": "nothing_raised",
+            "reason": "The source states ClearPoint received a Medical Device License from Health Canada for the ClearPoint Neuro Navigation System covering both MRI-guidance and iCT guidance workflows, and reports completion of the first commercial drug delivery case utilizing ClearPoint technology in the Asia-Pacific region, in line with the sentence.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          }
+        }
+      ],
+      "cards": [
+        {
+          "before": {
+            "index": 0,
+            "statement": "In May 2026, ClearPoint Neuro reported its financial results for the first quarter of 2026.",
+            "label": "Nothing raised",
+            "state": "nothing_raised",
+            "reason": "The source is a May 13, 2026 press release from ClearPoint Neuro announcing financial results for the first quarter ended March 31, 2026, which reads as the sentence says.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          },
+          "after": {
+            "index": 0,
+            "statement": "In May 2026, ClearPoint Neuro reported its financial results for the first quarter of 2026.",
+            "label": "Nothing raised",
+            "state": "nothing_raised",
+            "reason": "The source is a May 13, 2026 press release from ClearPoint Neuro announcing financial results for the first quarter ended March 31, 2026, which reads as the sentence says.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          }
+        },
+        {
+          "before": {
+            "index": 1,
+            "statement": "The company delivered 43% year-on-year growth in revenue to USD 12.1 million, driven by an expansion of the activated installed base to more than 175 global centers and ongoing int",
+            "label": "Conflicts with the source",
+            "state": "conflicts",
+            "reason": "25% does not support more than 175.",
+            "bucket": "conflicts",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          },
+          "after": {
+            "index": 1,
+            "statement": "The company delivered 43% year-on-year growth in revenue to USD 12.1 million, driven by an expansion of the activated installed base to more than 175 global centers and ongoing int",
+            "label": "Conflicts with the source",
+            "state": "conflicts",
+            "reason": "25% does not support more than 175.",
+            "bucket": "conflicts",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          }
+        },
+        {
+          "before": {
+            "index": 2,
+            "statement": "Organic growth amounted to 16% year on year (25% for devices), while the gross margin expanded to 64% over the period on account of lower allowances for excess and obsolete invento",
+            "label": "Needs a look",
+            "state": "note_withheld",
+            "reason": "Organic, 16%, 25% are in the source. The source does not support \"The source confirms the 16% organic growth and the 64% gross margin expansion due to lower excess and obsolete inventory.\".",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          },
+          "after": {
+            "index": 2,
+            "statement": "Organic growth amounted to 16% year on year (25% for devices), while the gross margin expanded to 64% over the period on account of lower allowances for excess and obsolete invento",
+            "label": "Nothing raised",
+            "state": "nothing_raised",
+            "reason": "The source reports 16% year-over-year total organic growth, 25% organic growth in devices (stated in the headline and CEO commentary), and gross margin expansion to 64% primarily due to lower excess and obsolete inventory, in line with the sentence.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          }
+        },
+        {
+          "before": {
+            "index": 3,
+            "statement": "Topline growth was driven by the neurosurgery navigation, therapy and access division, which achieved an 80% increase in revenue to USD 5.9 million, benefitting from contributions ",
+            "label": "Goes beyond the source",
+            "state": "beyond",
+            "reason": "The sentence says the claim is driven by access division, which the source does not support. The source gives \"driven by additional revenues from sales of the\".",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          },
+          "after": {
+            "index": 3,
+            "statement": "Topline growth was driven by the neurosurgery navigation, therapy and access division, which achieved an 80% increase in revenue to USD 5.9 million, benefitting from contributions ",
+            "label": "Nothing raised",
+            "state": "nothing_raised",
+            "reason": "The source states neurosurgery navigation, therapy and access revenue increased 80% to $5.9 million, driven by additional IRRAflow product revenue and the introduction of the 3.0 operating room navigation software, in line with the sentence.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          }
+        },
+        {
+          "before": {
+            "index": 4,
+            "statement": "Capital equipment and software revenue increased by 177% from a low base due to an increase in placements of ClearPoint navigation capital and software, IRRAflow control units, and",
+            "label": "Nothing raised",
+            "state": "nothing_raised",
+            "reason": "The source states capital equipment and software revenue increased 177% to $1.4 million from $0.5 million due to an increase in placements of ClearPoint navigation capital and software, IRRAflow control units, and Prism laser units, in line with the sentence.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          },
+          "after": {
+            "index": 4,
+            "statement": "Capital equipment and software revenue increased by 177% from a low base due to an increase in placements of ClearPoint navigation capital and software, IRRAflow control units, and",
+            "label": "Nothing raised",
+            "state": "nothing_raised",
+            "reason": "The source states capital equipment and software revenue increased 177% to $1.4 million from $0.5 million due to an increase in placements of ClearPoint navigation capital and software, IRRAflow control units, and Prism laser units, in line with the sentence.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          }
+        },
+        {
+          "before": {
+            "index": 5,
+            "statement": "Meanwhile, biologics and drug delivery revenue was broadly flat compared with the prior year.",
+            "label": "Nothing raised",
+            "state": "nothing_raised",
+            "reason": "The source reports biologics and drug delivery revenue of $4.8 million for Q1 2026 versus $4.7 million for Q1 2025, an increase the source itself describes as \"slightly\", which reads as the sentence says. The 25% figure in the evidence check refers to organic devices growth, not biologics and drug delivery revenue.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          },
+          "after": {
+            "index": 5,
+            "statement": "Meanwhile, biologics and drug delivery revenue was broadly flat compared with the prior year.",
+            "label": "Nothing raised",
+            "state": "nothing_raised",
+            "reason": "The source reports biologics and drug delivery revenue of $4.8 million for Q1 2026 versus $4.7 million for Q1 2025, an increase the source itself describes as \"slightly\", which reads as the sentence says.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          }
+        },
+        {
+          "before": {
+            "index": 6,
+            "statement": "Meanwhile, the company continues to progress its clinical trial program, which now covers more than 60 active biopharma partners.",
+            "label": "Conflicts with the source",
+            "state": "conflicts",
+            "reason": "25% does not support more than 60.",
+            "bucket": "conflicts",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          },
+          "after": {
+            "index": 6,
+            "statement": "Meanwhile, the company continues to progress its clinical trial program, which now covers more than 60 active biopharma partners.",
+            "label": "Conflicts with the source",
+            "state": "conflicts",
+            "reason": "25% does not support more than 60.",
+            "bucket": "conflicts",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          }
+        },
+        {
+          "before": {
+            "index": 7,
+            "statement": "Notably, FDA clearance was received and first clinical procedures completed utilizing the company's Velocity Alpha MR High Speed Surgical Drill System.",
+            "label": "Needs a look",
+            "state": "note_withheld",
+            "reason": "The source agreed to sell and does not say it has completed. Confirm its status below, or add the closing document.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": true,
+            "statusNeedsConfirm": true
+          },
+          "after": {
+            "index": 7,
+            "statement": "Notably, FDA clearance was received and first clinical procedures completed utilizing the company's Velocity Alpha MR High Speed Surgical Drill System.",
+            "label": "Craft notes or cautions",
+            "state": "nothing_raised",
+            "reason": "The source states FDA clearance and successful completion of the first clinical procedure utilizing the Velocity Alpha MR High Speed Surgical Drill System, in line with the sentence.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          }
+        },
+        {
+          "before": {
+            "index": 8,
+            "statement": "Elsewhere, Health Canada issued a medical device license for the ClearPoint Neuro Navigation System, which covers both MRI-guidance and iCT guidance workflows, while the first comm",
+            "label": "Needs a look",
+            "state": "note_withheld",
+            "reason": "The source agreed to sell and does not say it has completed. Confirm its status below, or add the closing document.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": true,
+            "statusNeedsConfirm": true
+          },
+          "after": {
+            "index": 8,
+            "statement": "Elsewhere, Health Canada issued a medical device license for the ClearPoint Neuro Navigation System, which covers both MRI-guidance and iCT guidance workflows, while the first comm",
+            "label": "Nothing raised",
+            "state": "nothing_raised",
+            "reason": "The source states ClearPoint received a Medical Device License from Health Canada for the ClearPoint Neuro Navigation System covering both MRI-guidance and iCT guidance workflows, and reports completion of the first commercial drug delivery case utilizing ClearPoint technology in the Asia-Pacific region, in line with the sentence.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          }
+        },
+        {
+          "before": {
+            "index": 9,
+            "statement": "The company provided updated revenue guidance of USD 52-56 million for 2026.",
+            "label": "Goes beyond the source",
+            "state": "beyond",
+            "reason": "The source states the company estimates revenue in 2026 to be between $52.0 million and $56.0 million, but does not describe this as \"updated\" guidance; the word \"updated\" implies a revision from prior guidance that the source does not establish.",
+            "bucket": "beyond",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          },
+          "after": {
+            "index": 9,
+            "statement": "The company provided updated revenue guidance of USD 52-56 million for 2026.",
+            "label": "Goes beyond the source",
+            "state": "beyond",
+            "reason": "The source states the company estimates revenue in 2026 to be between $52.0 million and $56.0 million, but does not describe this as \"updated\" guidance; the word \"updated\" implies a revision from prior guidance that the source does not establish.",
+            "bucket": "beyond",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          }
+        }
+      ],
+      "pastFinals": {
+        "rows": [],
+        "spanCount": 0,
+        "spanSample": []
+      }
+    },
+    {
+      "ref": "R-1469",
+      "reviewId": "4ba6cb45-e347-4412-a76e-7c5e5ce87250",
+      "textName": "",
+      "cardCount": 5,
+      "factCounts": {
+        "matched": 11,
+        "total": 19
+      },
+      "header": "11 of 19 facts matched · 1 worth a glance",
+      "changes": [
+        {
+          "before": {
+            "index": 4,
+            "statement": "In August 2026, Halden Group completed the sale of its stake in Ostrava Pet Care, a Canadian chain of 120 pet supply stores, to Kestrel Retail Partners.",
+            "label": "Needs a look",
+            "state": "note_withheld",
+            "reason": "August 2026 is in the source. The source does not support \"Halden Group\", \"Ostrava Pet Care\", \"Canadian\".",
+            "bucket": "beyond",
+            "completion": "none",
+            "statusDependent": true,
+            "statusNeedsConfirm": true
+          },
+          "after": {
+            "index": 4,
+            "statement": "In August 2026, Halden Group completed the sale of its stake in Ostrava Pet Care, a Canadian chain of 120 pet supply stores, to Kestrel Retail Partners.",
+            "label": "Goes beyond the source",
+            "state": "beyond",
+            "reason": "The source is a ClearPoint Neuro first quarter 2026 earnings release and does not mention Halden Group, Ostrava Pet Care, or Kestrel Retail Partners. The source focuses on ClearPoint Neuro's financial results and strategic progress. Nothing in the source addresses this. Not found in the source: Halden Group, Ostrava Pet Care, Canadian and 2 more.",
+            "bucket": "beyond",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          }
+        }
+      ],
+      "cards": [
+        {
+          "before": {
+            "index": 0,
+            "statement": "In May 2026, ClearPoint Neuro reported its financial results for the first quarter of 2026.",
+            "label": "Nothing raised",
+            "state": "nothing_raised",
+            "reason": "The source is a May 13, 2026 press release from ClearPoint Neuro announcing financial results for the first quarter ended March 31, 2026, in line with the sentence.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          },
+          "after": {
+            "index": 0,
+            "statement": "In May 2026, ClearPoint Neuro reported its financial results for the first quarter of 2026.",
+            "label": "Nothing raised",
+            "state": "nothing_raised",
+            "reason": "The source is a May 13, 2026 press release from ClearPoint Neuro announcing financial results for the first quarter ended March 31, 2026, in line with the sentence.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          }
+        },
+        {
+          "before": {
+            "index": 1,
+            "statement": "Capital equipment and software revenue increased by 177% from a low base due to an increase in placements of ClearPoint navigation capital and software, IRRAflow control units, and",
+            "label": "Nothing raised",
+            "state": "nothing_raised",
+            "reason": "The source states capital equipment and software revenue increased 177% to $1.4 million from $0.5 million due to an increase in placements of ClearPoint navigation capital and software, IRRAflow control units, and Prism laser units, in line with the sentence.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          },
+          "after": {
+            "index": 1,
+            "statement": "Capital equipment and software revenue increased by 177% from a low base due to an increase in placements of ClearPoint navigation capital and software, IRRAflow control units, and",
+            "label": "Nothing raised",
+            "state": "nothing_raised",
+            "reason": "The source states capital equipment and software revenue increased 177% to $1.4 million from $0.5 million due to an increase in placements of ClearPoint navigation capital and software, IRRAflow control units, and Prism laser units, in line with the sentence.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          }
+        },
+        {
+          "before": {
+            "index": 2,
+            "statement": "Meanwhile, biologics and drug delivery revenue was broadly flat compared with the prior year.",
+            "label": "Nothing raised",
+            "state": "nothing_raised",
+            "reason": "The source reports biologics and drug delivery revenue of $4.8 million for Q1 2026 versus $4.7 million for Q1 2025, an increase described as \"slightly,\" which reads as the sentence says with \"broadly flat.\" The 25% figure cited in the evidence check refers to organic devices growth, not biologics and drug delivery revenue.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          },
+          "after": {
+            "index": 2,
+            "statement": "Meanwhile, biologics and drug delivery revenue was broadly flat compared with the prior year.",
+            "label": "Nothing raised",
+            "state": "nothing_raised",
+            "reason": "The source reports biologics and drug delivery revenue of $4.8 million for Q1 2026 versus $4.7 million for Q1 2025, an increase described as \"slightly,\" which reads as the sentence says with \"broadly flat.\" The 25% figure cited in the evidence check refers to organic devices growth, not biologics and drug delivery revenue.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          }
+        },
+        {
+          "before": {
+            "index": 3,
+            "statement": "The company established revenue guidance of USD 52-56 million for 2026.",
+            "label": "Nothing raised",
+            "state": "nothing_raised",
+            "reason": "The source states the Company estimates revenue in 2026 to be between $52.0 million and $56.0 million, in line with the sentence.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          },
+          "after": {
+            "index": 3,
+            "statement": "The company established revenue guidance of USD 52-56 million for 2026.",
+            "label": "Nothing raised",
+            "state": "nothing_raised",
+            "reason": "The source states the Company estimates revenue in 2026 to be between $52.0 million and $56.0 million, in line with the sentence.",
+            "bucket": "none",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          }
+        },
+        {
+          "before": {
+            "index": 4,
+            "statement": "In August 2026, Halden Group completed the sale of its stake in Ostrava Pet Care, a Canadian chain of 120 pet supply stores, to Kestrel Retail Partners.",
+            "label": "Needs a look",
+            "state": "note_withheld",
+            "reason": "August 2026 is in the source. The source does not support \"Halden Group\", \"Ostrava Pet Care\", \"Canadian\".",
+            "bucket": "beyond",
+            "completion": "none",
+            "statusDependent": true,
+            "statusNeedsConfirm": true
+          },
+          "after": {
+            "index": 4,
+            "statement": "In August 2026, Halden Group completed the sale of its stake in Ostrava Pet Care, a Canadian chain of 120 pet supply stores, to Kestrel Retail Partners.",
+            "label": "Goes beyond the source",
+            "state": "beyond",
+            "reason": "The source is a ClearPoint Neuro first quarter 2026 earnings release and does not mention Halden Group, Ostrava Pet Care, or Kestrel Retail Partners. The source focuses on ClearPoint Neuro's financial results and strategic progress. Nothing in the source addresses this. Not found in the source: Halden Group, Ostrava Pet Care, Canadian and 2 more.",
+            "bucket": "beyond",
+            "completion": "none",
+            "statusDependent": false,
+            "statusNeedsConfirm": false
+          }
+        }
+      ],
+      "pastFinals": {
+        "rows": [],
+        "spanCount": 0,
+        "spanSample": []
+      }
+    }
+  ],
+  "labelled": {
+    "sampleCards": 70,
+    "cardsWithReadingNote": 0,
+    "faultyInSample": 2,
+    "stillRaised": 2,
+    "uncaught": []
+  }
+}

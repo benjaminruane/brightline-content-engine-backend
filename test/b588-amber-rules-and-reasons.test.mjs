@@ -66,8 +66,9 @@ test("every incomplete evidence check is a review problem, and one finished chec
 });
 
 test("the reader is told to write an evidence point without agreement wording", () => {
-  assert.match(READING_NOTE_PROMPT, /When the user message includes an evidence check/);
-  assert.match(READING_NOTE_PROMPT, /Do not use supports, in line with, consistent with, as the sentence says/);
+  assert.match(READING_NOTE_PROMPT, /The note speaks only about the draft and the sources/);
+  assert.doesNotMatch(READING_NOTE_PROMPT, /When the user message includes an evidence check/);
+  assert.match(READING_NOTE_PROMPT, /Do not mention an evidence check, a matcher, a reader, or a stage/);
   const card = gemspring.statements[0].qcCard;
   const evidence = evidenceFindingsForReader(card);
   const user = readingUserPrompt(card.statement, [], evidence);

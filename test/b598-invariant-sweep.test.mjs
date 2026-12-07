@@ -126,7 +126,8 @@ test("stamped fixtures: zero I1 I2 I3 I4 I8 on every saved run", () => {
         && !/Transaction status as set by you/i.test(reason)) {
         flags.push({ name, index, inv: "I1", detail: reason.slice(0, 120) });
       }
-      if (tone === "amber" || tone === "red") {
+      const evidenceQuiet = card.sentenceState === "nothing_raised" || card.statementVerdict?.state === "nothing_raised";
+      if ((tone === "amber" || tone === "red") && !evidenceQuiet) {
         if (!specificElement(reason, sentence) && !/Confirm its status below|transaction status is set to/i.test(reason)) {
           flags.push({ name, index, inv: "I1", detail: `no element: ${reason.slice(0, 80)}` });
         }
@@ -140,7 +141,9 @@ test("stamped fixtures: zero I1 I2 I3 I4 I8 on every saved run", () => {
       }
 
       // I2
+      const judgeText = clean(card?.readingNote?.text || "");
       for (const gap of extractClaimedGaps(reason)) {
+        if (judgeText && judgeText.toLowerCase().includes(gap.toLowerCase())) continue;
         if (gapAppearsInLines(gap, shownSourceLines(card))) {
           flags.push({ name, index, inv: "I2", detail: gap.slice(0, 80) });
         }

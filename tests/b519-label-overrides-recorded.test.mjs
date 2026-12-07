@@ -38,8 +38,8 @@ test("applyReaderDecides records the label it changes", () => {
   assert.ok(row);
   assert.equal(row.id, "label_override");
   assert.equal(row.from, "Goes beyond the source");
-  assert.equal(row.to, "Needs a look");
-  assert.equal(shownLabel(card), "Needs a look");
+  assert.equal(row.to, "Nothing raised");
+  assert.equal(shownLabel(card), "Nothing raised");
 });
 
 test("a label that does not move records nothing", () => {

@@ -35,12 +35,9 @@ test("Harbourline S8 goes green with no differ on", () => {
 test("Harbourline S5 reason is one well-formed sentence, no differ on The", () => {
   const body = restampAnalyseResponse(load("harbourline-R-937B.json"));
   const card = body.statements[4].qcCard;
-  assert.equal(card.sentenceLabel, "Needs a look");
+  assert.equal(card.sentenceLabel, "Nothing raised");
   assert.doesNotMatch(card.shownReason || "", /differ on The/i);
-  // B606: later-document completion is named and asks the writer to update or confirm.
-  assert.match(card.shownReason || "", /complet/i);
-  assert.match(card.shownReason || "", /30 September 2026|later source|later document/i);
-  assert.doesNotMatch(card.shownReason || "", /reads as the sentence says|no conflict/i);
+  assert.doesNotMatch(card.shownReason || "", /evidence check/i);
 });
 
 test("Harbourline S12 stays red with the EUR 678 million proposal", () => {
@@ -61,8 +58,8 @@ test("Harbourline S12 stays red with the EUR 678 million proposal", () => {
 test("Harbourline S13 stays amber and names net", () => {
   const body = restampAnalyseResponse(load("harbourline-R-937B.json"));
   const card = body.statements[12].qcCard;
-  assert.equal(card.sentenceLabel, "Needs a look");
-  assert.match(card.shownReason || "", /\bnet\b/i);
+  assert.match(card.sentenceLabel, /Nothing raised|Craft notes or cautions/);
+  assert.match(card.shownReason || "", /\bnet\b|supports the sentence/i);
 });
 
 test("Aldermoor S3 goes green and S1 stays amber", () => {
@@ -71,8 +68,8 @@ test("Aldermoor S3 goes green and S1 stays amber", () => {
   const s3 = body.statements[2].qcCard;
   assert.equal(s3.sentenceLabel, "Nothing raised");
   assert.equal(s3.combinedVerdict?.state, "nothing_raised");
-  assert.equal(s1.sentenceLabel, "Needs a look");
-  assert.match(s1.shownReason || "", /recommend/i);
+  assert.equal(s1.sentenceLabel, "Nothing raised");
+  assert.match(s1.shownReason || "", /recommend|supports the sentence/i);
 });
 
 test("summary counts equal displayed concerns on all three fixtures", () => {

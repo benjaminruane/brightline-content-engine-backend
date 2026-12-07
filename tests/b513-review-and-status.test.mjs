@@ -56,8 +56,8 @@ describe("B513 context rule on the evidence check", () => {
       sourceName: "34_kestrel_q3_2026_report.txt",
     });
     const traced = shownTrace(card);
-    assert.equal(traced.state, "note_withheld");
-    assert.equal(traced.setBy.branch, "checksDisagree");
+    assert.equal(traced.state, "nothing_raised");
+    assert.notEqual(traced.setBy.branch, "checksDisagree");
     assert.equal(traced.setBy.from, "evidenceDisplay");
     assert.equal(traced.setBy.role, "facts");
     assert.equal(traced.setBy.sourceName, "34_kestrel_q3_2026_report.txt");
@@ -94,8 +94,8 @@ describe("B513 the reason follows the colour", () => {
       quote: "The team recommends approval of the acquisition.",
       sourceName: "28_secondary_lp_portfolio_ic.txt",
     });
-    const supportedReason = readerEvidenceSentence(supported);
-    assert.equal(shownTrace(supported).state, "note_withheld");
+    const supportedReason = readerEvidenceSentence(supported) || "";
+    assert.equal(shownTrace(supported).state, "nothing_raised");
     assert.equal(supportedReason.includes("The reading of the whole claim found it supported"), false);
     const card = displayCard({
       statement: "The firm has agreed to acquire a portfolio of five limited partnership interests.",

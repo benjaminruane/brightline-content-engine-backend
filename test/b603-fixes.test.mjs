@@ -59,7 +59,7 @@ test("F64 Shopify S1 Completed names both dates; B617 keeps status buttons when 
   const out = gate(load("fixtures/b603/shopify.json"), { dealStatus: "Completed" });
   const s1 = out.statements[0].qcCard;
   assert.equal(s1.sentenceState, "conflicts");
-  assert.match(s1.shownReason, /memo is dated 12 October 2010/i);
+  assert.match(s1.shownReason, /memo is dated (?:12 October 2010|October 12, 2010)/i);
   assert.match(s1.shownReason, /November 2026/);
   // B617: status-recommend/date cards keep the selector on red.
   // Pure Completed-with-date fixtures may still hide when no status ask remains.

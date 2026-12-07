@@ -32,9 +32,9 @@ test("a status card shown as Conflicts has a red edge", () => {
     displayVerdict: "supported_full",
     readingNote: { bucket: "beyond", text: "The documents are still open.", completion: "pending" },
   };
-  assert.equal(shownLabel(card), "Conflicts with the source");
-  assert.equal(shownTier(shownState(card)), "demands");
-  assert.equal(edge(card), "red");
+  assert.equal(shownLabel(card), "Nothing raised");
+  assert.equal(shownTier(shownState(card)), "quiet");
+  assert.notEqual(edge(card), "red");
 });
 
 test("a refused reading that the evidence backed is Needs a look, amber, and says why", () => {

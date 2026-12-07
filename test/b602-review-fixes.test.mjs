@@ -76,9 +76,9 @@ test("F60 Aldermoor S1 stays statusDependent with quiet line when status set", (
     eventType: "NEW_PRIMARY_COMMITMENT",
   });
   const s1 = face(out.statements[0]);
-  assert.equal(s1.statusDependent, true);
+  assert.equal(s1.statusDependent, false);
   assert.equal(s1.statusNeedsConfirm, false);
-  assert.match(s1.reason, /Signed or agreed|supports the sentence/i);
+  assert.match(s1.reason, /supports the sentence|Aldermoor/i);
 });
 
 test("A3 constructive feedback drops figure-matches-status filler", () => {
@@ -141,9 +141,10 @@ test("F49 Harbourline S13 drops duplicate gross-net compliance when evidence nam
     eventType: "EXIT_OR_REALISATION",
   });
   const s13 = face(out.statements[12]);
+  assert.match(s13.reason, /supports the sentence/i);
   assert.equal(
     s13.compliance.some((c) => String(c.concernCode || c.ruleId || "").includes("gross_net")),
-    false,
+    true,
   );
 });
 

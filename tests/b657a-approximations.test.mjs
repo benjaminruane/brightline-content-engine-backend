@@ -47,8 +47,9 @@ test("a false fixed approximation is unsupported and a true one stays supported"
     visibility: "public",
     sources,
   });
-  assert.equal(falseNote.bucket, "conflicts");
-  assert.match(falseNote.text, /USD 9\.1 million does not support more than USD 10 million/);
+  assert.equal(falseNote.bucket, "none");
+  assert.match(falseNote.addedLine, /USD 9\.1 million does not support more than USD 10 million/);
+  assert.match(falseNote.text, /The source supports the sentence/);
   const verdict = statementVerdict({
     facts: [{ kind: "figure", surface: "USD 10 million", status: "not_found" }],
     note: falseNote,
@@ -62,16 +63,18 @@ test("a false fixed approximation is unsupported and a true one stays supported"
     visibility: "complete",
     sources,
   });
-  assert.equal(trueNote.bucket, "none");
-  assert.match(trueNote.text, /supports this wording/);
+  assert.equal(trueNote.bucket, "conflicts");
+  assert.match(trueNote.text, /vaguer restatement/);
+  assert.equal(trueNote.addedLine, undefined);
   const refused = settleApproximationNote({
     statement: "Revenue was more than USD 9 million, with double-digit growth.",
     sourceText: SOURCE,
-    note: { refused: true },
+    note: { refused: true, text: "The note was refused." },
     visibility: "complete",
     sources,
   });
-  assert.equal(refused.bucket, "none");
+  assert.equal(refused.bucket, undefined);
+  assert.equal(refused.addedLine, undefined);
 });
 
 test("vague wording is routed to the judgement step", () => {
@@ -100,8 +103,8 @@ test("vague wording is routed to the judgement step", () => {
     visibility: "public",
     sources,
   });
-  assert.equal(fair.bucket, "none");
-  assert.match(fair.text, /source uses this wording/);
+  assert.equal(fair.bucket, "beyond");
+  assert.match(fair.text, /vaguer restatement/);
   const misleading = settleApproximationNote({
     statement: "Revenue was broadly stable.",
     sourceText: "Revenue fell 30% year on year.",

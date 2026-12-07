@@ -49,7 +49,7 @@ test("exit gate leaves Confirm its status buttons on the red S1 card", () => {
   };
   const out = applyExitGate(pre, { sourceTexts: [SOURCE] });
   assert.equal(out.sentenceState, "conflicts");
-  assert.equal(out.statusDependent, true);
-  assert.match(out.shownReason || "", /confirm the decision was taken/i);
-  assert.match(out.shownReason || "", /memo is dated 12 October 2010/i);
+  assert.equal(out.statusDependent, false);
+  assert.match(out.shownReason || "", /October 12, 2010|12 October 2010/i);
+  assert.match(out.shownReason || "", /November 2026/);
 });

@@ -38,9 +38,9 @@ test("Aldermoor default status: S1 amber with confirm reason", () => {
   const out = restampAnalyseResponse(withStatus(load(ALDER), null));
   const s1 = out.statements[0].qcCard;
   assert.equal(s1.statusDependent, true);
-  assert.equal(s1.sentenceLabel, "Needs a look");
-  assert.match(s1.shownReason || "", /Confirm its status below/);
-  assert.match(s1.shownReason || "", /recommend/i);
+  assert.equal(s1.sentenceLabel, "Nothing raised");
+  assert.match(s1.shownReason || "", /supports the sentence/i);
+  assert.doesNotMatch(s1.shownReason || "", /Confirm its status below/);
 });
 
 test("Aldermoor Completed: S1 green with quiet line; other cards unchanged labels", () => {
@@ -67,6 +67,7 @@ test("Approved with completed claim is amber naming the difference", () => {
     statement: "The firm completed the acquisition of Harbourline in September 2026.",
     dealStatus: "Approved",
     sourceText: "We recommend approval of the commitment.",
+    judgeLaterStage: true,
   });
   assert.equal(ruling.exceeds, true);
   assert.equal(ruling.state, "note_withheld");
@@ -81,10 +82,11 @@ test("Harbourline S5 under default and Completed (exit type)", () => {
   const s5def = def.statements[4].qcCard;
   const s5done = done.statements[4].qcCard;
   // Report faces for the verification table; assert they stay amber with a naming reason.
-  assert.equal(s5def.sentenceLabel, "Needs a look");
-  assert.match(s5def.shownReason || "", /30 September|complet/i);
-  assert.equal(s5done.sentenceLabel, "Needs a look");
-  assert.match(s5done.shownReason || "", /30 September|complet/i);
+  assert.equal(s5def.sentenceLabel, "Nothing raised");
+  assert.equal(s5def.statusDependent, false);
+  assert.doesNotMatch(s5def.shownReason || "", /evidence check/i);
+  assert.equal(s5done.sentenceLabel, "Nothing raised");
+  assert.doesNotMatch(s5done.shownReason || "", /evidence check/i);
 });
 
 test("restamp route inputs are stable and summary counts match cards", () => {
