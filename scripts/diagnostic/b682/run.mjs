@@ -869,8 +869,7 @@ async function main() {
   const done = new Set((doc.fixtures || []).filter((row) => row?.ok).map((row) => pad(row.fixtureId)));
   const priorSpend = doc.spend || null;
   rt.resetLlmSpend();
-  const remainingRoom = Math.max(0.5, CEILING - (priorSpend?.costUsd || 0));
-  rt.armSpendCap(remainingRoom);
+  rt.armSpendCap(CEILING);
   rt.beginCacheRun();
   const sessionStarted = Date.now();
 
