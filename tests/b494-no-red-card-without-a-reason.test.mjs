@@ -25,14 +25,13 @@ function partial(bucket) {
   };
 }
 
-test("24:6 shape is Needs a look, not Nothing raised", () => {
+test("24:6 empty supporting judge stays Nothing raised after B679", () => {
   const card = partial("none");
   assert.equal(shownState(card), "nothing_raised");
   assert.equal(shownLabel(card), "Nothing raised");
   assert.equal(shownTier(shownState(card)), "quiet");
-  // Legacy fixture has no stampAuthority; FE still re-derives to Needs a look.
-  // A B596-stamped card would follow sentenceState after restamp.
-  assert.equal(statementVerdictState(card), "note_withheld");
+  // B680. Frontend readerDecidesQuietDisplay matches B679.
+  assert.equal(statementVerdictState(card), "nothing_raised");
 });
 
 test("a conflict or a beyond note on the unrecorded line stays raised", () => {
