@@ -25,12 +25,12 @@ function partial(bucket) {
   };
 }
 
-test("24:6 empty supporting judge stays Nothing raised after B679", () => {
+test("24:6 empty supporting judge is Needs a look", () => {
   const card = partial("none");
-  assert.equal(shownState(card), "nothing_raised");
-  assert.equal(shownLabel(card), "Nothing raised");
-  assert.equal(shownTier(shownState(card)), "quiet");
-  // B680. Frontend readerDecidesQuietDisplay matches B679.
+  assert.equal(shownState(card), "note_withheld");
+  assert.equal(shownLabel(card), "Needs a look");
+  assert.equal(shownTier(shownState(card)), "light");
+  // The screen copy of this rule is still the B679 green. This spec does not change it.
   assert.equal(statementVerdictState(card), "nothing_raised");
 });
 

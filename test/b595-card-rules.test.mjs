@@ -58,14 +58,14 @@ function cardFrom(runName, index) {
   };
 }
 
-test("Rule B: R12 S2 and R16 S3 go green; R10 S8 stays amber", () => {
+test("Rule B: an unexplained partial is Needs a look; R10 S8 stays as stored", () => {
   const r12 = cardFrom("R12-aldermoor-generated", 1);
   assert.equal(checksDisagreeGoesGreen(r12), true);
-  assert.equal(shownLabel(r12), "Nothing raised");
+  assert.equal(shownLabel(r12), "Needs a look");
 
   const r16 = cardFrom("R16-clearpoint-traps", 2);
   assert.equal(checksDisagreeGoesGreen(r16), true);
-  assert.equal(shownLabel(r16), "Nothing raised");
+  assert.equal(shownLabel(r16), "Needs a look");
 
   const r10 = cardFrom("R10-harbourline", 7);
   assert.equal(checksDisagreeGoesGreen(r10), false);

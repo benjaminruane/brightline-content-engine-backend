@@ -46,7 +46,8 @@ test("A1 an accepted supporting note keeps the judge's green", () => {
   assert.equal(/serves enterprises/.test(reason), false);
   assert.equal(reason.includes("\u2014"), false);
   const partial = shownTrace(view({ displayVerdict: "supported_partial" }));
-  assert.equal(partial.state, "nothing_raised");
+  assert.equal(partial.state, "note_withheld");
+  assert.equal(partial.setBy.branch, "b519Amber");
   assert.equal(partial.setBy.note, "readingNote");
 });
 

@@ -22,8 +22,8 @@ function unrecorded(bucket) {
 test("an unrecorded partial is not Nothing raised", () => {
   for (const bucket of ["wording", "none"]) {
     const card = unrecorded(bucket);
-    assert.equal(shownLabel(card), "Nothing raised", bucket);
-    assert.equal(shownState(card), "nothing_raised", bucket);
+    assert.equal(shownLabel(card), "Needs a look", bucket);
+    assert.equal(shownState(card), "note_withheld", bucket);
   }
 });
 
