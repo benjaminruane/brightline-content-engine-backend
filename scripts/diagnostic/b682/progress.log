@@ -1,0 +1,33 @@
+2026-12-07T12:40:00.136Z STAMP 6ceab9e3db509787. Cache on. Disk /Users/benjaminruane/CE DEV (local)/GitHub/brightline-content-engine-backend/scripts/diagnostic/.llm-cache.json.
+2026-12-07T12:41:13.778Z F19 cards=14 wallMs=73585 route=0.8069 list=1.5005 calls=95 delta=0.8069
+2026-12-07T12:42:25.480Z clean-text cards=10 wallMs=71701 route=1.6080 list=3.2041 delta=0.8011
+2026-12-07T12:42:25.481Z ESTIMATE sample cards=14 perCard route=0.0576 list=0.1072 projected route=17.4007 list=32.5713 decision=17.4007 cacheHitRate=0.0%
+2026-12-07T12:42:25.482Z BATCHES 4 for 23 fixtures. Batch cap route USD 4.5.
+2026-12-07T12:42:25.482Z BATCH 01,02,03,04,05,06,07 expected route=4.01 list=7.15 running route=1.61 list=3.20
+2026-12-07T12:43:36.766Z F01 cards=12 wallMs=71283 route=2.4469 list=4.8239 calls=245 delta=0.8389
+2026-12-07T12:44:25.838Z F02 cards=9 wallMs=49071 route=2.9183 list=5.6008 calls=300 delta=0.4714
+2026-12-07T12:45:14.124Z F03 cards=9 wallMs=48285 route=3.3735 list=6.4311 calls=360 delta=0.4552
+2026-12-07T12:46:48.186Z F04 cards=21 wallMs=94060 route=4.2921 list=8.1749 calls=485 delta=0.9186
+2026-12-07T12:47:39.130Z F05 cards=8 wallMs=50942 route=4.6927 list=8.8712 calls=535 delta=0.4006
+2026-12-07T12:48:47.681Z F06 cards=12 wallMs=68549 route=5.3696 list=10.0575 calls=617 delta=0.6770
+2026-12-07T12:49:32.760Z F07 cards=7 wallMs=45078 route=5.7187 list=10.6588 calls=662 delta=0.3491
+2026-12-07T12:49:32.762Z BATCH 08,09,10,11,12,13,14 expected route=4.32 list=8.23 running route=5.72 list=10.66
+2026-12-07T12:51:25.406Z F08 cards=18 wallMs=112643 route=6.6540 list=12.5475 calls=772 delta=0.9352
+2026-12-07T12:52:46.238Z F09 cards=15 wallMs=80829 route=7.4304 list=13.9935 calls=870 delta=0.7765
+2026-12-07T12:53:24.000Z F10 cards=7 wallMs=37761 route=7.7695 list=14.5874 calls=916 delta=0.3391
+2026-12-07T12:54:35.414Z F11 cards=14 wallMs=71413 route=8.5334 list=16.0114 calls=1009 delta=0.7639
+2026-12-07T12:55:30.247Z F12 cards=10 wallMs=54832 route=8.9974 list=16.7922 calls=1072 delta=0.4640
+2026-12-07T12:56:54.168Z F13 cards=16 wallMs=83920 route=9.7799 list=18.3329 calls=1170 delta=0.7825
+2026-12-07T12:57:54.046Z F14 cards=13 wallMs=59876 route=10.3820 list=19.4404 calls=1252 delta=0.6021
+2026-12-07T12:57:54.046Z BATCH 15,16,17 expected route=4.42 list=7.88 running route=10.38 list=19.44
+2026-12-07T13:00:19.349Z F15 cards=33 wallMs=145302 route=12.4554 list=24.3884 calls=1426 delta=2.0734
+2026-12-07T13:01:31.521Z F16 cards=13 wallMs=72171 route=13.1397 list=25.6828 calls=1518 delta=0.6843
+2026-12-07T13:02:36.087Z F17 cards=11 wallMs=64565 route=13.7402 list=26.8501 calls=1590 delta=0.6005
+2026-12-07T13:02:36.088Z BATCH 18,20,22,23,24,25 expected route=2.25 list=4.50 running route=13.74 list=26.85
+2026-12-07T13:03:53.850Z F18 cards=10 wallMs=77761 route=14.4339 list=28.0735 calls=1683 delta=0.6937
+2026-12-07T13:04:42.821Z F20 cards=9 wallMs=48969 route=14.8893 list=28.8492 calls=1747 delta=0.4554
+2026-12-07T13:05:16.713Z F22 cards=5 wallMs=33890 route=15.1624 list=29.2803 calls=1784 delta=0.2731
+2026-12-07T13:05:56.841Z F23 cards=5 wallMs=40126 route=15.4491 list=29.7733 calls=1825 delta=0.2867
+2026-12-07T13:06:38.643Z F24 cards=7 wallMs=41799 route=15.8676 list=30.4686 calls=1881 delta=0.4184
+2026-12-07T13:07:59.499Z F25 cards=10 wallMs=80854 route=16.4692 list=31.6214 calls=1962 delta=0.6017
+2026-12-07T13:08:01.282Z DONE cards=288 route=16.4692 list=31.6214 catch=11/13 groupA=11/11
