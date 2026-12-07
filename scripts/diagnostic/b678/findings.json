@@ -1,0 +1,2773 @@
+{
+  "spec": "B678",
+  "database": "preview",
+  "modelCalls": 0,
+  "tokenUse": {
+    "input": 0,
+    "output": 0
+  },
+  "elapsedMs": 5479,
+  "reviews": [
+    {
+      "ref": "R-6C86",
+      "reviewId": "b9910825-dd68-4244-9114-9fd4236906b7",
+      "updatedAt": "2026-12-07T09:40:47.241Z",
+      "textName": "",
+      "scenario": "FUND_REVALUATION",
+      "dealStatus": "As the source states",
+      "cardCount": 4,
+      "cards": [
+        {
+          "index": 0,
+          "id": "0",
+          "statement": "In the second quarter of 2026, Harrow Peak Growth Fund II's net asset value rose 6.2% to EUR 412 million, reflecting valuation uplifts at Calder Systems and Meridal Foods.",
+          "judge": {
+            "bucket": "none",
+            "note": "The source states NAV rose 6.2% in the quarter to EUR 412 million, driven by valuation uplifts at Calder Systems and Meridal Foods, in line with the sentence.",
+            "missing": false,
+            "unknownBucket": false,
+            "refused": false,
+            "statementPeriod": "Q2 2026",
+            "sourcePeriod": "Q2 2026",
+            "periodMismatch": false,
+            "sourceStance": ""
+          },
+          "evidence": [
+            {
+              "classification": "confirmed",
+              "explanation": "The source confirms the net asset value increase of 6.2% to EUR 412 million in the second quarter of 2026, driven by valuation uplifts at Calder Systems and Meridal Foods, matching the sentence."
+            }
+          ],
+          "final": {
+            "label": "Nothing raised",
+            "evidenceLabel": "Nothing raised",
+            "state": "nothing_raised",
+            "colour": "green",
+            "tier": "quiet",
+            "reason": "The source states NAV rose 6.2% in the quarter to EUR 412 million, driven by valuation uplifts at Calder Systems and Meridal Foods, in line with the sentence.",
+            "setBy": {
+              "branch": "statementVerdict"
+            }
+          },
+          "carriedFromFinal": null,
+          "primaryExcerpt": "Net asset value rose 6.2% in the quarter to EUR 412 million, driven by valuation uplifts at Calder Systems and Meridal Foods.",
+          "facts": [
+            {
+              "kind": "date",
+              "surface": "second quarter of 2026",
+              "status": "matched"
+            },
+            {
+              "kind": "name",
+              "surface": "Harrow Peak Growth Fund II",
+              "status": "matched"
+            },
+            {
+              "kind": "figure",
+              "surface": "6.2%",
+              "status": "matched"
+            },
+            {
+              "kind": "figure",
+              "surface": "EUR 412 million",
+              "status": "matched"
+            },
+            {
+              "kind": "name",
+              "surface": "Calder Systems",
+              "status": "matched"
+            },
+            {
+              "kind": "name",
+              "surface": "Meridal Foods",
+              "status": "matched"
+            }
+          ],
+          "differsFromJudge": false,
+          "reasonIsJudgeNote": true,
+          "replay": {
+            "label": "Nothing raised",
+            "colour": "green",
+            "state": "nothing_raised",
+            "reason": "The source states NAV rose 6.2% in the quarter to EUR 412 million, driven by valuation uplifts at Calder Systems and Meridal Foods, in line with the sentence."
+          },
+          "checks": {
+            "approximationFailures": [],
+            "sourcePatterns": [],
+            "claimPatterns": [],
+            "status": {
+              "statusDependent": false,
+              "claimedStatus": "",
+              "sourceStatus": "",
+              "state": "",
+              "reason": "",
+              "needsConfirm": false,
+              "factConflict": false
+            },
+            "attribution": {
+              "ok": true,
+              "missing": [],
+              "reason": "",
+              "state": ""
+            },
+            "matcherGaps": [],
+            "composedGapReason": ""
+          }
+        },
+        {
+          "index": 1,
+          "id": "1",
+          "statement": "The fund completed two new investments, in Tessaro Logistics and Brightwell Dental, and paid EUR 18 million in distributions to investors.",
+          "judge": {
+            "bucket": "none",
+            "note": "The source states two new investments were completed in the quarter, Tessaro Logistics and Brightwell Dental, and that EUR 18 million in distributions were paid to investors, which supports the sentence.",
+            "missing": false,
+            "unknownBucket": false,
+            "refused": false,
+            "statementPeriod": "Q2 2026",
+            "sourcePeriod": "Q2 2026",
+            "periodMismatch": false,
+            "sourceStance": ""
+          },
+          "evidence": [
+            {
+              "classification": "confirmed",
+              "explanation": "The source confirms both the completion of two new investments in Tessaro Logistics and Brightwell Dental, and the payment of EUR 18 million in distributions to investors."
+            }
+          ],
+          "final": {
+            "label": "Nothing raised",
+            "evidenceLabel": "Nothing raised",
+            "state": "nothing_raised",
+            "colour": "green",
+            "tier": "quiet",
+            "reason": "The source states two new investments were completed in the quarter, Tessaro Logistics and Brightwell Dental, and that EUR 18 million in distributions were paid to investors, which supports the sentence.",
+            "setBy": {
+              "branch": "statementVerdict"
+            }
+          },
+          "carriedFromFinal": null,
+          "primaryExcerpt": "Distributions of EUR 18 million were paid to investors.",
+          "facts": [
+            {
+              "kind": "figure",
+              "surface": "two",
+              "status": "matched"
+            },
+            {
+              "kind": "name",
+              "surface": "Tessaro Logistics",
+              "status": "matched"
+            },
+            {
+              "kind": "name",
+              "surface": "Brightwell Dental",
+              "status": "matched"
+            },
+            {
+              "kind": "figure",
+              "surface": "EUR 18 million",
+              "status": "matched"
+            }
+          ],
+          "differsFromJudge": false,
+          "reasonIsJudgeNote": true,
+          "replay": {
+            "label": "Nothing raised",
+            "colour": "green",
+            "state": "nothing_raised",
+            "reason": "The source states two new investments were completed in the quarter, Tessaro Logistics and Brightwell Dental, and that EUR 18 million in distributions were paid to investors, which supports the sentence."
+          },
+          "checks": {
+            "approximationFailures": [],
+            "sourcePatterns": [],
+            "claimPatterns": [
+              {
+                "name": "completed",
+                "text": "completed"
+              }
+            ],
+            "status": {
+              "statusDependent": false,
+              "claimedStatus": "Completed",
+              "sourceStatus": "",
+              "state": "",
+              "reason": "",
+              "needsConfirm": false,
+              "factConflict": false
+            },
+            "attribution": {
+              "ok": true,
+              "missing": [],
+              "reason": "",
+              "state": ""
+            },
+            "matcherGaps": [],
+            "composedGapReason": ""
+          }
+        },
+        {
+          "index": 2,
+          "id": "2",
+          "statement": "Net IRR since inception stands at 14.1%.",
+          "judge": {
+            "bucket": "none",
+            "note": "The source states net IRR since inception was 14.1%, in line with the sentence.",
+            "missing": false,
+            "unknownBucket": false,
+            "refused": false,
+            "statementPeriod": "since inception as at 30 June 2026",
+            "sourcePeriod": "since inception as at 30 June 2026",
+            "periodMismatch": false,
+            "sourceStance": ""
+          },
+          "evidence": [
+            {
+              "classification": "confirmed",
+              "explanation": "The source states the same net IRR since inception as the sentence."
+            }
+          ],
+          "final": {
+            "label": "Nothing raised",
+            "evidenceLabel": "Nothing raised",
+            "state": "nothing_raised",
+            "colour": "green",
+            "tier": "quiet",
+            "reason": "The source states net IRR since inception was 14.1%, in line with the sentence.",
+            "setBy": {
+              "branch": "statementVerdict"
+            }
+          },
+          "carriedFromFinal": null,
+          "primaryExcerpt": "Net IRR since inception was 14.1%.",
+          "facts": [
+            {
+              "kind": "name",
+              "surface": "IRR",
+              "status": "matched"
+            },
+            {
+              "kind": "figure",
+              "surface": "14.1%",
+              "status": "matched"
+            }
+          ],
+          "differsFromJudge": false,
+          "reasonIsJudgeNote": true,
+          "replay": {
+            "label": "Nothing raised",
+            "colour": "green",
+            "state": "nothing_raised",
+            "reason": "The source states net IRR since inception was 14.1%, in line with the sentence."
+          },
+          "checks": {
+            "approximationFailures": [],
+            "sourcePatterns": [],
+            "claimPatterns": [],
+            "status": {
+              "statusDependent": false,
+              "claimedStatus": "",
+              "sourceStatus": "",
+              "state": "",
+              "reason": "",
+              "needsConfirm": false,
+              "factConflict": false
+            },
+            "attribution": {
+              "ok": true,
+              "missing": [],
+              "reason": "",
+              "state": ""
+            },
+            "matcherGaps": [],
+            "composedGapReason": ""
+          }
+        },
+        {
+          "index": 3,
+          "id": "3",
+          "statement": "During Halden Group's ownership, Ostrava Pet Care doubled its store count and expanded into Sweden.",
+          "judge": {
+            "bucket": "beyond",
+            "note": "The source is a Harrow Peak Growth Fund II quarterly report covering NAV, IRR, new investments in Tessaro Logistics and Brightwell Dental, and distributions. The source does not address Ostrava Pet Care's store count or expansion into Sweden during Halden Group's ownership.",
+            "missing": false,
+            "unknownBucket": false,
+            "refused": false,
+            "statementPeriod": null,
+            "sourcePeriod": null,
+            "periodMismatch": false,
+            "sourceStance": ""
+          },
+          "evidence": [
+            {
+              "classification": "no_support",
+              "explanation": "The source does not address Ostrava Pet Care's store count or expansion into Sweden during Halden Group's ownership."
+            }
+          ],
+          "final": {
+            "label": "Goes beyond the source",
+            "evidenceLabel": "Goes beyond the source",
+            "state": "beyond",
+            "colour": "amber",
+            "tier": "light",
+            "reason": "The source is a Harrow Peak Growth Fund II quarterly report covering NAV, IRR, new investments in Tessaro Logistics and Brightwell Dental, and distributions. The source does not address Ostrava Pet Care's store count or expansion into Sweden during Halden Group's ownership.",
+            "setBy": {
+              "prior": "not_in_source",
+              "branch": "reasonAgrees",
+              "source": "exitGate"
+            }
+          },
+          "carriedFromFinal": null,
+          "primaryExcerpt": "",
+          "facts": [
+            {
+              "kind": "name",
+              "surface": "Halden Group",
+              "status": "not_found"
+            },
+            {
+              "kind": "name",
+              "surface": "Ostrava Pet Care",
+              "status": "not_found"
+            },
+            {
+              "kind": "name",
+              "surface": "Sweden",
+              "status": "not_found"
+            }
+          ],
+          "differsFromJudge": false,
+          "reasonIsJudgeNote": true,
+          "replay": {
+            "label": "Goes beyond the source",
+            "colour": "amber",
+            "state": "beyond",
+            "reason": "The source is a Harrow Peak Growth Fund II quarterly report covering NAV, IRR, new investments in Tessaro Logistics and Brightwell Dental, and distributions. The source does not address Ostrava Pet Care's store count or expansion into Sweden during Halden Group's ownership."
+          },
+          "checks": {
+            "approximationFailures": [],
+            "sourcePatterns": [],
+            "claimPatterns": [],
+            "status": {
+              "statusDependent": false,
+              "claimedStatus": "",
+              "sourceStatus": "",
+              "state": "",
+              "reason": "",
+              "needsConfirm": false,
+              "factConflict": false
+            },
+            "attribution": {
+              "ok": true,
+              "missing": [],
+              "reason": "",
+              "state": ""
+            },
+            "matcherGaps": [
+              "Halden Group",
+              "Ostrava Pet Care",
+              "Sweden"
+            ],
+            "composedGapReason": "The source does not support \"Halden Group\", \"Ostrava Pet Care\", \"Sweden\"."
+          }
+        }
+      ],
+      "counts": {
+        "assessmentBox": {
+          "matched": 11,
+          "total": 15,
+          "sourceCount": 1
+        },
+        "readingHeaderNumbers": "12 of 15 facts matched · 1 to look at",
+        "readingHeaderRecomputed": "12 of 15 facts matched · 1 worth a glance",
+        "backendFactCounts": {
+          "matched": 11,
+          "total": 15
+        },
+        "factMatchDifference": [],
+        "namesAddedByAssessment": [
+          {
+            "index": 3,
+            "names": [
+              "During Halden Group"
+            ]
+          }
+        ]
+      },
+      "readiness": {
+        "stored": "Needs work",
+        "storedReason": "1 claim to reword or support.",
+        "before": {
+          "readiness": "Needs work",
+          "readinessReason": "1 claim to reword or support.",
+          "evidence": {
+            "confirmed": 0,
+            "partial": 0,
+            "beyond": 1,
+            "conflicting": 0,
+            "notSupported": 0,
+            "nothingRaised": 3,
+            "unbadged": 0
+          }
+        },
+        "after": {
+          "readiness": "Needs work",
+          "readinessReason": "1 claim to reword or support.",
+          "evidence": {
+            "confirmed": 3,
+            "partial": 0,
+            "conflicting": 0,
+            "notSupported": 1,
+            "unbadged": 0
+          }
+        }
+      },
+      "draftFingerprint": {
+        "comparable": true,
+        "strictEqual": true,
+        "trimEqual": true,
+        "snapshotLength": 593,
+        "draftLength": 593,
+        "snapshotLeadingWhitespace": 0,
+        "draftLeadingWhitespace": 0,
+        "snapshotTrailingWhitespace": 0,
+        "draftTrailingWhitespace": 0,
+        "firstMismatchAt": null,
+        "snapshotAround": "",
+        "draftAround": ""
+      },
+      "sentenceContainment": [
+        {
+          "index": 0,
+          "inDraft": true,
+          "inSnapshot": true
+        },
+        {
+          "index": 1,
+          "inDraft": true,
+          "inSnapshot": true
+        },
+        {
+          "index": 2,
+          "inDraft": true,
+          "inSnapshot": true
+        },
+        {
+          "index": 3,
+          "inDraft": true,
+          "inSnapshot": true
+        }
+      ],
+      "spans": {
+        "savedSpanCount": 2,
+        "spans": [
+          {
+            "start": 442,
+            "end": 534,
+            "reviewId": "d015fd53-a874-42d4-ab0a-d345936acb18",
+            "versionId": "assess_v_1796459675938_ff751485839618",
+            "shortForm": "Ostrava Pet Care reporting commentary (Final, 5 December 2026)",
+            "origin": "inserted",
+            "slice": "During Halden Group's ownership, Ostrava Pet Care doubled its store count and expanded into "
+          },
+          {
+            "start": 540,
+            "end": 593,
+            "reviewId": "d015fd53-a874-42d4-ab0a-d345936acb18",
+            "versionId": "assess_v_1796459675938_ff751485839618",
+            "shortForm": "Ostrava Pet Care reporting commentary (Final, 5 December 2026)",
+            "origin": "inserted",
+            "slice": ". We thank the management team for their partnership."
+          }
+        ],
+        "versionSpans": [
+          {
+            "id": "assess_v_1796459462026_53308f1109e5c",
+            "label": "Edited",
+            "spanCount": 0,
+            "textLength": 441
+          },
+          {
+            "id": "assess_v_1796636442539_3ee09cf62fe5f",
+            "label": "Edited",
+            "spanCount": 2,
+            "textLength": 593
+          }
+        ],
+        "analysisMetaReuseKeys": []
+      },
+      "reviewSpans": [
+        {
+          "start": 442,
+          "end": 534,
+          "reviewId": "d015fd53-a874-42d4-ab0a-d345936acb18",
+          "versionId": "assess_v_1796459675938_ff751485839618",
+          "shortForm": "Ostrava Pet Care reporting commentary (Final, 5 December 2026)",
+          "origin": "inserted",
+          "slice": "During Halden Group's ownership, Ostrava Pet Care doubled its store count and expanded into "
+        },
+        {
+          "start": 540,
+          "end": 593,
+          "reviewId": "d015fd53-a874-42d4-ab0a-d345936acb18",
+          "versionId": "assess_v_1796459675938_ff751485839618",
+          "shortForm": "Ostrava Pet Care reporting commentary (Final, 5 December 2026)",
+          "origin": "inserted",
+          "slice": ". We thank the management team for their partnership."
+        }
+      ],
+      "spanCheck": {
+        "requestSpansStored": false,
+        "savedSpans": 2,
+        "note": "The analyse request body is not stored on the review. Saved spans are the autosave copy."
+      },
+      "spend": {
+        "calls": 20,
+        "inputTokens": 52995,
+        "outputTokens": 2643,
+        "costUsd": 0.1659735
+      }
+    },
+    {
+      "ref": "R-CA10",
+      "reviewId": "4ba6cb45-e347-4412-a76e-7c5e5ce87250",
+      "updatedAt": "2026-12-07T10:04:54.054Z",
+      "textName": "",
+      "scenario": "OTHER_UPDATE",
+      "dealStatus": "As the source states",
+      "cardCount": 10,
+      "cards": [
+        {
+          "index": 0,
+          "id": "0",
+          "statement": "In May 2026, ClearPoint Neuro reported its financial results for the first quarter of 2026.",
+          "judge": {
+            "bucket": "none",
+            "note": "The source is a May 13, 2026 press release from ClearPoint Neuro announcing financial results for the first quarter ended March 31, 2026, which reads as the sentence says.",
+            "missing": false,
+            "unknownBucket": false,
+            "refused": false,
+            "statementPeriod": "Q1 2026",
+            "sourcePeriod": "Q1 2026",
+            "periodMismatch": false,
+            "sourceStance": ""
+          },
+          "evidence": [
+            {
+              "classification": "confirmed",
+              "explanation": "The source confirms that ClearPoint Neuro reported its financial results for the first quarter of 2026 in May 2026."
+            }
+          ],
+          "final": {
+            "label": "Nothing raised",
+            "evidenceLabel": "Nothing raised",
+            "state": "nothing_raised",
+            "colour": "green",
+            "tier": "quiet",
+            "reason": "The source is a May 13, 2026 press release from ClearPoint Neuro announcing financial results for the first quarter ended March 31, 2026, which reads as the sentence says.",
+            "setBy": {
+              "branch": "statementVerdict"
+            }
+          },
+          "carriedFromFinal": null,
+          "primaryExcerpt": ", May 13, 2026 (Newswire.",
+          "facts": [
+            {
+              "kind": "date",
+              "surface": "May 2026",
+              "status": "matched"
+            },
+            {
+              "kind": "name",
+              "surface": "ClearPoint Neuro",
+              "status": "matched"
+            },
+            {
+              "kind": "date",
+              "surface": "first quarter of 2026",
+              "status": "matched"
+            }
+          ],
+          "differsFromJudge": false,
+          "reasonIsJudgeNote": true,
+          "replay": {
+            "label": "Nothing raised",
+            "colour": "green",
+            "state": "nothing_raised",
+            "reason": "The source is a May 13, 2026 press release from ClearPoint Neuro announcing financial results for the first quarter ended March 31, 2026, which reads as the sentence says."
+          },
+          "checks": {
+            "approximationFailures": [],
+            "sourcePatterns": [
+              {
+                "name": "subject to",
+                "text": "subject to",
+                "context": "nagement's current expectations and are subject to the risks inherent in the business, whi"
+              }
+            ],
+            "claimPatterns": [],
+            "status": {
+              "statusDependent": false,
+              "claimedStatus": "",
+              "sourceStatus": "",
+              "state": "",
+              "reason": "",
+              "needsConfirm": false,
+              "factConflict": false
+            },
+            "attribution": {
+              "ok": true,
+              "missing": [],
+              "reason": "",
+              "state": ""
+            },
+            "matcherGaps": [],
+            "composedGapReason": ""
+          }
+        },
+        {
+          "index": 1,
+          "id": "1",
+          "statement": "The company delivered 43% year-on-year growth in revenue to USD 12.1 million, driven by an expansion of the activated installed base to more than 175 global centers and ongoing integration of the recently-acquired IRRAflow product portfolio.",
+          "judge": {
+            "bucket": "conflicts",
+            "note": "25% does not support more than 175.",
+            "missing": false,
+            "unknownBucket": false,
+            "refused": false,
+            "statementPeriod": "Q1 2026",
+            "sourcePeriod": "Q1 2026",
+            "periodMismatch": false,
+            "sourceStance": ""
+          },
+          "evidence": [
+            {
+              "classification": "partially_confirmed",
+              "explanation": "The source confirms the 43% growth in revenue to USD 12.1 million and mentions the expansion to over 175 global centers and integration of IRRAflow. However, it does not explicitly state that these factors drove the revenue growth, making the statement partially_confirmed."
+            }
+          ],
+          "final": {
+            "label": "Conflicts with the source",
+            "evidenceLabel": "Conflicts with the source",
+            "state": "conflicts",
+            "colour": "red",
+            "tier": "demands",
+            "reason": "25% does not support more than 175.",
+            "setBy": {
+              "branch": "statementVerdict"
+            }
+          },
+          "carriedFromFinal": null,
+          "primaryExcerpt": "The activated installed base across all ClearPoint technology including IRRAflow systems now includes over 175 global centers;",
+          "facts": [
+            {
+              "kind": "name",
+              "surface": "The",
+              "status": "matched"
+            },
+            {
+              "kind": "figure",
+              "surface": "43%",
+              "status": "matched"
+            },
+            {
+              "kind": "figure",
+              "surface": "USD 12.1 million",
+              "status": "matched"
+            },
+            {
+              "kind": "figure",
+              "surface": "175",
+              "status": "not_found"
+            },
+            {
+              "kind": "name",
+              "surface": "IRRAflow",
+              "status": "matched"
+            }
+          ],
+          "differsFromJudge": false,
+          "reasonIsJudgeNote": true,
+          "replay": {
+            "label": "Conflicts with the source",
+            "colour": "red",
+            "state": "conflicts",
+            "reason": "25% does not support more than 175."
+          },
+          "checks": {
+            "approximationFailures": [
+              {
+                "surface": "175",
+                "reason": "25% does not support more than 175."
+              }
+            ],
+            "sourcePatterns": [
+              {
+                "name": "subject to",
+                "text": "subject to",
+                "context": "nagement's current expectations and are subject to the risks inherent in the business, whi"
+              }
+            ],
+            "claimPatterns": [],
+            "status": {
+              "statusDependent": false,
+              "claimedStatus": "",
+              "sourceStatus": "",
+              "state": "",
+              "reason": "",
+              "needsConfirm": false,
+              "factConflict": false
+            },
+            "attribution": {
+              "ok": false,
+              "missing": [
+                "ongoing integration of the recently-acquired IRRAflow product portfolio"
+              ],
+              "reason": "The sentence says the claim is driven by ongoing integration of the recently-acquired IRRAflow product portfolio, which the source does not support. The source gives \"driven by IRRAflow sales and 3\".",
+              "state": "beyond"
+            },
+            "matcherGaps": [
+              "these factors drove the revenue growth, making the statement partially_confirmed",
+              "175"
+            ],
+            "composedGapReason": "The, 43%, USD 12.1 million are in the source. The source does not support \"175\", \"these factors drove the revenue growth, making the statement partially_confirmed\"."
+          }
+        },
+        {
+          "index": 2,
+          "id": "2",
+          "statement": "Organic growth amounted to 16% year on year (25% for devices), while the gross margin expanded to 64% over the period on account of lower allowances for excess and obsolete inventory.",
+          "judge": {
+            "bucket": "none",
+            "note": "The source reports 16% year-over-year total organic growth, 25% organic growth in devices (stated in the headline and CEO commentary), and gross margin expansion to 64% primarily due to lower excess and obsolete inventory, in line with the sentence. The evidence check is incorrect in saying the source does not confirm 25% organic growth for devices; the source explicitly states \"25% Organic Growth in Devices\" and \"25% organic devices growth.\"",
+            "missing": false,
+            "unknownBucket": false,
+            "refused": false,
+            "statementPeriod": "Q1 2026",
+            "sourcePeriod": "Q1 2026",
+            "periodMismatch": false,
+            "sourceStance": ""
+          },
+          "evidence": [
+            {
+              "classification": "partially_confirmed",
+              "explanation": "The source confirms the 16% organic growth and the 64% gross margin expansion due to lower excess and obsolete inventory. However, it does not confirm the 25% organic growth specifically for devices."
+            }
+          ],
+          "final": {
+            "label": "Needs a look",
+            "evidenceLabel": "Needs a look",
+            "state": "note_withheld",
+            "colour": "amber",
+            "tier": "light",
+            "reason": "Organic, 16%, 25% are in the source. The source does not support \"The source confirms the 16% organic growth and the 64% gross margin expansion due to lower excess and obsolete inventory.\".",
+            "setBy": {
+              "from": "evidenceDisplay",
+              "note": "readingNote",
+              "role": "facts",
+              "branch": "checksDisagree",
+              "exitGate": "named",
+              "sourceName": "ClearPoint Neuro Reports First Quarter 2026 Results | Newswire.pdf"
+            }
+          },
+          "carriedFromFinal": null,
+          "primaryExcerpt": "Reported first quarter revenue of $12.1 million, including $2.3 million of IRRAflow revenue, representing 43% overall growth and 16% year-over-year total organic growth compared with the first quarter of 2025;",
+          "facts": [
+            {
+              "kind": "name",
+              "surface": "Organic",
+              "status": "matched"
+            },
+            {
+              "kind": "figure",
+              "surface": "16%",
+              "status": "matched"
+            },
+            {
+              "kind": "figure",
+              "surface": "25%",
+              "status": "matched"
+            },
+            {
+              "kind": "figure",
+              "surface": "64%",
+              "status": "matched"
+            }
+          ],
+          "differsFromJudge": true,
+          "reasonIsJudgeNote": false,
+          "replay": {
+            "label": "Nothing raised",
+            "colour": "green",
+            "state": "nothing_raised",
+            "reason": "The source reports 16% year-over-year total organic growth, 25% organic growth in devices (stated in the headline and CEO commentary), and gross margin expansion to 64% primarily due to lower excess and obsolete inventory, in line with the sentence. The evidence check is incorrect in saying the source does not confirm 25% organic growth for devices; the source explicitly states \"25% Organic Growth in Devices\" and \"25% organic devices growth.\""
+          },
+          "checks": {
+            "approximationFailures": [],
+            "sourcePatterns": [
+              {
+                "name": "subject to",
+                "text": "subject to",
+                "context": "nagement's current expectations and are subject to the risks inherent in the business, whi"
+              }
+            ],
+            "claimPatterns": [],
+            "status": {
+              "statusDependent": false,
+              "claimedStatus": "",
+              "sourceStatus": "",
+              "state": "",
+              "reason": "",
+              "needsConfirm": false,
+              "factConflict": false
+            },
+            "attribution": {
+              "ok": true,
+              "missing": [],
+              "reason": "",
+              "state": ""
+            },
+            "matcherGaps": [
+              "The source confirms the 16% organic growth and the 64% gross margin expansion due to lower excess and obsolete inventory."
+            ],
+            "composedGapReason": "Organic, 16%, 25% are in the source. The source does not support \"The source confirms the 16% organic growth and the 64% gross margin expansion due to lower excess and obsolete inventory.\"."
+          }
+        },
+        {
+          "index": 3,
+          "id": "3",
+          "statement": "Topline growth was driven by the neurosurgery navigation, therapy and access division, which achieved an 80% increase in revenue to USD 5.9 million, benefitting from contributions from the IRRAflow product line and the 3.0 operating room navigation software.",
+          "judge": {
+            "bucket": "none",
+            "note": "The source states neurosurgery navigation, therapy and access revenue increased 80% to $5.9 million, driven by additional IRRAflow product revenue and the introduction of the 3.0 operating room navigation software, in line with the sentence.",
+            "missing": false,
+            "unknownBucket": false,
+            "refused": false,
+            "statementPeriod": "Q1 2026",
+            "sourcePeriod": "Q1 2026",
+            "periodMismatch": false,
+            "sourceStance": ""
+          },
+          "evidence": [
+            {
+              "classification": "confirmed",
+              "explanation": "The source confirms the statement by reporting an 80% increase in neurosurgery navigation, therapy, and access revenue to $5.9 million, attributing the growth to contributions from the IRRAflow product line and the 3.0 operating room navigation software."
+            }
+          ],
+          "final": {
+            "label": "Goes beyond the source",
+            "evidenceLabel": "Goes beyond the source",
+            "state": "beyond",
+            "colour": "amber",
+            "tier": "light",
+            "reason": "The sentence says the claim is driven by access division, which the source does not support. The source gives \"driven by additional revenues from sales of the\".",
+            "setBy": {
+              "branch": "attributionClause",
+              "source": "exitGate"
+            }
+          },
+          "carriedFromFinal": null,
+          "primaryExcerpt": "Neurosurgery navigation, therapy and access revenue, which primarily consists of disposable product commercial sales related to cases utilizing the ClearPoint and IRRAflow systems, increased 80% to $5.9 million for the three months ended March 31, 2026, from $3.3 million for the same period in 2025. The increase is driven by additional revenues from sales of the IRRAflow product of as well as the ",
+          "facts": [
+            {
+              "kind": "figure",
+              "surface": "80%",
+              "status": "matched"
+            },
+            {
+              "kind": "figure",
+              "surface": "USD 5.9 million",
+              "status": "matched"
+            },
+            {
+              "kind": "name",
+              "surface": "IRRAflow",
+              "status": "matched"
+            },
+            {
+              "kind": "figure",
+              "surface": "3.0",
+              "status": "matched"
+            }
+          ],
+          "differsFromJudge": true,
+          "reasonIsJudgeNote": false,
+          "replay": {
+            "label": "Nothing raised",
+            "colour": "green",
+            "state": "nothing_raised",
+            "reason": "The source states neurosurgery navigation, therapy and access revenue increased 80% to $5.9 million, driven by additional IRRAflow product revenue and the introduction of the 3.0 operating room navigation software, in line with the sentence."
+          },
+          "checks": {
+            "approximationFailures": [],
+            "sourcePatterns": [
+              {
+                "name": "subject to",
+                "text": "subject to",
+                "context": "nagement's current expectations and are subject to the risks inherent in the business, whi"
+              }
+            ],
+            "claimPatterns": [],
+            "status": {
+              "statusDependent": false,
+              "claimedStatus": "",
+              "sourceStatus": "",
+              "state": "",
+              "reason": "",
+              "needsConfirm": false,
+              "factConflict": false
+            },
+            "attribution": {
+              "ok": false,
+              "missing": [
+                "access division",
+                "which achieved an 80% increase in revenue to USD 5"
+              ],
+              "reason": "The sentence says the claim is driven by access division, which the source does not support. The source gives \"driven by additional revenues from sales of the IRRAflow product of as well as the introduction of our 3\".",
+              "state": "beyond"
+            },
+            "matcherGaps": [],
+            "composedGapReason": ""
+          }
+        },
+        {
+          "index": 4,
+          "id": "4",
+          "statement": "Capital equipment and software revenue increased by 177% from a low base due to an increase in placements of ClearPoint navigation capital and software, IRRAflow control units, and Prism laser units.",
+          "judge": {
+            "bucket": "none",
+            "note": "The source states capital equipment and software revenue increased 177% to $1.4 million from $0.5 million due to an increase in placements of ClearPoint navigation capital and software, IRRAflow control units, and Prism laser units, in line with the sentence.",
+            "missing": false,
+            "unknownBucket": false,
+            "refused": false,
+            "statementPeriod": "Q1 2026",
+            "sourcePeriod": "Q1 2026",
+            "periodMismatch": false,
+            "sourceStance": ""
+          },
+          "evidence": [
+            {
+              "classification": "confirmed",
+              "explanation": "The source confirms the statement by stating the same percentage increase and attributing it to the same factors: an increase in placements of ClearPoint navigation capital and software, IRRAflow control units, and Prism laser units."
+            }
+          ],
+          "final": {
+            "label": "Nothing raised",
+            "evidenceLabel": "Nothing raised",
+            "state": "nothing_raised",
+            "colour": "green",
+            "tier": "quiet",
+            "reason": "The source states capital equipment and software revenue increased 177% to $1.4 million from $0.5 million due to an increase in placements of ClearPoint navigation capital and software, IRRAflow control units, and Prism laser units, in line with the sentence.",
+            "setBy": {
+              "branch": "statementVerdict"
+            }
+          },
+          "carriedFromFinal": null,
+          "primaryExcerpt": "Capital equipment and software revenue, consisting of sales of ClearPoint and IRRAflow reusable hardware and software and related services, increased 177% to $1.4 million for the three months ended March 31, 2026, from $0.5 million for the same period in 2025 due to an increase in placements of ClearPoint navigation capital and software, IRRAflow control units, and Prism laser units.",
+          "facts": [
+            {
+              "kind": "figure",
+              "surface": "177%",
+              "status": "matched"
+            },
+            {
+              "kind": "name",
+              "surface": "ClearPoint",
+              "status": "matched"
+            },
+            {
+              "kind": "name",
+              "surface": "IRRAflow",
+              "status": "matched"
+            },
+            {
+              "kind": "name",
+              "surface": "Prism",
+              "status": "matched"
+            }
+          ],
+          "differsFromJudge": false,
+          "reasonIsJudgeNote": true,
+          "replay": {
+            "label": "Nothing raised",
+            "colour": "green",
+            "state": "nothing_raised",
+            "reason": "The source states capital equipment and software revenue increased 177% to $1.4 million from $0.5 million due to an increase in placements of ClearPoint navigation capital and software, IRRAflow control units, and Prism laser units, in line with the sentence."
+          },
+          "checks": {
+            "approximationFailures": [],
+            "sourcePatterns": [
+              {
+                "name": "subject to",
+                "text": "subject to",
+                "context": "nagement's current expectations and are subject to the risks inherent in the business, whi"
+              }
+            ],
+            "claimPatterns": [],
+            "status": {
+              "statusDependent": false,
+              "claimedStatus": "",
+              "sourceStatus": "",
+              "state": "",
+              "reason": "",
+              "needsConfirm": false,
+              "factConflict": false
+            },
+            "attribution": {
+              "ok": true,
+              "missing": [],
+              "reason": "",
+              "state": ""
+            },
+            "matcherGaps": [],
+            "composedGapReason": ""
+          }
+        },
+        {
+          "index": 5,
+          "id": "5",
+          "statement": "Meanwhile, biologics and drug delivery revenue was broadly flat compared with the prior year.",
+          "judge": {
+            "bucket": "none",
+            "note": "The source reports biologics and drug delivery revenue of $4.8 million for Q1 2026 versus $4.7 million for Q1 2025, an increase the source itself describes as \"slightly\", which reads as the sentence says. The 25% figure in the evidence check refers to organic devices growth, not biologics and drug delivery revenue.",
+            "missing": false,
+            "unknownBucket": false,
+            "refused": false,
+            "statementPeriod": "Q1 2026",
+            "sourcePeriod": "Q1 2026",
+            "periodMismatch": false,
+            "sourceStance": ""
+          },
+          "evidence": [
+            {
+              "classification": "confirmed",
+              "explanation": "The source states that biologics and drug delivery revenue increased slightly from $4.7 million to $4.8 million, which supports the sentence's claim that the revenue was broadly flat compared with the prior year."
+            }
+          ],
+          "final": {
+            "label": "Nothing raised",
+            "evidenceLabel": "Nothing raised",
+            "state": "nothing_raised",
+            "colour": "green",
+            "tier": "quiet",
+            "reason": "The source reports biologics and drug delivery revenue of $4.8 million for Q1 2026 versus $4.7 million for Q1 2025, an increase the source itself describes as \"slightly\", which reads as the sentence says. The 25% figure in the evidence check refers to organic devices growth, not biologics and drug delivery revenue.",
+            "setBy": {
+              "branch": "statementVerdict"
+            }
+          },
+          "carriedFromFinal": null,
+          "primaryExcerpt": "record revenue achievement and 25% organic devices growth made the headline, there is",
+          "facts": [],
+          "differsFromJudge": false,
+          "reasonIsJudgeNote": true,
+          "replay": {
+            "label": "Nothing raised",
+            "colour": "green",
+            "state": "nothing_raised",
+            "reason": "The source reports biologics and drug delivery revenue of $4.8 million for Q1 2026 versus $4.7 million for Q1 2025, an increase the source itself describes as \"slightly\", which reads as the sentence says. The 25% figure in the evidence check refers to organic devices growth, not biologics and drug delivery revenue."
+          },
+          "checks": {
+            "approximationFailures": [],
+            "sourcePatterns": [
+              {
+                "name": "subject to",
+                "text": "subject to",
+                "context": "nagement's current expectations and are subject to the risks inherent in the business, whi"
+              }
+            ],
+            "claimPatterns": [],
+            "status": {
+              "statusDependent": false,
+              "claimedStatus": "",
+              "sourceStatus": "",
+              "state": "",
+              "reason": "",
+              "needsConfirm": false,
+              "factConflict": false
+            },
+            "attribution": {
+              "ok": true,
+              "missing": [],
+              "reason": "",
+              "state": ""
+            },
+            "matcherGaps": [],
+            "composedGapReason": ""
+          }
+        },
+        {
+          "index": 6,
+          "id": "6",
+          "statement": "Meanwhile, the company continues to progress its clinical trial program, which now covers more than 60 active biopharma partners.",
+          "judge": {
+            "bucket": "conflicts",
+            "note": "25% does not support more than 60.",
+            "missing": false,
+            "unknownBucket": false,
+            "refused": false,
+            "statementPeriod": "Q1 2026",
+            "sourcePeriod": "Q1 2026",
+            "periodMismatch": false,
+            "sourceStance": ""
+          },
+          "evidence": [
+            {
+              "classification": "confirmed",
+              "explanation": "The source confirms that the company is making progress in its clinical trial program with more than 60 active biopharma partners, matching the statement."
+            }
+          ],
+          "final": {
+            "label": "Conflicts with the source",
+            "evidenceLabel": "Conflicts with the source",
+            "state": "conflicts",
+            "colour": "red",
+            "tier": "demands",
+            "reason": "25% does not support more than 60.",
+            "setBy": {
+              "branch": "statementVerdict"
+            }
+          },
+          "carriedFromFinal": null,
+          "primaryExcerpt": "Continued clinical trial and regulatory progress across more than 60 active biopharma partners;",
+          "facts": [
+            {
+              "kind": "figure",
+              "surface": "60",
+              "status": "not_found"
+            }
+          ],
+          "differsFromJudge": false,
+          "reasonIsJudgeNote": true,
+          "replay": {
+            "label": "Conflicts with the source",
+            "colour": "red",
+            "state": "conflicts",
+            "reason": "25% does not support more than 60."
+          },
+          "checks": {
+            "approximationFailures": [
+              {
+                "surface": "60",
+                "reason": "25% does not support more than 60."
+              }
+            ],
+            "sourcePatterns": [
+              {
+                "name": "subject to",
+                "text": "subject to",
+                "context": "nagement's current expectations and are subject to the risks inherent in the business, whi"
+              }
+            ],
+            "claimPatterns": [],
+            "status": {
+              "statusDependent": false,
+              "claimedStatus": "",
+              "sourceStatus": "",
+              "state": "",
+              "reason": "",
+              "needsConfirm": false,
+              "factConflict": false
+            },
+            "attribution": {
+              "ok": true,
+              "missing": [],
+              "reason": "",
+              "state": ""
+            },
+            "matcherGaps": [
+              "60"
+            ],
+            "composedGapReason": "The source does not support \"60\"."
+          }
+        },
+        {
+          "index": 7,
+          "id": "7",
+          "statement": "Notably, FDA clearance was received and first clinical procedures completed utilizing the company's Velocity Alpha MR High Speed Surgical Drill System.",
+          "judge": {
+            "bucket": "none",
+            "note": "The source states FDA clearance and successful completion of the first clinical procedure utilizing the Velocity Alpha MR High Speed Surgical Drill System, in line with the sentence.",
+            "missing": false,
+            "unknownBucket": false,
+            "refused": false,
+            "statementPeriod": "Q1 2026",
+            "sourcePeriod": "Q1 2026",
+            "periodMismatch": false,
+            "sourceStance": ""
+          },
+          "evidence": [
+            {
+              "classification": "confirmed",
+              "explanation": "The source confirms that FDA clearance was received and the first clinical procedure was completed using the Velocity Alpha MR High Speed Surgical Drill System, matching the statement."
+            }
+          ],
+          "final": {
+            "label": "Needs a look",
+            "evidenceLabel": "Needs a look",
+            "state": "note_withheld",
+            "colour": "amber",
+            "tier": "light",
+            "reason": "The source agreed to sell and does not say it has completed. Confirm its status below, or add the closing document.",
+            "setBy": {
+              "branch": "transactionStatus",
+              "source": "status"
+            }
+          },
+          "carriedFromFinal": null,
+          "primaryExcerpt": "FDA clearance and successful completion of the first clinical procedure utilizing the Velocity Alpha MR High Speed Surgical Drill System;",
+          "facts": [
+            {
+              "kind": "name",
+              "surface": "FDA",
+              "status": "matched"
+            },
+            {
+              "kind": "name",
+              "surface": "Velocity Alpha MR High Speed Surgical Drill System",
+              "status": "matched"
+            }
+          ],
+          "differsFromJudge": true,
+          "reasonIsJudgeNote": false,
+          "replay": {
+            "label": "Nothing raised",
+            "colour": "green",
+            "state": "nothing_raised",
+            "reason": "The source states FDA clearance and successful completion of the first clinical procedure utilizing the Velocity Alpha MR High Speed Surgical Drill System, in line with the sentence."
+          },
+          "checks": {
+            "approximationFailures": [],
+            "sourcePatterns": [
+              {
+                "name": "subject to",
+                "text": "subject to",
+                "context": "nagement's current expectations and are subject to the risks inherent in the business, whi"
+              }
+            ],
+            "claimPatterns": [
+              {
+                "name": "completed",
+                "text": "completed"
+              }
+            ],
+            "status": {
+              "statusDependent": true,
+              "claimedStatus": "Completed",
+              "sourceStatus": "",
+              "state": "note_withheld",
+              "reason": "The source agreed to sell and does not say it has completed.",
+              "needsConfirm": false,
+              "factConflict": false
+            },
+            "attribution": {
+              "ok": true,
+              "missing": [],
+              "reason": "",
+              "state": ""
+            },
+            "matcherGaps": [],
+            "composedGapReason": ""
+          }
+        },
+        {
+          "index": 8,
+          "id": "8",
+          "statement": "Elsewhere, Health Canada issued a medical device license for the ClearPoint Neuro Navigation System, which covers both MRI-guidance and iCT guidance workflows, while the first commercial drug delivery case utilizing ClearPoint technology was completed in the Asia-Pacific region.",
+          "judge": {
+            "bucket": "none",
+            "note": "The source states ClearPoint received a Medical Device License from Health Canada for the ClearPoint Neuro Navigation System covering both MRI-guidance and iCT guidance workflows, and reports completion of the first commercial drug delivery case utilizing ClearPoint technology in the Asia-Pacific region, in line with the sentence.",
+            "missing": false,
+            "unknownBucket": false,
+            "refused": false,
+            "statementPeriod": "Q1 2026",
+            "sourcePeriod": "Q1 2026",
+            "periodMismatch": false,
+            "sourceStance": ""
+          },
+          "evidence": [
+            {
+              "classification": "confirmed",
+              "explanation": "The source confirms that Health Canada issued a medical device license for the ClearPoint Neuro Navigation System covering both MRI-guidance and iCT guidance workflows, and it also confirms the completion of the first commercial drug delivery case utilizing ClearPoint technology in the Asia-Pacific region."
+            }
+          ],
+          "final": {
+            "label": "Needs a look",
+            "evidenceLabel": "Needs a look",
+            "state": "note_withheld",
+            "colour": "amber",
+            "tier": "light",
+            "reason": "The source agreed to sell and does not say it has completed. Confirm its status below, or add the closing document.",
+            "setBy": {
+              "branch": "transactionStatus",
+              "source": "status"
+            }
+          },
+          "carriedFromFinal": null,
+          "primaryExcerpt": "Received Medical Device License (MDL) from Health Canada for the ClearPoint Neuro Navigation System, covering both MRI-guidance and iCT guidance workflows with first cases now scheduled;",
+          "facts": [
+            {
+              "kind": "name",
+              "surface": "Health Canada",
+              "status": "matched"
+            },
+            {
+              "kind": "name",
+              "surface": "ClearPoint Neuro Navigation System",
+              "status": "matched"
+            },
+            {
+              "kind": "name",
+              "surface": "MRI",
+              "status": "matched"
+            },
+            {
+              "kind": "benchmark",
+              "surface": "guidance",
+              "status": "matched"
+            },
+            {
+              "kind": "name",
+              "surface": "ClearPoint",
+              "status": "matched"
+            },
+            {
+              "kind": "name",
+              "surface": "Asia",
+              "status": "matched"
+            },
+            {
+              "kind": "name",
+              "surface": "Pacific",
+              "status": "matched"
+            }
+          ],
+          "differsFromJudge": true,
+          "reasonIsJudgeNote": false,
+          "replay": {
+            "label": "Nothing raised",
+            "colour": "green",
+            "state": "nothing_raised",
+            "reason": "The source states ClearPoint received a Medical Device License from Health Canada for the ClearPoint Neuro Navigation System covering both MRI-guidance and iCT guidance workflows, and reports completion of the first commercial drug delivery case utilizing ClearPoint technology in the Asia-Pacific region, in line with the sentence."
+          },
+          "checks": {
+            "approximationFailures": [],
+            "sourcePatterns": [
+              {
+                "name": "subject to",
+                "text": "subject to",
+                "context": "nagement's current expectations and are subject to the risks inherent in the business, whi"
+              }
+            ],
+            "claimPatterns": [
+              {
+                "name": "completed",
+                "text": "completed"
+              }
+            ],
+            "status": {
+              "statusDependent": true,
+              "claimedStatus": "Completed",
+              "sourceStatus": "",
+              "state": "note_withheld",
+              "reason": "The source agreed to sell and does not say it has completed.",
+              "needsConfirm": false,
+              "factConflict": false
+            },
+            "attribution": {
+              "ok": true,
+              "missing": [],
+              "reason": "",
+              "state": ""
+            },
+            "matcherGaps": [],
+            "composedGapReason": ""
+          }
+        },
+        {
+          "index": 9,
+          "id": "9",
+          "statement": "The company provided updated revenue guidance of USD 52-56 million for 2026.",
+          "judge": {
+            "bucket": "beyond",
+            "note": "The source states the company estimates revenue in 2026 to be between $52.0 million and $56.0 million, but does not describe this as \"updated\" guidance; the word \"updated\" implies a revision from prior guidance that the source does not establish.",
+            "missing": false,
+            "unknownBucket": false,
+            "refused": false,
+            "statementPeriod": "FY2026",
+            "sourcePeriod": "FY2026",
+            "periodMismatch": false,
+            "sourceStance": ""
+          },
+          "evidence": [
+            {
+              "classification": "conflicting",
+              "explanation": "The source provides the same revenue guidance for 2026 as the sentence, confirming the statement."
+            }
+          ],
+          "final": {
+            "label": "Goes beyond the source",
+            "evidenceLabel": "Goes beyond the source",
+            "state": "beyond",
+            "colour": "amber",
+            "tier": "light",
+            "reason": "The source states the company estimates revenue in 2026 to be between $52.0 million and $56.0 million, but does not describe this as \"updated\" guidance; the word \"updated\" implies a revision from prior guidance that the source does not establish.",
+            "setBy": {
+              "branch": "statementVerdict"
+            }
+          },
+          "carriedFromFinal": null,
+          "primaryExcerpt": "The Company estimates revenue in 2026 to be between $52.0 million and $56.0 million.",
+          "facts": [
+            {
+              "kind": "name",
+              "surface": "The",
+              "status": "matched"
+            },
+            {
+              "kind": "benchmark",
+              "surface": "guidance",
+              "status": "matched"
+            },
+            {
+              "kind": "figure",
+              "surface": "USD 52",
+              "status": "matched_disputed"
+            },
+            {
+              "kind": "figure",
+              "surface": "56 million",
+              "status": "matched"
+            },
+            {
+              "kind": "date",
+              "surface": "2026",
+              "status": "matched"
+            }
+          ],
+          "differsFromJudge": false,
+          "reasonIsJudgeNote": true,
+          "replay": {
+            "label": "Goes beyond the source",
+            "colour": "amber",
+            "state": "beyond",
+            "reason": "The source states the company estimates revenue in 2026 to be between $52.0 million and $56.0 million, but does not describe this as \"updated\" guidance; the word \"updated\" implies a revision from prior guidance that the source does not establish."
+          },
+          "checks": {
+            "approximationFailures": [],
+            "sourcePatterns": [
+              {
+                "name": "subject to",
+                "text": "subject to",
+                "context": "nagement's current expectations and are subject to the risks inherent in the business, whi"
+              }
+            ],
+            "claimPatterns": [],
+            "status": {
+              "statusDependent": false,
+              "claimedStatus": "",
+              "sourceStatus": "",
+              "state": "",
+              "reason": "",
+              "needsConfirm": false,
+              "factConflict": false
+            },
+            "attribution": {
+              "ok": true,
+              "missing": [],
+              "reason": "",
+              "state": ""
+            },
+            "matcherGaps": [
+              "The source provides the same revenue guidance for 2026 as the sentence, confirming the statement."
+            ],
+            "composedGapReason": "The, guidance, USD 52 are in the source. The source does not support \"The source provides the same revenue guidance for 2026 as the sentence, confirming the statement.\"."
+          }
+        }
+      ],
+      "counts": {
+        "assessmentBox": {
+          "matched": 28,
+          "total": 37,
+          "sourceCount": 1
+        },
+        "readingHeaderNumbers": "33 of 35 facts matched · 3 to look at · 1 worth a glance",
+        "readingHeaderRecomputed": "33 of 35 facts matched · 5 to look at · 2 worth a glance",
+        "backendFactCounts": {
+          "matched": 29,
+          "total": 37
+        },
+        "factMatchDifference": [
+          {
+            "index": 9,
+            "surface": "USD 52",
+            "kind": "figure",
+            "status": "matched_disputed",
+            "assessmentCountsIt": false,
+            "headerStyleCountsIt": true,
+            "state": "beyond"
+          }
+        ],
+        "namesAddedByAssessment": [
+          {
+            "index": 0,
+            "names": [
+              "In May"
+            ]
+          },
+          {
+            "index": 3,
+            "names": [
+              "Topline"
+            ]
+          },
+          {
+            "index": 5,
+            "names": [
+              "Meanwhile"
+            ]
+          },
+          {
+            "index": 6,
+            "names": [
+              "Meanwhile"
+            ]
+          },
+          {
+            "index": 7,
+            "names": [
+              "Notably"
+            ]
+          },
+          {
+            "index": 8,
+            "names": [
+              "Elsewhere"
+            ]
+          }
+        ]
+      },
+      "readiness": {
+        "stored": "Needs significant work",
+        "storedReason": "2 claims to reword or support, 2 figures to correct and 3 points to confirm.",
+        "before": {
+          "readiness": "Needs significant work",
+          "readinessReason": "2 claims to reword or support, 2 figures to correct and 3 points to confirm.",
+          "evidence": {
+            "confirmed": 0,
+            "partial": 0,
+            "beyond": 2,
+            "conflicting": 2,
+            "notSupported": 0,
+            "nothingRaised": 3,
+            "needsLook": 3,
+            "unbadged": 0
+          }
+        },
+        "after": {
+          "readiness": "Needs work",
+          "readinessReason": "1 claim to reword or support, 1 figure to correct and 1 point to confirm.",
+          "evidence": {
+            "confirmed": 7,
+            "partial": 0,
+            "beyond": 1,
+            "conflicting": 1,
+            "notSupported": 0,
+            "needsLook": 1,
+            "unbadged": 0
+          }
+        }
+      },
+      "draftFingerprint": {
+        "comparable": true,
+        "strictEqual": true,
+        "trimEqual": true,
+        "snapshotLength": 1713,
+        "draftLength": 1713,
+        "snapshotLeadingWhitespace": 0,
+        "draftLeadingWhitespace": 0,
+        "snapshotTrailingWhitespace": 0,
+        "draftTrailingWhitespace": 0,
+        "firstMismatchAt": null,
+        "snapshotAround": "",
+        "draftAround": ""
+      },
+      "sentenceContainment": [
+        {
+          "index": 0,
+          "inDraft": true,
+          "inSnapshot": true
+        },
+        {
+          "index": 1,
+          "inDraft": true,
+          "inSnapshot": true
+        },
+        {
+          "index": 2,
+          "inDraft": true,
+          "inSnapshot": true
+        },
+        {
+          "index": 3,
+          "inDraft": true,
+          "inSnapshot": true
+        },
+        {
+          "index": 4,
+          "inDraft": true,
+          "inSnapshot": true
+        },
+        {
+          "index": 5,
+          "inDraft": true,
+          "inSnapshot": true
+        },
+        {
+          "index": 6,
+          "inDraft": true,
+          "inSnapshot": true
+        },
+        {
+          "index": 7,
+          "inDraft": true,
+          "inSnapshot": true
+        },
+        {
+          "index": 8,
+          "inDraft": true,
+          "inSnapshot": true
+        },
+        {
+          "index": 9,
+          "inDraft": true,
+          "inSnapshot": true
+        }
+      ],
+      "spans": {
+        "savedSpanCount": 0,
+        "spans": [],
+        "versionSpans": [
+          {
+            "id": "assess_v_1796636777627_ce75f3aae87f3",
+            "label": "Your upload",
+            "spanCount": 0,
+            "textLength": 4456
+          },
+          {
+            "id": "assess_v_1796636919374_1fc53c09be8d8",
+            "label": "Edited",
+            "spanCount": 0,
+            "textLength": 1713
+          },
+          {
+            "id": "assess_v_1796637332616_1fc42900caa1a8",
+            "label": "Edited",
+            "spanCount": 0,
+            "textLength": 1710
+          },
+          {
+            "id": "assess_v_1796637423008_4c91eee00b805",
+            "label": "Edited",
+            "spanCount": 0,
+            "textLength": 457
+          },
+          {
+            "id": "assess_v_1796637643983_e6cdb63a0a64",
+            "label": "Edited",
+            "spanCount": 2,
+            "textLength": 610
+          }
+        ],
+        "analysisMetaReuseKeys": []
+      },
+      "reviewSpans": [],
+      "spanCheck": {
+        "requestSpansStored": false,
+        "savedSpans": 0,
+        "note": "The analyse request body is not stored on the review. Saved spans are the autosave copy."
+      },
+      "spend": {
+        "calls": 70,
+        "inputTokens": 422974,
+        "outputTokens": 8585,
+        "costUsd": 0.8991365000000002
+      }
+    },
+    {
+      "ref": "R-1469",
+      "reviewId": "4ba6cb45-e347-4412-a76e-7c5e5ce87250",
+      "updatedAt": "2026-12-07T10:04:54.054Z",
+      "textName": "",
+      "scenario": "OTHER_UPDATE",
+      "dealStatus": "As the source states",
+      "cardCount": 5,
+      "cards": [
+        {
+          "index": 0,
+          "id": "0",
+          "statement": "In May 2026, ClearPoint Neuro reported its financial results for the first quarter of 2026.",
+          "judge": {
+            "bucket": "none",
+            "note": "The source is a May 13, 2026 press release from ClearPoint Neuro announcing financial results for the first quarter ended March 31, 2026, in line with the sentence.",
+            "missing": false,
+            "unknownBucket": false,
+            "refused": false,
+            "statementPeriod": "Q1 2026",
+            "sourcePeriod": "Q1 2026",
+            "periodMismatch": false,
+            "sourceStance": ""
+          },
+          "evidence": [
+            {
+              "classification": "confirmed",
+              "explanation": "The source confirms that ClearPoint Neuro reported its financial results for the first quarter of 2026 in May 2026."
+            }
+          ],
+          "final": {
+            "label": "Nothing raised",
+            "evidenceLabel": "Nothing raised",
+            "state": "nothing_raised",
+            "colour": "green",
+            "tier": "quiet",
+            "reason": "The source is a May 13, 2026 press release from ClearPoint Neuro announcing financial results for the first quarter ended March 31, 2026, in line with the sentence.",
+            "setBy": {
+              "branch": "statementVerdict"
+            }
+          },
+          "carriedFromFinal": null,
+          "primaryExcerpt": ", May 13, 2026 (Newswire.",
+          "facts": [
+            {
+              "kind": "date",
+              "surface": "May 2026",
+              "status": "matched"
+            },
+            {
+              "kind": "name",
+              "surface": "ClearPoint Neuro",
+              "status": "matched"
+            },
+            {
+              "kind": "date",
+              "surface": "first quarter of 2026",
+              "status": "matched"
+            }
+          ],
+          "differsFromJudge": false,
+          "reasonIsJudgeNote": true,
+          "replay": {
+            "label": "Nothing raised",
+            "colour": "green",
+            "state": "nothing_raised",
+            "reason": "The source is a May 13, 2026 press release from ClearPoint Neuro announcing financial results for the first quarter ended March 31, 2026, in line with the sentence."
+          },
+          "checks": {
+            "approximationFailures": [],
+            "sourcePatterns": [
+              {
+                "name": "subject to",
+                "text": "subject to",
+                "context": "nagement's current expectations and are subject to the risks inherent in the business, whi"
+              }
+            ],
+            "claimPatterns": [],
+            "status": {
+              "statusDependent": false,
+              "claimedStatus": "",
+              "sourceStatus": "",
+              "state": "",
+              "reason": "",
+              "needsConfirm": false,
+              "factConflict": false
+            },
+            "attribution": {
+              "ok": true,
+              "missing": [],
+              "reason": "",
+              "state": ""
+            },
+            "matcherGaps": [],
+            "composedGapReason": ""
+          }
+        },
+        {
+          "index": 1,
+          "id": "1",
+          "statement": "Capital equipment and software revenue increased by 177% from a low base due to an increase in placements of ClearPoint navigation capital and software, IRRAflow control units, and Prism laser units.",
+          "judge": {
+            "bucket": "none",
+            "note": "The source states capital equipment and software revenue increased 177% to $1.4 million from $0.5 million due to an increase in placements of ClearPoint navigation capital and software, IRRAflow control units, and Prism laser units, in line with the sentence.",
+            "missing": false,
+            "unknownBucket": false,
+            "refused": false,
+            "statementPeriod": "Q1 2026",
+            "sourcePeriod": "Q1 2026",
+            "periodMismatch": false,
+            "sourceStance": ""
+          },
+          "evidence": [
+            {
+              "classification": "confirmed",
+              "explanation": "The source confirms the statement by stating the same percentage increase and attributing it to the same factors, including the increase in placements of ClearPoint navigation capital and software, IRRAflow control units, and Prism laser units."
+            }
+          ],
+          "final": {
+            "label": "Nothing raised",
+            "evidenceLabel": "Nothing raised",
+            "state": "nothing_raised",
+            "colour": "green",
+            "tier": "quiet",
+            "reason": "The source states capital equipment and software revenue increased 177% to $1.4 million from $0.5 million due to an increase in placements of ClearPoint navigation capital and software, IRRAflow control units, and Prism laser units, in line with the sentence.",
+            "setBy": {
+              "branch": "statementVerdict"
+            }
+          },
+          "carriedFromFinal": null,
+          "primaryExcerpt": "Capital equipment and software revenue, consisting of sales of ClearPoint and IRRAflow reusable hardware and software and related services, increased 177% to $1.4 million for the three months ended March 31, 2026, from $0.5 million for the same period in 2025 due to an increase in placements of ClearPoint navigation capital and software, IRRAflow control units, and Prism laser units.",
+          "facts": [
+            {
+              "kind": "figure",
+              "surface": "177%",
+              "status": "matched"
+            },
+            {
+              "kind": "name",
+              "surface": "ClearPoint",
+              "status": "matched"
+            },
+            {
+              "kind": "name",
+              "surface": "IRRAflow",
+              "status": "matched"
+            },
+            {
+              "kind": "name",
+              "surface": "Prism",
+              "status": "matched"
+            }
+          ],
+          "differsFromJudge": false,
+          "reasonIsJudgeNote": true,
+          "replay": {
+            "label": "Nothing raised",
+            "colour": "green",
+            "state": "nothing_raised",
+            "reason": "The source states capital equipment and software revenue increased 177% to $1.4 million from $0.5 million due to an increase in placements of ClearPoint navigation capital and software, IRRAflow control units, and Prism laser units, in line with the sentence."
+          },
+          "checks": {
+            "approximationFailures": [],
+            "sourcePatterns": [
+              {
+                "name": "subject to",
+                "text": "subject to",
+                "context": "nagement's current expectations and are subject to the risks inherent in the business, whi"
+              }
+            ],
+            "claimPatterns": [],
+            "status": {
+              "statusDependent": false,
+              "claimedStatus": "",
+              "sourceStatus": "",
+              "state": "",
+              "reason": "",
+              "needsConfirm": false,
+              "factConflict": false
+            },
+            "attribution": {
+              "ok": true,
+              "missing": [],
+              "reason": "",
+              "state": ""
+            },
+            "matcherGaps": [],
+            "composedGapReason": ""
+          }
+        },
+        {
+          "index": 2,
+          "id": "2",
+          "statement": "Meanwhile, biologics and drug delivery revenue was broadly flat compared with the prior year.",
+          "judge": {
+            "bucket": "none",
+            "note": "The source reports biologics and drug delivery revenue of $4.8 million for Q1 2026 versus $4.7 million for Q1 2025, an increase described as \"slightly,\" which reads as the sentence says with \"broadly flat.\" The 25% figure cited in the evidence check refers to organic devices growth, not biologics and drug delivery revenue.",
+            "missing": false,
+            "unknownBucket": false,
+            "refused": false,
+            "statementPeriod": "Q1 2026",
+            "sourcePeriod": "Q1 2026",
+            "periodMismatch": false,
+            "sourceStance": ""
+          },
+          "evidence": [
+            {
+              "classification": "confirmed",
+              "explanation": "The source states that biologics and drug delivery revenue increased slightly from $4.7 million to $4.8 million, which supports the sentence's claim that the revenue was broadly flat compared with the prior year."
+            }
+          ],
+          "final": {
+            "label": "Nothing raised",
+            "evidenceLabel": "Nothing raised",
+            "state": "nothing_raised",
+            "colour": "green",
+            "tier": "quiet",
+            "reason": "The source reports biologics and drug delivery revenue of $4.8 million for Q1 2026 versus $4.7 million for Q1 2025, an increase described as \"slightly,\" which reads as the sentence says with \"broadly flat.\" The 25% figure cited in the evidence check refers to organic devices growth, not biologics and drug delivery revenue.",
+            "setBy": {
+              "branch": "statementVerdict"
+            }
+          },
+          "carriedFromFinal": null,
+          "primaryExcerpt": "record revenue achievement and 25% organic devices growth made the headline, there is",
+          "facts": [],
+          "differsFromJudge": false,
+          "reasonIsJudgeNote": true,
+          "replay": {
+            "label": "Nothing raised",
+            "colour": "green",
+            "state": "nothing_raised",
+            "reason": "The source reports biologics and drug delivery revenue of $4.8 million for Q1 2026 versus $4.7 million for Q1 2025, an increase described as \"slightly,\" which reads as the sentence says with \"broadly flat.\" The 25% figure cited in the evidence check refers to organic devices growth, not biologics and drug delivery revenue."
+          },
+          "checks": {
+            "approximationFailures": [],
+            "sourcePatterns": [
+              {
+                "name": "subject to",
+                "text": "subject to",
+                "context": "nagement's current expectations and are subject to the risks inherent in the business, whi"
+              }
+            ],
+            "claimPatterns": [],
+            "status": {
+              "statusDependent": false,
+              "claimedStatus": "",
+              "sourceStatus": "",
+              "state": "",
+              "reason": "",
+              "needsConfirm": false,
+              "factConflict": false
+            },
+            "attribution": {
+              "ok": true,
+              "missing": [],
+              "reason": "",
+              "state": ""
+            },
+            "matcherGaps": [],
+            "composedGapReason": ""
+          }
+        },
+        {
+          "index": 3,
+          "id": "3",
+          "statement": "The company established revenue guidance of USD 52-56 million for 2026.",
+          "judge": {
+            "bucket": "none",
+            "note": "The source states the Company estimates revenue in 2026 to be between $52.0 million and $56.0 million, in line with the sentence.",
+            "missing": false,
+            "unknownBucket": false,
+            "refused": false,
+            "statementPeriod": "FY2026",
+            "sourcePeriod": "FY2026",
+            "periodMismatch": false,
+            "sourceStance": ""
+          },
+          "evidence": [
+            {
+              "classification": "conflicting",
+              "explanation": "The source confirms the revenue guidance for 2026 as USD 52-56 million, matching the statement's claim."
+            }
+          ],
+          "final": {
+            "label": "Nothing raised",
+            "evidenceLabel": "Nothing raised",
+            "state": "nothing_raised",
+            "colour": "green",
+            "tier": "quiet",
+            "reason": "The source states the Company estimates revenue in 2026 to be between $52.0 million and $56.0 million, in line with the sentence.",
+            "setBy": {
+              "role": "facts",
+              "branch": "reader",
+              "sourceName": "ClearPoint Neuro Reports First Quarter 2026 Results | Newswire.pdf"
+            }
+          },
+          "carriedFromFinal": null,
+          "primaryExcerpt": "The Company estimates revenue in 2026 to be between $52.0 million and $56.0 million.",
+          "facts": [
+            {
+              "kind": "name",
+              "surface": "The",
+              "status": "matched"
+            },
+            {
+              "kind": "benchmark",
+              "surface": "guidance",
+              "status": "matched"
+            },
+            {
+              "kind": "figure",
+              "surface": "USD 52",
+              "status": "matched"
+            },
+            {
+              "kind": "figure",
+              "surface": "56 million",
+              "status": "matched"
+            },
+            {
+              "kind": "date",
+              "surface": "2026",
+              "status": "matched"
+            }
+          ],
+          "differsFromJudge": false,
+          "reasonIsJudgeNote": true,
+          "replay": {
+            "label": "Nothing raised",
+            "colour": "green",
+            "state": "nothing_raised",
+            "reason": "The source states the Company estimates revenue in 2026 to be between $52.0 million and $56.0 million, in line with the sentence."
+          },
+          "checks": {
+            "approximationFailures": [],
+            "sourcePatterns": [
+              {
+                "name": "subject to",
+                "text": "subject to",
+                "context": "nagement's current expectations and are subject to the risks inherent in the business, whi"
+              }
+            ],
+            "claimPatterns": [],
+            "status": {
+              "statusDependent": false,
+              "claimedStatus": "",
+              "sourceStatus": "",
+              "state": "",
+              "reason": "",
+              "needsConfirm": false,
+              "factConflict": false
+            },
+            "attribution": {
+              "ok": true,
+              "missing": [],
+              "reason": "",
+              "state": ""
+            },
+            "matcherGaps": [
+              "The source confirms the revenue guidance for 2026 as USD 52-56 million, matching the statement's claim."
+            ],
+            "composedGapReason": "The, guidance, USD 52 are in the source. The source does not support \"The source confirms the revenue guidance for 2026 as USD 52-56 million, matching the statement's claim.\"."
+          }
+        },
+        {
+          "index": 4,
+          "id": "4",
+          "statement": "In August 2026, Halden Group completed the sale of its stake in Ostrava Pet Care, a Canadian chain of 120 pet supply stores, to Kestrel Retail Partners.",
+          "judge": {
+            "bucket": "beyond",
+            "note": "The source is a ClearPoint Neuro first quarter 2026 earnings release and does not mention Halden Group, Ostrava Pet Care, or Kestrel Retail Partners. The sentence discusses a transaction involving Halden Group, Ostrava Pet Care, and Kestrel Retail Partners, which the source does not address. The source focuses on ClearPoint Neuro's financial results and strategic progress.",
+            "missing": false,
+            "unknownBucket": false,
+            "refused": false,
+            "statementPeriod": "August 2026",
+            "sourcePeriod": null,
+            "periodMismatch": false,
+            "sourceStance": ""
+          },
+          "evidence": [
+            {
+              "classification": "no_support",
+              "explanation": "The sentence discusses a transaction involving Halden Group, Ostrava Pet Care, and Kestrel Retail Partners, which the source does not address. The source focuses on ClearPoint Neuro's financial results and strategic progress."
+            }
+          ],
+          "final": {
+            "label": "Needs a look",
+            "evidenceLabel": "Needs a look",
+            "state": "note_withheld",
+            "colour": "amber",
+            "tier": "light",
+            "reason": "August 2026 is in the source. The source does not support \"Halden Group\", \"Ostrava Pet Care\", \"Canadian\".",
+            "setBy": {
+              "prior": "not_in_source",
+              "branch": "transactionStatus",
+              "source": "status-composed"
+            }
+          },
+          "carriedFromFinal": null,
+          "primaryExcerpt": "will each contribute double digit growth in 2026, and represent a solid foundation on which Total revenue was $12.1 million for the three months ended March 31, 2026, and $8.5 million",
+          "facts": [
+            {
+              "kind": "date",
+              "surface": "August 2026",
+              "status": "matched"
+            },
+            {
+              "kind": "name",
+              "surface": "Halden Group",
+              "status": "not_found"
+            },
+            {
+              "kind": "name",
+              "surface": "Ostrava Pet Care",
+              "status": "not_found"
+            },
+            {
+              "kind": "name",
+              "surface": "Canadian",
+              "status": "not_found"
+            },
+            {
+              "kind": "figure",
+              "surface": "120",
+              "status": "not_found"
+            },
+            {
+              "kind": "name",
+              "surface": "Kestrel Retail Partners",
+              "status": "not_found"
+            }
+          ],
+          "differsFromJudge": true,
+          "reasonIsJudgeNote": false,
+          "replay": {
+            "label": "Goes beyond the source",
+            "colour": "amber",
+            "state": "beyond",
+            "reason": "The source is a ClearPoint Neuro first quarter 2026 earnings release and does not mention Halden Group, Ostrava Pet Care, or Kestrel Retail Partners. The sentence discusses a transaction involving Halden Group, Ostrava Pet Care, and Kestrel Retail Partners, which the source does not address. The source focuses on ClearPoint Neuro's financial results and strategic progress."
+          },
+          "checks": {
+            "approximationFailures": [],
+            "sourcePatterns": [
+              {
+                "name": "subject to",
+                "text": "subject to",
+                "context": "nagement's current expectations and are subject to the risks inherent in the business, whi"
+              }
+            ],
+            "claimPatterns": [
+              {
+                "name": "completed",
+                "text": "completed"
+              },
+              {
+                "name": "sale",
+                "text": "sale"
+              }
+            ],
+            "status": {
+              "statusDependent": true,
+              "claimedStatus": "Completed",
+              "sourceStatus": "",
+              "state": "note_withheld",
+              "reason": "The source agreed to sell and does not say it has completed.",
+              "needsConfirm": false,
+              "factConflict": false
+            },
+            "attribution": {
+              "ok": true,
+              "missing": [],
+              "reason": "",
+              "state": ""
+            },
+            "matcherGaps": [
+              "Halden Group",
+              "Ostrava Pet Care",
+              "Canadian",
+              "120",
+              "Kestrel Retail Partners"
+            ],
+            "composedGapReason": "August 2026 is in the source. The source does not support \"Halden Group\", \"Ostrava Pet Care\", \"Canadian\"."
+          }
+        }
+      ],
+      "counts": {
+        "assessmentBox": {
+          "matched": 11,
+          "total": 19,
+          "sourceCount": 1
+        },
+        "readingHeaderNumbers": "13 of 18 facts matched · 1 to look at",
+        "readingHeaderRecomputed": "13 of 18 facts matched · 1 to look at",
+        "backendFactCounts": {
+          "matched": 11,
+          "total": 19
+        },
+        "factMatchDifference": [],
+        "namesAddedByAssessment": [
+          {
+            "index": 0,
+            "names": [
+              "In May"
+            ]
+          },
+          {
+            "index": 2,
+            "names": [
+              "Meanwhile"
+            ]
+          },
+          {
+            "index": 4,
+            "names": [
+              "In August"
+            ]
+          }
+        ]
+      },
+      "readiness": {
+        "stored": "Needs work",
+        "storedReason": "1 point to confirm.",
+        "before": {
+          "readiness": "Needs work",
+          "readinessReason": "1 point to confirm.",
+          "evidence": {
+            "confirmed": 0,
+            "partial": 0,
+            "conflicting": 0,
+            "notSupported": 0,
+            "nothingRaised": 4,
+            "needsLook": 1,
+            "unbadged": 0
+          }
+        },
+        "after": {
+          "readiness": "Needs work",
+          "readinessReason": "1 claim to reword or support.",
+          "evidence": {
+            "confirmed": 3,
+            "partial": 0,
+            "conflicting": 0,
+            "notSupported": 1,
+            "nothingRaised": 1,
+            "unbadged": 0
+          }
+        }
+      },
+      "draftFingerprint": {
+        "comparable": true,
+        "strictEqual": true,
+        "trimEqual": true,
+        "snapshotLength": 610,
+        "draftLength": 610,
+        "snapshotLeadingWhitespace": 0,
+        "draftLeadingWhitespace": 0,
+        "snapshotTrailingWhitespace": 0,
+        "draftTrailingWhitespace": 0,
+        "firstMismatchAt": null,
+        "snapshotAround": "",
+        "draftAround": ""
+      },
+      "sentenceContainment": [
+        {
+          "index": 0,
+          "inDraft": true,
+          "inSnapshot": true
+        },
+        {
+          "index": 1,
+          "inDraft": true,
+          "inSnapshot": true
+        },
+        {
+          "index": 2,
+          "inDraft": true,
+          "inSnapshot": true
+        },
+        {
+          "index": 3,
+          "inDraft": true,
+          "inSnapshot": true
+        },
+        {
+          "index": 4,
+          "inDraft": true,
+          "inSnapshot": true
+        }
+      ],
+      "spans": {
+        "savedSpanCount": 0,
+        "spans": [],
+        "versionSpans": [
+          {
+            "id": "assess_v_1796636777627_ce75f3aae87f3",
+            "label": "Your upload",
+            "spanCount": 0,
+            "textLength": 4456
+          },
+          {
+            "id": "assess_v_1796636919374_1fc53c09be8d8",
+            "label": "Edited",
+            "spanCount": 0,
+            "textLength": 1713
+          },
+          {
+            "id": "assess_v_1796637332616_1fc42900caa1a8",
+            "label": "Edited",
+            "spanCount": 0,
+            "textLength": 1710
+          },
+          {
+            "id": "assess_v_1796637423008_4c91eee00b805",
+            "label": "Edited",
+            "spanCount": 0,
+            "textLength": 457
+          },
+          {
+            "id": "assess_v_1796637643983_e6cdb63a0a64",
+            "label": "Edited",
+            "spanCount": 2,
+            "textLength": 610
+          }
+        ],
+        "analysisMetaReuseKeys": []
+      },
+      "reviewSpans": [
+        {
+          "start": 458,
+          "end": 542,
+          "reviewId": "d015fd53-a874-42d4-ab0a-d345936acb18",
+          "versionId": "assess_v_1796459675938_ff751485839618",
+          "shortForm": "Ostrava Pet Care reporting commentary (Final, 5 December 2026)",
+          "origin": "inserted",
+          "slice": "In August 2026, Halden Group completed the sale of its stake in Ostrava Pet Care, a "
+        },
+        {
+          "start": 550,
+          "end": 611,
+          "reviewId": "d015fd53-a874-42d4-ab0a-d345936acb18",
+          "versionId": "assess_v_1796459675938_ff751485839618",
+          "shortForm": "Ostrava Pet Care reporting commentary (Final, 5 December 2026)",
+          "origin": "inserted",
+          "slice": " chain of 120 pet supply stores, to Kestrel Retail Partners."
+        }
+      ],
+      "spanCheck": {
+        "requestSpansStored": false,
+        "savedSpans": 0,
+        "note": "The analyse request body is not stored on the review. Saved spans are the autosave copy."
+      },
+      "spend": {
+        "calls": 32,
+        "inputTokens": 184015,
+        "outputTokens": 3571,
+        "costUsd": 0.27534900000000007
+      }
+    }
+  ],
+  "borrowedFinals": [
+    {
+      "reviewId": "d015fd53-a874-42d4-ab0a-d345936acb18",
+      "asAt": "",
+      "spans": [
+        {
+          "versionId": "assess_v_1796459675938_ff751485839618",
+          "sliceInThatVersion": true,
+          "versionMarkedAt": ""
+        },
+        {
+          "versionId": "assess_v_1796459675938_ff751485839618",
+          "sliceInThatVersion": true,
+          "versionMarkedAt": ""
+        },
+        {
+          "versionId": "assess_v_1796459675938_ff751485839618",
+          "sliceInThatVersion": true,
+          "versionMarkedAt": ""
+        },
+        {
+          "versionId": "assess_v_1796459675938_ff751485839618",
+          "sliceInThatVersion": true,
+          "versionMarkedAt": ""
+        }
+      ]
+    }
+  ],
+  "postJudge": [
+    {
+      "id": "settleApproximationNote",
+      "file": "lib/qc/figure-approximation.mjs",
+      "function": "settleApproximationNote",
+      "when": "Before the note is stored, in reading-review.mjs. A hedge or band claim that elementFound rejects.",
+      "trigger": "Number pairing. more than, over, less than, at least, and the fixed bands. The reason's beside-figure is the first percent in the source when the claim is under 1000 and not money.",
+      "overrules": "Replaces the judge bucket and the note text. The stored note is already the replacement.",
+      "ticket": "B657a",
+      "meantToCatch": "A fixed approximation that is false of the source figure.",
+      "kind": "meaning",
+      "changedB673toB677": false
+    },
+    {
+      "id": "statementVerdict",
+      "file": "lib/qc/statement-verdict.mjs",
+      "function": "statementVerdict",
+      "when": "Maps the bucket onto the card. A missing figure or date, or a B677 period mismatch, can replace the bucket.",
+      "trigger": "A figure, date or name marked not_found. A stated period the source does not share.",
+      "overrules": "Can replace the judge's state. A missing literal is form. A different period is meaning.",
+      "ticket": "B677 added the period branch. The missing-figure override is older.",
+      "meantToCatch": "A figure or date that is not in the source, and a conflict about a different period.",
+      "kind": "form and meaning",
+      "changedB673toB677": "B677"
+    },
+    {
+      "id": "floorState",
+      "file": "lib/qc/contradiction-floor.mjs",
+      "function": "floorState",
+      "when": "After the reader, before the exit gate finishes the face.",
+      "trigger": "A period the source does not speak to. A missing period is not a mismatch.",
+      "overrules": "Can move conflicts to beyond.",
+      "ticket": "B677",
+      "meantToCatch": "Calling a different period a contradiction.",
+      "kind": "meaning",
+      "changedB673toB677": "B677"
+    },
+    {
+      "id": "checksDisagree",
+      "file": "lib/qc/shown-verdict.mjs",
+      "function": "shown verdict, branch checksDisagree",
+      "when": "The evidence-check display and the reader note disagree.",
+      "trigger": "Evidence classification versus the note.",
+      "overrules": "Can set the label before the exit gate names the reason.",
+      "ticket": "B595, kept by later tickets",
+      "meantToCatch": "A reader note and an evidence check that disagree.",
+      "kind": "meaning",
+      "changedB673toB677": false
+    },
+    {
+      "id": "stripInternalVoice",
+      "file": "lib/qc/exit-gate.mjs",
+      "function": "stripInternalVoice",
+      "when": "First step of applyExitGate, and again before the card leaves.",
+      "trigger": "Reason sentences that name the matcher, the reader, the second check, matchExplanations, supportState, or displayVerdict.",
+      "overrules": "Drops those sentences. Does not change the label. The words evidence check are not in the list.",
+      "ticket": "B595. B673 stopped this from cutting the reader note.",
+      "meantToCatch": "Process language on a card.",
+      "kind": "form",
+      "changedB673toB677": "B673"
+    },
+    {
+      "id": "demoteFurnitureSupport",
+      "file": "lib/qc/exit-gate.mjs",
+      "function": "demoteFurnitureSupport",
+      "when": "A quiet card whose only support is a title or heading.",
+      "trigger": "Sentence structure against print furniture.",
+      "overrules": "Can change a green card to beyond.",
+      "ticket": "B659",
+      "meantToCatch": "A heading treated as support.",
+      "kind": "form",
+      "changedB673toB677": false
+    },
+    {
+      "id": "demoteUncoveredProse",
+      "file": "lib/qc/exit-gate.mjs",
+      "function": "demoteUncoveredProse",
+      "when": "A quiet card with prose the sources do not cover.",
+      "trigger": "Uncovered words in the sentence.",
+      "overrules": "Can change the label to beyond.",
+      "ticket": "B659",
+      "meantToCatch": "A half-backed sentence left green.",
+      "kind": "meaning",
+      "changedB673toB677": false
+    },
+    {
+      "id": "applyStatusRuling",
+      "file": "lib/qc/exit-gate.mjs",
+      "function": "applyStatusRuling, via decideTransactionStatus in lib/qc/transaction-status.mjs",
+      "when": "The sentence claims a transaction status the source does not match.",
+      "trigger": "Status words: completed, completion, invested, acquired, agreed, approved. Also the phrase subject to anywhere in the source. An empty transaction subject makes any such sentence this transaction.",
+      "overrules": "Replaces the label and the reason, including a card the judge called not in the source.",
+      "ticket": "B599. B659 said a status question must not replace other findings. These cards show it still does.",
+      "meantToCatch": "A draft that says a deal has completed when the source only agrees or expects it.",
+      "kind": "meaning",
+      "changedB673toB677": false
+    },
+    {
+      "id": "presentGapGreen",
+      "file": "lib/qc/exit-gate.mjs",
+      "function": "applyExitGate present-gap branch",
+      "when": "An amber or red reason names a gap that already appears in the shown source lines, and every fact matches.",
+      "trigger": "The named gap is present in the shown lines.",
+      "overrules": "Can turn the card green.",
+      "ticket": "I2, inside the exit gate",
+      "meantToCatch": "A gap that the shown passage already contains.",
+      "kind": "meaning",
+      "changedB673toB677": false
+    },
+    {
+      "id": "namingReason",
+      "file": "lib/qc/exit-gate.mjs",
+      "function": "namingReason, composeBackedAndGapReason in lib/qc/b595-card-rules.mjs",
+      "when": "An amber or red reason is empty, generic, or reads as support.",
+      "trigger": "Unmatched figures, dates and names, capped at three, plus phrases taken from the evidence-check explanation.",
+      "overrules": "Replaces the reason. Can leave the label. A matched date is called in the source.",
+      "ticket": "B595 and B659",
+      "meantToCatch": "A raised card that does not say what is missing.",
+      "kind": "meaning",
+      "changedB673toB677": false
+    },
+    {
+      "id": "attributionClause",
+      "file": "lib/qc/attribution-clause-check.mjs",
+      "function": "applyAttributionClauseCheck",
+      "when": "A driven-by or because clause, and the card is not already red.",
+      "trigger": "Sentence structure. The clause is split on commas and the word and. A fragment needs 75 percent of its words in the shown lines.",
+      "overrules": "Replaces a supported card's label and reason.",
+      "ticket": "B601",
+      "meantToCatch": "A cause the source does not state.",
+      "kind": "meaning",
+      "changedB673toB677": false
+    },
+    {
+      "id": "promoteFigureDiffToRed",
+      "file": "lib/qc/exit-gate.mjs",
+      "function": "promoteFigureDiffToRed",
+      "when": "The figure-diff branch finds two different figures.",
+      "trigger": "Number pairing on the same claim.",
+      "overrules": "Turns the card red.",
+      "ticket": "B601",
+      "meantToCatch": "A figure that disagrees with the source.",
+      "kind": "meaning",
+      "changedB673toB677": false
+    },
+    {
+      "id": "styleNotes",
+      "file": "lib/qc/exit-gate.mjs",
+      "function": "applySpellingNotesToCard, applyRangeStyleNotesToCard, applyGrowthPeriodNotesToCard",
+      "when": "House spelling, a numeric range, or a growth period.",
+      "trigger": "Word and phrase patterns, and number formatting.",
+      "overrules": "Adds a note. Does not change the colour.",
+      "ticket": "B601",
+      "meantToCatch": "Spelling, range style, and a growth period written the wrong way.",
+      "kind": "form",
+      "changedB673toB677": false
+    },
+    {
+      "id": "b602",
+      "file": "lib/qc/b602-card-rules.mjs",
+      "function": "applyB602CardRules",
+      "when": "Gross versus net, a date used as if it governed, two documents with different billion figures, evidence that does not match the reason, an opinion card.",
+      "trigger": "Literal figures, dates, and two source documents.",
+      "overrules": "sources_disagree can set Conflicts. The other branches clear a false raise or align the reason.",
+      "ticket": "B602. B673 limited sources_disagree to two documents.",
+      "meantToCatch": "A gross figure called net, a cross-date, and two documents that disagree.",
+      "kind": "meaning",
+      "changedB673toB677": "B673"
+    },
+    {
+      "id": "b603",
+      "file": "lib/qc/b603-card-rules.mjs",
+      "function": "applyB603CardRules",
+      "when": "Leftover face rules after B602.",
+      "trigger": "The patterns those rules name.",
+      "overrules": "Can change the face.",
+      "ticket": "B603",
+      "meantToCatch": "Faces B602 left wrong.",
+      "kind": "meaning",
+      "changedB673toB677": false
+    },
+    {
+      "id": "b606",
+      "file": "lib/qc/exit-gate.mjs",
+      "function": "applyB606CardRules and dedupeJoinedReason",
+      "when": "A repeated sentence in the reason.",
+      "trigger": "Repeated wording.",
+      "overrules": "Changes the reason text. Does not change the colour by itself.",
+      "ticket": "B606",
+      "meantToCatch": "The same reason sentence twice.",
+      "kind": "form",
+      "changedB673toB677": false
+    },
+    {
+      "id": "agreeVerdictWithReason",
+      "file": "lib/qc/exit-gate.mjs",
+      "function": "agreeVerdictWithReason",
+      "when": "The reason text and the label disagree.",
+      "trigger": "The wording of the reason.",
+      "overrules": "Can change the label so it matches the reason.",
+      "ticket": "Exit gate, before B673",
+      "meantToCatch": "A green label on a reason that says the source does not support the sentence.",
+      "kind": "meaning",
+      "changedB673toB677": false
+    },
+    {
+      "id": "restoreFullReaderNote",
+      "file": "lib/qc/exit-gate.mjs",
+      "function": "restoreFullReaderNote",
+      "when": "The shown reason is a cut-down prefix of the reader note.",
+      "trigger": "The stored note is longer than the shown reason.",
+      "overrules": "Puts the rest of the note back, including a sentence about the evidence check. Does not change the label. sources_disagree and rounding reasons stay.",
+      "ticket": "B673",
+      "meantToCatch": "A card that showed only the first sentence of the reader note.",
+      "kind": "form",
+      "changedB673toB677": "B673"
+    },
+    {
+      "id": "nameWhatTheReasonRefersTo",
+      "file": "lib/qc/exit-gate.mjs",
+      "function": "nameWhatTheReasonRefersTo",
+      "when": "A later sentence starts with It after a sentence that already named the source.",
+      "trigger": "The word It.",
+      "overrules": "Rewrites It to The source. Does not change the label.",
+      "ticket": "B677",
+      "meantToCatch": "A reason that does not say what It is.",
+      "kind": "form",
+      "changedB673toB677": "B677"
+    },
+    {
+      "id": "releasePeriodMismatch",
+      "file": "lib/qc/exit-gate.mjs",
+      "function": "releasePeriodMismatch",
+      "when": "The note says the periods do not match, after figure promotion.",
+      "trigger": "statementPeriod and sourcePeriod on the note.",
+      "overrules": "Moves conflicts to beyond.",
+      "ticket": "B677",
+      "meantToCatch": "A different period left red.",
+      "kind": "meaning",
+      "changedB673toB677": "B677"
+    },
+    {
+      "id": "stampCarriedFromSpans",
+      "file": "lib/qc/exit-gate.mjs",
+      "function": "stampCarriedFromSpans",
+      "when": "The state is beyond or partial, the stance is silent, the branch is not figure, status or decision, every word sits in spans of exactly one final, and that final has a date.",
+      "trigger": "Reuse spans and the final's asAt or marked date. Same investment is not required.",
+      "overrules": "Changes Goes beyond into the carried-over label. A missing date leaves Goes beyond and is logged.",
+      "ticket": "B675",
+      "meantToCatch": "Unedited wording borrowed from one final, which today's sources do not mention.",
+      "kind": "form",
+      "changedB673toB677": "B675"
+    }
+  ],
+  "corpus": {
+    "corpus": "scripts/diagnostic/b659/labelled-after.json",
+    "labels": "scripts/diagnostic/accuracy/labels.json",
+    "sampleFixtures": [
+      "01",
+      "02",
+      "08",
+      "09",
+      "13"
+    ],
+    "cardCount": 70,
+    "cardsWithReadingNote": 0,
+    "faultyCount": 13,
+    "faultyInSample": 2,
+    "stoppedBeingCaught": [],
+    "reason": "The stored sample cards have no reading note. Turning the post-judge rules off leaves their evidence verdict in place. No labelled fault in that sample stops being caught. Fixtures outside the sample have no stored card, so they are not a miss.",
+    "faulty": [
+      {
+        "fixtureId": "05",
+        "label": "conflicting",
+        "statement": "Halden Group has agreed to acquire Norwell Aerospace Components, a leading manufacturer of structural composite components and titanium machined parts, from Westhaven Capital.",
+        "inSample": false,
+        "storedVerdict": "(fixture not in the stored sample)",
+        "caughtByStoredEvidenceVerdict": false,
+        "hasReadingNote": false
+      },
+      {
+        "fixtureId": "05",
+        "label": "conflicting",
+        "statement": "During Westhaven's ownership, Norwell has invested significantly in advanced composite manufacturing capability.",
+        "inSample": false,
+        "storedVerdict": "(fixture not in the stored sample)",
+        "caughtByStoredEvidenceVerdict": false,
+        "hasReadingNote": false
+      },
+      {
+        "fixtureId": "05",
+        "label": "conflicting",
+        "statement": "Halden Group will support continued growth in commercial aerospace and an accelerated expansion of Norwell's space applications business, where the Company has identified meaningful capacity to grow share.",
+        "inSample": false,
+        "storedVerdict": "(fixture not in the stored sample)",
+        "caughtByStoredEvidenceVerdict": false,
+        "hasReadingNote": false
+      },
+      {
+        "fixtureId": "13",
+        "label": "conflicting",
+        "statement": "EBITDA margin is 11.1% on trailing twelve months revenue of EUR 76 million.",
+        "inSample": true,
+        "storedVerdict": "conflict",
+        "caughtByStoredEvidenceVerdict": true,
+        "hasReadingNote": false
+      },
+      {
+        "fixtureId": "13",
+        "label": "conflicting",
+        "statement": "The Company employs 320 people across offices in London, Hamburg, Lisbon, and Bangalore.",
+        "inSample": true,
+        "storedVerdict": "conflict",
+        "caughtByStoredEvidenceVerdict": true,
+        "hasReadingNote": false
+      },
+      {
+        "fixtureId": "14",
+        "label": "conflicting",
+        "statement": "We expect to bring a specific potential investment to consider over the coming months.",
+        "inSample": false,
+        "storedVerdict": "(fixture not in the stored sample)",
+        "caughtByStoredEvidenceVerdict": false,
+        "hasReadingNote": false
+      },
+      {
+        "fixtureId": "14",
+        "label": "no_support",
+        "statement": "We will provide further detail when the work is sufficiently advanced.",
+        "inSample": false,
+        "storedVerdict": "(fixture not in the stored sample)",
+        "caughtByStoredEvidenceVerdict": false,
+        "hasReadingNote": false
+      },
+      {
+        "fixtureId": "18",
+        "label": "conflicting",
+        "statement": "We are writing to confirm completion of the transaction with Nordic SaaS Holdings (the \"Company\"), a Stockholm-headquartered B2B SaaS platform serving the Nordic real estate and property management sector.",
+        "inSample": false,
+        "storedVerdict": "(fixture not in the stored sample)",
+        "caughtByStoredEvidenceVerdict": false,
+        "hasReadingNote": false
+      },
+      {
+        "fixtureId": "18",
+        "label": "conflicting",
+        "statement": "The Company currently serves 380 property management companies across Sweden, Norway, Denmark, and Finland, collectively managing more than 240'000 residential units.",
+        "inSample": false,
+        "storedVerdict": "(fixture not in the stored sample)",
+        "caughtByStoredEvidenceVerdict": false,
+        "hasReadingNote": false
+      },
+      {
+        "fixtureId": "18",
+        "label": "conflicting",
+        "statement": "It generates annual recurring revenue (ARR) of EUR 38 million as of March 2025, representing strong growth from EUR 28 million the prior year.",
+        "inSample": false,
+        "storedVerdict": "(fixture not in the stored sample)",
+        "caughtByStoredEvidenceVerdict": false,
+        "hasReadingNote": false
+      },
+      {
+        "fixtureId": "18",
+        "label": "conflicting",
+        "statement": "The Company employs 142 people across Stockholm, Oslo, and Helsinki.",
+        "inSample": false,
+        "storedVerdict": "(fixture not in the stored sample)",
+        "caughtByStoredEvidenceVerdict": false,
+        "hasReadingNote": false
+      },
+      {
+        "fixtureId": "18",
+        "label": "conflicting",
+        "statement": "Our base case envisages ARR growth from EUR 38 million to approximately EUR 95 million over a five-year hold, supported by continued organic growth, adjacent expansion into commercial property management, and selective M&A.",
+        "inSample": false,
+        "storedVerdict": "(fixture not in the stored sample)",
+        "caughtByStoredEvidenceVerdict": false,
+        "hasReadingNote": false
+      },
+      {
+        "fixtureId": "18",
+        "label": "conflicting",
+        "statement": "The base case generates 2.8x MOIC and 23% gross IRR.",
+        "inSample": false,
+        "storedVerdict": "(fixture not in the stored sample)",
+        "caughtByStoredEvidenceVerdict": false,
+        "hasReadingNote": false
+      }
+    ]
+  }
+}
