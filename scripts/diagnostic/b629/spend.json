@@ -1,5 +1,5 @@
 {
-  "stamp": "980042a088585200",
+  "stamp": "c8d9f6d5f1e1d2d8",
   "estimates": [
     {
       "id": "ostara-quarterly-check",
@@ -23,170 +23,30 @@
       "id": "ostara-quarterly-check",
       "status": 200,
       "ok": true,
-      "costUsd": 0.4004896,
-      "listUsd": 0.5812746,
-      "statements": 6,
-      "calls": 50,
-      "unpricedCalls": 0,
-      "retries": 0,
-      "notChecked": 0,
-      "byModel": [
-        {
-          "model": "openai/gpt-4o-2024-08-06",
-          "calls": 42,
-          "inputTokens": 129143,
-          "cachedInputTokens": 64384,
-          "outputTokens": 2951,
-          "costUsd": 0.2718875,
-          "listUsd": 0.3523675,
-          "unpricedCalls": 0
-        },
-        {
-          "model": "openai/gpt-4o-mini-2024-07-18",
-          "calls": 1,
-          "inputTokens": 478,
-          "cachedInputTokens": 0,
-          "outputTokens": 9,
-          "costUsd": 0.00007709999999999999,
-          "listUsd": 0.00007709999999999999,
-          "unpricedCalls": 0
-        },
-        {
-          "model": "anthropic/claude-opus-4-7",
-          "calls": 7,
-          "inputTokens": 35086,
-          "cachedInputTokens": 22290,
-          "outputTokens": 2136,
-          "costUsd": 0.128525,
-          "listUsd": 0.22883,
-          "unpricedCalls": 0
-        }
-      ]
+      "costUsd": 0.42538815,
+      "statements": 6
     },
     {
       "id": "harbourline-investor-letter",
       "status": 200,
       "ok": true,
-      "costUsd": 1.0129674,
-      "listUsd": 1.4240314,
-      "statements": 13,
-      "calls": 119,
-      "unpricedCalls": 0,
-      "retries": 0,
-      "notChecked": 0,
-      "byModel": [
-        {
-          "model": "openai/gpt-4o-2024-08-06",
-          "calls": 103,
-          "inputTokens": 331822,
-          "cachedInputTokens": 99200,
-          "outputTokens": 9101,
-          "costUsd": 0.7965650000000001,
-          "listUsd": 0.9205650000000001,
-          "unpricedCalls": 0
-        },
-        {
-          "model": "openai/gpt-4o-mini-2024-07-18",
-          "calls": 2,
-          "inputTokens": 804,
-          "cachedInputTokens": 0,
-          "outputTokens": 18,
-          "costUsd": 0.0001314,
-          "listUsd": 0.0001314,
-          "unpricedCalls": 0
-        },
-        {
-          "model": "anthropic/claude-opus-4-7",
-          "calls": 14,
-          "inputTokens": 83532,
-          "cachedInputTokens": 63792,
-          "outputTokens": 3427,
-          "costUsd": 0.21627100000000005,
-          "listUsd": 0.503335,
-          "unpricedCalls": 0
-        }
-      ]
+      "costUsd": 0.877535,
+      "statements": 13
     },
     {
       "id": "lumio-press-release",
       "status": 200,
       "ok": true,
-      "costUsd": 0.3101507000000001,
-      "listUsd": 0.4628572,
-      "statements": 6,
-      "calls": 43,
-      "unpricedCalls": 0,
-      "retries": 0,
-      "notChecked": 0,
-      "byModel": [
-        {
-          "model": "openai/gpt-4o-2024-08-06",
-          "calls": 31,
-          "inputTokens": 83094,
-          "cachedInputTokens": 40960,
-          "outputTokens": 1606,
-          "costUsd": 0.17259500000000003,
-          "listUsd": 0.223795,
-          "unpricedCalls": 0
-        },
-        {
-          "model": "openai/gpt-4o-mini-2024-07-18",
-          "calls": 2,
-          "inputTokens": 876,
-          "cachedInputTokens": 0,
-          "outputTokens": 18,
-          "costUsd": 0.0001422,
-          "listUsd": 0.0001422,
-          "unpricedCalls": 0
-        },
-        {
-          "model": "anthropic/claude-opus-4-7",
-          "calls": 10,
-          "inputTokens": 36634,
-          "cachedInputTokens": 22557,
-          "outputTokens": 2230,
-          "costUsd": 0.1374135,
-          "listUsd": 0.23892000000000002,
-          "unpricedCalls": 0
-        }
-      ]
+      "costUsd": 0.3093971,
+      "statements": 6
     },
     {
       "id": "northwharf-update",
       "status": 200,
       "ok": true,
-      "costUsd": 0.12222899999999999,
-      "listUsd": 0.163815,
-      "statements": 2,
-      "calls": 14,
-      "unpricedCalls": 0,
-      "retries": 0,
-      "notChecked": 0,
-      "byModel": [
-        {
-          "model": "openai/gpt-4o-2024-08-06",
-          "calls": 10,
-          "inputTokens": 26020,
-          "cachedInputTokens": 14592,
-          "outputTokens": 850,
-          "costUsd": 0.05531,
-          "listUsd": 0.07354999999999999,
-          "unpricedCalls": 0
-        },
-        {
-          "model": "anthropic/claude-opus-4-7",
-          "calls": 4,
-          "inputTokens": 13473,
-          "cachedInputTokens": 5188,
-          "outputTokens": 916,
-          "costUsd": 0.066919,
-          "listUsd": 0.09026500000000001,
-          "unpricedCalls": 0
-        }
-      ]
+      "costUsd": 0.1344135,
+      "statements": 2
     }
   ],
-  "totalUsd": 1.8458367,
-  "totalListUsd": 2.6319782000000003,
-  "retries": 0
+  "totalUsd": 1.74673375
 }

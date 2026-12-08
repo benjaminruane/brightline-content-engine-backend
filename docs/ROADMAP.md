@@ -164,7 +164,7 @@ Still open from the superseded paragraph and not part of that closed front: **B1
 
 ### Release 0.9.15 (2026-12-08)
 
-- **B688.** Production release. Backend tag `v0.9.15`. Frontend tag `v0.9.15`. Mechanism is the 0.9.14 one: `npm run release` fast-forwards `release`, tags `v0.9.15`, and production builds that branch. Migration 019 ran on production (0 pastFinalChoice rows still needed rewriting). Migration 020 created `product_updates_consent` on production. Full `npm run db:migrate` was not run, because 014 would stamp `first_review_alert_sent_at` on accounts that are still null. Saved examples regenerated for pipeline stamp `c8d9f6d5f1e1d2d8` after the deploy.
+- **B688.** Production release. Backend tag `v0.9.15` (`433be01d`). Frontend tag `v0.9.15` (`4ff1caf`). Mechanism is the 0.9.14 one: `npm run release` fast-forwards `release`, tags `v0.9.15`, and production builds that branch. Migration 019 ran on production (0 pastFinalChoice rows still needed rewriting). Migration 020 created `product_updates_consent` on production. Full `npm run db:migrate` was not run, because 014 would stamp `first_review_alert_sent_at` on accounts that are still null. Saved examples regenerated for pipeline stamp `c8d9f6d5f1e1d2d8`. List USD 2.807328. Discounted USD 1.746734. 222 calls, 0 unpriced. No retries.
 
 ### Release 0.9.14 (2026-12-04)
 
