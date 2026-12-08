@@ -28,6 +28,10 @@ gone_status as (
   delete from text_status_events where account_id = $1
   returning id
 ),
+gone_product_updates as (
+  delete from product_updates_consent where account_id = $1
+  returning id
+),
 nulled_spend as (
   update spend_events set account_id = null where account_id = $1
   returning id
