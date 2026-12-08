@@ -24,12 +24,12 @@ async function handler(req, res) {
   if (applyCors(req, res, { methods: "GET,PUT,OPTIONS" })) return;
   res.setHeader("Cache-Control", "private, no-store");
   if (req.method === "OPTIONS") return res.status(204).end();
-  if (req.method !== "GET" && req.method !== "PUT") {
-    return res.status(405).json({ error: "Method not allowed" });
-  }
   const account = await requireAccount(req, res);
   if (!account) return;
   rememberAccount(account);
+  if (req.method !== "GET" && req.method !== "PUT") {
+    return res.status(405).json({ error: "Method not allowed" });
+  }
   if (!account.accountId) return res.status(401).json({ error: "sign_in_required" });
 
   let sql;

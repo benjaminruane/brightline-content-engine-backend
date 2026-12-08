@@ -8,10 +8,10 @@ async function handler(req, res) {
   if (applyCors(req, res, { methods: "GET,OPTIONS" })) return;
   res.setHeader("Cache-Control", "private, no-store");
   if (req.method === "OPTIONS") return res.status(204).end();
-  if (req.method !== "GET") return res.status(405).json({ error: "Method not allowed" });
   const account = await requireAccount(req, res);
   if (!account) return;
   rememberAccount(account);
+  if (req.method !== "GET") return res.status(405).json({ error: "Method not allowed" });
   if (!emailIsAdmin(account.email)) return res.status(404).json({ error: "not_found" });
 
   let sql;
