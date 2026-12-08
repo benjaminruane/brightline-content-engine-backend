@@ -68,7 +68,7 @@ test("A3 a missing note and a refused note stay as they were", () => {
     sentenceState: "note_withheld",
   });
   assert.equal(shownState(refused), "note_withheld");
-  assert.equal(readerEvidenceSentence(refused), FULL);
+  assert.equal(readerEvidenceSentence(refused), "The reading could not be used for this sentence; read it against the source yourself.");
 });
 
 test("B1 a blank reason does not say the result came back empty", () => {

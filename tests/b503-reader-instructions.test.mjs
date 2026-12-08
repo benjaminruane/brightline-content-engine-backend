@@ -42,7 +42,7 @@ test("the reading-note schema has the bucket and completion enums", () => {
   assert.equal(schema.properties.disputedIndices.items.type, "integer");
   assert.equal(schema.properties.documentValues.items.properties.document.type, "string");
   assert.equal(schema.properties.documentValues.items.properties.value.type, "string");
-  assert.deepEqual(schema.required, ["bucket", "note", "completion", "disputedIndices", "documentValues", "statementPeriod", "sourcePeriod"]);
+  assert.deepEqual(schema.required, ["bucket", "note", "completion", "disputedIndices", "documentValues", "statementPeriod", "sourcePeriod", "evidenceCheck", "evidenceCheckWhy"]);
 });
 
 test("a quote of the statement is not an endorsement, and the note's own voice still is", () => {
@@ -57,23 +57,25 @@ test("a quote of the statement is not an endorsement, and the note's own voice s
   }, [], [statement]);
   assert.equal(accepted.ok, true);
   assert.equal(noteEndorses("The statement is supported.", [statement]), true);
-  const refused = acceptNote({
+  const kept = acceptNote({
     bucket: "beyond",
     text: "The statement is supported.",
     completion: "none",
     disputedIndices: [],
   }, [], [statement]);
-  assert.equal(refused.ok, false);
-  assert.equal(refused.reason, "endorsing_language");
+  assert.equal(kept.ok, true);
+  assert.equal(kept.note.text, "The statement is supported.");
 });
 
 test("a refused reading note stores the raw reply", async () => {
   const reply = JSON.stringify({
     bucket: "beyond",
-    note: "The statement is supported.",
+    note: "",
     completion: "none",
     disputedIndices: [],
     documentValues: [],
+    evidenceCheck: "none",
+    evidenceCheckWhy: "",
   });
   const { notes } = await noteDraft({
     statements: ["Revenue grew last year."],
@@ -83,6 +85,6 @@ test("a refused reading note stores the raw reply", async () => {
   });
   const silence = (notes[0].silences || []).find((row) => row.id === "note_refused");
   assert.ok(silence);
-  assert.equal(silence.reason, "endorsing_language");
+  assert.equal(silence.reason, "empty_note");
   assert.equal(silence.rawReply, reply);
 });

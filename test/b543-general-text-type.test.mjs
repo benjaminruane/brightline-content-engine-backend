@@ -52,7 +52,7 @@ describe("B543 General text type", () => {
       complianceConcerns: [{ rule: "promissory_or_guaranteed_language" }],
     });
     assert.equal(hard.state, "compliance_risk");
-    assert.equal(hard.tone, "red");
+    assert.equal(hard.tone, "amber");
   });
 
   test("the reviewer's note for General reads the general brief and does not call it an investment note", () => {

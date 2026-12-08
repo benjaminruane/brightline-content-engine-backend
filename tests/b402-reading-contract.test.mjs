@@ -124,13 +124,13 @@ describe("B402 reading contract", () => {
     assert.notEqual(figure, "nothing_to_raise");
   });
 
-  test("no bucket may carry endorsing language", () => {
+  test("approving words in a note are not a refusal", () => {
     const elements = [fact("matched")];
     for (const bucket of BUCKETS) {
       for (const ban of NOTE_BANNED_PHRASES) {
         const accepted = acceptNote({ bucket, text: `The note says ${ban.phrase}.`, disputedElements: [] }, elements);
-        assert.equal(accepted.ok, false, ban.phrase);
-        assert.equal(accepted.reason, "endorsing_language");
+        assert.equal(accepted.ok, true, ban.phrase);
+        assert.equal(accepted.note.text.includes(ban.phrase), true);
         assert.equal(noteEndorses(ban.phrase), true);
       }
     }

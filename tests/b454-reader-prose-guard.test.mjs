@@ -122,8 +122,8 @@ test("the reading note and the craft note stay on their own guards", () => {
   const sealed = sealReaderCard(card);
   assert.equal(sealed.readingNote.text, "The source names a different fee.");
   assert.equal(sealed.writerFeedback, "The source confirms the opening.");
-  const refused = acceptNote({ bucket: "beyond", text: "The source confirms the statement." }, []);
-  assert.equal(refused.ok, false);
-  assert.equal(refused.reason, "endorsing_language");
+  const kept = acceptNote({ bucket: "beyond", text: "The source confirms the statement." }, []);
+  assert.equal(kept.ok, true);
+  assert.equal(kept.note.text, "The source confirms the statement.");
   assert.equal(craftNoteEndorsement("The source confirms the opening."), "the source confirms");
 });

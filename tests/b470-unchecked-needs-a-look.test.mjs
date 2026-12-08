@@ -32,7 +32,7 @@ test("B470: a supported sentence is not raised when the match did not finish", (
     assert.equal(bucket === "none" || bucket === "wording", true);
   }
   assert.equal(shownLabel(card("19", 4)), "Nothing raised");
-  assert.equal(readerEvidenceSentence(card("02", 4)), "The figures in this sentence match the source. The check that reads the whole claim did not finish, so read this sentence against the source yourself.");
+  assert.equal(readerEvidenceSentence(card("02", 4)), "The reading could not be used for this sentence; read it against the source yourself.");
 });
 
 test("B470: the screen names the same check", () => {

@@ -82,10 +82,12 @@ test("Harbourline S5 under default and Completed (exit type)", () => {
   const s5def = def.statements[4].qcCard;
   const s5done = done.statements[4].qcCard;
   // Report faces for the verification table; assert they stay amber with a naming reason.
-  assert.equal(s5def.sentenceLabel, "Nothing raised");
+  assert.equal(s5def.sentenceLabel, "Needs a look");
+  assert.equal(s5def.setBy?.branch, "b519Amber");
   assert.equal(s5def.statusDependent, false);
   assert.doesNotMatch(s5def.shownReason || "", /evidence check/i);
-  assert.equal(s5done.sentenceLabel, "Nothing raised");
+  assert.equal(s5done.sentenceLabel, "Needs a look");
+  assert.equal(s5done.setBy?.branch, "b519Amber");
   assert.doesNotMatch(s5done.shownReason || "", /evidence check/i);
 });
 

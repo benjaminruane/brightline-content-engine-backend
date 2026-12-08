@@ -12,7 +12,7 @@ import { applyExitGate } from "../lib/qc/exit-gate.mjs";
 import { reviewContentStamp } from "../lib/examples/review-stamp.mjs";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
-const STAMP_BEFORE = "6ceab9e3db509787";
+const STAMP_BEFORE = "da58b00b54ee34ff";
 
 const MERIDIAN = "The fund is targeting EUR 1.2 billion of commitments, with a hard cap of EUR 1.5 billion, and a 3% GP commitment funded in cash.";
 const MERIDIAN_SOURCE = "Meridian Fund V is targeting EUR 1.2 billion of commitments, with a hard cap of EUR 1.5 billion, and a 3% GP commitment funded in cash.";

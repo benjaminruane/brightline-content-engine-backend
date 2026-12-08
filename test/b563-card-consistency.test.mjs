@@ -108,7 +108,7 @@ test("an amber card has a reason", () => {
   assert.equal(enforceCardConsistency(card).length, 0);
 });
 
-test("Nothing raised is green, and a compliance hard concern stays red", () => {
+test("Nothing raised is green, and a compliance hard concern stops at amber", () => {
   const amber = quietCard(`3i-press-release-fy2025 states "${ROYAL_PASSAGE}"`, {
     summaryClass: { cardTone: "amber", compliance: "clean", evidence: "nothingRaised", editorial: "concern" },
   });
@@ -120,7 +120,7 @@ test("Nothing raised is green, and a compliance hard concern stays red", () => {
   const hard = quietCard(`3i-press-release-fy2025 states "${ROYAL_PASSAGE}"`, {
     summaryClass: { cardTone: "red", compliance: "hardConcern", evidence: "nothingRaised", editorial: "clean" },
   });
-  assert.deepEqual(enforceCardConsistency(hard), []);
-  assert.equal(hard.summaryClass.cardTone, "red");
+  assert.deepEqual(enforceCardConsistency(hard), [{ kind: "colour", before: "red", after: "amber" }]);
+  assert.equal(hard.summaryClass.cardTone, "amber");
   assert.equal(shownLabel(hard), "Nothing raised");
 });

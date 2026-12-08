@@ -42,7 +42,7 @@ test("a house-style note does not turn Nothing raised amber", () => {
 
 test("a compliance hard concern still colours the card", () => {
   const card = quietCard({ complianceVerdict: "hard_concern", complianceConcerns: [{ concernCode: "precise_confidential_detail_in_public_version" }] });
-  assert.equal(classifyCard(card, ON).cardTone, "red");
+  assert.equal(classifyCard(card, ON).cardTone, "amber");
 });
 
 test("a soft compliance note does not turn Nothing raised amber", () => {

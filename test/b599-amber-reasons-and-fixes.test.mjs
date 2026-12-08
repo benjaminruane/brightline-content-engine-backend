@@ -27,7 +27,8 @@ test("Harbourline after B598: S1 green, S5 names 30 September, S12 keeps EUR 678
   assert.match(s1.shownReason || "", /supports/i);
   assert.doesNotMatch(s1.shownReason || "", /Needs a look against the source/i);
 
-  assert.equal(s5.sentenceLabel, "Nothing raised");
+  assert.equal(s5.sentenceLabel, "Needs a look");
+  assert.equal(s5.setBy?.branch, "b519Amber");
   assert.equal(s5.statusDependent, true);
   assert.doesNotMatch(s5.shownReason || "", /evidence check/i);
 

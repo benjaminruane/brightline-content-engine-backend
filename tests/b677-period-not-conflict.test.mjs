@@ -150,6 +150,6 @@ describe("B677 a different period is not a conflict", () => {
   });
 
   it("moves the pipeline stamp because the reader prompt changed", () => {
-    assert.equal(reviewContentStamp(), "6ceab9e3db509787");
+    assert.equal(reviewContentStamp(), "da58b00b54ee34ff");
   });
 });

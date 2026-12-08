@@ -26,9 +26,17 @@ function expectedTone(evidenceCls, editorialCls, complianceCls) {
   const requested = [evidenceCls, editorialCls, complianceCls].filter((s) => s != null);
   if (requested.length === 0) return "neutral";
   const red = new Set(["notSupported", "conflicting", "hardConcern"]);
-  const amber = new Set(["partial", "beyond", "concern", "notChecked"]);
+  const amber = new Set(["partial", "beyond", "concern", "notChecked", "hardConcern"]);
   const green = new Set(["confirmed", "clean"]);
-  if (requested.some((s) => red.has(s))) return "red";
+  const evidenceRed = evidenceCls === "notSupported" || evidenceCls === "conflicting";
+  const editorialRed = editorialCls === "hardConcern";
+  if (requested.some((s) => red.has(s))) {
+    // B684. A Caution finding stops at amber. It does not cancel an evidence or editorial red.
+    if (!evidenceRed && !editorialRed && complianceCls === "hardConcern") {
+      return "amber";
+    }
+    return "red";
+  }
   if (requested.some((s) => amber.has(s))) return "amber";
   if (requested.every((s) => green.has(s))) return "green";
   return "neutral";

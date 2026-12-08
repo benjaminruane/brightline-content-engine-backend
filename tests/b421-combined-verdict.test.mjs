@@ -31,8 +31,8 @@ test("states follow the strongest reviewer and leave the statement verdict alone
   assert.equal(quiet.state, "nothing_raised");
   assert.equal(quiet.tier, "quiet");
   assert.equal(compliance.state, "compliance_risk");
-  assert.equal(compliance.tier, "demands");
-  assert.equal(compliance.tone, "red");
+  assert.equal(compliance.tier, "light");
+  assert.equal(compliance.tone, "amber");
   assert.equal(compliance.label, "Caution");
   assert.equal(compliance.setBy.source, "compliance");
 

@@ -43,19 +43,29 @@ test("an unexplained partial is Needs a look with the judge's note", () => {
   assert.match(gated.shownReason, /in line with the sentence/);
 });
 
-test("a note that says the difference does not change the claim stays green", () => {
-  const card = partialCard(EXPLAINS);
+test("a hidden explanation of the evidence check stays green", () => {
+  const card = partialCard(EXPLAINS, {
+    evidenceCheckReading: {
+      stance: "mistaken",
+      why: "The evidence check treated a wording difference as missing support.",
+    },
+  });
   assert.equal(shownLabel(card), "Nothing raised");
   assert.equal(applyExitGate(card).sentenceLabel, "Nothing raised");
+  assert.equal(shownTrace(card).setBy.exception, "hiddenExplanation");
 });
 
-test("a note that names the evidence check as mistaken stays green", () => {
-  const note = "The source supports the sentence. The evidence check misread the customer line.";
+test("a conflict the hidden field calls mistaken stays green", () => {
+  const note = "The source supports the sentence.";
   const traced = shownTrace({
     statement: "The company serves small businesses.",
     displayVerdict: "conflict",
     statementVerdict: { state: "nothing_raised" },
     readingNote: { bucket: "none", text: note },
+    evidenceCheckReading: {
+      stance: "mistaken",
+      why: "The evidence check read the customer line as enterprises.",
+    },
     matchExplanations: [{
       classification: "conflicting",
       writtenFor: "candidate",
@@ -66,9 +76,13 @@ test("a note that names the evidence check as mistaken stays green", () => {
   assert.equal(traced.setBy.branch, "judgeOverEvidenceCheck");
 });
 
-test("a wording note that calls the difference a synonym stays green", () => {
+test("a wording note stays green when the hidden field explains the check", () => {
   const card = partialCard("The difference is a synonym.", {
     readingNote: { bucket: "wording", text: "The difference is a synonym.", completion: "none" },
+    evidenceCheckReading: {
+      stance: "mistaken",
+      why: "The evidence check treated a synonym as a different claim.",
+    },
   });
   assert.equal(shownLabel(card), "Nothing raised");
   assert.equal(applyExitGate(card).sentenceLabel, "Nothing raised");
@@ -129,12 +143,12 @@ test("two dated readings of one metric are not a conflict, and the later figure 
   });
   const first = gated.statements[0].qcCard;
   const second = gated.statements[1].qcCard;
-  assert.equal(first.sentenceLabel, "Needs a look");
-  assert.notEqual(first.sentenceState, "conflicts");
-  assert.match(first.shownReason, /The later figure in the source is EUR 81 million as of 6 November 2025/);
+  assert.equal(first.sentenceLabel, "Nothing raised");
+  assert.match(first.shownReason, /The sentence uses the later figure in the source, EUR 81 million as of 6 November 2025/);
   assert.equal(readerEvidenceSentence(first), first.shownReason);
-  assert.equal(second.sentenceLabel, "Nothing raised");
-  assert.doesNotMatch(second.shownReason, /The later figure in the source is/);
+  assert.equal(second.sentenceLabel, "Needs a look");
+  assert.notEqual(second.sentenceState, "conflicts");
+  assert.match(second.shownReason, /The later figure in the source is EUR 81 million as of 6 November 2025/);
 });
 
 test("a same-metric pair with no dates, or only a projection, stays a conflict", () => {

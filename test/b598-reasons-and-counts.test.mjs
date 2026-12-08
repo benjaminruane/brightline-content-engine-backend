@@ -35,7 +35,8 @@ test("Harbourline S8 goes green with no differ on", () => {
 test("Harbourline S5 reason is one well-formed sentence, no differ on The", () => {
   const body = restampAnalyseResponse(load("harbourline-R-937B.json"));
   const card = body.statements[4].qcCard;
-  assert.equal(card.sentenceLabel, "Nothing raised");
+  assert.equal(card.sentenceLabel, "Needs a look");
+  assert.equal(card.setBy?.branch, "b519Amber");
   assert.doesNotMatch(card.shownReason || "", /differ on The/i);
   assert.doesNotMatch(card.shownReason || "", /evidence check/i);
 });

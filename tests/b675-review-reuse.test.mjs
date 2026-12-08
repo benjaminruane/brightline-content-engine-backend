@@ -19,7 +19,7 @@ import { completePastFinals, senseMessages } from "../lib/past-finals-draft.mjs"
 import { carriedOverCountLine, summariseReview } from "../lib/qc/review-summary.mjs";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
-const STAMP = "6ceab9e3db509787";
+const STAMP = "da58b00b54ee34ff";
 const DATE = "30 November 2026";
 const SENTENCE = "Alpha kept the twelve percent stake.";
 const FINAL_TEXT = "Alpha kept the twelve percent stake. The fund opened in 2019.";

@@ -12,7 +12,7 @@ import { summariseReview } from "../lib/qc/review-summary.mjs";
 import { shownLabel, shownState, shownTier } from "../lib/qc/shown-verdict.mjs";
 import { statementClaimsDone } from "../lib/qc/transaction-state.mjs";
 
-const REFUSED_SENTENCE = "The figures in this sentence match the source. The check that reads the whole claim did not finish, so read this sentence against the source yourself.";
+const REFUSED_SENTENCE = "The reading could not be used for this sentence; read it against the source yourself.";
 const OPTIONS = { evidenceEnabled: true, editorialEnabled: true, complianceEnabled: true };
 
 function edge(card) {

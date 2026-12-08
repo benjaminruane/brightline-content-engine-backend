@@ -1,0 +1,23 @@
+{
+  "sampleIds": [
+    "19"
+  ],
+  "sampleCards": 14,
+  "corpusCards": 288,
+  "perCardRoute": 0.04758292857142858,
+  "perCardList": 0.08988071428571429,
+  "sampleRoute": 0.6661610000000001,
+  "sampleList": 1.25833,
+  "cleanRoute": 0.6270225000000004,
+  "cleanList": 1.2296500000000004,
+  "scaleRoute": 0.5193427925469714,
+  "scaleList": 0.8256758530183727,
+  "flatRoute": 13.703883428571432,
+  "scaledRoute": 13.0478644513916,
+  "projectedRoute": 14.330905928571433,
+  "projectedList": 27.115295714285715,
+  "coldRoute": 14.330905928571433,
+  "decisionRoute": 14.330905928571433,
+  "cacheHitRate": 0,
+  "decidedAt": "2026-12-08T00:12:01.846Z"
+}

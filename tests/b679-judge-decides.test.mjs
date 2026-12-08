@@ -183,7 +183,8 @@ describe("B679 reader-facing text does not name the machinery", () => {
       statement: "The company serves small businesses.",
       displayVerdict: "conflict",
       statementVerdict: { state: "nothing_raised" },
-      readingNote: { bucket: "none", text: "The source supports the sentence. The evidence check misread the customer line.", refused: false },
+      readingNote: { bucket: "none", text: "The source says the company serves small businesses.", refused: false },
+      evidenceCheckReading: { stance: "mistaken", why: "The evidence check read the customer line as enterprises." },
       matchExplanations: [{
         sourceLabel: "memo.txt",
         role: "facts",
