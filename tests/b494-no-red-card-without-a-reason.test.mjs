@@ -30,8 +30,8 @@ test("24:6 empty supporting judge is Needs a look", () => {
   assert.equal(shownState(card), "note_withheld");
   assert.equal(shownLabel(card), "Needs a look");
   assert.equal(shownTier(shownState(card)), "light");
-  // The screen copy of this rule is still the B679 green. This spec does not change it.
-  assert.equal(statementVerdictState(card), "nothing_raised");
+  // The screen copy follows the same rule. A partial the judge calls supported, with no hidden explanation, is Needs a look.
+  assert.equal(statementVerdictState(card), "note_withheld");
 });
 
 test("a conflict or a beyond note on the unrecorded line stays raised", () => {
