@@ -95,7 +95,7 @@ describe("B546 schema check", () => {
   test("migrations 001 to 013 are additive; 014 backfills alert stamps so health does not auto-apply it", () => {
     const dir = path.join(ROOT, "db/migrations");
     const files = readdirSync(dir).filter((name) => name.endsWith(".sql")).sort();
-    assert.deepEqual(files.map((name) => name.slice(0, 3)), ["001", "002", "003", "004", "005", "006", "007", "008", "009", "010", "011", "012", "013", "014", "015", "016", "017", "018", "019"]);
+    assert.deepEqual(files.map((name) => name.slice(0, 3)), ["001", "002", "003", "004", "005", "006", "007", "008", "009", "010", "011", "012", "013", "014", "015", "016", "017", "018", "019", "020"]);
     for (const name of files) {
       const text = readFileSync(path.join(dir, name), "utf8");
       assert.equal(splitSqlStatements(text).length > 0, true, name);
@@ -180,6 +180,13 @@ describe("B546 schema check", () => {
       ["accounts", "welcome_dismissed_at"],
       ["accounts", "signup_alert_sent_at"],
       ["accounts", "first_review_alert_sent_at"],
+      ["product_updates_consent", "id"],
+      ["product_updates_consent", "account_id"],
+      ["product_updates_consent", "email"],
+      ["product_updates_consent", "opted_in_at"],
+      ["product_updates_consent", "wording_shown"],
+      ["product_updates_consent", "wording_version"],
+      ["product_updates_consent", "opted_out_at"],
     ].map(([table_name, column_name]) => ({ table_name, column_name }));
     const status = statusFromColumnRows(present);
     assert.equal(status.state, "missing");
