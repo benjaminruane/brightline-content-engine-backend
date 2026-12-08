@@ -18,7 +18,7 @@ Every "next work" list below this section is superseded by it.
 
 > **Vision:** Enable investment writers to produce, review, and govern institutional-grade content with speed, auditability, and confidence.
 
-Last updated: 2026-12-04 (B653. Release 0.9.14 to production.)
+Last updated: 2026-12-08 (B688. Release 0.9.15 to production.)
 
 > **Superseded 2026-09-21.** The 2026-09-15 next-work paragraph ended on **B194** to **B197** as the open front. Those four are closed or answered (B194 shipped 17 September; B195 measured 17 September; B196 swept 18 September; B197 answered 18 September). Kept below for history.
 >
@@ -161,6 +161,10 @@ Still open from the superseded paragraph and not part of that closed front: **B1
 ---
 
 ## Recently shipped (closed specs)
+
+### Release 0.9.15 (2026-12-08)
+
+- **B688.** Production release. Backend tag `v0.9.15`. Frontend tag `v0.9.15`. Mechanism is the 0.9.14 one: `npm run release` fast-forwards `release`, tags `v0.9.15`, and production builds that branch. Migration 019 ran on production (0 pastFinalChoice rows still needed rewriting). Migration 020 created `product_updates_consent` on production. Full `npm run db:migrate` was not run, because 014 would stamp `first_review_alert_sent_at` on accounts that are still null. Saved examples regenerated for pipeline stamp `c8d9f6d5f1e1d2d8` after the deploy.
 
 ### Release 0.9.14 (2026-12-04)
 
