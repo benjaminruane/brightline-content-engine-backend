@@ -1,0 +1,72 @@
+{
+  "recorded": "2026-12-09",
+  "where": "preview assess, one Review, text type New direct investment",
+  "header": "PREVIEW, Backend: Up, v4, version 0.9.15",
+  "draft": "The Shopify investment has completed.",
+  "source": "Date: 12 October 2010\nThe team recommends that the Committee approve an investment of up to $7 million in Shopify. The investment has not been signed and has not closed.",
+  "reviewReference": "R-681A",
+  "traceId": "6a2ba87e868eda230c2cc137c7fb7570",
+  "ranAt": "2026-12-09T13:02:55.271Z",
+  "build": { "commit": "9276241", "ref": "main", "source": "vercel-env" },
+  "reviewOptions": { "evidenceEnabled": true, "editorialEnabled": true, "complianceEnabled": true },
+  "beforeChoice": {
+    "sentenceLabel": "Conflicts with the source",
+    "sentenceState": "conflicts",
+    "claimedStatus": "Completed",
+    "completion": "pending",
+    "statusDependent": true,
+    "shownReason": "The source says the team recommends the Committee approve an investment of up to $7 million in Shopify and that the investment has not been signed and has not closed. The sentence says the investment has completed, which cannot be true at the same time.",
+    "setBy": { "branch": "transactionStatus", "source": "judge-later-stage" },
+    "readiness": "Needs significant work",
+    "readinessReason": "The sources disagree on 1 sentence.",
+    "evidence": { "conflicting": 1 }
+  },
+  "afterChoiceSeen": {
+    "choice": "Completed",
+    "sentenceLabel": "Nothing raised",
+    "reason": "The source supports the sentence.",
+    "line": "Status confirmed: Completed (your choice)",
+    "assessment": "Ready",
+    "conflictCountGone": true,
+    "draftShading": "rgba(34, 197, 94, 0.1)",
+    "exportRequestIncludedLine": true,
+    "writerFeedbackUnchanged": true
+  },
+  "writerFeedback": "The text needs work before it can go out, because its single sentence reports a status the sources do not support. The sources describe a recommendation to approve an investment of up to USD 7 million in Shopify that has not been signed and has not closed, so stating that the investment has completed cannot stand. If the transaction has been approved or completed, set its status; otherwise add the closing document. Beyond the status point, a one-sentence update of this kind would normally also cover what the company does, the investment thesis, the stake or amount, and the value creation angle, none of which appear here, and the sources support several of those points already.",
+  "llmSpend": {
+    "calls": 9,
+    "inputTokens": 23991,
+    "cachedInputTokens": 0,
+    "outputTokens": 870,
+    "costUsd": 0.09963,
+    "unpricedCalls": 0,
+    "unpricedModels": [],
+    "byModel": {
+      "openai/gpt-4o-2024-08-06": {
+        "calls": 7,
+        "inputTokens": 15150,
+        "cachedInputTokens": 0,
+        "outputTokens": 280,
+        "costUsd": 0.040675,
+        "unpricedCalls": 0
+      },
+      "anthropic/claude-opus-4-7": {
+        "calls": 2,
+        "inputTokens": 8841,
+        "cachedInputTokens": 0,
+        "outputTokens": 590,
+        "costUsd": 0.058955,
+        "unpricedCalls": 0
+      }
+    }
+  },
+  "readingSpend": {
+    "model": "claude-opus-4-7",
+    "calls": 2,
+    "inputTokens": 8841,
+    "outputTokens": 590,
+    "cachedInputTokens": 0,
+    "costUsd": 0.058955,
+    "listUsd": 0.058955
+  }
+}
