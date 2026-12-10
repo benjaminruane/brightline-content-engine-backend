@@ -1,0 +1,257 @@
+{
+  "ok": true,
+  "problems": [],
+  "choices": {
+    "spelling": "US",
+    "thousands": "comma",
+    "legalIdentifiers": "omit",
+    "magnitude": "billions",
+    "quotes": "single",
+    "periods": "spelled",
+    "pence": "words",
+    "dates": "day_month",
+    "numberWords": "up_to_twelve",
+    "numericRange": "on",
+    "confidentialFigures": "close",
+    "resultingValues": "movement",
+    "managerTerm": "investment_partner",
+    "comparables": "public_market",
+    "yearOnYear": "on",
+    "oxfordComma": "off",
+    "countryAbbrev": "dotted",
+    "bannedWords": []
+  },
+  "draft": "Aldermoor Capital Fund VI's revenue rose 8% year on year in the third quarter of 2026. Public market comparables supported the fund's valuation in the period. The U.S. and U.K. funds both contributed to this performance. EBITDA was EUR 12 million.",
+  "houseStyleProbe": {
+    "fixedText": "The investment partner used public market comparables year on year in the U.S. market. Legal, tax and operations advisers attended.",
+    "fired": [
+      "country_dots",
+      "year_on_year",
+      "manager_term",
+      "comparables"
+    ],
+    "codes": [
+      "general_partner",
+      "public_market_comparables",
+      "year_on_year",
+      "country_abbreviation"
+    ],
+    "concerns": [
+      {
+        "id": "manager_term_4",
+        "ruleId": "general_partner",
+        "concernCode": "general_partner",
+        "kind": "house_convention",
+        "message": "Write investment partner for the firm running a fund (general partner → investment partner).",
+        "note": "Write investment partner for the firm running a fund (general partner → investment partner).",
+        "concernText": "Write investment partner for the firm running a fund (general partner → investment partner).",
+        "text": "Write investment partner for the firm running a fund (general partner → investment partner).",
+        "surface": "general partner",
+        "quote": "general partner",
+        "preferred": "investment partner",
+        "proposedChange": "investment partner",
+        "severity": "note"
+      },
+      {
+        "id": "comparables_25",
+        "ruleId": "public_market_comparables",
+        "concernCode": "public_market_comparables",
+        "kind": "house_convention",
+        "message": "Write public market comparables (listed comparables → public market comparables).",
+        "note": "Write public market comparables (listed comparables → public market comparables).",
+        "concernText": "Write public market comparables (listed comparables → public market comparables).",
+        "text": "Write public market comparables (listed comparables → public market comparables).",
+        "surface": "listed comparables",
+        "quote": "listed comparables",
+        "preferred": "public market comparables",
+        "proposedChange": "public market comparables",
+        "severity": "note"
+      },
+      {
+        "id": "year_on_year_44",
+        "ruleId": "year_on_year",
+        "concernCode": "year_on_year",
+        "kind": "house_convention",
+        "message": "Write year on year (year over year → year on year).",
+        "note": "Write year on year (year over year → year on year).",
+        "concernText": "Write year on year (year over year → year on year).",
+        "text": "Write year on year (year over year → year on year).",
+        "surface": "year over year",
+        "quote": "year over year",
+        "preferred": "year on year",
+        "proposedChange": "year on year",
+        "severity": "note"
+      },
+      {
+        "id": "country_abbrev_66",
+        "ruleId": "country_abbreviation",
+        "concernCode": "country_abbreviation",
+        "kind": "house_convention",
+        "message": "Write U.S. (US → U.S.).",
+        "note": "Write U.S. (US → U.S.).",
+        "concernText": "Write U.S. (US → U.S.).",
+        "text": "Write U.S. (US → U.S.).",
+        "surface": "US",
+        "quote": "US",
+        "preferred": "U.S.",
+        "proposedChange": "U.S.",
+        "severity": "note"
+      }
+    ]
+  },
+  "generate": {
+    "status": 200,
+    "costUsd": 0.003776,
+    "ms": 6621,
+    "calls": [
+      {
+        "trace": "writing-generate",
+        "costUsd": 0.0037765,
+        "model": "openai/gpt-5.1-2025-11-13"
+      }
+    ]
+  },
+  "review": {
+    "status": 200,
+    "costUsd": 0.207256,
+    "ms": 30847,
+    "calls": [
+      {
+        "trace": "qc-run",
+        "costUsd": 0.0023274999999999997,
+        "model": "openai/gpt-4o-2024-08-06"
+      },
+      {
+        "trace": "qc-run",
+        "costUsd": 0.008895,
+        "model": "openai/gpt-4o-2024-08-06"
+      },
+      {
+        "trace": "qc-run",
+        "costUsd": 0.0056549999999999994,
+        "model": "openai/gpt-4o-2024-08-06"
+      },
+      {
+        "trace": "qc-run",
+        "costUsd": 0.006225,
+        "model": "openai/gpt-4o-2024-08-06"
+      },
+      {
+        "trace": "qc-run",
+        "costUsd": 0.004679999999999999,
+        "model": "openai/gpt-4o-2024-08-06"
+      },
+      {
+        "trace": "qc-run",
+        "costUsd": 0.0032425,
+        "model": "openai/gpt-4o-2024-08-06"
+      },
+      {
+        "trace": "qc-run",
+        "costUsd": 0.0059524999999999995,
+        "model": "openai/gpt-4o-2024-08-06"
+      },
+      {
+        "trace": "qc-run",
+        "costUsd": 0.0032475000000000004,
+        "model": "openai/gpt-4o-2024-08-06"
+      },
+      {
+        "trace": "qc-run",
+        "costUsd": 0.0035625000000000006,
+        "model": "openai/gpt-4o-2024-08-06"
+      },
+      {
+        "trace": "qc-run",
+        "costUsd": 0.00879,
+        "model": "openai/gpt-4o-2024-08-06"
+      },
+      {
+        "trace": "qc-run",
+        "costUsd": 0.008544999999999999,
+        "model": "openai/gpt-4o-2024-08-06"
+      },
+      {
+        "trace": "qc-run",
+        "costUsd": 0.00456,
+        "model": "openai/gpt-4o-2024-08-06"
+      },
+      {
+        "trace": "qc-run",
+        "costUsd": 0.004555,
+        "model": "openai/gpt-4o-2024-08-06"
+      },
+      {
+        "trace": "qc-run",
+        "costUsd": 0.012477499999999999,
+        "model": "openai/gpt-4o-2024-08-06"
+      },
+      {
+        "trace": "qc-run",
+        "costUsd": 0.007642500000000001,
+        "model": "openai/gpt-4o-2024-08-06"
+      },
+      {
+        "trace": "qc-run",
+        "costUsd": 0.006832499999999999,
+        "model": "openai/gpt-4o-2024-08-06"
+      },
+      {
+        "trace": "qc-run",
+        "costUsd": 0.006832499999999999,
+        "model": "openai/gpt-4o-2024-08-06"
+      },
+      {
+        "trace": "qc-run",
+        "costUsd": 0.0034525,
+        "model": "openai/gpt-4o-2024-08-06"
+      },
+      {
+        "trace": "qc-run",
+        "costUsd": 0.0034475,
+        "model": "openai/gpt-4o-2024-08-06"
+      },
+      {
+        "trace": "qc-run",
+        "costUsd": 0.00379,
+        "model": "openai/gpt-4o-2024-08-06"
+      },
+      {
+        "trace": "qc-run",
+        "costUsd": 0.0033425,
+        "model": "openai/gpt-4o-2024-08-06"
+      },
+      {
+        "trace": "",
+        "costUsd": 0.033735,
+        "model": "anthropic/claude-opus-4-7"
+      },
+      {
+        "trace": "",
+        "costUsd": 0.0122325,
+        "model": "anthropic/claude-opus-4-7"
+      },
+      {
+        "trace": "",
+        "costUsd": 0.011827499999999998,
+        "model": "anthropic/claude-opus-4-7"
+      },
+      {
+        "trace": "",
+        "costUsd": 0.012452499999999998,
+        "model": "anthropic/claude-opus-4-7"
+      },
+      {
+        "trace": "",
+        "costUsd": 0.022729999999999997,
+        "model": "anthropic/claude-opus-4-7"
+      }
+    ],
+    "statementCount": 4
+  },
+  "totalCostUsd": 0.211033,
+  "estimateUsd": {
+    "low": 0.15,
+    "high": 0.25
+  }
+}
