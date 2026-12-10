@@ -1,6 +1,6 @@
 /**
  * B689. A writer's transaction status choice updates that card, the counts, and the export.
- * No model call. The pipeline stamp stays c8d9f6d5f1e1d2d8.
+ * No model call. B692 moved the stamp to 81fb402ada31691b for the note writer. The scored prompt is unchanged.
  */
 import assert from "node:assert/strict";
 import { test } from "vitest";
@@ -42,7 +42,7 @@ function row(extra) {
 }
 
 test("pipeline stamp is unchanged", () => {
-  assert.equal(reviewContentStamp(), "c8d9f6d5f1e1d2d8");
+  assert.equal(reviewContentStamp(), "81fb402ada31691b");
 });
 
 test("a matching choice clears a status-only card to green", () => {

@@ -268,6 +268,9 @@ async function handler(req, res) {
     pipelineOptions.houseStyle = houseStyle;
     pipelineOptions.styleChoices = houseStyle;
     if (body?.dealStatus != null && body.dealStatus !== "") pipelineOptions.dealStatus = body.dealStatus;
+    if (body?.writerChoices && typeof body.writerChoices === "object" && !Array.isArray(body.writerChoices)) {
+      pipelineOptions.writerChoices = body.writerChoices;
+    }
     const runStartedAt = new Date().toISOString();
     const draftMetadata = {
       draftHash: getDraftHashPrefix(draftText),

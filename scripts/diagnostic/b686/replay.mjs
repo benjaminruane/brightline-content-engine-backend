@@ -19,7 +19,8 @@ const ROOT = path.resolve(__dirname, "../../..");
 const B685_PASS = path.join(__dirname, "../b685/pass-1.json");
 const CLEAN_PATH = path.join(ROOT, "tests/fixtures/clean-text/clearpoint-q1-2026.json");
 const FINDINGS_PATH = path.join(__dirname, "findings.md");
-const EXPECTED_STAMP = "c8d9f6d5f1e1d2d8";
+// B692 moved this from c8d9f6d5f1e1d2d8. The note writer file changed. READING_NOTE_PROMPT did not.
+const EXPECTED_STAMP = "81fb402ada31691b";
 const CAP_USD = 0.01;
 const AIMED = ["14:11", "14:12"];
 

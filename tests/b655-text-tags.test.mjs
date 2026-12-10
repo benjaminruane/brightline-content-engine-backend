@@ -25,7 +25,7 @@ import {
 } from "../lib/text-tags.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const STAMP_BEFORE = "c8d9f6d5f1e1d2d8";
+const STAMP_BEFORE = "81fb402ada31691b";
 
 describe("B655 name list", () => {
   it("matches the start of any word, ignoring case", () => {
