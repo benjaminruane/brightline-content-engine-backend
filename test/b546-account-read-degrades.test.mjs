@@ -95,7 +95,7 @@ describe("B546 schema check", () => {
   test("migrations 001 to 013 are additive; 014 backfills alert stamps so health does not auto-apply it", () => {
     const dir = path.join(ROOT, "db/migrations");
     const files = readdirSync(dir).filter((name) => name.endsWith(".sql")).sort();
-    assert.deepEqual(files.map((name) => name.slice(0, 3)), ["001", "002", "003", "004", "005", "006", "007", "008", "009", "010", "011", "012", "013", "014", "015", "016", "017", "018", "019", "020"]);
+    assert.deepEqual(files.map((name) => name.slice(0, 3)), ["001", "002", "003", "004", "005", "006", "007", "008", "009", "010", "011", "012", "013", "014", "015", "016", "017", "018", "019", "020", "021"]);
     for (const name of files) {
       const text = readFileSync(path.join(dir, name), "utf8");
       assert.equal(splitSqlStatements(text).length > 0, true, name);
@@ -110,6 +110,13 @@ describe("B546 schema check", () => {
         assert.equal(isAdditiveMigration(text), false, name);
         assert.match(text, /pastFinalChoice/);
         assert.match(text, /writerPicked/);
+        continue;
+      }
+      if (name.startsWith("021")) {
+        // B691 data rewrite of style_choices. Safe to re-run. Not a schema add.
+        assert.equal(isAdditiveMigration(text), false, name);
+        assert.match(text, /managerTerm/);
+        assert.match(text, /bannedWords/);
         continue;
       }
       assert.equal(isAdditiveMigration(text), true, name);

@@ -12,8 +12,6 @@ import { renderDraftStyleSection, renderHouseStylePage, renderPrinciples } from 
 const WITH_EXAMPLE = [
   "em_dash",
   "percentage_notation",
-  "country_abbreviation",
-  "oxford_comma",
   "currency_format",
   "period_placement",
   "derived_figure",
@@ -21,13 +19,19 @@ const WITH_EXAMPLE = [
   "names",
   "job_titles",
   "defined_term_capitalisation",
-  "year_on_year",
-  "general_partner",
   "deal_word",
   "active_voice_preference",
   "hyperbole_vs_qualitative",
   "sentence_structure_clarity",
   "jargon",
+];
+
+const WITH_CHOICE_EXAMPLE = [
+  "country_abbreviation",
+  "oxford_comma",
+  "year_on_year",
+  "general_partner",
+  "public_market_comparables",
 ];
 
 test("every entry and principle has a summary, and the model text is unchanged", () => {
@@ -53,6 +57,13 @@ test("every entry and principle has a summary, and the model text is unchanged",
   }
   for (const id of WITH_EXAMPLE) {
     assert.ok(READER_COPY[id].example.length > 0, id);
+  }
+  for (const id of WITH_CHOICE_EXAMPLE) {
+    const copy = READER_COPY[id];
+    assert.ok(copy.byChoice, id);
+    for (const variant of Object.values(copy.byChoice)) {
+      assert.ok(variant.example.length > 0, id);
+    }
   }
   assert.equal(principleText.length, WRITING_PRINCIPLES.length);
   for (const row of principleText) {

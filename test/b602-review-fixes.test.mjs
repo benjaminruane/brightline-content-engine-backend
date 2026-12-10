@@ -13,6 +13,7 @@ import { displayedHouseStyleConcerns, summariseReview } from "../lib/qc/review-s
 import { decideTransactionStatus } from "../lib/qc/transaction-status.mjs";
 import { polishConstructiveFeedback } from "../lib/qc/constructive-feedback-v2.mjs";
 import { groupHouseStyle } from "../lib/qc/house-style.mjs";
+import { STYLE_CHOICE_EXISTING_DEFAULTS } from "../lib/style-guide/render.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 
@@ -45,6 +46,7 @@ test("F59 Aldermoor house range notes count in summary and groups", () => {
     dealStatus: "Signed or agreed",
     subject: "Aldermoor Capital Fund VI",
     eventType: "NEW_PRIMARY_COMMITMENT",
+    houseStyle: { spelling: "US", ...STYLE_CHOICE_EXISTING_DEFAULTS },
   });
   const s3 = out.statements[2].qcCard;
   const notes = displayedHouseStyleConcerns(s3);

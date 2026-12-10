@@ -65,7 +65,7 @@
   },
   {
     "id": "country_abbreviation",
-    "rule": "Write US and UK. Do not write U.S. or U.K."
+    "rule": "Write US and UK, or U.S. and U.K., as the account chooses."
   },
   {
     "id": "legal_identifiers",
@@ -85,19 +85,19 @@
   },
   {
     "id": "year_on_year",
-    "rule": "Write year on year, quarter on quarter, and month on month. Hyphenate only before a noun. When it is not clear that a noun follows, do not hyphenate. Do not write over."
+    "rule": "Write year on year or year over year, as the account chooses. Hyphenate only before a noun. When it is not clear that a noun follows, do not hyphenate. The same form applies to quarter and month."
   },
   {
     "id": "general_partner",
-    "rule": "Write manager, not general partner."
+    "rule": "Write the account's chosen term for the firm running a fund: manager, investment partner, or general partner."
   },
   {
     "id": "public_market_comparables",
-    "rule": "Write public market comparables, not listed comparables."
+    "rule": "Write public market comparables or listed comparables, as the account chooses."
   },
   {
     "id": "deal_word",
-    "rule": "Do not write deal. Write transaction or investment."
+    "rule": "A banned term is governed by the account's Banned words list, not by a fixed house rule for that term."
   },
   {
     "id": "voice",

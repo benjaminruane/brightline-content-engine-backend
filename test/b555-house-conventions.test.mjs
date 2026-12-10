@@ -5,10 +5,15 @@
 import assert from "node:assert/strict";
 import { describe, test } from "vitest";
 import { applyGuideAutoFix, dealWordHits } from "../lib/style-guide/auto-fix.mjs";
-import { renderReviewStyleRules, resolveStyleChoices } from "../lib/style-guide/render.mjs";
+import {
+  renderReviewStyleRules,
+  resolveStyleChoices,
+  STYLE_CHOICE_EXISTING_DEFAULTS,
+} from "../lib/style-guide/render.mjs";
 import { elementFound, extractElements } from "../lib/qc/b394-elements.mjs";
 
-const HOUSE = resolveStyleChoices(null);
+/** B555 pinned today's fixed conventions. B691 keeps those as the existing-account set. */
+const HOUSE = resolveStyleChoices({ spelling: "US", ...STYLE_CHOICE_EXISTING_DEFAULTS });
 
 function fixed(text, choices = HOUSE) {
   return applyGuideAutoFix(text, { outputType: "reporting_commentary", authoringOrganisation: "Halden Group", styleChoices: choices }).text;
