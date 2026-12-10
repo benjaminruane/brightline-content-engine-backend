@@ -3,7 +3,7 @@
 Catch: 12 of 13 labelled faulty sentences. Group A: 11 of 11.
 Clean-text false flags: 0. Corpus cards labelled confirmed that are now red or amber: 7.
 Cost: route USD 0.0000, list USD 0. Calls 0. Unpriced 0. Cap USD 0.01. No card needed a model call.
-Duration: 0.4 seconds.
+Duration: 0.5 seconds.
 Tokens: input 0, cached input 0, output 0.
 Pipeline stamp: 81fb402ada31691b. Expected 81fb402ada31691b. It matches.
 Replay: today's exit gate on the stored B685 cards, with each fixture's source text attached. The B685 pass is the cache. Spend at the start of the run was reset.

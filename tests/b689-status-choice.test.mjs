@@ -32,6 +32,7 @@ function card(extra = {}) {
     editorialConcerns: [],
     complianceConcerns: [],
     summaryClass: { counted: true, cardTone: "amber", evidence: "needsLook", needsAttention: true },
+    readingNote: { completion: "pending" },
     ...extra,
   };
 }
@@ -49,7 +50,7 @@ test("a matching choice clears a status-only card to green", () => {
   const next = applyWriterStatusChoice(card(), "Completed");
   assert.equal(next.statementVerdict.state, "nothing_raised");
   assert.equal(next.sentenceLabel, "Nothing raised");
-  assert.equal(next.shownReason, "The source supports the sentence.");
+  assert.equal(next.shownReason, "You confirmed the transaction has completed. The sources describe an earlier stage.");
   assert.equal(next.statusConfirmedLine, "Status confirmed: Completed (your choice)");
   assert.equal(next.statusDependent, true);
   assert.equal(next.summaryClass.needsAttention, false);
