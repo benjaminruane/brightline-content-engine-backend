@@ -18,7 +18,7 @@ Every "next work" list below this section is superseded by it.
 
 > **Vision:** Enable investment writers to produce, review, and govern institutional-grade content with speed, auditability, and confidence.
 
-Last updated: 2026-12-08 (B688. Release 0.9.15 to production.)
+Last updated: 2026-12-11 (B696. Release 0.9.16 to production.)
 
 > **Superseded 2026-09-21.** The 2026-09-15 next-work paragraph ended on **B194** to **B197** as the open front. Those four are closed or answered (B194 shipped 17 September; B195 measured 17 September; B196 swept 18 September; B197 answered 18 September). Kept below for history.
 >
