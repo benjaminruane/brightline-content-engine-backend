@@ -5,7 +5,7 @@ import { dismissFeedbackBanner, dismissWelcome, feedbackNotice, findAccount, nor
 import { houseStyleForRow, normaliseHouseStyle } from "../lib/house-style-choice.mjs";
 import { choicesFromAccountRow, normaliseBannedWords, renderHouseRulesView } from "../lib/style-guide/render.mjs";
 import { getSql, respondIfDbFailure } from "../lib/db/client.mjs";
-import { resetsOnIso, resolveAllowanceUsd, usedFraction } from "../lib/spend/allowance.mjs";
+import { DEFAULT_RESET_TIME_ZONE, resetsOnIso, resolveAllowanceUsd, usedFraction } from "../lib/spend/allowance.mjs";
 import { spentThisMonthUsd } from "../lib/spend/ledger.mjs";
 
 
@@ -21,7 +21,14 @@ function readJsonBody(req) {
   return {};
 }
 
-async function publicAccount(sql, row, fallback) {
+function requestTimeZone(req) {
+  const headers = req?.headers || {};
+  const raw = headers["x-timezone"] ?? headers["x-time-zone"];
+  const value = Array.isArray(raw) ? raw[0] : raw;
+  return typeof value === "string" && value.trim() ? value.trim() : DEFAULT_RESET_TIME_ZONE;
+}
+
+async function publicAccount(sql, row, fallback, timeZone = DEFAULT_RESET_TIME_ZONE) {
   const email = row?.email ?? fallback?.email ?? null;
   const name = row?.name ?? fallback?.name ?? null;
   const admin = emailIsAdmin(email);
@@ -52,7 +59,7 @@ async function publicAccount(sql, row, fallback) {
     allowanceUsd: allowance,
     spentThisMonthUsd: spent,
     usedFraction: admin ? null : usedFraction(spent, allowance),
-    resetsOn: resetsOnIso(new Date()),
+    resetsOn: resetsOnIso(new Date(), timeZone),
     welcomeDismissed: Boolean(row?.welcome_dismissed_at),
   };
 }
@@ -67,7 +74,8 @@ async function handler(req, res) {
   if (req.method !== "GET" && req.method !== "PUT") {
     return res.status(405).json({ error: "Method not allowed" });
   }
-  if (!account.accountId) return res.status(200).json(await publicAccount(null, null, account));
+  const timeZone = requestTimeZone(req);
+  if (!account.accountId) return res.status(200).json(await publicAccount(null, null, account, timeZone));
 
   let sql;
   try {
@@ -83,12 +91,12 @@ async function handler(req, res) {
       if (body.dismissFeedbackBanner === true) {
         const saved = await dismissFeedbackBanner(sql, account.accountId);
         if (!saved) return res.status(404).json({ error: "not_found" });
-        return res.status(200).json(await publicAccount(sql, saved, account));
+        return res.status(200).json(await publicAccount(sql, saved, account, timeZone));
       }
       if (body.dismissWelcome === true) {
         const saved = await dismissWelcome(sql, account.accountId);
         if (!saved) return res.status(404).json({ error: "not_found" });
-        return res.status(200).json(await publicAccount(sql, saved, account));
+        return res.status(200).json(await publicAccount(sql, saved, account, timeZone));
       }
       let saved = null;
       if (Object.prototype.hasOwnProperty.call(body, "writingFor")) {
@@ -122,10 +130,10 @@ async function handler(req, res) {
         saved = await updateStyleChoices(sql, { id: account.accountId, styleChoices: nextChoices });
       }
       if (!saved) return res.status(404).json({ error: "not_found" });
-      return res.status(200).json(await publicAccount(sql, saved, account));
+      return res.status(200).json(await publicAccount(sql, saved, account, timeZone));
     }
     const row = await findAccount(sql, account.accountId);
-    return res.status(200).json(await publicAccount(sql, row, account));
+    return res.status(200).json(await publicAccount(sql, row, account, timeZone));
   } catch (err) {
     if (respondIfDbFailure(res, err)) return;
     throw err;

@@ -185,12 +185,14 @@ async function main() {
     problems.push("draft uses plain US/UK under dotted choice");
   }
 
+  // B693. Firm term is never auto-swapped; the other four conventions still are.
   const expectedFixed =
-    "The investment partner used public market comparables year on year in the U.S. market. "
+    "The general partner used public market comparables year on year in the U.S. market. "
     + "Legal, tax and operations advisers attended.";
   if (fixed.text !== expectedFixed) {
     problems.push(`auto-fix mismatch: ${JSON.stringify(fixed.text)}`);
   }
+  if (fixed.fired?.includes("manager_term")) problems.push("manager_term auto-fix fired");
   for (const code of ["general_partner", "public_market_comparables", "year_on_year", "country_abbreviation"]) {
     if (!codes.includes(code)) problems.push(`house style miss ${code}`);
   }

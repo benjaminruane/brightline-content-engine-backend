@@ -1,0 +1,68 @@
+{
+  "ok": true,
+  "problems": [],
+  "textTotal": 0.155124,
+  "expectedSum": 0.155124,
+  "runs": [
+    {
+      "name": "review-1",
+      "status": 200,
+      "ok": true,
+      "error": "",
+      "costUsd": 0.100024,
+      "runningUsd": 0.100024,
+      "ms": 27345,
+      "reviewCost": 0.100024,
+      "draftText": ""
+    },
+    {
+      "name": "review-2",
+      "status": 200,
+      "ok": true,
+      "error": "",
+      "costUsd": 0.0551,
+      "runningUsd": 0.155124,
+      "ms": 18828,
+      "reviewCost": 0.0551,
+      "draftText": ""
+    },
+    {
+      "name": "generate",
+      "status": 200,
+      "ok": true,
+      "error": "",
+      "costUsd": 0.009498,
+      "runningUsd": 0.164622,
+      "ms": 4289,
+      "reviewCost": 0.0094975,
+      "draftText": "Aldermoor's revenue rose in the third quarter of 2026. EBITDA for the period was EUR 4 million. The portfolio manager raised the fund in May 2026."
+    }
+  ],
+  "draft": "Aldermoor's revenue rose in the third quarter of 2026. EBITDA for the period was EUR 4 million. The portfolio manager raised the fund in May 2026.",
+  "fixedText": "The portfolio manager raised the fund with listed comparables.",
+  "fired": [],
+  "flagCodes": [
+    "general_partner"
+  ],
+  "spendRows": [
+    {
+      "account_id": "b693-live",
+      "route": "analyse-statements",
+      "review_id": "b693-live-text",
+      "cost_usd": 0.100024
+    },
+    {
+      "account_id": "b693-live",
+      "route": "analyse-statements",
+      "review_id": "b693-live-text",
+      "cost_usd": 0.0551
+    },
+    {
+      "account_id": "b693-live",
+      "route": "generate",
+      "review_id": "b693-live-text",
+      "cost_usd": 0.009498
+    }
+  ],
+  "totalUsd": 0.164622
+}

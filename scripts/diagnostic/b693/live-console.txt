@@ -1,0 +1,74 @@
+[database] using production
+[QC_LLM_CACHE] off (live measurement; disk and memory cache disabled)
+[A3.14.3][IMPORT_OK] api/generate.js loaded
+[A3.14.5][HANDLER_ENTER] { rid: 'mxib0hfz-pyuwln', route: 'analyse-statements' }
+[langfuse] sdk=@langfuse/tracing@6.1.1 ingestion=otlp/v4 host=cloud.langfuse.com release=unset environment=developmemnt
+[first-person-actor] authoring organisation resolved=null source=default
+[stage2] fingerprint=fp_5927979da6 statementIndex=1 sourceIndex=0 sourceLabel=Pasted source 1
+[stage2] fingerprint=fp_5927979da6 statementIndex=0 sourceIndex=0 sourceLabel=Pasted source 1
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Revenue rose in the quarter., conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=The portfolio manager raised the fund in May 2026., conflictExcerpt=null
+[SCHEDULE] stage=stage6 statements=2 tokensPerCall=12930 total=25860 budgetTpm=30000000 remaining=29997461 remainingSource=header concurrency=2 waves=1 why=fits_remaining_one_wave
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: false,
+  complianceEnabled: false
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: false,
+  complianceEnabled: false
+}
+[SCHEDULE] stage=stage5 statements=2 tokensPerCall=1800 total=3600 budgetTpm=30000000 remaining=29997461 remainingSource=header concurrency=2 waves=1 why=fits_remaining_one_wave
+writer note: text type or output type is missing
+[model-drift] stage=stage2 baseline=fp_5927979da6 model=gpt-4o-2024-08-06 firstSeen=2026-12-11T01:25:43.178Z
+[A3.14.5][HANDLER_ENTER] { rid: 'mxib12jm-vtp2jw', route: 'analyse-statements' }
+[first-person-actor] authoring organisation resolved=null source=default
+[stage2] fingerprint=fp_5927979da6 statementIndex=0 sourceIndex=0 sourceLabel=Pasted source 1
+[stage2] fingerprint=fp_5927979da6 statementIndex=1 sourceIndex=0 sourceLabel=Pasted source 1
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Revenue rose in the quarter., conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=The portfolio manager raised the fund in May 2026., conflictExcerpt=null
+[SCHEDULE] stage=stage6 statements=2 tokensPerCall=12930 total=25860 budgetTpm=30000000 remaining=29997461 remainingSource=header concurrency=2 waves=1 why=fits_remaining_one_wave
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: false,
+  complianceEnabled: false
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: false,
+  complianceEnabled: false
+}
+[SCHEDULE] stage=stage5 statements=2 tokensPerCall=1800 total=3600 budgetTpm=30000000 remaining=29997461 remainingSource=header concurrency=2 waves=1 why=fits_remaining_one_wave
+writer note: text type or output type is missing
+[model-drift] stage=stage2 baseline=fp_5927979da6 model=gpt-4o-2024-08-06 firstSeen=2026-12-11T01:26:02.233Z
+[A3.14.3][HANDLER_ENTER] generate
+[A3.14.24][VERBOSE_EFFECTIVE] {
+  header: null,
+  gateAllowsHeader: true,
+  envVerbose: false,
+  diagVerbose: false
+}
+{
+  "ok": true,
+  "problems": [],
+  "textTotal": 0.155124,
+  "expectedSum": 0.155124,
+  "totalUsd": 0.164622,
+  "draftHasPortfolioManager": true,
+  "flagCodes": [
+    "general_partner"
+  ]
+}

@@ -53,9 +53,12 @@ test("F59 Aldermoor house range notes count in summary and groups", () => {
   assert.equal(notes.length, 2);
   assert.ok(notes.every((n) => /hyphen/i.test(n.message || n.note || "")));
   const summary = summariseReview(out.statements.map((s) => s.qcCard), out.meta?.reviewOptions);
-  assert.equal(summary.houseStyle?.concerns, 2);
+  // B693. Firm-term flags bare "managers" on another Aldermoor sentence, so the
+  // house-style total is the two range notes plus that one-click flag.
+  assert.equal(summary.houseStyle?.concerns, 3);
   const groups = groupHouseStyle(out.statements.map((s) => ({ qcCard: s.qcCard })));
   assert.ok(groups.some((g) => g.code === "numeric_range" && g.count >= 2));
+  assert.ok(groups.some((g) => g.code === "general_partner" && g.count >= 1));
 });
 
 test("F59 Helvetia spelling notes (favourable, programme) still count", () => {

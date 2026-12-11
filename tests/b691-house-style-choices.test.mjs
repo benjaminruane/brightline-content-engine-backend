@@ -86,9 +86,10 @@ test("each choice drives drafting instructions", () => {
 });
 
 test("auto-fix and house style notes follow each choice", () => {
+  // B693. Manager / investment partner / general partner is never auto-swapped.
   assert.equal(
     fixed("The general partner used listed comparables year over year in the U.S. market.", EXISTING),
-    "The manager used public market comparables year on year in the US market.",
+    "The general partner used public market comparables year on year in the US market.",
   );
   const nonDefault = resolveStyleChoices({
     spelling: "US",
@@ -100,7 +101,11 @@ test("auto-fix and house style notes follow each choice", () => {
   });
   assert.equal(
     fixed("The general partner used public market comparables year on year in the US market.", nonDefault),
-    "The investment partner used listed comparables year over year in the U.S. market.",
+    "The general partner used listed comparables year over year in the U.S. market.",
+  );
+  assert.equal(
+    fixed("The portfolio manager used listed comparables.", nonDefault),
+    "The portfolio manager used listed comparables.",
   );
 
   const card = applyConventionNotesToCard(

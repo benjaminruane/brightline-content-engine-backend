@@ -33,7 +33,7 @@ async function handler(req, res) {
   const account = await requireAccount(req, res);
   if (!account) return;
   rememberAccount(account);
-  if (!(await beginBillableRequest(res, account))) return;
+  if (!(await beginBillableRequest(res, account, req))) return;
   enterRequestSpend();
   if (req.method !== "POST") return res.status(200).json({ ok: true, usedFor: "" });
 

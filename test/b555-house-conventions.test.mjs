@@ -48,7 +48,8 @@ describe("B555 house conventions", () => {
     assert.equal(fixed("GBP 5.0 billion was invested.", { ...HOUSE, magnitude: "millions" }).includes("million"), true);
     assert.equal(fixed('The partner said "growth remains on track".'), "The partner said 'growth remains on track'.");
     assert.equal(fixed("The partner said 'growth remains on track'.", { ...HOUSE, quotes: "double" }), 'The partner said "growth remains on track".');
-    assert.equal(fixed("The general partner called capital."), "The manager called capital.");
+    // B693. Firm term is never auto-swapped.
+    assert.equal(fixed("The general partner called capital."), "The general partner called capital.");
     assert.equal(fixed("Results arrived in Q3 2026, the first half was H1 2026, and FY2025 is closed."), "Results arrived in the third quarter of 2026, the first half was the first half of 2026, and financial year 2025 is closed.");
     assert.equal(fixed("The holding ran from 2016 to 2019 and also 2010 to 2012."), "The holding ran from 2016 to 2019 and also 2010-2012.");
     assert.equal(fixed("The paper used listed comparables."), "The paper used public market comparables.");

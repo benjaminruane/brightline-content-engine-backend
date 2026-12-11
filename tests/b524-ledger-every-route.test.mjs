@@ -12,7 +12,7 @@ describe("B524 every model route writes one row", () => {
     assert.ok(MODEL_ROUTES.length >= 15);
     for (const route of MODEL_ROUTES) {
       const source = readFileSync(new URL(`../api/${route}.js`, import.meta.url), "utf8");
-      assert.match(source, /beginBillableRequest\(res, account\)/);
+      assert.match(source, /beginBillableRequest\(res, account(?:, req)?\)/);
       assert.match(source, /enterRequestSpend\(\)/);
       assert.match(source, new RegExp(`endBillableRequest\\(\\{ account, route: "${route}"`));
     }
