@@ -164,7 +164,7 @@ Still open from the superseded paragraph and not part of that closed front: **B1
 
 ### Release 0.9.16 (2026-12-11)
 
-- **B696.** Production release. Backend tag `v0.9.16`. Frontend tag `v0.9.16`. Mechanism is the 0.9.15 one: `npm run release` fast-forwards `release`, tags `v0.9.16`, and production builds that branch. Migration 021 ran on production only (8 accounts with today's choices, 8 with "deal" in Banned words). Full `npm run db:migrate` was not run, because 014 would stamp `first_review_alert_sent_at` on accounts that are still null. Contents since 0.9.15: B689, B692, B694, B691, B693, B695.
+- **B696.** Production release. Backend tag `v0.9.16` (`c39a8fb4`). Frontend tag `v0.9.16` (`57e15f4`). Mechanism is the 0.9.15 one: `npm run release` fast-forwards `release`, tags `v0.9.16`, and production builds that branch. Migration 021 ran on production only (8 accounts with today's choices, 8 with "deal" in Banned words). Full `npm run db:migrate` was not run, because 014 would stamp `first_review_alert_sent_at` on accounts that are still null. Saved examples regenerated for pipeline stamp `81fb402ada31691b`. List USD 2.816387. Discounted USD 1.833767. 222 calls, 0 unpriced. No retries. CORS preflight allows `x-timezone`. Contents since 0.9.15: B689, B692, B694, B691, B693, B695.
 
 ### Release 0.9.15 (2026-12-08)
 

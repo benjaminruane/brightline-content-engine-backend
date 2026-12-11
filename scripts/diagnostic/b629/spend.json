@@ -1,5 +1,5 @@
 {
-  "stamp": "c8d9f6d5f1e1d2d8",
+  "stamp": "81fb402ada31691b",
   "estimates": [
     {
       "id": "ostara-quarterly-check",
@@ -23,30 +23,30 @@
       "id": "ostara-quarterly-check",
       "status": 200,
       "ok": true,
-      "costUsd": 0.42538815,
+      "costUsd": 0.4251189,
       "statements": 6
     },
     {
       "id": "harbourline-investor-letter",
       "status": 200,
       "ok": true,
-      "costUsd": 0.877535,
+      "costUsd": 0.96384075,
       "statements": 13
     },
     {
       "id": "lumio-press-release",
       "status": 200,
       "ok": true,
-      "costUsd": 0.3093971,
+      "costUsd": 0.3171187,
       "statements": 6
     },
     {
       "id": "northwharf-update",
       "status": 200,
       "ok": true,
-      "costUsd": 0.1344135,
+      "costUsd": 0.1276885,
       "statements": 2
     }
   ],
-  "totalUsd": 1.74673375
+  "totalUsd": 1.8337668500000002
 }
