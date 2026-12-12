@@ -1,0 +1,1636 @@
+{
+  "started": "2026-12-12T13:11:57.178Z",
+  "ended": "2026-12-12T13:20:42.935Z",
+  "estimateUsd": 4.5,
+  "estimateSource": "docs/SPEND_LEDGER.md B702 per-text route, cache off, two reviews",
+  "capUsd": 6,
+  "crossedCap": false,
+  "routeUsd": 4.4693,
+  "expectedStamp": "81fb402ada31691b",
+  "processStamp": "81fb402ada31691b",
+  "processStampNote": "reviewContentStamp() matched before the reviews in this process. The handler does not copy it onto meta.pipelineStamp.",
+  "testAccount": "user_b702_test",
+  "benAccountNotReviewed": "user_3MEXd29Q5DiKgX1ExsWZy0HcYtW",
+  "database": "preview",
+  "cache": "off",
+  "perText": [
+    {
+      "key": "calloway-plain-text",
+      "routeUsd": 0.6639,
+      "calls": 89,
+      "inputTokens": 295279,
+      "cachedInputTokens": 221911,
+      "outputTokens": 10979
+    },
+    {
+      "key": "ostara-shopify",
+      "routeUsd": 0.9326,
+      "calls": 124,
+      "inputTokens": 443885,
+      "cachedInputTokens": 335859,
+      "outputTokens": 14776
+    },
+    {
+      "key": "harbourline-investor-letter",
+      "routeUsd": 1.7474,
+      "calls": 238,
+      "inputTokens": 872164,
+      "cachedInputTokens": 641650,
+      "outputTokens": 26908
+    },
+    {
+      "key": "lumio-press-release",
+      "routeUsd": 0.5259,
+      "calls": 79,
+      "inputTokens": 233903,
+      "cachedInputTokens": 166535,
+      "outputTokens": 7725
+    },
+    {
+      "key": "brightwell-dental",
+      "routeUsd": 0.5995,
+      "calls": 76,
+      "inputTokens": 258183,
+      "cachedInputTokens": 173736,
+      "outputTokens": 8154
+    }
+  ],
+  "checks": [
+    {
+      "name": "Harbourline S8 green",
+      "run": 1,
+      "pass": true,
+      "detail": "green Nothing raised"
+    },
+    {
+      "name": "Harbourline S13 reason names net",
+      "run": 1,
+      "pass": true,
+      "detail": "The report gives a net IRR of 15.9%; the sentence drops 'net', so a reader cannot tell whether it is net or gross."
+    },
+    {
+      "name": "Calloway S1 red with 8.4 not 12 and a fix to 8.4",
+      "run": 1,
+      "pass": true,
+      "detail": "red EUR 380 million to EUR 412 million is a rise of 8.4%, not 12%. | Change '12%' to '8.4%'. | Calloway Infrastructure Partners III's net asset value rose 8.4% over the third quarter of 2026, from EUR 380 million to EUR 412 milli"
+    },
+    {
+      "name": "Ostara quarterly governing turns S4 green with the rounding note",
+      "run": 1,
+      "pass": true,
+      "detail": "green EUR 1.3 billion is the Ostara European Mid-Market Fund II quarterly performance report's EUR 1.25 billion, rounded."
+    },
+    {
+      "name": "Calloway S5 Not found without Danish",
+      "run": 1,
+      "pass": true,
+      "detail": "Not found in the source: 140."
+    },
+    {
+      "name": "Stored colour equals shown colour",
+      "run": 1,
+      "pass": true,
+      "detail": "40 cards"
+    },
+    {
+      "name": "Calloway S2 fix Change three to two",
+      "run": 1,
+      "pass": true,
+      "detail": "Change 'three' to 'two'. | The fund completed two new investments in the quarter, in Haldor Wind and Brennmoor Fibre. | Change 'three' to 'two'. | Change 'three' to 'two'."
+    },
+    {
+      "name": "Ostara S7 has no capitalisation note",
+      "run": 1,
+      "pass": true,
+      "detail": "no notes"
+    },
+    {
+      "name": "Lumio S6 has no repeat note",
+      "run": 1,
+      "pass": true,
+      "detail": "no notes"
+    },
+    {
+      "name": "No passive-voice note",
+      "run": 1,
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "Brightwell S6 has no consent caution",
+      "run": 1,
+      "pass": true,
+      "detail": "no notes"
+    },
+    {
+      "name": "Ostara S7 and S8 off topic with no suggestions",
+      "run": 1,
+      "pass": true,
+      "detail": "S7 This sentence is about a subject the sources do not cover. | S8 This sentence is about a subject the sources do not cover."
+    },
+    {
+      "name": "Stamp unchanged",
+      "run": 1,
+      "pass": false,
+      "detail": "response has no pipelineStamp field. process stamp before the reviews was 81fb402ada31691b"
+    },
+    {
+      "name": "Harbourline S8 green",
+      "run": 2,
+      "pass": true,
+      "detail": "green Nothing raised"
+    },
+    {
+      "name": "Harbourline S13 reason names net",
+      "run": 2,
+      "pass": true,
+      "detail": "The report gives a net IRR of 15.9%; the sentence drops 'net', so a reader cannot tell whether it is net or gross."
+    },
+    {
+      "name": "Calloway S1 red with 8.4 not 12 and a fix to 8.4",
+      "run": 2,
+      "pass": true,
+      "detail": "red EUR 380 million to EUR 412 million is a rise of 8.4%, not 12%. | Change '12%' to '8.4%'. | Calloway Infrastructure Partners III's net asset value rose 8.4% over the third quarter of 2026, from EUR 380 million to EUR 412 milli"
+    },
+    {
+      "name": "Ostara quarterly governing turns S4 green with the rounding note",
+      "run": 2,
+      "pass": true,
+      "detail": "green EUR 1.3 billion is the Ostara European Mid-Market Fund II quarterly performance report's EUR 1.25 billion, rounded."
+    },
+    {
+      "name": "Calloway S5 Not found without Danish",
+      "run": 2,
+      "pass": true,
+      "detail": "Not found in the source: 140."
+    },
+    {
+      "name": "Stored colour equals shown colour",
+      "run": 2,
+      "pass": true,
+      "detail": "40 cards"
+    },
+    {
+      "name": "Calloway S2 fix Change three to two",
+      "run": 2,
+      "pass": true,
+      "detail": "Change 'three' to 'two'. | The fund completed two new investments in the quarter, in Haldor Wind and Brennmoor Fibre. | Change 'three' to 'two'. | Change 'three' to 'two'."
+    },
+    {
+      "name": "Ostara S7 has no capitalisation note",
+      "run": 2,
+      "pass": true,
+      "detail": "no notes"
+    },
+    {
+      "name": "Lumio S6 has no repeat note",
+      "run": 2,
+      "pass": true,
+      "detail": "no notes"
+    },
+    {
+      "name": "No passive-voice note",
+      "run": 2,
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "Brightwell S6 has no consent caution",
+      "run": 2,
+      "pass": true,
+      "detail": "no notes"
+    },
+    {
+      "name": "Ostara S7 and S8 off topic with no suggestions",
+      "run": 2,
+      "pass": true,
+      "detail": "S7 This sentence is about a subject the sources do not cover. | S8 This sentence is about a subject the sources do not cover."
+    },
+    {
+      "name": "Stamp unchanged",
+      "run": 2,
+      "pass": false,
+      "detail": "response has no pipelineStamp field. process stamp before the reviews was 81fb402ada31691b"
+    }
+  ],
+  "oneRun": [
+    {
+      "key": "calloway-plain-text",
+      "sentenceId": "S3",
+      "run": 1,
+      "kind": "note",
+      "value": "caution:return_figure_gross_net_qualifier_missing:The statement 'Distributions to investors totalled EUR 22 million' lacks a gross-or-net-of-fees qualifier."
+    },
+    {
+      "key": "calloway-plain-text",
+      "sentenceId": "S3",
+      "run": 1,
+      "kind": "label",
+      "value": "Needs a look"
+    },
+    {
+      "key": "calloway-plain-text",
+      "sentenceId": "S3",
+      "run": 2,
+      "kind": "label",
+      "value": "Nothing raised"
+    },
+    {
+      "key": "harbourline-investor-letter",
+      "sentenceId": "S3",
+      "run": 1,
+      "kind": "note",
+      "value": "editorial:sentence_structure_clarity:The date '17 June 2026' should be followed by a comma to separate it from the rest of the sentence for clarity."
+    },
+    {
+      "key": "harbourline-investor-letter",
+      "sentenceId": "S3",
+      "run": 1,
+      "kind": "label",
+      "value": "Craft notes or cautions"
+    },
+    {
+      "key": "harbourline-investor-letter",
+      "sentenceId": "S3",
+      "run": 2,
+      "kind": "label",
+      "value": "Nothing raised"
+    },
+    {
+      "key": "lumio-press-release",
+      "sentenceId": "S4",
+      "run": 2,
+      "kind": "note",
+      "value": "caution:caution_private_detail:'The recommended price is USD 59' may disclose a private or confidential detail from a restricted source."
+    }
+  ],
+  "runs": [
+    {
+      "key": "calloway-plain-text",
+      "run": 1,
+      "ms": 55542,
+      "ok": true,
+      "statusCode": 200,
+      "error": "",
+      "stamp": "",
+      "routeUsd": 0.3754363500000001,
+      "calls": 45,
+      "inputTokens": 149814,
+      "cachedInputTokens": 94775,
+      "outputTokens": 5717,
+      "cards": [
+        {
+          "sentenceId": "S1",
+          "sentence": "Calloway Infrastructure Partners III's net asset value rose 12% over the third quarter of 2026, from EUR 380 million to EUR 412 million.",
+          "colour": "red",
+          "storedColour": "red",
+          "screenColour": "red",
+          "coloursMatch": true,
+          "label": "Conflicts with the source",
+          "reason": "EUR 380 million to EUR 412 million is a rise of 8.4%, not 12%.",
+          "sentenceState": "conflicts",
+          "proposed": "Change '12%' to '8.4%'. | Calloway Infrastructure Partners III's net asset value rose 8.4% over the third quarter of 2026, from EUR 380 million to EUR 412 million. | Calloway Infrastructure Partners III's net asset value rose 8.4% over the third quarter of 2026, from EUR 380 million to EUR 412 million. | Change '12%' to '8.4%'.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S2",
+          "sentence": "The fund completed three new investments in the quarter, in Haldor Wind and Brennmoor Fibre.",
+          "colour": "red",
+          "storedColour": "red",
+          "screenColour": "red",
+          "coloursMatch": true,
+          "label": "Conflicts with the source",
+          "reason": "The source states the Fund completed two new investments in the quarter, Haldor Wind and Brennmoor Fibre, whereas the sentence says three. Not found in the source: three.",
+          "sentenceState": "conflicts",
+          "proposed": "Change 'three' to 'two'. | The fund completed two new investments in the quarter, in Haldor Wind and Brennmoor Fibre. | Change 'three' to 'two'. | Change 'three' to 'two'.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S3",
+          "sentence": "Distributions to investors totalled EUR 22 million.",
+          "colour": "amber",
+          "storedColour": "amber",
+          "screenColour": "amber",
+          "coloursMatch": true,
+          "label": "Needs a look",
+          "reason": "The sentence drops the gross or net qualifier, so a reader cannot tell whether the figure is net or gross.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": [
+            {
+              "kind": "caution",
+              "rule": "return_figure_gross_net_qualifier_missing",
+              "note": "The statement 'Distributions to investors totalled EUR 22 million' lacks a gross-or-net-of-fees qualifier.",
+              "direction": "Add a qualifier to 'EUR 22 million' to indicate whether it is gross or net of fees."
+            }
+          ]
+        },
+        {
+          "sentenceId": "S4",
+          "sentence": "Net IRR since inception was 11.6% at 30 September 2026.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The source states net IRR since inception was 11.6% at 30 September 2026, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S5",
+          "sentence": "Haldor Wind, which employs 140 people across its Danish sites, was acquired from its founders in July.",
+          "colour": "amber",
+          "storedColour": "amber",
+          "screenColour": "amber",
+          "coloursMatch": true,
+          "label": "Goes beyond the source",
+          "reason": "The source states Haldor Wind is an onshore wind operator with sites in Denmark acquired from its founders in July, in line with that part of the sentence, but it does not give any employee count, so the claim of 140 people is not backed. Not found in the source: 140.",
+          "sentenceState": "beyond",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S6",
+          "sentence": "The addition of Haldor Wind's 160 staff brings the portfolio workforce to more than 2,000.",
+          "colour": "amber",
+          "storedColour": "amber",
+          "screenColour": "amber",
+          "coloursMatch": true,
+          "label": "Goes beyond the source",
+          "reason": "This sentence is about a subject the sources do not cover.",
+          "sentenceState": "beyond",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S7",
+          "sentence": "With net asset value of EUR 421 million at quarter end, the fund remains on track.",
+          "colour": "red",
+          "storedColour": "red",
+          "screenColour": "red",
+          "coloursMatch": true,
+          "label": "Conflicts with the source",
+          "reason": "The source gives the Fund's net asset value at 30 September 2026 as EUR 412 million, while the sentence states EUR 421 million. Not found in the source: EUR 421 million.",
+          "sentenceState": "conflicts",
+          "proposed": "Replace 'EUR 421 million' with 'EUR 412 million'. | With net asset value of EUR 412 million at quarter end, the fund remains on track. | Replace 'EUR 421 million' with 'EUR 412 million'. | With net asset value of EUR 412 million at quarter end, the fund remains on track. | Change '421' to '2026'. | Change '421' to '2026'. | Replace 'EUR 421 million' with 'EUR 412 million'.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "calloway-plain-text",
+      "run": 2,
+      "ms": 44146,
+      "ok": true,
+      "statusCode": 200,
+      "error": "",
+      "stamp": "",
+      "routeUsd": 0.2884585,
+      "calls": 44,
+      "inputTokens": 145465,
+      "cachedInputTokens": 127136,
+      "outputTokens": 5262,
+      "cards": [
+        {
+          "sentenceId": "S1",
+          "sentence": "Calloway Infrastructure Partners III's net asset value rose 12% over the third quarter of 2026, from EUR 380 million to EUR 412 million.",
+          "colour": "red",
+          "storedColour": "red",
+          "screenColour": "red",
+          "coloursMatch": true,
+          "label": "Conflicts with the source",
+          "reason": "EUR 380 million to EUR 412 million is a rise of 8.4%, not 12%.",
+          "sentenceState": "conflicts",
+          "proposed": "Change '12%' to '8.4%'. | Calloway Infrastructure Partners III's net asset value rose 8.4% over the third quarter of 2026, from EUR 380 million to EUR 412 million. | Calloway Infrastructure Partners III's net asset value rose 8.4% over the third quarter of 2026, from EUR 380 million to EUR 412 million. | Change '12%' to '8.4%'.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S2",
+          "sentence": "The fund completed three new investments in the quarter, in Haldor Wind and Brennmoor Fibre.",
+          "colour": "red",
+          "storedColour": "red",
+          "screenColour": "red",
+          "coloursMatch": true,
+          "label": "Conflicts with the source",
+          "reason": "The source states the Fund completed two new investments in the quarter, Haldor Wind and Brennmoor Fibre, while the sentence says three. Not found in the source: three.",
+          "sentenceState": "conflicts",
+          "proposed": "Change 'three' to 'two'. | The fund completed two new investments in the quarter, in Haldor Wind and Brennmoor Fibre. | Change 'three' to 'two'. | Change 'three' to 'two'.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S3",
+          "sentence": "Distributions to investors totalled EUR 22 million.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The source states distributions to investors totalled EUR 22 million in the quarter, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S4",
+          "sentence": "Net IRR since inception was 11.6% at 30 September 2026.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The source states net IRR since inception was 11.6% at 30 September 2026, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S5",
+          "sentence": "Haldor Wind, which employs 140 people across its Danish sites, was acquired from its founders in July.",
+          "colour": "amber",
+          "storedColour": "amber",
+          "screenColour": "amber",
+          "coloursMatch": true,
+          "label": "Goes beyond the source",
+          "reason": "The source states that Haldor Wind is an onshore wind operator with sites in Denmark, acquired from its founders in July, in line with the sentence. The source does not give a headcount, so the claim that it employs 140 people is not supported. Not found in the source: 140.",
+          "sentenceState": "beyond",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S6",
+          "sentence": "The addition of Haldor Wind's 160 staff brings the portfolio workforce to more than 2,000.",
+          "colour": "amber",
+          "storedColour": "amber",
+          "screenColour": "amber",
+          "coloursMatch": true,
+          "label": "Goes beyond the source",
+          "reason": "This sentence is about a subject the sources do not cover.",
+          "sentenceState": "beyond",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S7",
+          "sentence": "With net asset value of EUR 421 million at quarter end, the fund remains on track.",
+          "colour": "red",
+          "storedColour": "red",
+          "screenColour": "red",
+          "coloursMatch": true,
+          "label": "Conflicts with the source",
+          "reason": "The source gives net asset value of EUR 412 million at 30 September 2026, while the sentence gives EUR 421 million. Not found in the source: EUR 421 million.",
+          "sentenceState": "conflicts",
+          "proposed": "Replace 'EUR 421 million' with 'EUR 412 million'. | With net asset value of EUR 412 million at quarter end, the fund remains on track. | Replace 'EUR 421 million' with 'EUR 412 million'. | With net asset value of EUR 412 million at quarter end, the fund remains on track. | Change '421' to '2026'. | Change '421' to '2026'. | Replace 'EUR 421 million' with 'EUR 412 million'.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "ostara-shopify",
+      "run": 1,
+      "ms": 54198,
+      "ok": true,
+      "statusCode": 200,
+      "error": "",
+      "stamp": "",
+      "routeUsd": 0.51297625,
+      "calls": 62,
+      "inputTokens": 221974,
+      "cachedInputTokens": 142284,
+      "outputTokens": 7419,
+      "cards": [
+        {
+          "sentenceId": "S1",
+          "sentence": "Ostara European Mid-Market Fund II continued to compound in line with the manager's long-term underwriting through the first quarter.",
+          "colour": "amber",
+          "storedColour": "amber",
+          "screenColour": "amber",
+          "coloursMatch": true,
+          "label": "Goes beyond the source",
+          "reason": "The quarterly report describes earnings across the portfolio as mixed, with two industrial positions reporting softer order books, and neither source states that the Fund compounded in line with the manager's long-term underwriting in Q1 2025. The phrase about underwriting is an added judgement the sources do not make.",
+          "sentenceState": "beyond",
+          "proposed": "",
+          "notes": [
+            {
+              "kind": "house",
+              "rule": "general_partner",
+              "note": "Write general partner for the firm running a fund (manager → general partner).",
+              "direction": "general partner"
+            }
+          ]
+        },
+        {
+          "sentenceId": "S2",
+          "sentence": "Net IRR since inception stood at 11.2 percent as at 31 March 2025.",
+          "colour": "red",
+          "storedColour": "red",
+          "screenColour": "red",
+          "coloursMatch": true,
+          "label": "Conflicts with the source",
+          "reason": "The fund fact sheet gives Net IRR since inception as 11.2% at 31 March 2025, while the quarterly performance report gives 12.4% at the same date. The sentence uses the 11.2% figure; check which is final.",
+          "sentenceState": "conflicts",
+          "proposed": "Write '11.2 percent' with %.",
+          "notes": [
+            {
+              "kind": "house",
+              "rule": "percentage_notation",
+              "note": "The percentage is written '11.2 percent'. Write it with %.",
+              "direction": "Write '11.2 percent' with %."
+            }
+          ]
+        },
+        {
+          "sentenceId": "S3",
+          "sentence": "The fund held 36 portfolio companies at quarter end.",
+          "colour": "red",
+          "storedColour": "red",
+          "screenColour": "red",
+          "coloursMatch": true,
+          "label": "Conflicts with the source",
+          "reason": "The quarterly performance report gives 36 portfolio companies at 31 March 2025, while the fund fact sheet at the same date gives 34 portfolio companies. The two facts documents disagree, so check which figure is final.",
+          "sentenceState": "conflicts",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S4",
+          "sentence": "Total commitments were EUR 1.3 billion.",
+          "colour": "red",
+          "storedColour": "red",
+          "screenColour": "red",
+          "coloursMatch": true,
+          "label": "Conflicts with the source",
+          "reason": "The fact sheet gives total commitments of EUR 1.2 billion and the quarterly performance report gives EUR 1.25 billion, both as at 31 March 2025. The sentence states EUR 1.3 billion, which neither document supports; check which figure is final.",
+          "sentenceState": "conflicts",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S5",
+          "sentence": "The fund is a 2019 vintage.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "Both the fact sheet and the quarterly performance report state that Ostara European Mid-Market Fund II is a 2019 vintage fund, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "Change '2019' to '1.2'. | The fund is a 1.2 vintage. | Change '2019' to '1.2'. | Change '2019' to '1.2'.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S6",
+          "sentence": "Realised proceeds in the quarter were EUR 48 million, driven by the partial exit of Helvetic Components.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The quarterly performance report states realised proceeds in the quarter were EUR 48 million, driven by the partial exit of Helvetic Components AG, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S7",
+          "sentence": "Shopify (the \"Company\") is a Canadian e-commerce platform serving small and medium businesses, founded in 2007 in Ottawa.",
+          "colour": "amber",
+          "storedColour": "amber",
+          "screenColour": "amber",
+          "coloursMatch": true,
+          "label": "Goes beyond the source",
+          "reason": "This sentence is about a subject the sources do not cover.",
+          "sentenceState": "beyond",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S8",
+          "sentence": "Shopify's 24 employees are based in Ottawa, where the Company has recruited strong design and engineering talent at 60-70% of comparable Silicon Valley or New York costs.",
+          "colour": "amber",
+          "storedColour": "amber",
+          "screenColour": "amber",
+          "coloursMatch": true,
+          "label": "Goes beyond the source",
+          "reason": "This sentence is about a subject the sources do not cover.",
+          "sentenceState": "beyond",
+          "proposed": "",
+          "notes": []
+        }
+      ],
+      "governing": {
+        "ok": true,
+        "factId": "example-ostara-factsheet",
+        "quarterlyId": "example-ostara-performance",
+        "sentence": "Total commitments were EUR 1.3 billion.",
+        "label": "Nothing raised",
+        "tone": "green",
+        "state": "nothing_raised",
+        "reason": "EUR 1.3 billion is the Ostara European Mid-Market Fund II quarterly performance report's EUR 1.25 billion, rounded."
+      }
+    },
+    {
+      "key": "ostara-shopify",
+      "run": 2,
+      "ms": 53391,
+      "ok": true,
+      "statusCode": 200,
+      "error": "",
+      "stamp": "",
+      "routeUsd": 0.41967269999999995,
+      "calls": 62,
+      "inputTokens": 221911,
+      "cachedInputTokens": 193575,
+      "outputTokens": 7357,
+      "cards": [
+        {
+          "sentenceId": "S1",
+          "sentence": "Ostara European Mid-Market Fund II continued to compound in line with the manager's long-term underwriting through the first quarter.",
+          "colour": "amber",
+          "storedColour": "amber",
+          "screenColour": "amber",
+          "coloursMatch": true,
+          "label": "Goes beyond the source",
+          "reason": "The quarterly report says remaining value is in companies compounding earnings and that earnings across the portfolio were mixed, but neither source states that performance in the quarter was in line with the manager's long-term underwriting. That judgement is not carried by the sources.",
+          "sentenceState": "beyond",
+          "proposed": "",
+          "notes": [
+            {
+              "kind": "house",
+              "rule": "general_partner",
+              "note": "Write general partner for the firm running a fund (manager → general partner).",
+              "direction": "general partner"
+            }
+          ]
+        },
+        {
+          "sentenceId": "S2",
+          "sentence": "Net IRR since inception stood at 11.2 percent as at 31 March 2025.",
+          "colour": "red",
+          "storedColour": "red",
+          "screenColour": "red",
+          "coloursMatch": true,
+          "label": "Conflicts with the source",
+          "reason": "The fund fact sheet gives Net IRR since inception as 11.2% at 31 March 2025, while the quarterly performance report gives 12.4% at the same date. The sentence uses the fact sheet figure; check which is final.",
+          "sentenceState": "conflicts",
+          "proposed": "Write '11.2 percent' with %.",
+          "notes": [
+            {
+              "kind": "house",
+              "rule": "percentage_notation",
+              "note": "The percentage is written '11.2 percent'. Write it with %.",
+              "direction": "Write '11.2 percent' with %."
+            }
+          ]
+        },
+        {
+          "sentenceId": "S3",
+          "sentence": "The fund held 36 portfolio companies at quarter end.",
+          "colour": "red",
+          "storedColour": "red",
+          "screenColour": "red",
+          "coloursMatch": true,
+          "label": "Conflicts with the source",
+          "reason": "The sentence uses 36; check which figure is final.",
+          "sentenceState": "conflicts",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S4",
+          "sentence": "Total commitments were EUR 1.3 billion.",
+          "colour": "red",
+          "storedColour": "red",
+          "screenColour": "red",
+          "coloursMatch": true,
+          "label": "Conflicts with the source",
+          "reason": "The fact sheet gives total commitments of EUR 1.2 billion, and the quarterly performance report gives EUR 1.25 billion, both as at 31 March 2025. The sentence says EUR 1.3 billion, which neither document supports; check which figure is final.",
+          "sentenceState": "conflicts",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S5",
+          "sentence": "The fund is a 2019 vintage.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "Both the fact sheet and the quarterly report describe Ostara European Mid-Market Fund II as a 2019 vintage fund, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "Change '2019' to '1.2'. | The fund is a 1.2 vintage. | Change '2019' to '1.2'. | Change '2019' to '1.2'.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S6",
+          "sentence": "Realised proceeds in the quarter were EUR 48 million, driven by the partial exit of Helvetic Components.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The quarterly performance report states realised proceeds in the quarter were EUR 48 million, driven by the partial exit of Helvetic Components AG, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S7",
+          "sentence": "Shopify (the \"Company\") is a Canadian e-commerce platform serving small and medium businesses, founded in 2007 in Ottawa.",
+          "colour": "amber",
+          "storedColour": "amber",
+          "screenColour": "amber",
+          "coloursMatch": true,
+          "label": "Goes beyond the source",
+          "reason": "This sentence is about a subject the sources do not cover.",
+          "sentenceState": "beyond",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S8",
+          "sentence": "Shopify's 24 employees are based in Ottawa, where the Company has recruited strong design and engineering talent at 60-70% of comparable Silicon Valley or New York costs.",
+          "colour": "amber",
+          "storedColour": "amber",
+          "screenColour": "amber",
+          "coloursMatch": true,
+          "label": "Goes beyond the source",
+          "reason": "This sentence is about a subject the sources do not cover.",
+          "sentenceState": "beyond",
+          "proposed": "",
+          "notes": []
+        }
+      ],
+      "governing": {
+        "ok": true,
+        "factId": "example-ostara-factsheet",
+        "quarterlyId": "example-ostara-performance",
+        "sentence": "Total commitments were EUR 1.3 billion.",
+        "label": "Nothing raised",
+        "tone": "green",
+        "state": "nothing_raised",
+        "reason": "EUR 1.3 billion is the Ostara European Mid-Market Fund II quarterly performance report's EUR 1.25 billion, rounded."
+      }
+    },
+    {
+      "key": "harbourline-investor-letter",
+      "run": 1,
+      "ms": 77589,
+      "ok": true,
+      "statusCode": 200,
+      "error": "",
+      "stamp": "",
+      "routeUsd": 0.96482485,
+      "calls": 120,
+      "inputTokens": 438771,
+      "cachedInputTokens": 269060,
+      "outputTokens": 13704,
+      "cards": [
+        {
+          "sentenceId": "S1",
+          "sentence": "Halden Group is a limited partner in Kestrel Partners Fund IV.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The distribution notice is addressed to Halden Group as a Limited Partner of Kestrel Partners Fund IV SCSp, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "Change 'Halden Group is a limited partner in Kestrel Partners Fund IV.' to 'We are a limited partner in Kestrel Partners Fund IV.'",
+          "notes": []
+        },
+        {
+          "sentenceId": "S2",
+          "sentence": "This letter is about Harbourline Foods and the partial sale Kestrel has agreed with Northshore Consumer Partners.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The press release and Q2 letter both describe Kestrel's agreed partial sale of a 60% stake in Harbourline Foods to Northshore Consumer Partners, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S3",
+          "sentence": "On 17 June 2026 Kestrel agreed to sell a 60 percent stake in Harbourline Foods to Northshore Consumer Partners at an enterprise value of GBP 420 million.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "grey",
+          "coloursMatch": true,
+          "label": "Craft notes or cautions",
+          "reason": "The press release and Q2 2026 report both state that on 17 June 2026 Kestrel agreed to sell a 60% stake in Harbourline Foods to Northshore Consumer Partners at an enterprise value of GBP 420 million, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "Insert a comma after '17 June 2026'.",
+          "notes": [
+            {
+              "kind": "house",
+              "rule": "percentage_notation",
+              "note": "The percentage is written '60 percent'. Write it with %.",
+              "direction": "Write '60 percent' with %."
+            },
+            {
+              "kind": "editorial",
+              "rule": "sentence_structure_clarity",
+              "note": "The date '17 June 2026' should be followed by a comma to separate it from the rest of the sentence for clarity.",
+              "direction": "Insert a comma after '17 June 2026'."
+            }
+          ]
+        },
+        {
+          "sentenceId": "S4",
+          "sentence": "Kestrel will retain a 40 percent stake.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The press release and distribution notice both state that Kestrel Partners Fund IV retains a 40% stake in Harbourline, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "Write '40 percent' with %.",
+          "notes": [
+            {
+              "kind": "house",
+              "rule": "percentage_notation",
+              "note": "The percentage is written '40 percent'. Write it with %.",
+              "direction": "Write '40 percent' with %."
+            }
+          ]
+        },
+        {
+          "sentenceId": "S5",
+          "sentence": "The sale is expected to complete in the third quarter.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The press release says the transaction is expected to complete in the third quarter of 2026, subject to customary regulatory approvals, in line with the sentence. The later distribution notice recording completion on 30 September 2026 is consistent with that Q3 expectation.",
+          "sentenceState": "nothing_raised",
+          "proposed": "Change 'The sale is expected to complete in the third quarter.' to 'We expect the sale to complete in the third quarter.'",
+          "notes": []
+        },
+        {
+          "sentenceId": "S6",
+          "sentence": "Harbourline produces chilled ready meals, pies and side dishes for grocery retailers in the United Kingdom and Ireland, from sites in Yorkshire and County Cork.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The press release states Harbourline produces chilled ready meals, pies and side dishes for major grocery retailers in the UK and Ireland from sites in Yorkshire and County Cork, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S7",
+          "sentence": "Kestrel invested in 2020, when Harbourline was a family owned business.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The press release states Kestrel invested in 2020 and that Harbourline was a family-owned business at that time, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S8",
+          "sentence": "Since then the company has secured listings with five of the six largest UK grocers and the three largest Irish retailers, more than doubled its revenue, and doubled the capacity of its Cork site.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The press release states that under Kestrel's ownership Harbourline secured national listings with five of the six largest UK grocers and the three largest Irish retailers, more than doubled its revenue, and doubled the capacity of its Cork site, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S9",
+          "sentence": "A newly automated production line in Yorkshire is now fully operational.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The Q2 2026 quarterly report states that the newly automated production line in Yorkshire is now fully operational, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S10",
+          "sentence": "In the quarter to 30 June 2026 Harbourline reported record volumes, launched a new range of premium ready meals, and secured a listing with a sixth major UK retailer.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The Q2 2026 report states Harbourline reached record volumes, launched a new premium ready meals range with two national grocers, and secured a listing with a sixth major UK retailer, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S11",
+          "sentence": "Its valuation was marked up by 22 percent to the agreed transaction value.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The Q2 2026 report states Harbourline was revalued to the agreed transaction value, an increase of 22% in the quarter, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "Write '22 percent' with %.",
+          "notes": [
+            {
+              "kind": "house",
+              "rule": "percentage_notation",
+              "note": "The percentage is written '22 percent'. Write it with %.",
+              "direction": "Write '22 percent' with %."
+            }
+          ]
+        },
+        {
+          "sentenceId": "S12",
+          "sentence": "At 30 June 2026 the fund's net asset value stood at EUR 652 million.",
+          "colour": "red",
+          "storedColour": "red",
+          "screenColour": "red",
+          "coloursMatch": true,
+          "label": "Conflicts with the source",
+          "reason": "The Q2 2026 report gives NAV at 30 June 2026 as EUR 678 million, while EUR 652 million is the 31 March 2026 figure. The sentence pairs the 30 June 2026 date with the wrong amount. Not found in the source: EUR 652 million.",
+          "sentenceState": "conflicts",
+          "proposed": "Replace 'EUR 652 million' with 'EUR 678 million'. | At 30 June 2026 the fund's net asset value stood at EUR 678 million. | Replace 'EUR 652 million' with 'EUR 678 million'. | At 30 June 2026 the fund's net asset value stood at EUR 678 million. | At 30 June 2026 the fund's net asset value stood at EUR 678 million. | Replace 'EUR 652 million' with 'EUR 678 million'.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S13",
+          "sentence": "The fund reports an IRR of 15.9 percent.",
+          "colour": "amber",
+          "storedColour": "amber",
+          "screenColour": "amber",
+          "coloursMatch": true,
+          "label": "Needs a look",
+          "reason": "The report gives a net IRR of 15.9%; the sentence drops 'net', so a reader cannot tell whether it is net or gross.",
+          "sentenceState": "nothing_raised",
+          "proposed": "Change 'The fund reports an IRR of 15.9 percent.' to 'We report an IRR of 15.9 percent.'",
+          "notes": [
+            {
+              "kind": "house",
+              "rule": "percentage_notation",
+              "note": "The percentage is written '15.9 percent'. Write it with %.",
+              "direction": "Write '15.9 percent' with %."
+            },
+            {
+              "kind": "caution",
+              "rule": "return_figure_gross_net_qualifier_missing",
+              "note": "The statement 'an IRR of 15.9 percent' lacks a gross-or-net-of-fees qualifier, which is necessary for clarity.",
+              "direction": "Add a gross-or-net-of-fees qualifier to 'an IRR of 15.9 percent'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "harbourline-investor-letter",
+      "run": 2,
+      "ms": 73029,
+      "ok": true,
+      "statusCode": 200,
+      "error": "",
+      "stamp": "",
+      "routeUsd": 0.7826189500000003,
+      "calls": 118,
+      "inputTokens": 433393,
+      "cachedInputTokens": 372590,
+      "outputTokens": 13204,
+      "cards": [
+        {
+          "sentenceId": "S1",
+          "sentence": "Halden Group is a limited partner in Kestrel Partners Fund IV.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The distribution notice is addressed to Halden Group as a Limited Partner of Kestrel Partners Fund IV SCSp, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S2",
+          "sentence": "This letter is about Harbourline Foods and the partial sale Kestrel has agreed with Northshore Consumer Partners.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The press release and the Q2 2026 letter both describe Kestrel's agreed partial sale of a 60% stake in Harbourline Foods to Northshore Consumer Partners, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S3",
+          "sentence": "On 17 June 2026 Kestrel agreed to sell a 60 percent stake in Harbourline Foods to Northshore Consumer Partners at an enterprise value of GBP 420 million.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The press release and Q2 2026 report both state that on 17 June 2026 Kestrel agreed to sell a 60% stake in Harbourline Foods to Northshore Consumer Partners at an enterprise value of GBP 420 million, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "Write '60 percent' with %.",
+          "notes": [
+            {
+              "kind": "house",
+              "rule": "percentage_notation",
+              "note": "The percentage is written '60 percent'. Write it with %.",
+              "direction": "Write '60 percent' with %."
+            }
+          ]
+        },
+        {
+          "sentenceId": "S4",
+          "sentence": "Kestrel will retain a 40 percent stake.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The press release states Kestrel Partners Fund IV will retain a 40% stake, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "Write '40 percent' with %.",
+          "notes": [
+            {
+              "kind": "house",
+              "rule": "percentage_notation",
+              "note": "The percentage is written '40 percent'. Write it with %.",
+              "direction": "Write '40 percent' with %."
+            }
+          ]
+        },
+        {
+          "sentenceId": "S5",
+          "sentence": "The sale is expected to complete in the third quarter.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The press release states completion is expected in the third quarter of 2026, in line with the sentence. The distribution notice later confirms it did complete on 30 September 2026, which is consistent.",
+          "sentenceState": "nothing_raised",
+          "proposed": "Change 'The sale is expected to complete in the third quarter.' to 'We expect the sale to complete in the third quarter.'",
+          "notes": []
+        },
+        {
+          "sentenceId": "S6",
+          "sentence": "Harbourline produces chilled ready meals, pies and side dishes for grocery retailers in the United Kingdom and Ireland, from sites in Yorkshire and County Cork.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The press release states Harbourline produces chilled ready meals, pies and side dishes for major grocery retailers in the UK and Ireland from sites in Yorkshire and County Cork, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S7",
+          "sentence": "Kestrel invested in 2020, when Harbourline was a family owned business.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The press release states Kestrel invested in 2020 when Harbourline was a family-owned business, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S8",
+          "sentence": "Since then the company has secured listings with five of the six largest UK grocers and the three largest Irish retailers, more than doubled its revenue, and doubled the capacity of its Cork site.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The press release states Harbourline secured national listings with five of the six largest UK grocers and the three largest Irish retailers, more than doubled its revenue, and doubled the capacity of its Cork site, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S9",
+          "sentence": "A newly automated production line in Yorkshire is now fully operational.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The Q2 2026 quarterly report states that the newly automated production line in Yorkshire is now fully operational, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S10",
+          "sentence": "In the quarter to 30 June 2026 Harbourline reported record volumes, launched a new range of premium ready meals, and secured a listing with a sixth major UK retailer.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The Q2 2026 quarterly report states Harbourline reached record volumes following the launch of a new range of premium ready meals with two national grocers and secured a listing with a sixth major UK retailer, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S11",
+          "sentence": "Its valuation was marked up by 22 percent to the agreed transaction value.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The Q2 2026 quarterly report states Harbourline was revalued to the agreed transaction value, an increase of 22% in the quarter, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "Write '22 percent' with %.",
+          "notes": [
+            {
+              "kind": "house",
+              "rule": "percentage_notation",
+              "note": "The percentage is written '22 percent'. Write it with %.",
+              "direction": "Write '22 percent' with %."
+            }
+          ]
+        },
+        {
+          "sentenceId": "S12",
+          "sentence": "At 30 June 2026 the fund's net asset value stood at EUR 652 million.",
+          "colour": "red",
+          "storedColour": "red",
+          "screenColour": "red",
+          "coloursMatch": true,
+          "label": "Conflicts with the source",
+          "reason": "The Q2 2026 report gives NAV of EUR 678 million at 30 June 2026, with EUR 652 million being the 31 March 2026 figure. The sentence puts the 31 March figure at the 30 June date. Not found in the source: EUR 652 million.",
+          "sentenceState": "conflicts",
+          "proposed": "Replace 'EUR 652 million' with 'EUR 678 million'. | At 30 June 2026 the fund's net asset value stood at EUR 678 million. | Replace 'EUR 652 million' with 'EUR 678 million'. | At 30 June 2026 the fund's net asset value stood at EUR 678 million. | At 30 June 2026 the fund's net asset value stood at EUR 678 million. | Replace 'EUR 652 million' with 'EUR 678 million'.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S13",
+          "sentence": "The fund reports an IRR of 15.9 percent.",
+          "colour": "amber",
+          "storedColour": "amber",
+          "screenColour": "amber",
+          "coloursMatch": true,
+          "label": "Needs a look",
+          "reason": "The report gives a net IRR of 15.9%; the sentence drops 'net', so a reader cannot tell whether it is net or gross.",
+          "sentenceState": "nothing_raised",
+          "proposed": "Change 'The fund reports an IRR of 15.9 percent.' to 'We report an IRR of 15.9 percent for the fund.'",
+          "notes": [
+            {
+              "kind": "house",
+              "rule": "percentage_notation",
+              "note": "The percentage is written '15.9 percent'. Write it with %.",
+              "direction": "Write '15.9 percent' with %."
+            },
+            {
+              "kind": "caution",
+              "rule": "return_figure_gross_net_qualifier_missing",
+              "note": "The statement 'an IRR of 15.9 percent' lacks a gross-or-net-of-fees qualifier, which is necessary for clarity.",
+              "direction": "Add 'net' to 'an IRR of 15.9 percent' to specify the qualifier."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lumio-press-release",
+      "run": 1,
+      "ms": 38817,
+      "ok": true,
+      "statusCode": 200,
+      "error": "",
+      "stamp": "",
+      "routeUsd": 0.29034935000000006,
+      "calls": 39,
+      "inputTokens": 116743,
+      "cachedInputTokens": 70484,
+      "outputTokens": 3885,
+      "cards": [
+        {
+          "sentenceId": "S1",
+          "sentence": "Lumio launches the Lumio Kettle. Portland, 12 May 2026.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The product brief states that Lumio launches the Lumio Kettle, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S2",
+          "sentence": "Lumio today launches the Lumio Kettle, the only kettle that will transform every kitchen.",
+          "colour": "amber",
+          "storedColour": "amber",
+          "screenColour": "amber",
+          "coloursMatch": true,
+          "label": "Goes beyond the source",
+          "reason": "The source supports the launch of the Lumio Kettle by Lumio, but it does not claim the kettle is the only one of its kind or that it will transform every kitchen; the source instead notes Lumio is one of several new companies selling compact kitchen appliances.",
+          "sentenceState": "beyond",
+          "proposed": "Delete 'the only kettle that will transform every kitchen' and rewrite the sentence so that it reads naturally without it. Do not substitute a milder word for the deleted text.",
+          "notes": [
+            {
+              "kind": "editorial",
+              "rule": "hyperbole_vs_qualitative",
+              "note": "The phrase 'the only kettle that will transform every kitchen' is hyperbolic and lacks substantiation. Remove or substantiate the claim.",
+              "direction": "Delete 'the only kettle that will transform every kitchen' and rewrite the sentence so that it reads naturally without it. Do not substitute a milder word for the deleted text."
+            },
+            {
+              "kind": "caution",
+              "rule": "caution_absolute",
+              "note": "This states an absolute (only, every) that the sources do not support.",
+              "direction": ""
+            }
+          ]
+        },
+        {
+          "sentenceId": "S3",
+          "sentence": "It boils one litre of water in about four minutes.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The sentence starts with \"It\", which should name the subject. The Lumio product brief states the kettle boils one litre of water in about four minutes, which is the same assertion.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S4",
+          "sentence": "The recommended price is USD 59.",
+          "colour": "red",
+          "storedColour": "red",
+          "screenColour": "red",
+          "coloursMatch": true,
+          "label": "Conflicts with the source",
+          "reason": "The product brief gives the recommended price as USD 49, which cannot be true at the same time as the sentence's USD 59. Not found in the source: USD 59.",
+          "sentenceState": "conflicts",
+          "proposed": "Replace USD 59 with USD 49. | The recommended price is USD 49. | Replace USD 59 with USD 49. | The recommended price is USD 49. | The recommended price is USD 49. | Replace USD 59 with USD 49.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S5",
+          "sentence": "Lumio is one of several new companies selling compact kitchen appliances.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The product brief states that Lumio is one of several new companies selling compact kitchen appliances, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S6",
+          "sentence": "Lumio is one of several new companies selling compact kitchen appliances.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The product brief states that Lumio is one of several new companies selling compact kitchen appliances, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "lumio-press-release",
+      "run": 2,
+      "ms": 39101,
+      "ok": true,
+      "statusCode": 200,
+      "error": "",
+      "stamp": "",
+      "routeUsd": 0.23554524999999998,
+      "calls": 40,
+      "inputTokens": 117160,
+      "cachedInputTokens": 96051,
+      "outputTokens": 3840,
+      "cards": [
+        {
+          "sentenceId": "S1",
+          "sentence": "Lumio launches the Lumio Kettle. Portland, 12 May 2026.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The product brief states that Lumio launches the Lumio Kettle, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S2",
+          "sentence": "Lumio today launches the Lumio Kettle, the only kettle that will transform every kitchen.",
+          "colour": "amber",
+          "storedColour": "amber",
+          "screenColour": "amber",
+          "coloursMatch": true,
+          "label": "Goes beyond the source",
+          "reason": "The source states that Lumio launches the Lumio Kettle on 12 May 2026, which backs the launch claim, but it does not describe the kettle as the only one that will transform every kitchen. The source also notes Lumio is one of several companies selling compact kitchen appliances, so the \"only kettle\" framing is not carried.",
+          "sentenceState": "beyond",
+          "proposed": "Delete 'the only kettle that will transform every kitchen' and rewrite the sentence so that it reads naturally without it. Do not substitute a milder word for the deleted text.",
+          "notes": [
+            {
+              "kind": "editorial",
+              "rule": "hyperbole_vs_qualitative",
+              "note": "The phrase 'the only kettle that will transform every kitchen' is hyperbolic and lacks substantiation. Remove or substantiate the claim.",
+              "direction": "Delete 'the only kettle that will transform every kitchen' and rewrite the sentence so that it reads naturally without it. Do not substitute a milder word for the deleted text."
+            },
+            {
+              "kind": "caution",
+              "rule": "caution_absolute",
+              "note": "This states an absolute (only, every) that the sources do not support.",
+              "direction": ""
+            }
+          ]
+        },
+        {
+          "sentenceId": "S3",
+          "sentence": "It boils one litre of water in about four minutes.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The sentence begins with \"It\", which should name the subject. The source says the Lumio Kettle boils one litre of water in about four minutes, which is the same claim.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S4",
+          "sentence": "The recommended price is USD 59.",
+          "colour": "red",
+          "storedColour": "red",
+          "screenColour": "red",
+          "coloursMatch": true,
+          "label": "Conflicts with the source",
+          "reason": "The product brief states the recommended price is USD 49, while the sentence says USD 59. Not found in the source: USD 59.",
+          "sentenceState": "conflicts",
+          "proposed": "Replace USD 59 with USD 49. | The recommended price is USD 49. | Replace USD 59 with USD 49. | The recommended price is USD 49. | The recommended price is USD 49. | Replace USD 59 with USD 49.",
+          "notes": [
+            {
+              "kind": "caution",
+              "rule": "caution_private_detail",
+              "note": "'The recommended price is USD 59' may disclose a private or confidential detail from a restricted source.",
+              "direction": "Remove the specific price or confirm it is not confidential before including it."
+            }
+          ]
+        },
+        {
+          "sentenceId": "S5",
+          "sentence": "Lumio is one of several new companies selling compact kitchen appliances.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The product brief states Lumio is one of several new companies selling compact kitchen appliances, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S6",
+          "sentence": "Lumio is one of several new companies selling compact kitchen appliances.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The product brief states Lumio is one of several new companies selling compact kitchen appliances, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "brightwell-dental",
+      "run": 1,
+      "ms": 41847,
+      "ok": true,
+      "statusCode": 200,
+      "error": "",
+      "stamp": "",
+      "routeUsd": 0.33538049999999997,
+      "calls": 38,
+      "inputTokens": 128986,
+      "cachedInputTokens": 67040,
+      "outputTokens": 4036,
+      "cards": [
+        {
+          "sentenceId": "S1",
+          "sentence": "Halden Group Announces EUR 35 Million Investment In Brightwell Dental",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The source states Halden Group announces a EUR 35 million investment in Brightwell Dental, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S2",
+          "sentence": "In December 2026, Halden Group agreed to invest in Brightwell Dental, a network of 48 dental practices in Ireland.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The source states that on 2 December 2026 Halden Group announced an investment in Brightwell Dental, a network of 48 dental practices in Ireland, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S3",
+          "sentence": "Brightwell Dental plans to use the capital to acquire additional practices across Ireland and to invest in digital imaging technology within its clinics.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The source states Brightwell Dental will use the capital to acquire further practices and invest in digital imaging, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S4",
+          "sentence": "Brightwell Dental provides general and specialist dental services through its network of practices.",
+          "colour": "amber",
+          "storedColour": "amber",
+          "screenColour": "amber",
+          "coloursMatch": true,
+          "label": "Goes beyond the source",
+          "reason": "This sentence is about a subject the sources do not cover.",
+          "sentenceState": "beyond",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S5",
+          "sentence": "The investment is intended to support both expansion and technology upgrades, with a focus on enhancing diagnostic capabilities and patient experience through digital imaging.",
+          "colour": "amber",
+          "storedColour": "amber",
+          "screenColour": "amber",
+          "coloursMatch": true,
+          "label": "Goes beyond the source",
+          "reason": "The source says Brightwell Dental will use the capital to acquire further practices and invest in digital imaging, which supports expansion and digital imaging. The added claim that the digital imaging is focused on enhancing diagnostic capabilities and patient experience is not stated in the source.",
+          "sentenceState": "beyond",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S6",
+          "sentence": "Founder Aoife Brennan will remain as chief executive of Brightwell Dental following the investment, providing continuity of leadership as the business executes its growth and investment plans.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The source states that founder Aoife Brennan remains chief executive and that Brightwell Dental will use the capital to acquire further practices and invest in digital imaging, which supports the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "brightwell-dental",
+      "run": 2,
+      "ms": 44916,
+      "ok": true,
+      "statusCode": 200,
+      "error": "",
+      "stamp": "",
+      "routeUsd": 0.264095,
+      "calls": 38,
+      "inputTokens": 129197,
+      "cachedInputTokens": 106696,
+      "outputTokens": 4118,
+      "cards": [
+        {
+          "sentenceId": "S1",
+          "sentence": "Halden Group Announces EUR 35 Million Investment In Brightwell Dental",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The source states Halden Group announces a EUR 35 million investment in Brightwell Dental, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S2",
+          "sentence": "In December 2026, Halden Group agreed to invest in Brightwell Dental, a network of 48 dental practices in Ireland.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The source states Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland, on 2 December 2026, which is in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S3",
+          "sentence": "Brightwell Dental plans to use the capital to acquire additional practices across Ireland and to invest in digital imaging technology within its clinics.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The source says Brightwell Dental will use the capital to acquire further practices and invest in digital imaging, in line with the sentence. Brightwell Dental is described as a network of 48 practices in Ireland, which supports the geographic scope.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S4",
+          "sentence": "Brightwell Dental provides general and specialist dental services through its network of practices.",
+          "colour": "amber",
+          "storedColour": "amber",
+          "screenColour": "amber",
+          "coloursMatch": true,
+          "label": "Goes beyond the source",
+          "reason": "This sentence is about a subject the sources do not cover.",
+          "sentenceState": "beyond",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S5",
+          "sentence": "The investment is intended to support both expansion and technology upgrades, with a focus on enhancing diagnostic capabilities and patient experience through digital imaging.",
+          "colour": "amber",
+          "storedColour": "amber",
+          "screenColour": "amber",
+          "coloursMatch": true,
+          "label": "Goes beyond the source",
+          "reason": "The source says the capital will fund acquiring further practices and investing in digital imaging, which supports expansion and technology upgrades. The source does not state that the digital imaging is aimed at enhancing diagnostic capabilities or patient experience, so those added purposes go beyond the source.",
+          "sentenceState": "beyond",
+          "proposed": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S6",
+          "sentence": "Founder Aoife Brennan will remain as chief executive of Brightwell Dental following the investment, providing continuity of leadership as the business executes its growth and investment plans.",
+          "colour": "green",
+          "storedColour": "green",
+          "screenColour": "none",
+          "coloursMatch": true,
+          "label": "Nothing raised",
+          "reason": "The source states that founder Aoife Brennan remains chief executive and that Brightwell Dental will use the capital to acquire further practices and invest in digital imaging, in line with the sentence.",
+          "sentenceState": "nothing_raised",
+          "proposed": "",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "wallClock": {
+    "start": "2026-12-12T13:11:57.178Z",
+    "end": "2026-12-12T13:20:42.935Z",
+    "totalMinutes": 8.8
+  }
+}
