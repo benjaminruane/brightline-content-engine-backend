@@ -16,6 +16,14 @@ The launch-relevant rows are marked LAUNCH in BACKLOG.md.
 
 Every "next work" list below this section is superseded by it.
 
+**Position as of 2026-12-11.**
+
+Real users is done: accounts with sign-in, saved texts per person, the house name per request, a monthly allowance, and friends using the product since 27 November (0.9.9 onward; latest 0.9.16).
+
+Still pending with Ben: the first client and what they do with it; cost per review and price.
+
+Next, in order: a backlog clean-up (B701); Review hardening (labelled test set, same colours on two runs, the draft checked against itself, long review under USD 1); then Deeper Editorial Feedback (Pr18). The upload ceiling (B79) waits for a real client document that needs it.
+
 > **Vision:** Enable investment writers to produce, review, and govern institutional-grade content with speed, auditability, and confidence.
 
 Last updated: 2026-12-11 (B696. Release 0.9.16 to production.)
