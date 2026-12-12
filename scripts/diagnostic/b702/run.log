@@ -1,0 +1,2265 @@
+[database] using production
+[QC_LLM_CACHE] off (live measurement; disk and memory cache disabled)
+local pipeline stamp 81fb402ada31691b
+OPENAI_API_KEY set=true ANTHROPIC_API_KEY set=true
+[database] using preview ep-withered-frost-b2nddfjl.c-6.eu-central-1.aws.neon.tech
+Cost estimate (measured baseline, two runs each):
+  clearpoint-q1-2026: 255 draft words; USD 0.9400/run; USD 1.8800 for two
+  ostara-shopify: 115 draft words; USD 0.4300/run; USD 0.8600 for two
+  harbourline-investor-letter: 235 draft words; USD 0.8700/run; USD 1.7400 for two
+  lumio-press-release: 53 draft words; USD 0.2000/run; USD 0.4000 for two
+  norvane-q3: 166 draft words; USD 0.6100/run; USD 1.2200 for two
+  brightwell-dental: 130 draft words; USD 0.4800/run; USD 0.9600 for two
+  gp-industries-30th: 246 draft words; USD 0.9100/run; USD 1.8200 for two
+  calloway-plain-text: 103 draft words; USD 0.3800/run; USD 0.7600 for two
+  calloway-pdf: 103 draft words; USD 0.3800/run; USD 0.7600 for two
+  TOTAL estimate USD 10.4000. Cap USD 14.0000.
+
+=== 1. clearpoint-q1-2026 (781f3765-36cb-4c52-b480-e9935ae8fcaa) ===
+Starting clearpoint-q1-2026 run 1...
+[A3.14.5][HANDLER_ENTER] { rid: 'mxk7m9br-32z7gk', route: 'analyse-statements' }
+[langfuse] sdk=@langfuse/tracing@6.1.1 ingestion=otlp/v4 host=cloud.langfuse.com release=unset environment=developmemnt
+[first-person-actor] authoring organisation resolved=null source=default
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=7 sourceIndex=0 sourceLabel=ClearPoint Neuro Reports First Quarter 2026 Results | Newswire.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=5 sourceIndex=0 sourceLabel=ClearPoint Neuro Reports First Quarter 2026 Results | Newswire.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=0 sourceIndex=0 sourceLabel=ClearPoint Neuro Reports First Quarter 2026 Results | Newswire.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=6 sourceIndex=0 sourceLabel=ClearPoint Neuro Reports First Quarter 2026 Results | Newswire.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=9 sourceIndex=0 sourceLabel=ClearPoint Neuro Reports First Quarter 2026 Results | Newswire.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=8 sourceIndex=0 sourceLabel=ClearPoint Neuro Reports First Quarter 2026 Results | Newswire.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=4 sourceIndex=0 sourceLabel=ClearPoint Neuro Reports First Quarter 2026 Results | Newswire.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=3 sourceIndex=0 sourceLabel=ClearPoint Neuro Reports First Quarter 2026 Results | Newswire.pdf
+[stage2] passage accepted as abridged (3 segments, all verbatim)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=2 sourceIndex=0 sourceLabel=ClearPoint Neuro Reports First Quarter 2026 Results | Newswire.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=1 sourceIndex=0 sourceLabel=ClearPoint Neuro Reports First Quarter 2026 Results | Newswire.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=8 sourceIndex=0 sourceLabel=ClearPoint Neuro Reports First Quarter 2026 Results | Newswire.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=8 sourceIndex=0 sourceLabel=ClearPoint Neuro Reports First Quarter 2026 Results | Newswire.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=2 sourceIndex=0 sourceLabel=ClearPoint Neuro Reports First Quarter 2026 Results | Newswire.pdf
+[stage2] passage accepted as abridged (2 segments, all verbatim)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=2 sourceIndex=0 sourceLabel=ClearPoint Neuro Reports First Quarter 2026 Results | Newswire.pdf
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=ClearPoint Neuro, Inc.
+(Nasdaq:CLPT) (the "Company"), a global device, cell, and…, conflictExcerpt=null
+[stage3] verdict=partially_confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Reported first quarter revenue of $12.1 million, including $2.3 million of IRRAf…, conflictExcerpt=Achievement of measurable revenue and cost synergies through the continuing
+inte…
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=The increase in gross
+margin is primarily due to lower excess and obsolete inven…, conflictExcerpt=Reported first quarter revenue of $12.1 million, including $2.3 million of IRRAf…
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Neurosurgery navigation, therapy and access revenue, which primarily consists of…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Capital equipment and software revenue, consisting of sales of ClearPoint and IR…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Biologics and drug delivery revenue, which include sales of disposable products …, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Continued clinical trial and regulatory progress across more than 60 active biop…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=FDA clearance and successful completion of the first clinical procedure utilizin…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Received Medical Device License (MDL) from Health Canada for the ClearPoint Neur…, conflictExcerpt=Completion of the first commercial drug delivery case utilizing ClearPoint techn…
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[claim-spans] residual anchors block upgrade statementIndex=8 anchors=[{"text":"MRI","kind":"acronym"},{"text":"MRI","kind":"proper_noun"}]
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[0]
+[stage4] primaryExcerpt=The Company estimates revenue in 2026 to be between $52.0 million and $56.0 mill…, conflictExcerpt=null
+[SCHEDULE] stage=stage6 statements=10 tokensPerCall=13342 total=133420 budgetTpm=30000000 remaining=29983001 remainingSource=header concurrency=10 waves=1 why=fits_remaining_one_wave
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[COMPLIANCE_REVIEW] completed { statementIndex: 8, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 6, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 8, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 9, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 4, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 5, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 2, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 6, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 4, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 1, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[COMPLIANCE_REVIEW] completed { statementIndex: 9, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[COMPLIANCE_REVIEW] completed { statementIndex: 1, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[COMPLIANCE_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[COMPLIANCE_REVIEW] completed { statementIndex: 5, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[COMPLIANCE_REVIEW] completed { statementIndex: 7, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 2, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_STYLE_REVIEW] concern reclassified statementIndex=7 ruleId=hyperbole_vs_qualitative from=editorial to=style_guide
+[EDITORIAL_REVIEW] completed { statementIndex: 7, concernCount: 2 }
+[compliance] reference date is missing; today is the reference
+[SCHEDULE] stage=stage5 statements=10 tokensPerCall=1800 total=18000 budgetTpm=30000000 remaining=29990970 remainingSource=header concurrency=10 waves=1 why=fits_remaining_one_wave
+[stage7] commentary-inventory statementIndex=1 appended=0 unaddressed=2
+[stage7] commentary-inventory statementIndex=2 appended=0 unaddressed=1
+[stage7] commentary-inventory statementIndex=3 appended=1 unaddressed=1
+[stage7] commentary-inventory statementIndex=4 appended=1 unaddressed=0
+2026-12-12T09:26:06.621Z [Langfuse SDK] [ERROR] Failed to export score batch: _LangfuseAPIError: "timeout"
+    at Scores.__create (file:///Users/benjaminruane/CE%20DEV%20(local)/GitHub/brightline-content-engine-backend/node_modules/@langfuse/core/dist/index.mjs:12778:15)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at runNextTicks (node:internal/process/task_queues:68:3)
+    at listOnTimeout (node:internal/timers:567:9)
+    at process.processTimers (node:internal/timers:541:7)
+    at async ScoreManager.sendBatch (file:///Users/benjaminruane/CE%20DEV%20(local)/GitHub/brightline-content-engine-backend/node_modules/@langfuse/client/dist/index.mjs:2199:21)
+    at async Promise.all (index 0)
+    at async ScoreManager.handleFlush (file:///Users/benjaminruane/CE%20DEV%20(local)/GitHub/brightline-content-engine-backend/node_modules/@langfuse/client/dist/index.mjs:2230:7) {
+  statusCode: undefined,
+  body: undefined,
+  rawResponse: {
+    headers: Headers {},
+    redirected: false,
+    status: 0,
+    statusText: 'Unknown Error',
+    type: 'error',
+    url: ''
+  }
+}
+[model-drift] stage=stage2 baseline=fp_b7b91e2e47 model=gpt-4o-2024-08-06 firstSeen=2026-12-12T09:26:58.503Z
+  done ok=true cards=10 route=USD 0.8335 list=USD 0.0000 72501ms running=USD 0.8335 assessment=Needs work
+Starting clearpoint-q1-2026 run 2...
+[A3.14.5][HANDLER_ENTER] { rid: 'mxk7nt9p-8jk9cu', route: 'analyse-statements' }
+[first-person-actor] authoring organisation resolved=null source=default
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=6 sourceIndex=0 sourceLabel=ClearPoint Neuro Reports First Quarter 2026 Results | Newswire.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=7 sourceIndex=0 sourceLabel=ClearPoint Neuro Reports First Quarter 2026 Results | Newswire.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=0 sourceIndex=0 sourceLabel=ClearPoint Neuro Reports First Quarter 2026 Results | Newswire.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=9 sourceIndex=0 sourceLabel=ClearPoint Neuro Reports First Quarter 2026 Results | Newswire.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=8 sourceIndex=0 sourceLabel=ClearPoint Neuro Reports First Quarter 2026 Results | Newswire.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=5 sourceIndex=0 sourceLabel=ClearPoint Neuro Reports First Quarter 2026 Results | Newswire.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=4 sourceIndex=0 sourceLabel=ClearPoint Neuro Reports First Quarter 2026 Results | Newswire.pdf
+[excerpt-from-source] window_bound statementIndex=2 length=407
+[stage2] passage rejected for source ClearPoint Neuro Reports First Quarter 2026 Results | Newswire.pdf after normalisation: "Reported first quarter revenue of $12.1 million, including $2.3 million of IRRAflow revenue, representing 43% overall gr..."
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=2 sourceIndex=0 sourceLabel=ClearPoint Neuro Reports First Quarter 2026 Results | Newswire.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=1 sourceIndex=0 sourceLabel=ClearPoint Neuro Reports First Quarter 2026 Results | Newswire.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=3 sourceIndex=0 sourceLabel=ClearPoint Neuro Reports First Quarter 2026 Results | Newswire.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=8 sourceIndex=0 sourceLabel=ClearPoint Neuro Reports First Quarter 2026 Results | Newswire.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=8 sourceIndex=0 sourceLabel=ClearPoint Neuro Reports First Quarter 2026 Results | Newswire.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=2 sourceIndex=0 sourceLabel=ClearPoint Neuro Reports First Quarter 2026 Results | Newswire.pdf
+[stage2] passage accepted as abridged (2 segments, all verbatim)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=2 sourceIndex=0 sourceLabel=ClearPoint Neuro Reports First Quarter 2026 Results | Newswire.pdf
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=ClearPoint Neuro, Inc.
+(Nasdaq:CLPT) (the "Company"), a global device, cell, and…, conflictExcerpt=null
+[stage3] verdict=partially_confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Reported first quarter revenue of $12.1 million, including $2.3 million of IRRAf…, conflictExcerpt=Achievement of measurable revenue and cost synergies through the continuing
+inte…
+[stage3] verdict=partially_confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=The increase in gross
+margin is primarily due to lower excess and obsolete inven…, conflictExcerpt=Reported first quarter revenue of $12.1 million, including $2.3 million of IRRAf…
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Neurosurgery navigation, therapy and access revenue, which primarily consists of…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Capital equipment and software revenue, consisting of sales of ClearPoint and IR…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Biologics and drug delivery revenue, which include sales of disposable products …, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Continued clinical trial and regulatory progress across more than 60 active biop…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=FDA clearance and successful completion of the first clinical procedure utilizin…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Received Medical Device License (MDL) from Health Canada for the ClearPoint Neur…, conflictExcerpt=Completion of the first commercial drug delivery case utilizing ClearPoint techn…
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[claim-spans] residual anchors block upgrade statementIndex=8 anchors=[{"text":"MRI","kind":"acronym"},{"text":"MRI","kind":"proper_noun"}]
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[0]
+[stage4] primaryExcerpt=The Company estimates revenue in 2026 to be between $52.0 million and $56.0 mill…, conflictExcerpt=null
+[SCHEDULE] stage=stage6 statements=10 tokensPerCall=13342 total=133420 budgetTpm=30000000 remaining=29978885 remainingSource=header concurrency=10 waves=1 why=fits_remaining_one_wave
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[COMPLIANCE_REVIEW] completed { statementIndex: 6, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 2, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 1, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 8, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 4, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 9, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 7, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 1, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[COMPLIANCE_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 8, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[COMPLIANCE_REVIEW] completed { statementIndex: 5, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 2, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 4, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 5, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 7, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 9, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 6, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[SCHEDULE] stage=stage5 statements=10 tokensPerCall=1800 total=18000 budgetTpm=30000000 remaining=29982751 remainingSource=header concurrency=10 waves=1 why=fits_remaining_one_wave
+[stage7] commentary-inventory statementIndex=1 appended=0 unaddressed=2
+[stage7] commentary-inventory statementIndex=2 appended=1 unaddressed=1
+[stage7] commentary-inventory statementIndex=3 appended=1 unaddressed=0
+[stage7] commentary-inventory statementIndex=4 appended=1 unaddressed=0
+[model-drift] stage=stage2 baseline=fp_b7b91e2e47 model=gpt-4o-2024-08-06 firstSeen=2026-12-12T09:28:11.682Z
+  done ok=true cards=10 route=USD 0.6755 list=USD 0.0000 73523ms running=USD 1.5089 assessment=Needs work
+
+=== 2. ostara-shopify (e4a369dc-ed69-4b4e-8abd-4e41e5f77c99) ===
+Starting ostara-shopify run 1...
+[A3.14.5][HANDLER_ENTER] { rid: 'mxk7pe03-4umtwb', route: 'analyse-statements' }
+[first-person-actor] authoring organisation resolved=null source=default
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=4 sourceIndex=0 sourceLabel=Pasted source 1, 31 March 2025
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=0 sourceIndex=0 sourceLabel=Pasted source 1, 31 March 2025
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=4 sourceIndex=1 sourceLabel=Pasted source 2, 31 March 2025
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=5 sourceIndex=0 sourceLabel=Pasted source 1, 31 March 2025
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=3 sourceIndex=0 sourceLabel=Pasted source 1, 31 March 2025
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=3 sourceIndex=1 sourceLabel=Pasted source 2, 31 March 2025
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=7 sourceIndex=1 sourceLabel=Pasted source 2, 31 March 2025
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=6 sourceIndex=0 sourceLabel=Pasted source 1, 31 March 2025
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=6 sourceIndex=1 sourceLabel=Pasted source 2, 31 March 2025
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=2 sourceIndex=1 sourceLabel=Pasted source 2, 31 March 2025
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=1 sourceIndex=1 sourceLabel=Pasted source 2, 31 March 2025
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=1 sourceIndex=0 sourceLabel=Pasted source 1, 31 March 2025
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=2 sourceIndex=0 sourceLabel=Pasted source 1, 31 March 2025
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=7 sourceIndex=0 sourceLabel=Pasted source 1, 31 March 2025
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=5 sourceIndex=1 sourceLabel=Pasted source 2, 31 March 2025
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=0 sourceIndex=1 sourceLabel=Pasted source 2, 31 March 2025
+[stage3] verdict=partially_confirmed, hasConflict=false, contributingSources=[0,1]
+[stage4] primaryExcerpt=Healthcare holdings continued to contribute the largest share of NAV. Two indust…, conflictExcerpt=Remaining value is concentrated in companies that have completed the first phase…
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[1]
+[stage4] primaryExcerpt=Net IRR since inception was 12.4%., conflictExcerpt=Net IRR since inception                              11.2%
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[0]
+[stage4] primaryExcerpt=The Fund held 34 portfolio companies as at 31 March 2025., conflictExcerpt=The Fund held 36 portfolio companies at quarter end, spanning business services,…
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[0,1]
+[stage4] primaryExcerpt=Total commitments stood at EUR 1.25 billion., conflictExcerpt=Total commitments                                    EUR 1.2 billion
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0,1]
+[stage4] primaryExcerpt=Ostara European Mid-Market Fund II is a 2019 vintage European mid-market buyout …, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[1]
+[stage4] primaryExcerpt=Realised proceeds in the quarter were EUR 48 million, driven by the partial exit…, conflictExcerpt=null
+[stage3] verdict=not_supported, hasConflict=false, contributingSources=[0,1]
+[stage4] primaryExcerpt=null, conflictExcerpt=null
+[stage3] verdict=not_supported, hasConflict=false, contributingSources=[0,1]
+[stage4] primaryExcerpt=null, conflictExcerpt=null
+[SCHEDULE] stage=stage6 statements=8 tokensPerCall=13093 total=104744 budgetTpm=30000000 remaining=29995262 remainingSource=header concurrency=8 waves=1 why=fits_remaining_one_wave
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[COMPLIANCE_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 6, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 5, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 2, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 1, concernCount: 1 }
+[EDITORIAL_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 5, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 1, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 4, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 7, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 2, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[style_guide] defined_term_capitalisation concern dropped — cited span "the Company" already uses correct capitalised noun "Company"
+[EDITORIAL_REVIEW] completed { statementIndex: 7, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 6, concernCount: 1 }
+[EDITORIAL_REVIEW] completed { statementIndex: 4, concernCount: 1 }
+[SCHEDULE] stage=stage5 statements=8 tokensPerCall=1800 total=14400 budgetTpm=30000000 remaining=29993283 remainingSource=header concurrency=8 waves=1 why=fits_remaining_one_wave
+[evidence-line] passage is missing
+[evidence-line] passage is missing
+[model-drift] stage=stage2 baseline=fp_b7b91e2e47 model=gpt-4o-2024-08-06 firstSeen=2026-12-12T09:29:04.401Z
+  done ok=true cards=8 route=USD 0.5380 list=USD 0.0000 52384ms running=USD 2.0469 assessment=Needs significant work
+Starting ostara-shopify run 2...
+[A3.14.5][HANDLER_ENTER] { rid: 'mxk7qif8-bq6sm3', route: 'analyse-statements' }
+[first-person-actor] authoring organisation resolved=null source=default
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=2 sourceIndex=1 sourceLabel=Pasted source 2, 31 March 2025
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=6 sourceIndex=0 sourceLabel=Pasted source 1, 31 March 2025
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=0 sourceIndex=0 sourceLabel=Pasted source 1, 31 March 2025
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=7 sourceIndex=1 sourceLabel=Pasted source 2, 31 March 2025
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=7 sourceIndex=0 sourceLabel=Pasted source 1, 31 March 2025
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=4 sourceIndex=1 sourceLabel=Pasted source 2, 31 March 2025
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=1 sourceIndex=1 sourceLabel=Pasted source 2, 31 March 2025
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=4 sourceIndex=0 sourceLabel=Pasted source 1, 31 March 2025
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=5 sourceIndex=1 sourceLabel=Pasted source 2, 31 March 2025
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=3 sourceIndex=0 sourceLabel=Pasted source 1, 31 March 2025
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=0 sourceIndex=1 sourceLabel=Pasted source 2, 31 March 2025
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=2 sourceIndex=0 sourceLabel=Pasted source 1, 31 March 2025
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=1 sourceIndex=0 sourceLabel=Pasted source 1, 31 March 2025
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=6 sourceIndex=1 sourceLabel=Pasted source 2, 31 March 2025
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=3 sourceIndex=1 sourceLabel=Pasted source 2, 31 March 2025
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=5 sourceIndex=0 sourceLabel=Pasted source 1, 31 March 2025
+[stage3] verdict=partially_confirmed, hasConflict=false, contributingSources=[0,1]
+[stage4] primaryExcerpt=Healthcare holdings continued to contribute the largest share of NAV. Two indust…, conflictExcerpt=null
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[1]
+[stage4] primaryExcerpt=Net IRR since inception was 12.4%., conflictExcerpt=Net IRR since inception                              11.2%
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[0]
+[stage4] primaryExcerpt=The Fund held 34 portfolio companies as at 31 March 2025., conflictExcerpt=The Fund held 36 portfolio companies at quarter end, spanning business services,…
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[0,1]
+[stage4] primaryExcerpt=Total commitments stood at EUR 1.25 billion., conflictExcerpt=Total commitments                                    EUR 1.2 billion
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0,1]
+[stage4] primaryExcerpt=Ostara European Mid-Market Fund II is a 2019 vintage European mid-market buyout …, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[1]
+[stage4] primaryExcerpt=Realised proceeds in the quarter were EUR 48 million, driven by the partial exit…, conflictExcerpt=null
+[stage3] verdict=not_supported, hasConflict=false, contributingSources=[0,1]
+[stage4] primaryExcerpt=null, conflictExcerpt=null
+[stage3] verdict=not_supported, hasConflict=false, contributingSources=[0,1]
+[stage4] primaryExcerpt=null, conflictExcerpt=null
+[SCHEDULE] stage=stage6 statements=8 tokensPerCall=13093 total=104744 budgetTpm=30000000 remaining=29996882 remainingSource=header concurrency=8 waves=1 why=fits_remaining_one_wave
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[COMPLIANCE_REVIEW] completed { statementIndex: 7, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 2, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 4, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 1, concernCount: 1 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 5, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 6, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 5, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 2, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 1, concernCount: 1 }
+[style_guide] defined_term_capitalisation concern dropped — cited span "the Company" already uses correct capitalised noun "Company"
+[EDITORIAL_REVIEW] completed { statementIndex: 7, concernCount: 0 }
+[style_guide] defined_term_capitalisation concern dropped — cited span "Company" already uses correct capitalised noun "Company"
+[EDITORIAL_REVIEW] completed { statementIndex: 6, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 4, concernCount: 1 }
+[SCHEDULE] stage=stage5 statements=8 tokensPerCall=1800 total=14400 budgetTpm=30000000 remaining=29982778 remainingSource=header concurrency=8 waves=1 why=fits_remaining_one_wave
+[evidence-line] passage is missing
+[evidence-line] passage is missing
+[model-drift] stage=stage2 baseline=fp_b7b91e2e47 model=gpt-4o-2024-08-06 firstSeen=2026-12-12T09:29:52.866Z
+  done ok=true cards=8 route=USD 0.4392 list=USD 0.0000 48366ms running=USD 2.4861 assessment=Needs significant work
+
+=== 3. harbourline-investor-letter (6fa703df-6d5a-4c6d-adc8-0056fd75f513) ===
+Starting harbourline-investor-letter run 1...
+[A3.14.5][HANDLER_ENTER] { rid: 'mxk7rjqz-ctpwep', route: 'analyse-statements' }
+[first-person-actor] authoring organisation resolved=null source=default
+[stage1] dropped 4 non-claim statement(s) (salutations/closings/transitions)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=3 sourceIndex=1 sourceLabel=Kestrel Partners Fund IV distribution notice
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=3 sourceIndex=0 sourceLabel=Kestrel Partners sale of Harbourline Foods
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=0 sourceIndex=2 sourceLabel=Kestrel Partners Fund IV quarterly report, Q2 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=1 sourceIndex=0 sourceLabel=Kestrel Partners sale of Harbourline Foods
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=5 sourceIndex=0 sourceLabel=Kestrel Partners sale of Harbourline Foods
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=1 sourceIndex=1 sourceLabel=Kestrel Partners Fund IV distribution notice
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=4 sourceIndex=0 sourceLabel=Kestrel Partners sale of Harbourline Foods
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=4 sourceIndex=1 sourceLabel=Kestrel Partners Fund IV distribution notice
+[stage2] passage accepted as abridged (2 segments, all verbatim)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=0 sourceIndex=1 sourceLabel=Kestrel Partners Fund IV distribution notice
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=2 sourceIndex=1 sourceLabel=Kestrel Partners Fund IV distribution notice
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=0 sourceIndex=0 sourceLabel=Kestrel Partners sale of Harbourline Foods
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=3 sourceIndex=2 sourceLabel=Kestrel Partners Fund IV quarterly report, Q2 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=5 sourceIndex=1 sourceLabel=Kestrel Partners Fund IV distribution notice
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=6 sourceIndex=0 sourceLabel=Kestrel Partners sale of Harbourline Foods
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=4 sourceIndex=2 sourceLabel=Kestrel Partners Fund IV quarterly report, Q2 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=7 sourceIndex=0 sourceLabel=Kestrel Partners sale of Harbourline Foods
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=5 sourceIndex=2 sourceLabel=Kestrel Partners Fund IV quarterly report, Q2 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=7 sourceIndex=2 sourceLabel=Kestrel Partners Fund IV quarterly report, Q2 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=2 sourceIndex=0 sourceLabel=Kestrel Partners sale of Harbourline Foods
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=6 sourceIndex=2 sourceLabel=Kestrel Partners Fund IV quarterly report, Q2 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=7 sourceIndex=1 sourceLabel=Kestrel Partners Fund IV distribution notice
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=1 sourceIndex=2 sourceLabel=Kestrel Partners Fund IV quarterly report, Q2 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=2 sourceIndex=2 sourceLabel=Kestrel Partners Fund IV quarterly report, Q2 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=6 sourceIndex=1 sourceLabel=Kestrel Partners Fund IV distribution notice
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=8 sourceIndex=2 sourceLabel=Kestrel Partners Fund IV quarterly report, Q2 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=10 sourceIndex=0 sourceLabel=Kestrel Partners sale of Harbourline Foods
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=8 sourceIndex=0 sourceLabel=Kestrel Partners sale of Harbourline Foods
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=11 sourceIndex=1 sourceLabel=Kestrel Partners Fund IV distribution notice
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=8 sourceIndex=1 sourceLabel=Kestrel Partners Fund IV distribution notice
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=10 sourceIndex=2 sourceLabel=Kestrel Partners Fund IV quarterly report, Q2 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=12 sourceIndex=2 sourceLabel=Kestrel Partners Fund IV quarterly report, Q2 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=10 sourceIndex=1 sourceLabel=Kestrel Partners Fund IV distribution notice
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=9 sourceIndex=2 sourceLabel=Kestrel Partners Fund IV quarterly report, Q2 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=12 sourceIndex=1 sourceLabel=Kestrel Partners Fund IV distribution notice
+[magnitude-backstop] suppressed percent force stmt="The fund reports an IRR of 15.9 percent." metric=irr src="Kestrel Partners today announced that Kestrel Partners Fund IV has agreed to sell a 60% stake in Harbourline Foods Limited ("Harbourline"), the UK and Irish chilled prepared foods producer, to Northshore Consumer Partners." metric=ownership
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=12 sourceIndex=0 sourceLabel=Kestrel Partners sale of Harbourline Foods
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=9 sourceIndex=0 sourceLabel=Kestrel Partners sale of Harbourline Foods
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=9 sourceIndex=1 sourceLabel=Kestrel Partners Fund IV distribution notice
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=11 sourceIndex=0 sourceLabel=Kestrel Partners sale of Harbourline Foods
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=11 sourceIndex=2 sourceLabel=Kestrel Partners Fund IV quarterly report, Q2 2026
+[claim-spans] fallback statementIndex=9 reason=anchorless_claim
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[1]
+[stage4] primaryExcerpt=To:              Halden Group (Investor ID KP4-0217), conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0,1]
+[stage4] primaryExcerpt=Kestrel Partners today announced that Kestrel Partners Fund IV has agreed to sel…, conflictExcerpt=Partial realisation of Harbourline Foods Limited. On 30 September 2026 the Fund …
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[1]
+[stage4] primaryExcerpt=On 30 September 2026 the Fund completed the sale of a 60% shareholding in Harbou…, conflictExcerpt=London, 17 June 2026 - Kestrel Partners today announced that Kestrel Partners Fu…
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[2]
+[stage4] primaryExcerpt=On 17 June we agreed the sale of a 60% stake to Northshore Consumer Partners, va…, conflictExcerpt=Kestrel Partners Fund IV will retain a 40% stake and continue to support the bus…
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[1]
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[1]
+[stage4] primaryExcerpt=completion is expected in the third quarter, subject to regulatory approvals., conflictExcerpt=On 30 September 2026 the Fund completed the sale of a 60% shareholding in Harbou…
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Harbourline produces chilled ready meals, pies and side dishes for major grocery…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=When Kestrel invested in 2020, Harbourline was a family-owned business supplying…, conflictExcerpt=null
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[2]
+[stage4] primaryExcerpt=Harbourline had an outstanding quarter. Volumes reached a record level following…, conflictExcerpt=Under Kestrel's ownership the company has secured national listings with five of…
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[2]
+[stage4] primaryExcerpt=The newly automated production line in Yorkshire is now fully operational., conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[2]
+[stage4] primaryExcerpt=Harbourline had an outstanding quarter. Volumes reached a record level following…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[2]
+[stage4] primaryExcerpt=We have revalued Harbourline to the agreed transaction value, an increase of 22%…, conflictExcerpt=null
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[2]
+[stage4] primaryExcerpt=KEY FIGURES                       30 Jun 2026     31 Mar 2026
+Net asset value (E…, conflictExcerpt=Net asset value (EUR m) 30 Jun 2026 678
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[2]
+[stage4] primaryExcerpt=Net IRR                                  15.9%           15.4%, conflictExcerpt=null
+[SCHEDULE] stage=stage6 statements=13 tokensPerCall=13263 total=172419 budgetTpm=30000000 remaining=29996898 remainingSource=header concurrency=13 waves=1 why=fits_remaining_one_wave
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[COMPLIANCE_REVIEW] completed { statementIndex: 10, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 6, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 1, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 5, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 9, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 4, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 11, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 2, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 8, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 7, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 8, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 5, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 7, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 10, concernCount: 1 }
+[EDITORIAL_REVIEW] completed { statementIndex: 6, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 12, concernCount: 1 }
+[EDITORIAL_REVIEW] completed { statementIndex: 2, concernCount: 1 }
+[EDITORIAL_REVIEW] completed { statementIndex: 3, concernCount: 1 }
+[EDITORIAL_REVIEW] completed { statementIndex: 4, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 9, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 12, concernCount: 2 }
+[EDITORIAL_REVIEW] completed { statementIndex: 0, concernCount: 1 }
+[EDITORIAL_REVIEW] completed { statementIndex: 1, concernCount: 1 }
+[STYLE_FILTER] active_voice_preference dropped, the fund
+[EDITORIAL_REVIEW] completed { statementIndex: 11, concernCount: 0 }
+[SCHEDULE] stage=stage5 statements=13 tokensPerCall=1800 total=23400 budgetTpm=30000000 remaining=29974635 remainingSource=header concurrency=13 waves=1 why=fits_remaining_one_wave
+[stage7] commentary-inventory statementIndex=12 appended=0 unaddressed=1
+[stage7] commentary-inventory statementIndex=3 appended=0 unaddressed=1
+[stage7] commentary-inventory statementIndex=2 appended=0 unaddressed=1
+[model-drift] stage=stage2 baseline=fp_b7b91e2e47 model=gpt-4o-2024-08-06 firstSeen=2026-12-12T09:31:06.828Z
+  done ok=true cards=13 route=USD 0.9960 list=USD 0.0000 74044ms running=USD 3.4821 assessment=Needs work
+Starting harbourline-investor-letter run 2...
+[A3.14.5][HANDLER_ENTER] { rid: 'mxk7t4vu-z3v2xm', route: 'analyse-statements' }
+[first-person-actor] authoring organisation resolved=null source=default
+[stage1] dropped 4 non-claim statement(s) (salutations/closings/transitions)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=1 sourceIndex=0 sourceLabel=Kestrel Partners sale of Harbourline Foods
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=0 sourceIndex=1 sourceLabel=Kestrel Partners Fund IV distribution notice
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=3 sourceIndex=0 sourceLabel=Kestrel Partners sale of Harbourline Foods
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=4 sourceIndex=0 sourceLabel=Kestrel Partners sale of Harbourline Foods
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=2 sourceIndex=1 sourceLabel=Kestrel Partners Fund IV distribution notice
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=0 sourceIndex=2 sourceLabel=Kestrel Partners Fund IV quarterly report, Q2 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=5 sourceIndex=0 sourceLabel=Kestrel Partners sale of Harbourline Foods
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=6 sourceIndex=0 sourceLabel=Kestrel Partners sale of Harbourline Foods
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=1 sourceIndex=1 sourceLabel=Kestrel Partners Fund IV distribution notice
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=3 sourceIndex=2 sourceLabel=Kestrel Partners Fund IV quarterly report, Q2 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=4 sourceIndex=2 sourceLabel=Kestrel Partners Fund IV quarterly report, Q2 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=3 sourceIndex=1 sourceLabel=Kestrel Partners Fund IV distribution notice
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=7 sourceIndex=1 sourceLabel=Kestrel Partners Fund IV distribution notice
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=7 sourceIndex=2 sourceLabel=Kestrel Partners Fund IV quarterly report, Q2 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=5 sourceIndex=1 sourceLabel=Kestrel Partners Fund IV distribution notice
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=0 sourceIndex=0 sourceLabel=Kestrel Partners sale of Harbourline Foods
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=2 sourceIndex=2 sourceLabel=Kestrel Partners Fund IV quarterly report, Q2 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=7 sourceIndex=0 sourceLabel=Kestrel Partners sale of Harbourline Foods
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=4 sourceIndex=1 sourceLabel=Kestrel Partners Fund IV distribution notice
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=5 sourceIndex=2 sourceLabel=Kestrel Partners Fund IV quarterly report, Q2 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=6 sourceIndex=1 sourceLabel=Kestrel Partners Fund IV distribution notice
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=2 sourceIndex=0 sourceLabel=Kestrel Partners sale of Harbourline Foods
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=1 sourceIndex=2 sourceLabel=Kestrel Partners Fund IV quarterly report, Q2 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=6 sourceIndex=2 sourceLabel=Kestrel Partners Fund IV quarterly report, Q2 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=8 sourceIndex=2 sourceLabel=Kestrel Partners Fund IV quarterly report, Q2 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=8 sourceIndex=1 sourceLabel=Kestrel Partners Fund IV distribution notice
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=8 sourceIndex=0 sourceLabel=Kestrel Partners sale of Harbourline Foods
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=9 sourceIndex=2 sourceLabel=Kestrel Partners Fund IV quarterly report, Q2 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=11 sourceIndex=1 sourceLabel=Kestrel Partners Fund IV distribution notice
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=10 sourceIndex=0 sourceLabel=Kestrel Partners sale of Harbourline Foods
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=10 sourceIndex=2 sourceLabel=Kestrel Partners Fund IV quarterly report, Q2 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=10 sourceIndex=1 sourceLabel=Kestrel Partners Fund IV distribution notice
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=12 sourceIndex=1 sourceLabel=Kestrel Partners Fund IV distribution notice
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=11 sourceIndex=0 sourceLabel=Kestrel Partners sale of Harbourline Foods
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=9 sourceIndex=1 sourceLabel=Kestrel Partners Fund IV distribution notice
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=12 sourceIndex=2 sourceLabel=Kestrel Partners Fund IV quarterly report, Q2 2026
+[magnitude-backstop] suppressed percent force stmt="The fund reports an IRR of 15.9 percent." metric=irr src="Kestrel Partners today announced that Kestrel Partners Fund IV has agreed to sell a 60% stake in Harbourline Foods Limited ("Harbourline"), the UK and Irish chilled prepared foods producer, to Northshore Consumer Partners." metric=ownership
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=12 sourceIndex=0 sourceLabel=Kestrel Partners sale of Harbourline Foods
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=11 sourceIndex=2 sourceLabel=Kestrel Partners Fund IV quarterly report, Q2 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=9 sourceIndex=0 sourceLabel=Kestrel Partners sale of Harbourline Foods
+[claim-spans] fallback statementIndex=9 reason=anchorless_claim
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[1]
+[stage4] primaryExcerpt=Dear Limited Partner,
+
+In accordance with Clause 9 of the Limited Partnership Ag…, conflictExcerpt=To:              Halden Group (Investor ID KP4-0217)
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0,1]
+[stage4] primaryExcerpt=Kestrel Partners today announced that Kestrel Partners Fund IV has agreed to sel…, conflictExcerpt=Partial realisation of Harbourline Foods Limited. On 30 September 2026 the Fund …
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[1]
+[stage4] primaryExcerpt=On 30 September 2026 the Fund completed the sale of a 60% shareholding in Harbou…, conflictExcerpt=London, 17 June 2026 - Kestrel Partners today announced that Kestrel Partners Fu…
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[2]
+[stage4] primaryExcerpt=On 17 June we agreed the sale of a 60% stake to Northshore Consumer Partners, va…, conflictExcerpt=Kestrel Partners Fund IV will retain a 40% stake and continue to support the bus…
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[1]
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[1]
+[stage4] primaryExcerpt=completion is expected in the third quarter, subject to regulatory approvals., conflictExcerpt=On 30 September 2026 the Fund completed the sale of a 60% shareholding in Harbou…
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Harbourline produces chilled ready meals, pies and side dishes for major grocery…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=When Kestrel invested in 2020, Harbourline was a family-owned business supplying…, conflictExcerpt=null
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[2]
+[stage4] primaryExcerpt=Harbourline had an outstanding quarter. Volumes reached a record level following…, conflictExcerpt=Under Kestrel's ownership the company has secured national listings with five of…
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[2]
+[stage4] primaryExcerpt=The newly automated production line in Yorkshire is now fully operational., conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[2]
+[stage4] primaryExcerpt=Harbourline had an outstanding quarter. Volumes reached a record level following…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[2]
+[stage4] primaryExcerpt=We have revalued Harbourline to the agreed transaction value, an increase of 22%…, conflictExcerpt=null
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[2]
+[stage4] primaryExcerpt=KEY FIGURES                       30 Jun 2026     31 Mar 2026
+Net asset value (E…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[2]
+[stage4] primaryExcerpt=Net IRR                                  15.9%           15.4%, conflictExcerpt=null
+[SCHEDULE] stage=stage6 statements=13 tokensPerCall=13263 total=172419 budgetTpm=30000000 remaining=29996055 remainingSource=header concurrency=13 waves=1 why=fits_remaining_one_wave
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[COMPLIANCE_REVIEW] completed { statementIndex: 5, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 4, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 6, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 2, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 8, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 7, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 11, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 9, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 8, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 1, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 2, concernCount: 1 }
+[EDITORIAL_REVIEW] completed { statementIndex: 3, concernCount: 1 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 7, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 5, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 10, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 9, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 6, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 12, concernCount: 1 }
+[EDITORIAL_REVIEW] completed { statementIndex: 10, concernCount: 2 }
+[EDITORIAL_REVIEW] completed { statementIndex: 0, concernCount: 1 }
+[EDITORIAL_REVIEW] completed { statementIndex: 12, concernCount: 2 }
+PLACEHOLDER_LEAK
+[EDITORIAL_REVIEW] completed { statementIndex: 1, concernCount: 1 }
+[EDITORIAL_REVIEW] completed { statementIndex: 4, concernCount: 1 }
+[STYLE_FILTER] active_voice_preference dropped, At 30 June 2026 the fund
+[EDITORIAL_REVIEW] completed { statementIndex: 11, concernCount: 0 }
+[SCHEDULE] stage=stage5 statements=13 tokensPerCall=1800 total=23400 budgetTpm=30000000 remaining=29993824 remainingSource=header concurrency=13 waves=1 why=fits_remaining_one_wave
+[stage7] commentary-inventory statementIndex=12 appended=0 unaddressed=1
+[stage7] commentary-inventory statementIndex=2 appended=0 unaddressed=1
+[stage7] commentary-inventory statementIndex=3 appended=0 unaddressed=1
+[model-drift] stage=stage2 baseline=fp_b7b91e2e47 model=gpt-4o-2024-08-06 firstSeen=2026-12-12T09:32:22.665Z
+  done ok=true cards=13 route=USD 0.8026 list=USD 0.0000 75863ms running=USD 4.2847 assessment=Needs work
+
+=== 4. lumio-press-release (fbe150dd-72fc-4ef0-9c51-897ed8cb87de) ===
+Starting lumio-press-release run 1...
+[A3.14.5][HANDLER_ENTER] { rid: 'mxk7urf8-4tfu92', route: 'analyse-statements' }
+[first-person-actor] authoring organisation resolved=null source=default
+[stage1] dropped 1 non-claim statement(s) (salutations/closings/transitions)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=3 sourceIndex=0 sourceLabel=Lumio Kettle product brief
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=4 sourceIndex=0 sourceLabel=Lumio Kettle product brief
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=0 sourceIndex=0 sourceLabel=Lumio Kettle product brief
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=1 sourceIndex=0 sourceLabel=Lumio Kettle product brief
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=2 sourceIndex=0 sourceLabel=Lumio Kettle product brief
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=5 sourceIndex=0 sourceLabel=Lumio Kettle product brief
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Lumio launches the Lumio Kettle on 12 May 2026., conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Lumio launches the Lumio Kettle on 12 May 2026. The recommended price is USD 49.…, conflictExcerpt=null
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[0]
+[stage4] primaryExcerpt=Lumio launches the Lumio Kettle on 12 May 2026., conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=The kettle boils one litre of water in about four minutes., conflictExcerpt=null
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[0]
+[stage4] primaryExcerpt=The recommended price is USD 49., conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Lumio is one of several new companies selling compact kitchen appliances., conflictExcerpt=null
+[SCHEDULE] stage=stage6 statements=6 tokensPerCall=12995 total=77970 budgetTpm=30000000 remaining=29997424 remainingSource=header concurrency=6 waves=1 why=fits_remaining_one_wave
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'press_release',
+  requiredVersion: 'public',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'press_release',
+  requiredVersion: 'public',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'press_release',
+  requiredVersion: 'public',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'press_release',
+  requiredVersion: 'public',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'press_release',
+  requiredVersion: 'public',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'press_release',
+  requiredVersion: 'public',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[COMPLIANCE_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 1, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 5, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 1, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 4, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 2, concernCount: 1 }
+[EDITORIAL_REVIEW] completed { statementIndex: 5, concernCount: 1 }
+[EDITORIAL_REVIEW] completed { statementIndex: 2, concernCount: 1 }
+[FIDELITY_DROP] statementIndex=2 reviewer=compliance rule=caution_absolute reason="quote 'the only kettle that will transform every kitchen' cited as source figure not found in excerpt"
+[COMPLIANCE_REVIEW] completed { statementIndex: 4, concernCount: 1 }
+[SCHEDULE] stage=stage5 statements=6 tokensPerCall=1800 total=10800 budgetTpm=30000000 remaining=29996659 remainingSource=header concurrency=6 waves=1 why=fits_remaining_one_wave
+[model-drift] stage=stage2 baseline=fp_b7b91e2e47 model=gpt-4o-2024-08-06 firstSeen=2026-12-12T09:33:01.036Z
+  done ok=true cards=6 route=USD 0.2788 list=USD 0.0000 38457ms running=USD 4.5635 assessment=Needs work
+Starting lumio-press-release run 2...
+[A3.14.5][HANDLER_ENTER] { rid: 'mxk7vl3k-ib7r5k', route: 'analyse-statements' }
+[first-person-actor] authoring organisation resolved=null source=default
+[stage1] dropped 1 non-claim statement(s) (salutations/closings/transitions)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=0 sourceIndex=0 sourceLabel=Lumio Kettle product brief
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=5 sourceIndex=0 sourceLabel=Lumio Kettle product brief
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=4 sourceIndex=0 sourceLabel=Lumio Kettle product brief
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=3 sourceIndex=0 sourceLabel=Lumio Kettle product brief
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=1 sourceIndex=0 sourceLabel=Lumio Kettle product brief
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=2 sourceIndex=0 sourceLabel=Lumio Kettle product brief
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Lumio launches the Lumio Kettle on 12 May 2026., conflictExcerpt=null
+[stage3] verdict=partially_confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Lumio launches the Lumio Kettle on 12 May 2026. The recommended price is USD 49.…, conflictExcerpt=null
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[0]
+[stage4] primaryExcerpt=Lumio launches the Lumio Kettle on 12 May 2026., conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=The kettle boils one litre of water in about four minutes., conflictExcerpt=null
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[0]
+[stage4] primaryExcerpt=The recommended price is USD 49., conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Lumio is one of several new companies selling compact kitchen appliances., conflictExcerpt=null
+[SCHEDULE] stage=stage6 statements=6 tokensPerCall=12995 total=77970 budgetTpm=30000000 remaining=29997417 remainingSource=header concurrency=6 waves=1 why=fits_remaining_one_wave
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'press_release',
+  requiredVersion: 'public',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'press_release',
+  requiredVersion: 'public',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'press_release',
+  requiredVersion: 'public',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'press_release',
+  requiredVersion: 'public',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'press_release',
+  requiredVersion: 'public',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'press_release',
+  requiredVersion: 'public',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[COMPLIANCE_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 1, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 1, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 4, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 5, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 5, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 2, concernCount: 1 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 4, concernCount: 1 }
+[EDITORIAL_REVIEW] completed { statementIndex: 2, concernCount: 1 }
+[FIDELITY_DROP] statementIndex=2 reviewer=compliance rule=caution_absolute reason="quote 'the only kettle that will transform every kitchen' cited as source figure not found in excerpt"
+[SCHEDULE] stage=stage5 statements=6 tokensPerCall=1800 total=10800 budgetTpm=30000000 remaining=29994583 remainingSource=header concurrency=6 waves=1 why=fits_remaining_one_wave
+[model-drift] stage=stage2 baseline=fp_b7b91e2e47 model=gpt-4o-2024-08-06 firstSeen=2026-12-12T09:33:37.590Z
+  done ok=true cards=6 route=USD 0.2276 list=USD 0.0000 36413ms running=USD 4.7911 assessment=Needs work
+
+=== 5. norvane-q3 (c651c231-c0a8-4c10-8384-9f8cc67e3272) ===
+Starting norvane-q3 run 1...
+[A3.14.5][HANDLER_ENTER] { rid: 'mxk7wd73-yahr2g', route: 'analyse-statements' }
+[first-person-actor] authoring organisation resolved=null source=default
+[stage1] dropped 1 non-claim statement(s) (salutations/closings/transitions)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=2 sourceIndex=0 sourceLabel=Pasted source 1, 30 September 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=3 sourceIndex=0 sourceLabel=Pasted source 1, 30 September 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=5 sourceIndex=0 sourceLabel=Pasted source 1, 30 September 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=4 sourceIndex=0 sourceLabel=Pasted source 1, 30 September 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=0 sourceIndex=0 sourceLabel=Pasted source 1, 30 September 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=1 sourceIndex=0 sourceLabel=Pasted source 1, 30 September 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=6 sourceIndex=0 sourceLabel=Pasted source 1, 30 September 2026
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=The investment was revalued upward by 7% to EUR 62 million, reflecting EBITDA gr…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=The investment was revalued upward by 7% to EUR 62 million, reflecting EBITDA gr…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=The company opened four new clinics in the quarter and now operates 68 clinics., conflictExcerpt=null
+[stage3] verdict=partially_confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Patient volumes rose 10% year on year., conflictExcerpt=The investment was revalued upward by 7% to EUR 62 million, reflecting EBITDA gr…
+[stage3] verdict=not_supported, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=null, conflictExcerpt=null
+[stage3] verdict=not_supported, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=null, conflictExcerpt=null
+[stage3] verdict=partially_confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=The investment was revalued upward by 7% to EUR 62 million, reflecting EBITDA gr…, conflictExcerpt=null
+[SCHEDULE] stage=stage6 statements=7 tokensPerCall=13197 total=92379 budgetTpm=30000000 remaining=29997398 remainingSource=header concurrency=7 waves=1 why=fits_remaining_one_wave
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[COMPLIANCE_REVIEW] completed { statementIndex: 5, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 6, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 4, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 2, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 1, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 1, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 6, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 2, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 4, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 5, concernCount: 0 }
+[SCHEDULE] stage=stage5 statements=7 tokensPerCall=1800 total=12600 budgetTpm=30000000 remaining=29993822 remainingSource=header concurrency=7 waves=1 why=fits_remaining_one_wave
+[evidence-line] passage is missing
+[evidence-line] passage is missing
+[model-drift] stage=stage2 baseline=fp_b7b91e2e47 model=gpt-4o-2024-08-06 firstSeen=2026-12-12T09:34:35.503Z
+  done ok=true cards=7 route=USD 0.3673 list=USD 0.0000 58371ms running=USD 5.1584 assessment=Needs significant work
+Starting norvane-q3 run 2...
+[A3.14.5][HANDLER_ENTER] { rid: 'mxk7xm8o-4umw9q', route: 'analyse-statements' }
+[first-person-actor] authoring organisation resolved=null source=default
+[stage1] dropped 1 non-claim statement(s) (salutations/closings/transitions)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=2 sourceIndex=0 sourceLabel=Pasted source 1, 30 September 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=3 sourceIndex=0 sourceLabel=Pasted source 1, 30 September 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=5 sourceIndex=0 sourceLabel=Pasted source 1, 30 September 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=1 sourceIndex=0 sourceLabel=Pasted source 1, 30 September 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=6 sourceIndex=0 sourceLabel=Pasted source 1, 30 September 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=4 sourceIndex=0 sourceLabel=Pasted source 1, 30 September 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=0 sourceIndex=0 sourceLabel=Pasted source 1, 30 September 2026
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=The investment was revalued upward by 7% to EUR 62 million, reflecting EBITDA gr…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=The investment was revalued upward by 7% to EUR 62 million, reflecting EBITDA gr…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=The company opened four new clinics in the quarter and now operates 68 clinics., conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Patient volumes rose 10% year on year., conflictExcerpt=The investment was revalued upward by 7% to EUR 62 million, reflecting EBITDA gr…
+[stage3] verdict=not_supported, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=null, conflictExcerpt=null
+[stage3] verdict=not_supported, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=null, conflictExcerpt=null
+[stage3] verdict=partially_confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=The investment was revalued upward by 7% to EUR 62 million, reflecting EBITDA gr…, conflictExcerpt=null
+[SCHEDULE] stage=stage6 statements=7 tokensPerCall=13197 total=92379 budgetTpm=30000000 remaining=29996962 remainingSource=header concurrency=7 waves=1 why=fits_remaining_one_wave
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'investor_letter',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[COMPLIANCE_REVIEW] completed { statementIndex: 2, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 5, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 4, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 6, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 1, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 2, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 5, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 4, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 1, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 6, concernCount: 0 }
+[SCHEDULE] stage=stage5 statements=7 tokensPerCall=1800 total=12600 budgetTpm=30000000 remaining=29993453 remainingSource=header concurrency=7 waves=1 why=fits_remaining_one_wave
+[evidence-line] passage is missing
+[evidence-line] passage is missing
+[model-drift] stage=stage2 baseline=fp_b7b91e2e47 model=gpt-4o-2024-08-06 firstSeen=2026-12-12T09:35:24.823Z
+  done ok=true cards=7 route=USD 0.3023 list=USD 0.0000 48843ms running=USD 5.4607 assessment=Needs significant work
+
+=== 6. brightwell-dental (b68d0972-5e5e-47ac-8878-32e40df412f6) ===
+Starting brightwell-dental run 1...
+[A3.14.5][HANDLER_ENTER] { rid: 'mxk7ynxg-ejinnq', route: 'analyse-statements' }
+[first-person-actor] authoring organisation resolved=null source=default
+[stage1] dropped 1 non-claim statement(s) (salutations/closings/transitions)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=0 sourceIndex=0 sourceLabel=Pasted source 1
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=2 sourceIndex=0 sourceLabel=Pasted source 1
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=3 sourceIndex=0 sourceLabel=Pasted source 1
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=5 sourceIndex=0 sourceLabel=Pasted source 1
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=4 sourceIndex=0 sourceLabel=Pasted source 1
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=1 sourceIndex=0 sourceLabel=Pasted source 1
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Halden Group announces a EUR 35 million investment in Brightwell Dental, a netwo…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Halden Group announces a EUR 35 million investment in Brightwell Dental, a netwo…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Brightwell Dental will use the capital to acquire further practices and invest i…, conflictExcerpt=null
+[stage3] verdict=not_supported, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=null, conflictExcerpt=null
+[stage3] verdict=partially_confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Halden Group announces a EUR 35 million investment in Brightwell Dental, a netwo…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Founder Aoife Brennan remains chief executive., conflictExcerpt=null
+[SCHEDULE] stage=stage6 statements=6 tokensPerCall=13143 total=78858 budgetTpm=30000000 remaining=29997404 remainingSource=header concurrency=6 waves=1 why=fits_remaining_one_wave
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'press_release',
+  requiredVersion: 'public',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'press_release',
+  requiredVersion: 'public',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'press_release',
+  requiredVersion: 'public',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'press_release',
+  requiredVersion: 'public',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'press_release',
+  requiredVersion: 'public',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'press_release',
+  requiredVersion: 'public',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[COMPLIANCE_REVIEW] completed { statementIndex: 1, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 2, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 5, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 4, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 2, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 1, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 4, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 5, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[SCHEDULE] stage=stage5 statements=6 tokensPerCall=1800 total=10800 budgetTpm=30000000 remaining=29993011 remainingSource=header concurrency=6 waves=1 why=fits_remaining_one_wave
+[stage7] commentary-inventory statementIndex=1 appended=0 unaddressed=1
+[evidence-line] passage is missing
+[model-drift] stage=stage2 baseline=fp_b7b91e2e47 model=gpt-4o-2024-08-06 firstSeen=2026-12-12T09:36:06.860Z
+  done ok=true cards=6 route=USD 0.3492 list=USD 0.0000 42051ms running=USD 5.8100 assessment=Needs work
+Starting brightwell-dental run 2...
+[A3.14.5][HANDLER_ENTER] { rid: 'mxk7zkdj-bju0rt', route: 'analyse-statements' }
+[first-person-actor] authoring organisation resolved=null source=default
+[stage1] dropped 3 non-claim statement(s) (salutations/closings/transitions)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=1 sourceIndex=0 sourceLabel=Pasted source 1
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=5 sourceIndex=0 sourceLabel=Pasted source 1
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=0 sourceIndex=0 sourceLabel=Pasted source 1
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=2 sourceIndex=0 sourceLabel=Pasted source 1
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=3 sourceIndex=0 sourceLabel=Pasted source 1
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=4 sourceIndex=0 sourceLabel=Pasted source 1
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Halden Group announces a EUR 35 million investment in Brightwell Dental, a netwo…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Halden Group announces a EUR 35 million investment in Brightwell Dental, a netwo…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Brightwell Dental will use the capital to acquire further practices and invest i…, conflictExcerpt=null
+[stage3] verdict=not_supported, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=null, conflictExcerpt=null
+[stage3] verdict=partially_confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Halden Group announces a EUR 35 million investment in Brightwell Dental, a netwo…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Founder Aoife Brennan remains chief executive., conflictExcerpt=null
+[SCHEDULE] stage=stage6 statements=6 tokensPerCall=13143 total=78858 budgetTpm=30000000 remaining=29994819 remainingSource=header concurrency=6 waves=1 why=fits_remaining_one_wave
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'press_release',
+  requiredVersion: 'public',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'press_release',
+  requiredVersion: 'public',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'press_release',
+  requiredVersion: 'public',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'press_release',
+  requiredVersion: 'public',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'press_release',
+  requiredVersion: 'public',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'press_release',
+  requiredVersion: 'public',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[COMPLIANCE_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 2, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 4, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 4, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 5, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 2, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[COMPLIANCE_REVIEW] completed { statementIndex: 1, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 1, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[COMPLIANCE_REVIEW] completed { statementIndex: 5, concernCount: 1 }
+[compliance] reference date is missing; today is the reference
+[SCHEDULE] stage=stage5 statements=6 tokensPerCall=1800 total=10800 budgetTpm=30000000 remaining=29995478 remainingSource=header concurrency=6 waves=1 why=fits_remaining_one_wave
+[stage7] commentary-inventory statementIndex=1 appended=0 unaddressed=1
+[evidence-line] passage is missing
+[model-drift] stage=stage2 baseline=fp_b7b91e2e47 model=gpt-4o-2024-08-06 firstSeen=2026-12-12T09:36:41.874Z
+  done ok=true cards=6 route=USD 0.2395 list=USD 0.0000 35000ms running=USD 6.0495 assessment=Needs work
+
+=== 7. gp-industries-30th (4139a375-fdd0-4aee-8a58-c7da15effcd2) ===
+Starting gp-industries-30th run 1...
+[A3.14.5][HANDLER_ENTER] { rid: 'mxk80bds-om6iqw', route: 'analyse-statements' }
+[langfuse] outputType missing or invalid for qc-run trace {
+  rawOptionsOutputType: undefined,
+  rawRootOutputType: 'general_text',
+  rawSelectedType: undefined
+}
+[first-person-actor] authoring organisation resolved=null source=default
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=2 sourceIndex=0 sourceLabel=GP Industries 30th anniversary press release (13 November 2025)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=6 sourceIndex=0 sourceLabel=GP Industries 30th anniversary press release (13 November 2025)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=7 sourceIndex=0 sourceLabel=GP Industries 30th anniversary press release (13 November 2025)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=3 sourceIndex=0 sourceLabel=GP Industries 30th anniversary press release (13 November 2025)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=5 sourceIndex=0 sourceLabel=GP Industries 30th anniversary press release (13 November 2025)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=8 sourceIndex=0 sourceLabel=GP Industries 30th anniversary press release (13 November 2025)
+[stage2] passage recovered source=GP Industries 30th anniversary press release (13 November 2025)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=10 sourceIndex=0 sourceLabel=GP Industries 30th anniversary press release (13 November 2025)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=4 sourceIndex=0 sourceLabel=GP Industries 30th anniversary press release (13 November 2025)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=0 sourceIndex=0 sourceLabel=GP Industries 30th anniversary press release (13 November 2025)
+[stage2] passage recovered source=GP Industries 30th anniversary press release (13 November 2025)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=1 sourceIndex=0 sourceLabel=GP Industries 30th anniversary press release (13 November 2025)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=9 sourceIndex=0 sourceLabel=GP Industries 30th anniversary press release (13 November 2025)
+[claim-spans] fallback statementIndex=10 reason=anchorless_claim
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=9 sourceIndex=0 sourceLabel=GP Industries 30th anniversary press release (13 November 2025)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=9 sourceIndex=0 sourceLabel=GP Industries 30th anniversary press release (13 November 2025)
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=GP Industries, which is celebrating the 30th anniversary of its incorporation an…, conflictExcerpt=World's second largest producer of consumer batteries sees growth in rechargeabl…
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=GP Industries Limited (GP Industries), the world's second-largest producer of co…, conflictExcerpt=GP Industries, which is celebrating the 30th anniversary of its incorporation an…
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=The Group currently operates three facilities in Malaysia, two in Vietnam, and o…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=The diversification of its manufacturing network is proving to be a crucial and …, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=After higher initial costs from diversifying production to Southeast Asia, GP In…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Its FY2025 gross margin for batteries rose to 25%., conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=GP Industries is owned 86.18% by Hong Kong-listed Gold Peak Technology Group, wh…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Mr Lo sees potential for the Gold Peak Technology Group, both GP Industries and …, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=It has since grown into a global manufacturer, producing over six billion batter…, conflictExcerpt=It diversified into the acoustics business in 1992 when it acquired leading high…
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=KEF GP Group, GP Industries' acoustics division, pioneered the use of computers …, conflictExcerpt=Its sister brand, Celestion, whose speakers have been used by legendary musician…
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage3] verdict=partially_confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=He added that the biggest shift in the battery industry has been the transition …, conflictExcerpt=Looking ahead, GP Industries plans to further invest in R&D, enhance operational…
+[SCHEDULE] stage=stage6 statements=11 tokensPerCall=13327 total=146597 budgetTpm=30000000 remaining=29996276 remainingSource=header concurrency=11 waves=1 why=fits_remaining_one_wave
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: null,
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: null,
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: null,
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: null,
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: null,
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: null,
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: null,
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: null,
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: null,
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: null,
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: null,
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[COMPLIANCE_REVIEW] completed { statementIndex: 2, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 7, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 1, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 6, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 4, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 8, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 5, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 10, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 9, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 5, concernCount: 1 }
+[EDITORIAL_REVIEW] completed { statementIndex: 1, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 10, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 2, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 9, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 8, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 4, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 7, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 6, concernCount: 0 }
+[SCHEDULE] stage=stage5 statements=11 tokensPerCall=1800 total=19800 budgetTpm=30000000 remaining=29994121 remainingSource=header concurrency=11 waves=1 why=fits_remaining_one_wave
+[stage7] commentary-inventory statementIndex=10 appended=0 unaddressed=1
+writer note: text type or output type is missing
+[model-drift] stage=stage2 baseline=fp_b7b91e2e47 model=gpt-4o-2024-08-06 firstSeen=2026-12-12T09:37:44.328Z
+  done ok=true cards=11 route=USD 0.5809 list=USD 0.0000 62739ms running=USD 6.6303 assessment=Needs work
+Starting gp-industries-30th run 2...
+[A3.14.5][HANDLER_ENTER] { rid: 'mxk81nsk-xy9k89', route: 'analyse-statements' }
+[langfuse] outputType missing or invalid for qc-run trace {
+  rawOptionsOutputType: undefined,
+  rawRootOutputType: 'general_text',
+  rawSelectedType: undefined
+}
+[first-person-actor] authoring organisation resolved=null source=default
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=0 sourceIndex=0 sourceLabel=GP Industries 30th anniversary press release (13 November 2025)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=3 sourceIndex=0 sourceLabel=GP Industries 30th anniversary press release (13 November 2025)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=2 sourceIndex=0 sourceLabel=GP Industries 30th anniversary press release (13 November 2025)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=5 sourceIndex=0 sourceLabel=GP Industries 30th anniversary press release (13 November 2025)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=7 sourceIndex=0 sourceLabel=GP Industries 30th anniversary press release (13 November 2025)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=8 sourceIndex=0 sourceLabel=GP Industries 30th anniversary press release (13 November 2025)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=6 sourceIndex=0 sourceLabel=GP Industries 30th anniversary press release (13 November 2025)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=4 sourceIndex=0 sourceLabel=GP Industries 30th anniversary press release (13 November 2025)
+[stage2] passage recovered source=GP Industries 30th anniversary press release (13 November 2025)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=10 sourceIndex=0 sourceLabel=GP Industries 30th anniversary press release (13 November 2025)
+[stage2] passage recovered source=GP Industries 30th anniversary press release (13 November 2025)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=1 sourceIndex=0 sourceLabel=GP Industries 30th anniversary press release (13 November 2025)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=9 sourceIndex=0 sourceLabel=GP Industries 30th anniversary press release (13 November 2025)
+[claim-spans] fallback statementIndex=10 reason=anchorless_claim
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=9 sourceIndex=0 sourceLabel=GP Industries 30th anniversary press release (13 November 2025)
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=9 sourceIndex=0 sourceLabel=GP Industries 30th anniversary press release (13 November 2025)
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=GP Industries, which is celebrating the 30th anniversary of its incorporation an…, conflictExcerpt=World's second largest producer of consumer batteries sees growth in rechargeabl…
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=GP Industries Limited (GP Industries), the world's second-largest producer of co…, conflictExcerpt=GP Industries, which is celebrating the 30th anniversary of its incorporation an…
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=The Group currently operates three facilities in Malaysia, two in Vietnam, and o…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=The diversification of its manufacturing network is proving to be a crucial and …, conflictExcerpt=The move will streamline supply chains to meet country-of-origin requirements an…
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=After higher initial costs from diversifying production to Southeast Asia, GP In…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Its FY2025 gross margin for batteries rose to 25%., conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=GP Industries is owned 86.18% by Hong Kong-listed Gold Peak Technology Group, wh…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Mr Lo sees potential for the Gold Peak Technology Group, both GP Industries and …, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=It has since grown into a global manufacturer, producing over six billion batter…, conflictExcerpt=It diversified into the acoustics business in 1992 when it acquired leading high…
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=KEF GP Group, GP Industries' acoustics division, pioneered the use of computers …, conflictExcerpt=Its sister brand, Celestion, whose speakers have been used by legendary musician…
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage3] verdict=partially_confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=He added that the biggest shift in the battery industry has been the transition …, conflictExcerpt=Looking ahead, GP Industries plans to further invest in R&D, enhance operational…
+[SCHEDULE] stage=stage6 statements=11 tokensPerCall=13327 total=146597 budgetTpm=30000000 remaining=29996291 remainingSource=header concurrency=11 waves=1 why=fits_remaining_one_wave
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: null,
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: null,
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: null,
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: null,
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: null,
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: null,
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: null,
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: null,
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: null,
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: null,
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: null,
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[COMPLIANCE_REVIEW] completed { statementIndex: 4, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 10, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 2, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 6, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 9, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 7, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 5, concernCount: 1 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 1, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 1, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 4, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 9, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 7, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 8, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 5, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 2, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 8, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 6, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 10, concernCount: 1 }
+[SCHEDULE] stage=stage5 statements=11 tokensPerCall=1800 total=19800 budgetTpm=30000000 remaining=29992228 remainingSource=header concurrency=11 waves=1 why=fits_remaining_one_wave
+[stage7] commentary-inventory statementIndex=10 appended=0 unaddressed=1
+writer note: text type or output type is missing
+[model-drift] stage=stage2 baseline=fp_b7b91e2e47 model=gpt-4o-2024-08-06 firstSeen=2026-12-12T09:38:45.035Z
+  done ok=true cards=11 route=USD 0.4847 list=USD 0.0000 60430ms running=USD 7.1150 assessment=Needs work
+
+=== 8. calloway-plain-text (b4cb7c71-1d15-4431-beed-9d4eb8bb7689) ===
+Starting calloway-plain-text run 1...
+[A3.14.5][HANDLER_ENTER] { rid: 'mxk82yf6-agc1ud', route: 'analyse-statements' }
+[first-person-actor] authoring organisation resolved=null source=default
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=2 sourceIndex=0 sourceLabel=Calloway Infrastructure Partners III Q3 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=5 sourceIndex=0 sourceLabel=Calloway Infrastructure Partners III Q3 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=1 sourceIndex=0 sourceLabel=Calloway Infrastructure Partners III Q3 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=3 sourceIndex=0 sourceLabel=Calloway Infrastructure Partners III Q3 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=6 sourceIndex=0 sourceLabel=Calloway Infrastructure Partners III Q3 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=0 sourceIndex=0 sourceLabel=Calloway Infrastructure Partners III Q3 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=4 sourceIndex=0 sourceLabel=Calloway Infrastructure Partners III Q3 2026
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[0]
+[stage4] primaryExcerpt=The Fund’s net asset value was EUR 412 million at 30 September 2026, compared wi…, conflictExcerpt=null
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[0]
+[stage4] primaryExcerpt=The Fund completed two new investments during the quarter. In July it acquired H…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Distributions to investors totalled EUR 22 million in the quarter, following the…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Net IRR since inception was 11.6% at 30 September 2026., conflictExcerpt=null
+[stage3] verdict=partially_confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark,…, conflictExcerpt=null
+[stage3] verdict=not_supported, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=null, conflictExcerpt=null
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[0]
+[stage4] primaryExcerpt=The Fund’s net asset value was EUR 412 million at 30 September 2026, compared wi…, conflictExcerpt=null
+[SCHEDULE] stage=stage6 statements=7 tokensPerCall=13067 total=91469 budgetTpm=30000000 remaining=29997195 remainingSource=header concurrency=7 waves=1 why=fits_remaining_one_wave
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[COMPLIANCE_REVIEW] completed { statementIndex: 2, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 1, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 4, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 5, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 6, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 2, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 5, concernCount: 1 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 1, concernCount: 1 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 6, concernCount: 1 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 4, concernCount: 1 }
+[compliance] reference date is missing; today is the reference
+[SCHEDULE] stage=stage5 statements=7 tokensPerCall=1800 total=12600 budgetTpm=30000000 remaining=29994153 remainingSource=header concurrency=7 waves=1 why=fits_remaining_one_wave
+[evidence-line] passage is missing
+[model-drift] stage=stage2 baseline=fp_b7b91e2e47 model=gpt-4o-2024-08-06 firstSeen=2026-12-12T09:39:28.818Z
+  done ok=true cards=7 route=USD 0.3375 list=USD 0.0000 43779ms running=USD 7.4525 assessment=Needs work
+Starting calloway-plain-text run 2...
+[A3.14.5][HANDLER_ENTER] { rid: 'mxk83w7a-eqhtvq', route: 'analyse-statements' }
+[first-person-actor] authoring organisation resolved=null source=default
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=2 sourceIndex=0 sourceLabel=Calloway Infrastructure Partners III Q3 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=5 sourceIndex=0 sourceLabel=Calloway Infrastructure Partners III Q3 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=1 sourceIndex=0 sourceLabel=Calloway Infrastructure Partners III Q3 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=6 sourceIndex=0 sourceLabel=Calloway Infrastructure Partners III Q3 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=4 sourceIndex=0 sourceLabel=Calloway Infrastructure Partners III Q3 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=0 sourceIndex=0 sourceLabel=Calloway Infrastructure Partners III Q3 2026
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=3 sourceIndex=0 sourceLabel=Calloway Infrastructure Partners III Q3 2026
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[0]
+[stage4] primaryExcerpt=The Fund’s net asset value was EUR 412 million at 30 September 2026, compared wi…, conflictExcerpt=null
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[0]
+[stage4] primaryExcerpt=The Fund completed two new investments during the quarter. In July it acquired H…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Distributions to investors totalled EUR 22 million in the quarter, following the…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Net IRR since inception was 11.6% at 30 September 2026., conflictExcerpt=null
+[stage3] verdict=partially_confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark,…, conflictExcerpt=null
+[stage3] verdict=not_supported, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=null, conflictExcerpt=null
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[0]
+[stage4] primaryExcerpt=The Fund’s net asset value was EUR 412 million at 30 September 2026, compared wi…, conflictExcerpt=null
+[SCHEDULE] stage=stage6 statements=7 tokensPerCall=13067 total=91469 budgetTpm=30000000 remaining=29997217 remainingSource=header concurrency=7 waves=1 why=fits_remaining_one_wave
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[COMPLIANCE_REVIEW] completed { statementIndex: 2, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 5, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 1, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[COMPLIANCE_REVIEW] completed { statementIndex: 6, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 2, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[COMPLIANCE_REVIEW] completed { statementIndex: 4, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 1, concernCount: 1 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 4, concernCount: 1 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 5, concernCount: 1 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 6, concernCount: 1 }
+[compliance] reference date is missing; today is the reference
+[SCHEDULE] stage=stage5 statements=7 tokensPerCall=1800 total=12600 budgetTpm=30000000 remaining=29994158 remainingSource=header concurrency=7 waves=1 why=fits_remaining_one_wave
+[evidence-line] passage is missing
+[model-drift] stage=stage2 baseline=fp_b7b91e2e47 model=gpt-4o-2024-08-06 firstSeen=2026-12-12T09:40:14.708Z
+  done ok=true cards=7 route=USD 0.2917 list=USD 0.0000 45955ms running=USD 7.7441 assessment=Needs work
+
+=== 9. calloway-pdf (0018ee82-e2fc-4b7c-83f2-414c83eaefc3) ===
+Starting calloway-pdf run 1...
+[A3.14.5][HANDLER_ENTER] { rid: 'mxk84vnv-f5r6g3', route: 'analyse-statements' }
+[X1.2][PDF_RAW] {
+  name: 'Calloway Infrastructure Partners III Q3 2026.pdf',
+  bytes: 2104,
+  sizeMB: '0.00',
+  extractedLen: 1089,
+  method: 'pdfjs-direct'
+}
+[first-person-actor] authoring organisation resolved=null source=default
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=2 sourceIndex=0 sourceLabel=Calloway Infrastructure Partners III Q3 2026.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=1 sourceIndex=0 sourceLabel=Calloway Infrastructure Partners III Q3 2026.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=5 sourceIndex=0 sourceLabel=Calloway Infrastructure Partners III Q3 2026.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=3 sourceIndex=0 sourceLabel=Calloway Infrastructure Partners III Q3 2026.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=4 sourceIndex=0 sourceLabel=Calloway Infrastructure Partners III Q3 2026.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=6 sourceIndex=0 sourceLabel=Calloway Infrastructure Partners III Q3 2026.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=0 sourceIndex=0 sourceLabel=Calloway Infrastructure Partners III Q3 2026.pdf
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[0]
+[stage4] primaryExcerpt=The Fund’s net asset value was EUR 412 million at 30 September 2026, compared wi…, conflictExcerpt=null
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[0]
+[stage4] primaryExcerpt=The Fund completed two new investments during the quarter. In July it acquired H…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Distributions to investors totalled EUR 22 million in the quarter, following the…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Net IRR since inception was 11.6% at 30 September 2026., conflictExcerpt=null
+[stage3] verdict=partially_confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=In July it acquired Haldor
+Wind, an onshore wind operator with sites in Denmark,…, conflictExcerpt=null
+[stage3] verdict=not_supported, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=null, conflictExcerpt=null
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[0]
+[stage4] primaryExcerpt=The Fund’s net asset value was EUR 412 million at 30 September 2026, compared wi…, conflictExcerpt=null
+[SCHEDULE] stage=stage6 statements=7 tokensPerCall=13067 total=91469 budgetTpm=30000000 remaining=29996591 remainingSource=header concurrency=7 waves=1 why=fits_remaining_one_wave
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[COMPLIANCE_REVIEW] completed { statementIndex: 5, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 6, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 1, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[COMPLIANCE_REVIEW] completed { statementIndex: 4, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 2, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 2, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 1, concernCount: 1 }
+[compliance] reference date is missing; today is the reference
+[FIDELITY_DROP] statementIndex=5 reviewer=editorial-style rule=internal_plausibility reason="quote 'but earlier states' cited as statement phrase not found in statement"
+[EDITORIAL_REVIEW] completed { statementIndex: 5, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 6, concernCount: 1 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 4, concernCount: 1 }
+[compliance] reference date is missing; today is the reference
+[SCHEDULE] stage=stage5 statements=7 tokensPerCall=1800 total=12600 budgetTpm=30000000 remaining=29985826 remainingSource=header concurrency=7 waves=1 why=fits_remaining_one_wave
+[evidence-line] passage is missing
+[model-drift] stage=stage2 baseline=fp_b7b91e2e47 model=gpt-4o-2024-08-06 firstSeen=2026-12-12T09:41:07.407Z
+  done ok=true cards=7 route=USD 0.3482 list=USD 0.0000 52907ms running=USD 8.0923 assessment=Needs work
+Starting calloway-pdf run 2...
+[A3.14.5][HANDLER_ENTER] { rid: 'mxk860hk-h1xv8q', route: 'analyse-statements' }
+[X1.2][PDF_RAW] {
+  name: 'Calloway Infrastructure Partners III Q3 2026.pdf',
+  bytes: 2104,
+  sizeMB: '0.00',
+  extractedLen: 1089,
+  method: 'pdfjs-direct'
+}
+[first-person-actor] authoring organisation resolved=null source=default
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=2 sourceIndex=0 sourceLabel=Calloway Infrastructure Partners III Q3 2026.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=5 sourceIndex=0 sourceLabel=Calloway Infrastructure Partners III Q3 2026.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=1 sourceIndex=0 sourceLabel=Calloway Infrastructure Partners III Q3 2026.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=3 sourceIndex=0 sourceLabel=Calloway Infrastructure Partners III Q3 2026.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=6 sourceIndex=0 sourceLabel=Calloway Infrastructure Partners III Q3 2026.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=4 sourceIndex=0 sourceLabel=Calloway Infrastructure Partners III Q3 2026.pdf
+[stage2] fingerprint=fp_b7b91e2e47 statementIndex=0 sourceIndex=0 sourceLabel=Calloway Infrastructure Partners III Q3 2026.pdf
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[0]
+[stage4] primaryExcerpt=The Fund’s net asset value was EUR 412 million at 30 September 2026, compared wi…, conflictExcerpt=null
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[0]
+[stage4] primaryExcerpt=The Fund completed two new investments during the quarter. In July it acquired H…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Distributions to investors totalled EUR 22 million in the quarter, following the…, conflictExcerpt=null
+[stage3] verdict=confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=Net IRR since inception was 11.6% at 30 September 2026., conflictExcerpt=null
+[stage3] verdict=partially_confirmed, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=In July it acquired Haldor
+Wind, an onshore wind operator with sites in Denmark,…, conflictExcerpt=null
+[stage3] verdict=not_supported, hasConflict=false, contributingSources=[0]
+[stage4] primaryExcerpt=null, conflictExcerpt=null
+[stage3] verdict=conflicting, hasConflict=true, contributingSources=[0]
+[stage4] primaryExcerpt=The Fund’s net asset value was EUR 412 million at 30 September 2026, compared wi…, conflictExcerpt=null
+[SCHEDULE] stage=stage6 statements=7 tokensPerCall=13067 total=91469 budgetTpm=30000000 remaining=29987964 remainingSource=header concurrency=7 waves=1 why=fits_remaining_one_wave
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[EDITORIAL_REVIEW] starting {
+  statementCount: 1,
+  outputType: 'reporting_commentary',
+  requiredVersion: 'complete',
+  editorialEnabled: true,
+  complianceEnabled: true
+}
+[COMPLIANCE_REVIEW] completed { statementIndex: 2, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 4, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 1, concernCount: 0 }
+[COMPLIANCE_REVIEW] completed { statementIndex: 6, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 4, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[COMPLIANCE_REVIEW] completed { statementIndex: 5, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 2, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[EDITORIAL_REVIEW] completed { statementIndex: 3, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[COMPLIANCE_REVIEW] completed { statementIndex: 0, concernCount: 0 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 1, concernCount: 1 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 5, concernCount: 1 }
+[compliance] reference date is missing; today is the reference
+[EDITORIAL_REVIEW] completed { statementIndex: 6, concernCount: 1 }
+[compliance] reference date is missing; today is the reference
+[SCHEDULE] stage=stage5 statements=7 tokensPerCall=1800 total=12600 budgetTpm=30000000 remaining=29994158 remainingSource=header concurrency=7 waves=1 why=fits_remaining_one_wave
+[evidence-line] passage is missing
+[model-drift] stage=stage2 baseline=fp_b7b91e2e47 model=gpt-4o-2024-08-06 firstSeen=2026-12-12T09:42:03.393Z
+  done ok=true cards=7 route=USD 0.3180 list=USD 0.0000 55709ms running=USD 8.4104 assessment=Needs work
+
+=== DONE ===
+{
+  "textsRun": 9,
+  "colourChanges": "1 of 75 (1.3%)",
+  "estimateUsd": 10.4,
+  "actualRouteUsd": 8.41038145,
+  "actualListUsd": 0,
+  "minutes": 16.5,
+  "slowest": [
+    {
+      "name": "harbourline-investor-letter run 2",
+      "ms": 75863
+    },
+    {
+      "name": "harbourline-investor-letter run 1",
+      "ms": 74044
+    },
+    {
+      "name": "clearpoint-q1-2026 run 2",
+      "ms": 73523
+    }
+  ]
+}

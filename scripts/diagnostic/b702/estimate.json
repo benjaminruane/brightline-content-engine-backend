@@ -1,0 +1,60 @@
+{
+  "estimateUsd": 10.4,
+  "capUsd": 14,
+  "estimates": [
+    {
+      "key": "clearpoint-q1-2026",
+      "draftWords": 255,
+      "usdPerRun": 0.94,
+      "usdTwoRuns": 1.88
+    },
+    {
+      "key": "ostara-shopify",
+      "draftWords": 115,
+      "usdPerRun": 0.43,
+      "usdTwoRuns": 0.86
+    },
+    {
+      "key": "harbourline-investor-letter",
+      "draftWords": 235,
+      "usdPerRun": 0.87,
+      "usdTwoRuns": 1.74
+    },
+    {
+      "key": "lumio-press-release",
+      "draftWords": 53,
+      "usdPerRun": 0.2,
+      "usdTwoRuns": 0.4
+    },
+    {
+      "key": "norvane-q3",
+      "draftWords": 166,
+      "usdPerRun": 0.61,
+      "usdTwoRuns": 1.22
+    },
+    {
+      "key": "brightwell-dental",
+      "draftWords": 130,
+      "usdPerRun": 0.48,
+      "usdTwoRuns": 0.96
+    },
+    {
+      "key": "gp-industries-30th",
+      "draftWords": 246,
+      "usdPerRun": 0.91,
+      "usdTwoRuns": 1.82
+    },
+    {
+      "key": "calloway-plain-text",
+      "draftWords": 103,
+      "usdPerRun": 0.38,
+      "usdTwoRuns": 0.76
+    },
+    {
+      "key": "calloway-pdf",
+      "draftWords": 103,
+      "usdPerRun": 0.38,
+      "usdTwoRuns": 0.76
+    }
+  ]
+}
