@@ -1,0 +1,303 @@
+{
+  "started": "2026-12-12T14:43:21.584Z",
+  "ended": "2026-12-12T14:45:47.903Z",
+  "testUserId": "user_3NNKfbKM5XNd6JicZRhJE0H0BIq",
+  "backend": "https://brightline-content-engine-backend-git-main-brightline-5c69b471.vercel.app",
+  "origin": "https://brightline-content-engine-frontend-git-main-brightline-5c69b471.vercel.app",
+  "estimateUsd": 0.95,
+  "estimateSource": "calloway USD 0.4 from scripts/diagnostic/b706/live.json calloway-plain-text run 1 routeUsd 0.3754, rounded up; ostara USD 0.55 from scripts/diagnostic/b704/results.json Ostara route USD 0.5013 with cache on, rounded up. B706 Ostara route USD 0.9326 was cache off and is not the estimate.",
+  "capUsd": 1.5,
+  "routeUsd": 0.849164,
+  "healthCommit": "d507698",
+  "runs": [
+    {
+      "fixture": "calloway",
+      "reviewId": "d0b9e20f-ef25-4927-ab96-151fb3cb542b",
+      "reviewMs": 56682,
+      "routeUsd": 0.351069,
+      "listUsd": 0.590036,
+      "calls": 48,
+      "unpricedCalls": 0,
+      "inputTokens": 150349,
+      "cachedInputTokens": 116151,
+      "outputTokens": 5793,
+      "byModel": {
+        "openai/gpt-4o-2024-08-06": {
+          "calls": 38,
+          "inputTokens": 106275,
+          "cachedInputTokens": 87296,
+          "outputTokens": 2571,
+          "costUsd": 0.18227750000000006,
+          "unpricedCalls": 0
+        },
+        "openai/gpt-4o-mini-2024-07-18": {
+          "calls": 1,
+          "inputTokens": 415,
+          "cachedInputTokens": 0,
+          "outputTokens": 11,
+          "costUsd": 0.00006884999999999999,
+          "unpricedCalls": 0
+        },
+        "anthropic/claude-opus-4-7": {
+          "calls": 9,
+          "inputTokens": 43659,
+          "cachedInputTokens": 28855,
+          "outputTokens": 3211,
+          "costUsd": 0.1687225,
+          "unpricedCalls": 0
+        }
+      },
+      "pipelineVersion": "v4",
+      "build": {
+        "commit": "d507698",
+        "ref": "main",
+        "source": "vercel-env"
+      },
+      "healthCommit": "d507698",
+      "cards": [
+        {
+          "sentenceId": "S1",
+          "sentence": "Calloway Infrastructure Partners III's net asset value rose 12% over the third quarter of 2026, from EUR 380 million to EUR 412 million.",
+          "colour": "red",
+          "label": "Conflicts with the source",
+          "shownTone": "red",
+          "storedTone": "red",
+          "reason": "EUR 380 million to EUR 412 million is a rise of 8.4%, not 12%.",
+          "fix": "Change '12%' to '8.4%'.",
+          "excerpt": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026.",
+          "bucket": "none",
+          "note": "The source gives NAV of EUR 380 million at 30 June 2026 and EUR 412 million at 30 September 2026, which is an increase of about 12%, in line with the sentence."
+        },
+        {
+          "sentenceId": "S2",
+          "sentence": "The fund completed three new investments in the quarter, in Haldor Wind and Brennmoor Fibre.",
+          "colour": "red",
+          "label": "Conflicts with the source",
+          "shownTone": "red",
+          "storedTone": "red",
+          "reason": "The source states the Fund completed two new investments in the quarter, Haldor Wind and Brennmoor Fibre, while the sentence says three. Not found in the source: three.",
+          "fix": "Change 'three' to 'two'.",
+          "excerpt": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+          "bucket": "conflicts",
+          "note": "The source states the Fund completed two new investments in the quarter, Haldor Wind and Brennmoor Fibre, while the sentence says three."
+        },
+        {
+          "sentenceId": "S3",
+          "sentence": "Distributions to investors totalled EUR 22 million.",
+          "colour": "amber",
+          "label": "Needs a look",
+          "shownTone": "amber",
+          "storedTone": "amber",
+          "reason": "The sentence drops the gross or net qualifier, so a reader cannot tell whether the figure is net or gross.",
+          "fix": "",
+          "excerpt": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities.",
+          "bucket": "none",
+          "note": "The source states distributions to investors totalled EUR 22 million in the quarter, in line with the sentence."
+        },
+        {
+          "sentenceId": "S4",
+          "sentence": "Net IRR since inception was 11.6% at 30 September 2026.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "shownTone": "green",
+          "storedTone": "none",
+          "reason": "The source states net IRR since inception was 11.6% at 30 September 2026, in line with the sentence.",
+          "fix": "",
+          "excerpt": "Net IRR since inception was 11.6% at 30 September 2026.",
+          "bucket": "none",
+          "note": "The source states net IRR since inception was 11.6% at 30 September 2026, in line with the sentence."
+        },
+        {
+          "sentenceId": "S5",
+          "sentence": "Haldor Wind, which employs 140 people across its Danish sites, was acquired from its founders in July.",
+          "colour": "amber",
+          "label": "Goes beyond the source",
+          "shownTone": "amber",
+          "storedTone": "amber",
+          "reason": "The source states that Haldor Wind is an onshore wind operator in Denmark acquired from its founders in July, in line with the sentence, but it does not give any employee count, so the claim of 140 people is not backed. Not found in the source: 140.",
+          "fix": "",
+          "excerpt": "In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders.",
+          "bucket": "beyond",
+          "note": "The source states that Haldor Wind is an onshore wind operator in Denmark acquired from its founders in July, in line with the sentence, but it does not give any employee count, so the claim of 140 people is not backed."
+        },
+        {
+          "sentenceId": "S6",
+          "sentence": "The addition of Haldor Wind's 160 staff brings the portfolio workforce to more than 2,000.",
+          "colour": "amber",
+          "label": "Goes beyond the source",
+          "shownTone": "amber",
+          "storedTone": "amber",
+          "reason": "This sentence is about a subject the sources do not cover.",
+          "fix": "",
+          "excerpt": "",
+          "bucket": "beyond",
+          "note": "The source states that the Fund acquired Haldor Wind in July but does not give its staff count or any portfolio workforce total, so the figures of 160 staff and more than 2,000 are not carried by the source."
+        },
+        {
+          "sentenceId": "S7",
+          "sentence": "With net asset value of EUR 421 million at quarter end, the fund remains on track.",
+          "colour": "red",
+          "label": "Conflicts with the source",
+          "shownTone": "red",
+          "storedTone": "red",
+          "reason": "The Q3 2026 report gives the Fund's net asset value at 30 September 2026 as EUR 412 million, not the EUR 421 million the sentence states. Not found in the source: EUR 421 million.",
+          "fix": "Replace 'EUR 421 million' with 'EUR 412 million'.",
+          "excerpt": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026.",
+          "bucket": "conflicts",
+          "note": "The Q3 2026 report gives the Fund's net asset value at 30 September 2026 as EUR 412 million, not the EUR 421 million the sentence states."
+        }
+      ]
+    },
+    {
+      "fixture": "ostara",
+      "reviewId": "110130db-2c63-4daf-a8dc-6ec04ae33f0a",
+      "reviewMs": 53834,
+      "routeUsd": 0.498095,
+      "listUsd": 0.822149,
+      "calls": 68,
+      "unpricedCalls": 0,
+      "inputTokens": 222917,
+      "cachedInputTokens": 155212,
+      "outputTokens": 7375,
+      "byModel": {
+        "openai/gpt-4o-2024-08-06": {
+          "calls": 58,
+          "inputTokens": 166451,
+          "cachedInputTokens": 115200,
+          "outputTokens": 3878,
+          "costUsd": 0.31090750000000006,
+          "unpricedCalls": 0
+        },
+        "openai/gpt-4o-mini-2024-07-18": {
+          "calls": 1,
+          "inputTokens": 473,
+          "cachedInputTokens": 0,
+          "outputTokens": 9,
+          "costUsd": 0.00007635,
+          "unpricedCalls": 0
+        },
+        "anthropic/claude-opus-4-7": {
+          "calls": 9,
+          "inputTokens": 55993,
+          "cachedInputTokens": 40012,
+          "outputTokens": 3488,
+          "costUsd": 0.18711099999999997,
+          "unpricedCalls": 0
+        }
+      },
+      "pipelineVersion": "v4",
+      "build": {
+        "commit": "d507698",
+        "ref": "main",
+        "source": "vercel-env"
+      },
+      "healthCommit": "d507698",
+      "cards": [
+        {
+          "sentenceId": "S1",
+          "sentence": "Ostara European Mid-Market Fund II continued to compound in line with the manager's long-term underwriting through the first quarter.",
+          "colour": "amber",
+          "label": "Goes beyond the source",
+          "shownTone": "amber",
+          "storedTone": "amber",
+          "reason": "The quarterly report says remaining value is in companies compounding earnings and that quarter earnings were mixed, but neither source states the Fund compounded in line with the manager's long-term underwriting. That judgement is not carried by the sources.",
+          "fix": "",
+          "excerpt": "Remaining value is concentrated in companies that have completed the first phase of operational work and are now compounding earnings.",
+          "bucket": "beyond",
+          "note": "The quarterly report says remaining value is in companies compounding earnings and that quarter earnings were mixed, but neither source states the Fund compounded in line with the manager's long-term underwriting. That judgement is not carried by the sources."
+        },
+        {
+          "sentenceId": "S2",
+          "sentence": "Net IRR since inception stood at 11.2 percent as at 31 March 2025.",
+          "colour": "red",
+          "label": "Conflicts with the source",
+          "shownTone": "red",
+          "storedTone": "red",
+          "reason": "The fund fact sheet gives Net IRR since inception as 11.2% as at 31 March 2025, while the quarterly performance report gives 12.4% for the same date. The sentence uses the 11.2% figure; check which is final.",
+          "fix": "Replace '11.2 percent' with '12.4%'.",
+          "excerpt": "Net IRR since inception 11.2%",
+          "bucket": "conflicts",
+          "note": "The fund fact sheet gives Net IRR since inception as 11.2% as at 31 March 2025, while the quarterly performance report gives 12.4% for the same date. The sentence uses the 11.2% figure; check which is final."
+        },
+        {
+          "sentenceId": "S3",
+          "sentence": "The fund held 36 portfolio companies at quarter end.",
+          "colour": "red",
+          "label": "Conflicts with the source",
+          "shownTone": "red",
+          "storedTone": "red",
+          "reason": "The quarterly performance report gives 36 portfolio companies at 31 March 2025, while the fund fact sheet gives 34 portfolio companies at the same date. The sentence uses 36; check which is final.",
+          "fix": "",
+          "excerpt": "The Fund held 36 portfolio companies at quarter end, spanning business services, healthcare, and specialised industrials.",
+          "bucket": "conflicts",
+          "note": "The quarterly performance report gives 36 portfolio companies at 31 March 2025, while the fund fact sheet gives 34 portfolio companies at the same date. The sentence uses 36; check which is final."
+        },
+        {
+          "sentenceId": "S4",
+          "sentence": "Total commitments were EUR 1.3 billion.",
+          "colour": "red",
+          "label": "Conflicts with the source",
+          "shownTone": "red",
+          "storedTone": "red",
+          "reason": "The fact sheet gives total commitments of EUR 1.2 billion and the quarterly performance report gives EUR 1.25 billion, both as at 31 March 2025.",
+          "fix": "",
+          "excerpt": "Period: quarter ended 31 March 2025",
+          "bucket": "conflicts",
+          "note": "The fact sheet gives total commitments of EUR 1.2 billion and the quarterly performance report gives EUR 1.25 billion, both as at 31 March 2025. Neither matches the sentence's EUR 1.3 billion, and the two documents disagree with each other, so the final figure should be checked."
+        },
+        {
+          "sentenceId": "S5",
+          "sentence": "The fund is a 2019 vintage.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "shownTone": "green",
+          "storedTone": "none",
+          "reason": "Both the fact sheet and the quarterly performance report describe Ostara European Mid-Market Fund II as a 2019 vintage fund, in line with the sentence.",
+          "fix": "",
+          "excerpt": "Ostara European Mid-Market Fund II (\"Ostara II\" or \"the Fund\") is a 2019 vintage buyout fund investing in control and significant-minority positions in European mid-market companies.",
+          "bucket": "none",
+          "note": "Both the fact sheet and the quarterly performance report describe Ostara European Mid-Market Fund II as a 2019 vintage fund, in line with the sentence."
+        },
+        {
+          "sentenceId": "S6",
+          "sentence": "Realised proceeds in the quarter were EUR 48 million, driven by the partial exit of Helvetic Components.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "shownTone": "green",
+          "storedTone": "none",
+          "reason": "The quarterly performance report states realised proceeds in the quarter were EUR 48 million, driven by the partial exit of Helvetic Components AG, in line with the sentence.",
+          "fix": "",
+          "excerpt": "Realised proceeds in the quarter were EUR 48 million, driven by the partial exit of Helvetic Components AG.",
+          "bucket": "none",
+          "note": "The quarterly performance report states realised proceeds in the quarter were EUR 48 million, driven by the partial exit of Helvetic Components AG, in line with the sentence."
+        },
+        {
+          "sentenceId": "S7",
+          "sentence": "Shopify (the \"Company\") is a Canadian e-commerce platform serving small and medium businesses, founded in 2007 in Ottawa.",
+          "colour": "amber",
+          "label": "Goes beyond the source",
+          "shownTone": "amber",
+          "storedTone": "amber",
+          "reason": "This sentence is about a subject the sources do not cover.",
+          "fix": "",
+          "excerpt": "",
+          "bucket": "beyond",
+          "note": "The sources describe Ostara European Mid-Market Fund II, a European mid-market buyout fund, and say nothing about Shopify, its country, its business model, or its founding in Ottawa in 2007."
+        },
+        {
+          "sentenceId": "S8",
+          "sentence": "Shopify's 24 employees are based in Ottawa, where the Company has recruited strong design and engineering talent at 60-70% of comparable Silicon Valley or New York costs.",
+          "colour": "amber",
+          "label": "Goes beyond the source",
+          "shownTone": "amber",
+          "storedTone": "amber",
+          "reason": "This sentence is about a subject the sources do not cover.",
+          "fix": "",
+          "excerpt": "",
+          "bucket": "beyond",
+          "note": "The sources are about Ostara European Mid-Market Fund II and say nothing about Shopify, Ottawa employees, or recruitment costs versus Silicon Valley or New York."
+        }
+      ]
+    }
+  ]
+}
