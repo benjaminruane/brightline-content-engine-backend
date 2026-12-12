@@ -1,0 +1,129 @@
+{
+  "started": "2026-12-12T12:47:09.513Z",
+  "ended": "2026-12-12T12:47:49.333Z",
+  "healthCommit": "768c21a",
+  "expectedStamp": "81fb402ada31691b",
+  "testAccount": "user_b702_test",
+  "sessionAccount": "",
+  "benAccountNotReviewed": "user_3MEXd29Q5DiKgX1ExsWZy0HcYtW",
+  "capUsd": 8,
+  "crossedCap": false,
+  "routeUsd": 0,
+  "perText": [
+    {
+      "key": "calloway-plain-text",
+      "routeUsd": 0,
+      "calls": 0,
+      "inputTokens": 0,
+      "cachedInputTokens": 0,
+      "outputTokens": 0
+    },
+    {
+      "key": "ostara-shopify",
+      "routeUsd": 0,
+      "calls": 0,
+      "inputTokens": 0,
+      "cachedInputTokens": 0,
+      "outputTokens": 0
+    },
+    {
+      "key": "harbourline-investor-letter",
+      "routeUsd": 0,
+      "calls": 0,
+      "inputTokens": 0,
+      "cachedInputTokens": 0,
+      "outputTokens": 0
+    },
+    {
+      "key": "lumio-press-release",
+      "routeUsd": 0,
+      "calls": 0,
+      "inputTokens": 0,
+      "cachedInputTokens": 0,
+      "outputTokens": 0
+    },
+    {
+      "key": "brightwell-dental",
+      "routeUsd": 0,
+      "calls": 0,
+      "inputTokens": 0,
+      "cachedInputTokens": 0,
+      "outputTokens": 0
+    }
+  ],
+  "checks": [
+    {
+      "name": "Calloway S2 follows the source",
+      "pass": false,
+      "detail": "card missing"
+    },
+    {
+      "name": "Listed notes absent",
+      "pass": true,
+      "detail": "none of the listed notes"
+    },
+    {
+      "name": "No note in one run only",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "Ostara Shopify run 1",
+      "pass": false,
+      "detail": "no Shopify cards"
+    },
+    {
+      "name": "Ostara Shopify run 2",
+      "pass": false,
+      "detail": "no Shopify cards"
+    },
+    {
+      "name": "Harbourline S8 green",
+      "pass": false,
+      "detail": "card missing"
+    },
+    {
+      "name": "Harbourline S13 names net",
+      "pass": false,
+      "detail": "card missing"
+    },
+    {
+      "name": "Calloway S1 red with 8.4 not 12",
+      "pass": false,
+      "detail": "card missing"
+    },
+    {
+      "name": "Ostara quarterly governing turns S4 green with the rounding note",
+      "pass": false,
+      "detail": "not run"
+    },
+    {
+      "name": "Stamp unchanged",
+      "pass": false,
+      "detail": "no stamp"
+    }
+  ],
+  "oneRunNotes": [],
+  "runs": [
+    {
+      "key": "calloway-plain-text",
+      "run": 1,
+      "ms": 2413,
+      "ok": false,
+      "statusCode": 401,
+      "error": "auth 401",
+      "stamp": "",
+      "routeUsd": 0,
+      "calls": null,
+      "inputTokens": null,
+      "cachedInputTokens": null,
+      "outputTokens": null,
+      "cards": []
+    }
+  ],
+  "wallClock": {
+    "start": "2026-12-12T12:47:09.513Z",
+    "end": "2026-12-12T12:47:49.333Z",
+    "totalMinutes": 0.7
+  }
+}
