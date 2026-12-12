@@ -146,7 +146,7 @@ test("F49 Harbourline S13 drops duplicate gross-net compliance when evidence nam
     eventType: "EXIT_OR_REALISATION",
   });
   const s13 = face(out.statements[12]);
-  assert.match(s13.reason, /supports the sentence/i);
+  assert.match(s13.reason, /drops 'net'/);
   assert.equal(
     s13.compliance.some((c) => String(c.concernCode || c.ruleId || "").includes("gross_net")),
     true,
