@@ -43,7 +43,7 @@ describe("B692 silent quotes", () => {
     assert.equal(withoutUncoveredGap("The sources do not cover Shopify.\nNot found in the source: Shopify."), "The sources do not cover Shopify.");
   });
 
-  test("a silent card keeps the reason and drops the quote and the gap line", () => {
+  test("a silent card says the subject is not covered and drops the quote and the gap line", () => {
     const card = {
       statement: "Shopify revenue grew.",
       sentenceState: "beyond",
@@ -62,7 +62,7 @@ describe("B692 silent quotes", () => {
     const gated = applyExitGate(card, { sourceTexts: ["Ostara European Mid-Market Fund II fact sheet."] });
     assert.equal(gated.sentenceState, "beyond");
     assert.equal(String(gated.shownReason || "").includes("Not found in the source"), false);
-    assert.match(gated.shownReason, /do not cover Shopify|does not address/);
+    assert.equal(gated.shownReason, "This sentence is about a subject the sources do not cover.");
     const attached = attachReasonExcerpts(gated, [{ text: "Ostara European Mid-Market Fund II fact sheet.", label: "Fact sheet" }]);
     assert.equal(attached.excerptAbsent, true);
     assert.deepEqual(attached.reasonExcerpts, []);
