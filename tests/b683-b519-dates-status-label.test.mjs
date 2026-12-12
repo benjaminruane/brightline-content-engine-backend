@@ -129,6 +129,7 @@ test("two dated readings of one metric are not a conflict, and the later figure 
         statementVerdict: { state: "conflicts" },
         readingNote: { bucket: "conflicts", text: note, completion: "none" },
         shownReason: note,
+        primaryExcerptText: SOURCE_13,
         readingFacts: [{ kind: "figure", status: "matched_disputed", surface: "EUR 81 million" }],
       },
     };

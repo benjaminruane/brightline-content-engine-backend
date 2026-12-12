@@ -61,7 +61,12 @@ describe("B547 PDF table rows", () => {
     assert.equal(confirmedOnlyByTable("Revenues were 2,563.", source), true);
     assert.equal(confirmedOnlyByTable("Growth was 20 percent in the narrative.", "Growth was 20 percent in the narrative."), false);
     const card = applyTableFigureCaution(
-      { statement: "Revenues were 2,563.", sentenceState: "nothing_raised", statementVerdict: { state: "nothing_raised" } },
+      {
+        statement: "Revenues were 2,563.",
+        sentenceState: "nothing_raised",
+        statementVerdict: { state: "nothing_raised" },
+        primaryExcerptText: "Revenues | 2,563 | 2,136 | 20%",
+      },
       source
     );
     assert.equal(card.sentenceState, "note_withheld");

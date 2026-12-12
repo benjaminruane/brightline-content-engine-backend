@@ -108,13 +108,13 @@ test("a reader who confirms a table figure gets the amber table note", () => {
     { bucket: "none", text: "Class A May 2025 return: 2.83%", documentValues: [{ document: "HPIF", value: "Class A May 2025 return: 2.83%" }] },
     [{ kind: "figure", surface: "2.83%", status: "not_found" }],
   );
-  assert.equal(card.sentenceState, "note_withheld");
-  assert.equal(card.sentenceLabel, "Needs a look");
-  assert.equal(card.displayedEvidenceProse, TABLE_FIGURE_NOTE);
+  // B707. The cited passage is the commentary, not the table row, so the row does not amber the card.
+  assert.equal(card.sentenceState, "not_in_source");
+  assert.notEqual(card.displayedEvidenceProse, TABLE_FIGURE_NOTE);
   assert.equal(card.complianceConcerns[0].note, GROSS_NET);
   assert.equal(card.displayedEvidenceProse.includes("gross"), false);
-  assert.match(card.primaryExcerpt, /A \| 2025 \|/);
-  assert.match(card.primaryExcerpt, /May: 2\.83%/);
+  assert.doesNotMatch(card.primaryExcerpt, /A \| 2025 \|/);
+  assert.match(card.primaryExcerpt, /Performance commentary/);
   assert.equal(card.primaryExcerpt.length <= 400, true);
   assert.equal(card.primaryExcerpt.includes("\u25A0"), false);
   assert.equal(String(readerEvidenceSentence(card) || "").includes("did not run"), false);
@@ -132,7 +132,8 @@ test("a reader conflict in the table keeps the reader's reason", () => {
   assert.equal(card.displayedEvidenceProse, CONFLICT);
   assert.equal(card.displayedEvidenceProse.includes("gross"), false);
   assert.equal(card.complianceConcerns[0].note, GROSS_NET);
-  assert.match(card.primaryExcerpt, /Jun: 1\.95%/);
+  assert.doesNotMatch(card.primaryExcerpt, /Jun: 1\.95%/);
+  assert.match(card.primaryExcerpt, /Performance commentary/);
   assert.equal(String(readerEvidenceSentence(card) || "").includes("did not run"), false);
 });
 
@@ -145,8 +146,8 @@ test("a matched table figure with an unplaced month is the amber table note", ()
       { kind: "date", surface: "May 2025", status: "not_found" },
     ],
   );
-  assert.equal(card.sentenceState, "note_withheld");
-  assert.equal(card.displayedEvidenceProse, TABLE_FIGURE_NOTE);
+  assert.equal(card.sentenceState, "not_in_source");
+  assert.notEqual(card.displayedEvidenceProse, TABLE_FIGURE_NOTE);
   assert.equal(card.displayedEvidenceProse.includes("gross"), false);
 });
 

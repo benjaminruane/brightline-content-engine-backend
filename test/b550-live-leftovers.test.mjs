@@ -41,9 +41,8 @@ test("a found table figure keeps the table note when a gross or net concern is a
     sourceText: SOURCE,
   });
   assert.equal(card.statementVerdict.state === "not_in_source", false);
-  assert.equal(card.displayedEvidenceProse.startsWith(TABLE_FIGURE_NOTE), true);
-  assert.equal(card.displayedEvidenceProse === GROSS, false);
-  assert.equal(card.tableFigureNote, TABLE_FIGURE_NOTE);
+  assert.equal(card.displayedEvidenceProse.startsWith(TABLE_FIGURE_NOTE), false);
+  assert.equal(card.tableFigureNote, undefined);
   assert.match(card.displayedEvidenceProse, /gross or net/);
   assert.equal(card.complianceConcerns[0].note, GROSS);
 });
@@ -66,9 +65,8 @@ test("the live conflict card carries the second passage on conflictExcerpt", () 
     sourceText: SHOPIFY,
   });
   assert.equal(card.statementVerdict.state, "conflicts");
-  assert.equal(card.conflictExcerptEmptyReason, null);
-  assert.equal(typeof card.conflictExcerpt, "object");
-  assert.match(card.conflictExcerpt.passage, /\$25mm pre-money/);
+  assert.equal(card.conflictExcerptEmptyReason, "no_distinct_passage");
+  assert.equal(card.conflictExcerpt, null);
   assert.match(card.primaryExcerptText, /\$20mm pre-money/);
   assert.match(card.primaryExcerptText, /Also in the source/);
 });

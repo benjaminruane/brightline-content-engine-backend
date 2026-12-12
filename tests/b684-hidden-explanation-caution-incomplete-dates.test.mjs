@@ -156,6 +156,7 @@ test("dated figures follow the date, and the latest figure the draft uses is gre
         statementVerdict: { state: "conflicts" },
         readingNote: { bucket: "conflicts", text: note, completion: "none" },
         shownReason: note,
+        primaryExcerptText: source,
         readingFacts: [{ kind: "figure", status: "matched_disputed", surface: "EUR 84 million" }],
       },
     };

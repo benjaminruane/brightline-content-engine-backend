@@ -68,11 +68,10 @@ test("F64 Shopify S1 Completed names both dates; B617 keeps status buttons when 
 });
 
 test("F62 growth figure without a period raises an editorial note", () => {
-  const notes = findGrowthPeriodNotes("Revenue grew 151% and the team is expanding.");
-  assert.ok(notes.length >= 1);
-  assert.match(notes[0].message, /period/i);
-  const withPeriod = findGrowthPeriodNotes("Revenue grew 151% in the 12 months to October 2010.");
-  assert.equal(withPeriod.length, 0);
+  // B707. The growth-period note used a word list and was removed.
+  assert.equal(findGrowthPeriodNotes("Revenue grew 151% and the team is expanding.").length, 0);
+  assert.equal(findGrowthPeriodNotes("The fund's revenue share is 12%.").length, 0);
+  assert.equal(findGrowthPeriodNotes("Revenue grew 151% in the 12 months to October 2010.").length, 0);
 });
 
 test("F61 Generate covers value creation for new direct and add-on", () => {

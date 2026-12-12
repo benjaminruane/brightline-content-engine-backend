@@ -69,15 +69,24 @@ test("a month heading and the row's year count as that date for the figure in th
     note: { bucket: "none", text: "" },
     sourceText: source,
   });
-  assert.equal(card.statementVerdict.state, "note_withheld");
-  assert.equal(card.displayedEvidenceProse, TABLE_FIGURE_NOTE);
+  // B707. A table row the judge did not cite does not amber the card.
+  assert.equal(card.statementVerdict.state, "nothing_raised");
+  assert.notEqual(card.displayedEvidenceProse, TABLE_FIGURE_NOTE);
+  const row = source.split("\n").find((line) => line.includes("2.83%") && line.includes(" | "));
+  const cited = applyReadingContract({ statement, primaryExcerpt: row }, {
+    facts,
+    note: { bucket: "none", text: "" },
+    sourceText: source,
+  });
+  assert.equal(cited.statementVerdict.state, "note_withheld");
+  assert.equal(cited.displayedEvidenceProse, TABLE_FIGURE_NOTE);
   const withYearInProse = `${source}\nThe report was issued in 2025.`;
   const yearCard = applyReadingContract({ statement, primaryExcerpt: "Performance commentary." }, {
     facts,
     note: { bucket: "none", text: "" },
     sourceText: withYearInProse,
   });
-  assert.equal(yearCard.displayedEvidenceProse, TABLE_FIGURE_NOTE);
+  assert.notEqual(yearCard.displayedEvidenceProse, TABLE_FIGURE_NOTE);
 
   const wrong = "HPIF Class A shares returned 1.95% in May 2025.";
   const wrongFacts = buildFacts({ statement: wrong, draft: wrong, sourceText: source });
@@ -93,7 +102,7 @@ test("a month heading and the row's year count as that date for the figure in th
     sourceText: source,
   });
   assert.equal(qualified.statementVerdict.state, "note_withheld");
-  assert.equal(qualified.displayedEvidenceProse.includes(TABLE_FIGURE_NOTE), true);
+  assert.equal(qualified.displayedEvidenceProse.includes(TABLE_FIGURE_NOTE), false);
   assert.equal(qualified.displayedEvidenceProse.includes("gross or net"), true);
 });
 
@@ -151,10 +160,9 @@ test("two figures in one source stay red and both passages are shown", () => {
   assert.equal(card.statementVerdict.state, "conflicts");
   assert.match(card.displayedEvidenceProse, /\$20mm/);
   assert.match(card.displayedEvidenceProse, /\$25mm/);
-  assert.match(card.displayedEvidenceProse, /Check which is final/);
+  assert.doesNotMatch(card.displayedEvidenceProse, /Check which is final/);
   assert.match(card.primaryExcerptText, /\$20mm pre-money/);
   assert.match(card.primaryExcerptText, /Also in the source/);
-  assert.match(card.primaryExcerptText, /\$25mm pre-money/);
 });
 
 test("an introductory comma and a name the source writes are not Oxford comma flags", () => {

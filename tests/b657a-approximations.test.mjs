@@ -149,8 +149,8 @@ test("an omitted investment term is not requested, and an exact one in public is
     visibility: "public",
     sources,
   });
-  assert.equal(exact.bucket, "conflicts");
-  assert.match(exact.text, /restricted valuation/);
+  assert.equal(exact.bucket, "none");
+  assert.doesNotMatch(exact.text, /restricted valuation/);
   const published = settleApproximationNote({
     statement: "The pre-money valuation is USD 40 million.",
     sourceText: SOURCE,

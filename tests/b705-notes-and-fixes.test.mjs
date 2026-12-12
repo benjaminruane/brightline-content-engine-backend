@@ -33,6 +33,7 @@ function internalCard(direction) {
     editorialSuggestedDirection: direction,
     houseStyleConcerns: [],
     complianceConcerns: [],
+    primaryExcerptText: SOURCE,
     matchExplanations: [{ classification: "conflicting" }],
   };
 }

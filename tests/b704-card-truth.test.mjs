@@ -59,7 +59,8 @@ describe("B704 the stamp and the pairing", () => {
 describe("B704 percentage arithmetic", () => {
   test("380 to 412 stated as 12% is red, and 8.4% or 8% is green", () => {
     const wrong = "Net asset value rose 12% over the year, from EUR 380 million to EUR 412 million.";
-    const fault = percentageChangeFault(wrong);
+    const passage = "Net asset value was EUR 380 million and is now EUR 412 million.";
+    const fault = percentageChangeFault(wrong, passage);
     assert.ok(fault);
     assert.match(fault.reason, /EUR 380 million to EUR 412 million is a rise of 8\.4%, not 12%/);
     const gated = applyExitGate({
@@ -68,6 +69,7 @@ describe("B704 percentage arithmetic", () => {
       statementVerdict: { state: "nothing_raised" },
       readingNote: { bucket: "none", text: "The source shows an increase of about 12%." },
       shownReason: "The source shows an increase of about 12%.",
+      primaryExcerptText: passage,
       sourceCorpus: "Net asset value was EUR 380 million and is now EUR 412 million.",
     });
     assert.equal(gated.sentenceLabel, "Conflicts with the source");
@@ -76,9 +78,9 @@ describe("B704 percentage arithmetic", () => {
     assert.match(gated.conflictProposal.proposedChange, /8\.4%/);
 
     const exact = "Net asset value rose 8.4% over the year, from EUR 380 million to EUR 412 million.";
-    assert.equal(percentageChangeFault(exact), null);
+    assert.equal(percentageChangeFault(exact, passage), null);
     const coarse = "Net asset value rose 8% over the year, from EUR 380 million to EUR 412 million.";
-    assert.equal(percentageChangeFault(coarse), null);
+    assert.equal(percentageChangeFault(coarse, passage), null);
     const level = "EBITDA margins moved from 11 to 18 percent.";
     assert.equal(percentageChangeFault(level), null);
     const held = applyExitGate({
@@ -87,6 +89,7 @@ describe("B704 percentage arithmetic", () => {
       statementVerdict: { state: "nothing_raised" },
       readingNote: { bucket: "none", text: "The source supports the sentence." },
       shownReason: "The source supports the sentence.",
+      primaryExcerptText: passage,
       sourceCorpus: "Net asset value was EUR 380 million and is now EUR 412 million.",
     });
     assert.equal(held.sentenceLabel, "Nothing raised");

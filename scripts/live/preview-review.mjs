@@ -3,6 +3,8 @@
  * the deployed preview, and save the response.
  *
  *   node scripts/live/preview-review.mjs calloway
+ *   node scripts/live/preview-review.mjs ostara
+ *   node scripts/live/preview-review.mjs b707
  *   node scripts/live/preview-review.mjs --probe
  *
  * The deployed function keeps its own QC_LLM_CACHE. This script cannot turn
@@ -44,8 +46,24 @@ const FIXTURES = {
     eventType: "PORTFOLIO_UPDATE",
     visibility: "complete",
     outBase: "calloway-deployed",
+    textName: "B708 Calloway",
+    sourceId: "b708-calloway-txt",
+  },
+  ostara: {
+    name: "ostara",
+    estimateUsd: 0.55,
+    estimateSource: "scripts/diagnostic/b704/results.json Ostara route USD 0.5013 with cache on, rounded up. B706 Ostara route USD 0.9326 was cache off and is not the estimate.",
+    capUsd: 1.5,
+    outputType: "reporting_commentary",
+    eventType: "OTHER_UPDATE",
+    visibility: "complete",
+    outBase: "ostara-deployed",
+    textName: "B707 Ostara",
+    load: "ostara",
   },
 };
+
+const B707_CAP_USD = 1.5;
 
 function requireFixture(name) {
   const fixture = FIXTURES[name];
@@ -64,6 +82,39 @@ function readFixtureText(fileName) {
   const text = readFileSync(filePath, "utf8");
   if (!text.trim()) throw new Error(`${fileName} is empty`);
   return text;
+}
+
+function loadOstara() {
+  const packed = JSON.parse(readFileSync(path.join(ROOT, "scripts/diagnostic/b702/results.json"), "utf8"));
+  const draft = packed.texts?.find((row) => row.key === "ostara-shopify")?.draft || "";
+  if (!draft.includes("Shopify")) throw new Error("Ostara draft is missing Shopify");
+  const saved = JSON.parse(readFileSync(path.join(ROOT, "lib/examples/saved/ostara-quarterly-check.json"), "utf8"));
+  const sources = (saved.review?.sources || []).map((source, index) => ({
+    id: source.id || `b707-ostara-${index + 1}`,
+    name: source.displayName || source.label || source.name || `Ostara source ${index + 1}`,
+    text: source.text || "",
+    role: "facts",
+    mimeType: "text/plain",
+    publicationState: source.publicationState || "restricted",
+  })).filter((source) => source.text.trim());
+  if (!sources.length) throw new Error("Ostara has no source text");
+  return { draft, sources };
+}
+
+function loadInputs(fixture) {
+  if (fixture.load === "ostara") return loadOstara();
+  const text = readFixtureText(fixture.sourceFile);
+  return {
+    draft: readFixtureText(fixture.draftFile),
+    sources: [{
+      id: fixture.sourceId || "b708-calloway-txt",
+      name: fixture.sourceName,
+      text,
+      role: "facts",
+      mimeType: "text/plain",
+      publicationState: "restricted",
+    }],
+  };
 }
 
 function colourOf(card) {
@@ -141,23 +192,16 @@ async function probeAccount() {
   };
 }
 
-function editorState(fixture, draft, sourceText) {
+function editorState(fixture, draft, sources) {
   const now = new Date().toISOString();
   return {
     draftText: draft,
-    textName: "B708 Calloway",
+    textName: fixture.textName || fixture.name,
     selectedTypes: [fixture.outputType],
     scenario: fixture.eventType,
     outputType: fixture.outputType,
     versionType: fixture.visibility,
-    sources: [{
-      id: "b708-calloway-txt",
-      name: fixture.sourceName,
-      text: sourceText,
-      role: "facts",
-      mimeType: "text/plain",
-      publicationState: "restricted",
-    }],
+    sources,
     versions: [{
       id: randomUUID(),
       text: draft,
@@ -167,7 +211,7 @@ function editorState(fixture, draft, sourceText) {
   };
 }
 
-function reviewBody(fixture, draft, sourceText, reviewId) {
+function reviewBody(fixture, draft, sources, reviewId) {
   return {
     reviewId,
     draftText: draft,
@@ -178,14 +222,7 @@ function reviewBody(fixture, draft, sourceText, reviewId) {
     versionType: fixture.visibility,
     selectedTypes: [fixture.outputType],
     dealStatus: "",
-    sources: [{
-      id: "b708-calloway-txt",
-      name: fixture.sourceName,
-      text: sourceText,
-      role: "facts",
-      mimeType: "text/plain",
-      publicationState: "restricted",
-    }],
+    sources,
     evidenceEnabled: true,
     editorialEnabled: true,
     complianceEnabled: true,
@@ -238,6 +275,183 @@ function writeOutputs(fixture, record) {
   writeFileSync(path.join(OUT_DIR, "summary.md"), `${lines.join("\n")}\n`);
 }
 
+function detailCards(body) {
+  const rows = Array.isArray(body?.statements) ? body.statements : [];
+  return rows.map((row, index) => {
+    const card = row?.qcCard && typeof row.qcCard === "object" ? row.qcCard : {};
+    const excerpt = typeof card.primaryExcerptText === "string" && card.primaryExcerptText.trim()
+      ? card.primaryExcerptText.trim()
+      : (typeof card.primaryExcerpt === "string" ? card.primaryExcerpt.trim() : "");
+    return {
+      sentenceId: `S${index + 1}`,
+      sentence: card.statement || row?.text || "",
+      colour: colourOf(card),
+      label: card.sentenceLabel || card?.combinedVerdict?.label || "",
+      shownTone: card.summaryClass?.cardTone || "",
+      storedTone: card.combinedVerdict?.tone || "",
+      reason: card.shownReason || "",
+      fix: card.conflictProposal?.proposedChange || card.suggestedImprovement || card.editorialSuggestedDirection || "",
+      excerpt,
+      bucket: card.readingNote?.bucket || "",
+      note: card.readingNote?.text || "",
+    };
+  });
+}
+
+async function runOneReview(fixture) {
+  const loaded = loadInputs(fixture);
+  const draft = loaded.draft;
+  const sources = loaded.sources;
+  const reviewId = randomUUID();
+  const ownerKey = randomUUID();
+  const state = editorState(fixture, draft, sources);
+  const saved = await previewJson("/api/review-state", {
+    method: "POST",
+    timeoutMs: 30000,
+    headers: {
+      "content-type": "application/json",
+      "x-owner-key": ownerKey,
+    },
+    body: JSON.stringify({ reviewId, state }),
+  });
+  if (saved.status !== 200) {
+    throw new Error(`text create returned ${saved.status} ${saved.body?.error || ""}`.trim());
+  }
+  const listed = await previewJson("/api/texts", { method: "GET", timeoutMs: 30000 });
+  if (listed.status !== 200) throw new Error(`text list returned ${listed.status}`);
+  const texts = Array.isArray(listed.body?.texts) ? listed.body.texts : [];
+  if (!texts.find((row) => row?.reviewId === reviewId)) {
+    throw new Error("the new text is not on the test user's list. No review was started.");
+  }
+  console.log(`${fixture.name} text created reviewId ${reviewId}. texts on this account ${texts.length}`);
+  const health = await previewJson("/api/health", { method: "GET", timeoutMs: 20000 });
+  const reviewStarted = Date.now();
+  const review = await previewJson("/api/analyse-statements", {
+    method: "POST",
+    timeoutMs: 240000,
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify(reviewBody(fixture, draft, sources, reviewId)),
+  });
+  const reviewMs = Date.now() - reviewStarted;
+  const spend = review.body?.meta?.llmSpend && typeof review.body.meta.llmSpend === "object"
+    ? review.body.meta.llmSpend
+    : null;
+  const priced = listUsd(spend);
+  const routeUsd = spend && Number.isFinite(Number(spend.costUsd)) ? Math.round(Number(spend.costUsd) * 1e6) / 1e6 : null;
+  const ended = new Date();
+  const stored = {
+    ...state,
+    lastAnalysedAt: ended.toISOString(),
+    analysisResult: review.body,
+  };
+  await previewJson("/api/review-state", {
+    method: "POST",
+    timeoutMs: 30000,
+    headers: {
+      "content-type": "application/json",
+      "x-owner-key": ownerKey,
+    },
+    body: JSON.stringify({ reviewId, state: stored }),
+  });
+  if (review.status !== 200 || review.body?.ok === false) {
+    throw new Error(`${fixture.name} review returned ${review.status} ${review.body?.error || ""}`.trim());
+  }
+  return {
+    fixture: fixture.name,
+    reviewId,
+    reviewMs,
+    routeUsd,
+    listUsd: priced.listUsd,
+    calls: spend?.calls ?? null,
+    unpricedCalls: spend?.unpricedCalls ?? null,
+    inputTokens: spend?.inputTokens ?? null,
+    cachedInputTokens: spend?.cachedInputTokens ?? null,
+    outputTokens: spend?.outputTokens ?? null,
+    byModel: spend?.byModel ?? null,
+    pipelineVersion: review.body?.meta?.pipelineVersion ?? null,
+    build: review.body?.meta?.build ?? null,
+    healthCommit: health.status === 200 ? health.body?.build?.commit ?? null : null,
+    cards: detailCards(review.body),
+  };
+}
+
+function writeB707(record) {
+  const dir = path.join(ROOT, "scripts/diagnostic/b707");
+  mkdirSync(dir, { recursive: true });
+  const json = `${JSON.stringify(record, null, 2)}\n`;
+  assertSafeToWrite(json);
+  writeFileSync(path.join(dir, "live.json"), json);
+  const lines = [];
+  lines.push("# B707 live check on the deployed preview");
+  lines.push("");
+  lines.push(`Deployed commit ${record.healthCommit || "(missing)"}.`);
+  lines.push(`Estimate USD ${record.estimateUsd}. Cap USD ${record.capUsd}. Route USD ${record.routeUsd}.`);
+  lines.push(`Estimate source: ${record.estimateSource}`);
+  lines.push("Choosing the quarterly report as governing is a browser step. It is not a backend call. That item was skipped.");
+  lines.push("");
+  for (const run of record.runs) {
+    lines.push(`## ${run.fixture}`);
+    lines.push("");
+    lines.push(`Route USD ${run.routeUsd ?? "(missing)"}. List USD ${run.listUsd ?? "(missing)"}. Calls ${run.calls ?? "(missing)"}.`);
+    lines.push(`Health commit ${run.healthCommit || "(missing)"}. Pipeline ${run.pipelineVersion || "(missing)"}.`);
+    for (const card of run.cards) {
+      const same = card.shownTone && card.storedTone ? card.shownTone === card.storedTone : card.colour === (card.storedTone === "none" ? "green" : card.storedTone);
+      lines.push(`- ${card.sentenceId}: ${card.colour}. ${card.label}. stored ${card.storedTone || "(missing)"} shown ${card.shownTone || "(missing)"}. colours match ${same}.`);
+      lines.push(`  ${card.sentence}`);
+      if (card.reason) lines.push(`  ${card.reason}`);
+      if (card.fix) lines.push(`  fix: ${card.fix}`);
+    }
+    lines.push("");
+  }
+  writeFileSync(path.join(dir, "live-summary.md"), `${lines.join("\n")}\n`);
+}
+
+async function runB707(started) {
+  const fixtures = [requireFixture("calloway"), requireFixture("ostara")];
+  const estimate = Math.round(fixtures.reduce((sum, row) => sum + row.estimateUsd, 0) * 1000) / 1000;
+  const source = fixtures.map((row) => `${row.name} USD ${row.estimateUsd} from ${row.estimateSource}`).join("; ");
+  console.log(`b707 estimate USD ${estimate}. cap USD ${B707_CAP_USD}. ${source}`);
+  if (estimate > B707_CAP_USD) {
+    throw new Error(`estimate USD ${estimate} is over the cap USD ${B707_CAP_USD}. No review was started.`);
+  }
+  const probe = await probeAccount();
+  if (probe.status !== 200) throw new Error(`account probe returned ${probe.status} ${probe.error || ""}`.trim());
+  if (probe.email !== PREVIEW_TEST_EMAIL) {
+    throw new Error(`account email is not the preview test user (${probe.email || "missing"}). No text was created.`);
+  }
+  const runs = [];
+  let spent = 0;
+  for (const fixture of fixtures) {
+    const remaining = fixtures.slice(runs.length).reduce((sum, row) => sum + row.estimateUsd, 0);
+    if (spent + remaining > B707_CAP_USD) {
+      throw new Error(`spent USD ${spent} plus the remaining estimate USD ${remaining} is over the cap. The next review was not started.`);
+    }
+    const run = await runOneReview(fixture);
+    runs.push(run);
+    spent = Math.round((spent + (Number(run.routeUsd) || 0)) * 1e6) / 1e6;
+    console.log(`${fixture.name} route USD ${run.routeUsd} running total USD ${spent}`);
+    if (spent > B707_CAP_USD) {
+      throw new Error(`route USD ${spent} crossed the cap USD ${B707_CAP_USD} after ${fixture.name}.`);
+    }
+  }
+  const ended = new Date();
+  const record = {
+    started: started.toISOString(),
+    ended: ended.toISOString(),
+    testUserId: PREVIEW_TEST_USER_ID,
+    backend: PREVIEW_BACKEND,
+    origin: PREVIEW_ORIGIN,
+    estimateUsd: estimate,
+    estimateSource: source,
+    capUsd: B707_CAP_USD,
+    routeUsd: spent,
+    healthCommit: runs[0]?.healthCommit || null,
+    runs,
+  };
+  writeB707(record);
+  console.log(`b707 wrote live.json route USD ${spent}`);
+}
+
 async function main() {
   const started = new Date();
   const arg = process.argv[2] || "";
@@ -249,6 +463,10 @@ async function main() {
       throw new Error(`account email is not the preview test user (${probe.email || "missing"})`);
     }
     console.log(`allowance USD ${probe.account.allowanceUsd} spent USD ${probe.account.spentThisMonthUsd} admin ${probe.account.isAdmin}`);
+    return;
+  }
+  if (arg === "b707") {
+    await runB707(started);
     return;
   }
   const fixture = requireFixture(arg);
@@ -263,11 +481,12 @@ async function main() {
     throw new Error(`account email is not the preview test user (${probe.email || "missing"}). No text was created.`);
   }
   const spentBefore = probe.account.spentThisMonthUsd;
-  const draft = readFixtureText(fixture.draftFile);
-  const sourceText = readFixtureText(fixture.sourceFile);
+  const loaded = loadInputs(fixture);
+  const draft = loaded.draft;
+  const sources = loaded.sources;
   const reviewId = randomUUID();
   const ownerKey = randomUUID();
-  const state = editorState(fixture, draft, sourceText);
+  const state = editorState(fixture, draft, sources);
   const saved = await previewJson("/api/review-state", {
     method: "POST",
     timeoutMs: 30000,
@@ -293,7 +512,7 @@ async function main() {
     method: "POST",
     timeoutMs: 240000,
     headers: { "content-type": "application/json" },
-    body: JSON.stringify(reviewBody(fixture, draft, sourceText, reviewId)),
+    body: JSON.stringify(reviewBody(fixture, draft, sources, reviewId)),
   });
   const reviewMs = Date.now() - reviewStarted;
   const spend = review.body?.meta?.llmSpend && typeof review.body.meta.llmSpend === "object"

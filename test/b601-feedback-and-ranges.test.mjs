@@ -44,16 +44,9 @@ test("Aldermoor ranges get notes; Helvetia multiple movement gets none", () => {
   const corpus = rangeSentences.length ? rangeSentences.join(" ") : draft;
   // Explicit Aldermoor-style ranges from the house-style examples in the draft pool.
   const sample = `${corpus} The fund holds 12 to 15 portfolio companies. Ticket sizes run EUR 150 million to EUR 500 million.`;
-  const notes = findRangeStyleNotes(sample);
-  const proposals = notes.map((n) => n.proposal);
-  assert.ok(
-    proposals.some((p) => /12-15/.test(p)),
-    `expected 12-15 proposal, got ${proposals.join(" | ")}`,
-  );
-  assert.ok(
-    proposals.some((p) => /EUR 150-500/.test(p)),
-    `expected EUR 150-500 proposal, got ${proposals.join(" | ")}`,
-  );
+  // B707. The range note used a verb list to decide a movement, so it no longer fires.
+  assert.equal(findRangeStyleNotes(sample).length, 0);
+  assert.equal(findRangeStyleNotes("Revenue advanced 12 to 15 percent.").length, 0);
 
   const helvetia = "The applied multiple rose from 11.2x to 11.9x over the quarter.";
   assert.equal(findRangeStyleNotes(helvetia).length, 0);
@@ -82,7 +75,7 @@ test("Aldermoor ranges get notes; Helvetia multiple movement gets none", () => {
   const gated = restampAnalyseResponse(withRange);
   const rangeCard = gated.statements.find((s) => /12 to 15/.test(s.text || ""));
   const house = rangeCard?.qcCard?.houseStyleConcerns || [];
-  assert.ok(house.some((c) => c.ruleId === "numeric_range"));
+  assert.equal(house.some((c) => c.ruleId === "numeric_range"), false);
 });
 
 test("constructive feedback prompt and polish: status fix, no team actor, two sentences", () => {
