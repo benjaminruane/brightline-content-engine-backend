@@ -1,0 +1,3972 @@
+{
+  "fixture": "calloway",
+  "testUserId": "user_3NNKfbKM5XNd6JicZRhJE0H0BIq",
+  "reviewId": "5cae64b6-654d-4979-afc0-0b690f315fba",
+  "backend": "https://brightline-content-engine-backend-git-main-brightline-5c69b471.vercel.app",
+  "origin": "https://brightline-content-engine-frontend-git-main-brightline-5c69b471.vercel.app",
+  "estimateUsd": 0.4,
+  "estimateSource": "scripts/diagnostic/b706/live.json calloway-plain-text run 1 routeUsd 0.3754, rounded up",
+  "capUsd": 0.6,
+  "crossedCap": false,
+  "cache": "The script does not set QC_LLM_CACHE. The deployed preview keeps its own memory cache, default on. These figures are the provider cache on the response, not a local disk cache.",
+  "probe": {
+    "email": "brightline-test+clerk_test@example.com",
+    "name": null,
+    "isAdmin": false,
+    "allowanceUsd": 20,
+    "spentThisMonthUsd": 0
+  },
+  "spentBefore": 0,
+  "spentAfter": 0.350625,
+  "textCountOnAccount": 1,
+  "reviewStatus": 200,
+  "reviewOk": true,
+  "reviewMs": 58865,
+  "reviewError": "",
+  "cards": [
+    {
+      "sentenceId": "S1",
+      "sentence": "Calloway Infrastructure Partners III's net asset value rose 12% over the third quarter of 2026, from EUR 380 million to EUR 412 million.",
+      "colour": "red",
+      "label": "Conflicts with the source"
+    },
+    {
+      "sentenceId": "S2",
+      "sentence": "The fund completed three new investments in the quarter, in Haldor Wind and Brennmoor Fibre.",
+      "colour": "red",
+      "label": "Conflicts with the source"
+    },
+    {
+      "sentenceId": "S3",
+      "sentence": "Distributions to investors totalled EUR 22 million.",
+      "colour": "green",
+      "label": "Nothing raised"
+    },
+    {
+      "sentenceId": "S4",
+      "sentence": "Net IRR since inception was 11.6% at 30 September 2026.",
+      "colour": "green",
+      "label": "Nothing raised"
+    },
+    {
+      "sentenceId": "S5",
+      "sentence": "Haldor Wind, which employs 140 people across its Danish sites, was acquired from its founders in July.",
+      "colour": "amber",
+      "label": "Goes beyond the source"
+    },
+    {
+      "sentenceId": "S6",
+      "sentence": "The addition of Haldor Wind's 160 staff brings the portfolio workforce to more than 2,000.",
+      "colour": "amber",
+      "label": "Goes beyond the source"
+    },
+    {
+      "sentenceId": "S7",
+      "sentence": "With net asset value of EUR 421 million at quarter end, the fund remains on track.",
+      "colour": "red",
+      "label": "Conflicts with the source"
+    }
+  ],
+  "stamp": {
+    "pipelineVersion": "v4",
+    "build": {
+      "commit": "768c21a",
+      "ref": "main",
+      "source": "vercel-env"
+    },
+    "pipelineStamp": null,
+    "contentStamp": null,
+    "healthBuild": {
+      "commit": "768c21a",
+      "ref": "main",
+      "source": "vercel-env"
+    },
+    "healthVersion": "0.9.16",
+    "healthAuthMode": "on"
+  },
+  "cost": {
+    "routeUsd": 0.350625,
+    "listUsd": 0.588952,
+    "missingModels": [],
+    "calls": 48,
+    "unpricedCalls": 0,
+    "unpricedModels": [],
+    "inputTokens": 150325,
+    "cachedInputTokens": 115639,
+    "outputTokens": 5689,
+    "byModel": {
+      "openai/gpt-4o-2024-08-06": {
+        "calls": 38,
+        "inputTokens": 106288,
+        "cachedInputTokens": 86784,
+        "outputTokens": 2464,
+        "costUsd": 0.18188,
+        "unpricedCalls": 0
+      },
+      "openai/gpt-4o-mini-2024-07-18": {
+        "calls": 1,
+        "inputTokens": 412,
+        "cachedInputTokens": 0,
+        "outputTokens": 9,
+        "costUsd": 0.0000672,
+        "unpricedCalls": 0
+      },
+      "anthropic/claude-opus-4-7": {
+        "calls": 9,
+        "inputTokens": 43625,
+        "cachedInputTokens": 28855,
+        "outputTokens": 3216,
+        "costUsd": 0.16867750000000004,
+        "unpricedCalls": 0
+      }
+    }
+  },
+  "wallClock": {
+    "start": "2026-12-12T13:52:42.478Z",
+    "end": "2026-12-12T13:54:00.470Z",
+    "totalMinutes": 1.3
+  },
+  "response": {
+    "ok": true,
+    "statements": [
+      {
+        "id": "0",
+        "text": "Calloway Infrastructure Partners III's net asset value rose 12% over the third quarter of 2026, from EUR 380 million to EUR 412 million.",
+        "qcCard": {
+          "index": 0,
+          "statement": "Calloway Infrastructure Partners III's net asset value rose 12% over the third quarter of 2026, from EUR 380 million to EUR 412 million.",
+          "charStart": 0,
+          "charEnd": 136,
+          "supportState": "conflicting",
+          "hasConflict": true,
+          "primaryExcerpt": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026.",
+          "conflictExcerpt": null,
+          "conflictExcerptEmptyReason": "no_distinct_passage",
+          "evidenceSummary": "EUR 380 million to EUR 412 million is a rise of 8.4%, not 12%.",
+          "commentaryUnaddressed": [],
+          "commentaryNotReviewed": false,
+          "commentaryNotReviewedReason": null,
+          "supportRefIds": [
+            0
+          ],
+          "supportRefTitles": [
+            "Calloway Infrastructure Partners III Q3 2026"
+          ],
+          "primaryRefId": null,
+          "primaryRefTitle": "Calloway Infrastructure Partners III Q3 2026",
+          "primarySourceOrigin": null,
+          "primaryExcerptText": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026.",
+          "excerptNotLocatable": false,
+          "primaryExcerptStart": 174,
+          "primaryExcerptEnd": 289,
+          "primaryExcerptLineIds": [
+            "L5"
+          ],
+          "primaryExcerptParts": [],
+          "excerptLead": false,
+          "excerptTail": false,
+          "excerptCut": false,
+          "secondarySupportCount": 0,
+          "supportingReferenceIds": [],
+          "supportingReferenceTitles": [],
+          "hasRealExcerpt": true,
+          "conflictValues": null,
+          "reasoningHeadline": null,
+          "reasoningParagraph": "EUR 380 million to EUR 412 million is a rise of 8.4%, not 12%.",
+          "evidenceLine": "EUR 380 million to EUR 412 million is a rise of 8.4%, not 12%.",
+          "sourceQuote": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026.",
+          "displayMode": "conflicting",
+          "draftSpan": {
+            "startChar": 0,
+            "endChar": 136
+          },
+          "evidenceTrace": [],
+          "selectedExcerptReason": null,
+          "excerptMatchType": "none",
+          "suggestedImprovement": "Calloway Infrastructure Partners III's net asset value rose 8.4% over the third quarter of 2026, from EUR 380 million to EUR 412 million.",
+          "whyItMatters": null,
+          "displayVerdict": "conflict",
+          "factualBadge": true,
+          "displayVerdictReason": null,
+          "evidenceNotReviewedReason": null,
+          "concernLevel": "high",
+          "evidenceConcernLevel": "high",
+          "sentenceSubclaimCount": null,
+          "qcClaimId": null,
+          "originalClaimText": "Calloway Infrastructure Partners III's net asset value rose 12% over the third quarter of 2026, from EUR 380 million to EUR 412 million.",
+          "citationHovers": [],
+          "primaryExcerptTrusted": false,
+          "conflictEvidence": null,
+          "pipelineVersion": "v4",
+          "supportSpans": [
+            {
+              "sourceRefId": 0,
+              "classification": "conflicting",
+              "statementId": "0",
+              "passage": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026.",
+              "start": 174,
+              "end": 289
+            }
+          ],
+          "unsupportedSpans": [],
+          "stage2SourceFingerprints": [
+            {
+              "sourceIndex": 0,
+              "sourceLabel": "Calloway Infrastructure Partners III Q3 2026",
+              "classification": "confirmed",
+              "systemFingerprint": "fp_b7b91e2e47",
+              "passage": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026.",
+              "gate": {
+                "selected": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026.",
+                "parts": 1,
+                "gated": true
+              }
+            }
+          ],
+          "materiality": {
+            "level": "material",
+            "features": [
+              "monetary_figure",
+              "percentage_metric",
+              "date_period_claim",
+              "named_person_entity_attribution"
+            ]
+          },
+          "houseStyleConcerns": [],
+          "sourceRecencyConcerns": [],
+          "framingFidelityConcerns": [],
+          "supersededSourceNotes": [],
+          "editorialVerdict": "clean",
+          "editorialConcerns": [],
+          "editorialNote": "No editorial or style concerns identified under the listed rules.",
+          "editorialSuggestedDirection": null,
+          "editorialSuggestedRewrite": null,
+          "complianceVerdict": "clean",
+          "complianceConcerns": [],
+          "complianceNote": "No caution concerns identified under the listed rules.",
+          "complianceSuggestedDirection": null,
+          "complianceSuggestedRewrite": null,
+          "suppressInQcWorkbench": false,
+          "editorialNotReviewedReason": null,
+          "complianceNotReviewedReason": null,
+          "matchExplanations": [
+            {
+              "sourceIndex": 0,
+              "sourceLabel": "Calloway Infrastructure Partners III Q3 2026",
+              "role": "facts",
+              "classification": "confirmed",
+              "explanation": "The source confirms the net asset value figures and the period over which the increase occurred, matching the statement's claim of a 12% rise over the third quarter of 2026.",
+              "classificationRewrites": [
+                {
+                  "rule": "span_outvote",
+                  "from": "confirmed",
+                  "to": "conflicting",
+                  "evidence": "conflicting: The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026."
+                }
+              ]
+            }
+          ],
+          "classificationRewrites": [
+            {
+              "sourceIndex": 0,
+              "sourceLabel": "Calloway Infrastructure Partners III Q3 2026",
+              "rule": "span_outvote",
+              "from": "confirmed",
+              "to": "conflicting",
+              "evidence": "conflicting: The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026."
+            }
+          ],
+          "decomposed": false,
+          "claimUpgrade": false,
+          "claims": [],
+          "drops": [
+            {
+              "rule": "span_outvote",
+              "reason": "confirmed to conflicting",
+              "content": "conflicting: The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026."
+            }
+          ],
+          "draftSentences": [
+            "Calloway Infrastructure Partners III's net asset value rose 12% over the third quarter of 2026, from EUR 380 million to EUR 412 million.",
+            "The fund completed three new investments in the quarter, in Haldor Wind and Brennmoor Fibre.",
+            "Distributions to investors totalled EUR 22 million.",
+            "Net IRR since inception was 11.6% at 30 September 2026.",
+            "Haldor Wind, which employs 140 people across its Danish sites, was acquired from its founders in July.",
+            "The addition of Haldor Wind's 160 staff brings the portfolio workforce to more than 2,000.",
+            "With net asset value of EUR 421 million at quarter end, the fund remains on track."
+          ],
+          "statementVerdict": {
+            "state": "conflicts",
+            "tier": "demands",
+            "setBy": {
+              "branch": "percentageArithmetic",
+              "source": "form"
+            }
+          },
+          "combinedVerdict": {
+            "state": "conflicts",
+            "tone": "red",
+            "tier": "demands",
+            "label": "Conflicts with the source",
+            "setBy": {
+              "source": "form",
+              "branch": "percentageArithmetic"
+            }
+          },
+          "readingFacts": [
+            {
+              "kind": "name",
+              "surface": "Calloway Infrastructure Partners III",
+              "start": 0,
+              "end": 38,
+              "status": "matched",
+              "lineGap": false,
+              "occurrenceCount": 2,
+              "occurrences": [
+                {
+                  "lineId": "L1",
+                  "extract": "Document: Calloway Infrastructure Partners III Q3 2026",
+                  "lineAfterId": "L2"
+                },
+                {
+                  "lineId": "L4",
+                  "extract": "Calloway Infrastructure Partners III",
+                  "lineBeforeId": "L3",
+                  "lineAfterId": "L5"
+                }
+              ],
+              "lineId": "L1",
+              "extract": "Document: Calloway Infrastructure Partners III Q3 2026",
+              "lineAfterId": "L2",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L1",
+                    "extract": "Document: Calloway Infrastructure Partners III Q3 2026",
+                    "lineAfterId": "L2"
+                  },
+                  {
+                    "lineId": "L4",
+                    "extract": "Calloway Infrastructure Partners III",
+                    "lineBeforeId": "L3",
+                    "lineAfterId": "L5"
+                  }
+                ],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 2
+              },
+              "benchmarkCard": null
+            },
+            {
+              "kind": "figure",
+              "surface": "12%",
+              "start": 60,
+              "end": 63,
+              "status": "matched",
+              "lineGap": false,
+              "occurrenceCount": 1,
+              "occurrences": [
+                {
+                  "lineId": "L12",
+                  "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                  "lineBeforeId": "L11",
+                  "lineAfterId": "L13"
+                }
+              ],
+              "lineId": "L12",
+              "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+              "lineBeforeId": "L11",
+              "lineAfterId": "L13",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L12",
+                    "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                    "lineBeforeId": "L11",
+                    "lineAfterId": "L13"
+                  }
+                ],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 1
+              },
+              "benchmarkCard": null
+            },
+            {
+              "kind": "date",
+              "surface": "third quarter of 2026",
+              "start": 73,
+              "end": 94,
+              "status": "matched",
+              "lineGap": false,
+              "occurrenceCount": 4,
+              "occurrences": [
+                {
+                  "lineId": "L1",
+                  "extract": "Document: Calloway Infrastructure Partners III Q3 2026",
+                  "lineAfterId": "L2"
+                },
+                {
+                  "lineId": "L5",
+                  "extract": "Quarterly report, third quarter 2026 (period ended 30 September 2026)",
+                  "lineBeforeId": "L4",
+                  "lineAfterId": "L6"
+                },
+                {
+                  "lineId": "L8",
+                  "extract": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.",
+                  "lineBeforeId": "L7",
+                  "lineAfterId": "L9"
+                },
+                {
+                  "lineId": "L12",
+                  "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                  "lineBeforeId": "L11",
+                  "lineAfterId": "L13"
+                }
+              ],
+              "lineId": "L1",
+              "extract": "Document: Calloway Infrastructure Partners III Q3 2026",
+              "lineAfterId": "L2",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L1",
+                    "extract": "Document: Calloway Infrastructure Partners III Q3 2026",
+                    "lineAfterId": "L2"
+                  },
+                  {
+                    "lineId": "L5",
+                    "extract": "Quarterly report, third quarter 2026 (period ended 30 September 2026)",
+                    "lineBeforeId": "L4",
+                    "lineAfterId": "L6"
+                  },
+                  {
+                    "lineId": "L8",
+                    "extract": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.",
+                    "lineBeforeId": "L7",
+                    "lineAfterId": "L9"
+                  }
+                ],
+                "more": "and 1 more",
+                "countOnly": false,
+                "occurrenceCount": 4
+              },
+              "benchmarkCard": null
+            },
+            {
+              "kind": "figure",
+              "surface": "EUR 380 million",
+              "start": 101,
+              "end": 116,
+              "status": "matched",
+              "lineGap": false,
+              "occurrenceCount": 1,
+              "occurrences": [
+                {
+                  "lineId": "L8",
+                  "extract": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.",
+                  "lineBeforeId": "L7",
+                  "lineAfterId": "L9"
+                }
+              ],
+              "lineId": "L8",
+              "extract": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.",
+              "lineBeforeId": "L7",
+              "lineAfterId": "L9",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L8",
+                    "extract": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.",
+                    "lineBeforeId": "L7",
+                    "lineAfterId": "L9"
+                  }
+                ],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 1
+              },
+              "benchmarkCard": null
+            },
+            {
+              "kind": "figure",
+              "surface": "EUR 412 million",
+              "start": 120,
+              "end": 135,
+              "status": "matched",
+              "lineGap": false,
+              "occurrenceCount": 1,
+              "occurrences": [
+                {
+                  "lineId": "L8",
+                  "extract": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.",
+                  "lineBeforeId": "L7",
+                  "lineAfterId": "L9"
+                }
+              ],
+              "lineId": "L8",
+              "extract": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.",
+              "lineBeforeId": "L7",
+              "lineAfterId": "L9",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L8",
+                    "extract": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.",
+                    "lineBeforeId": "L7",
+                    "lineAfterId": "L9"
+                  }
+                ],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 1
+              },
+              "benchmarkCard": null
+            }
+          ],
+          "unmatchedElements": [],
+          "evidenceCheckReading": {
+            "stance": "none",
+            "why": ""
+          },
+          "readingNote": {
+            "bucket": "none",
+            "text": "The source gives NAV of EUR 380 million at 30 June 2026 rising to EUR 412 million at 30 September 2026, which is an increase of about 12%, in line with the sentence.",
+            "disputedIndices": [],
+            "disputedElements": [],
+            "completion": "none",
+            "statementPeriod": "Q3 2026",
+            "sourcePeriod": "Q3 2026",
+            "documentValues": [
+              {
+                "document": "Calloway Infrastructure Partners III Q3 2026",
+                "value": "NAV EUR 380m at 30 June 2026 to EUR 412m at 30 September 2026 (about 12% increase)"
+              }
+            ]
+          },
+          "silences": [
+            {
+              "id": "label_override",
+              "rule": "applyReaderDecides",
+              "from": "Conflicts with the source",
+              "to": "Nothing raised"
+            }
+          ],
+          "evidenceFindings": [],
+          "wordingLine": null,
+          "sentenceState": "conflicts",
+          "setBy": {
+            "branch": "percentageArithmetic",
+            "source": "form"
+          },
+          "sentenceLabel": "Conflicts with the source",
+          "tier": "quiet",
+          "stampAuthority": "b596",
+          "summaryClass": {
+            "counted": true,
+            "evidence": "conflicting",
+            "editorial": "clean",
+            "compliance": "clean",
+            "needsAttention": true,
+            "cardTone": "red",
+            "turnedOffLine": null
+          },
+          "dealStatus": "",
+          "sourceCorpus": "Calloway Infrastructure Partners III Quarterly report, third quarter 2026 (period ended 30 September 2026) Calloway Capital Partners. Strictly confidential. Net asset value The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter. New investments The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland. Distributions and performance Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026. Outlook The investment team expects to complete the integration of Haldor Wind by the end of 2026. Calloway Capital Partners’ view is that the portfolio is well positioned for the year ahead.",
+          "shownReason": "EUR 380 million to EUR 412 million is a rise of 8.4%, not 12%.",
+          "displayedEvidenceProse": "EUR 380 million to EUR 412 million is a rise of 8.4%, not 12%.",
+          "statusDependent": false,
+          "statusNeedsConfirm": false,
+          "evidenceLabel": "Conflicts with the source",
+          "claimedStatus": null,
+          "statusQuietLine": null,
+          "assessmentFactCount": {
+            "matched": 5,
+            "total": 5,
+            "sourceCount": 1,
+            "line": "5 of 5 figures, dates and names match the source"
+          },
+          "statusAdvice": null,
+          "conflictProposal": {
+            "proposedChange": "Change '12%' to '8.4%'.",
+            "resultingSentence": "Calloway Infrastructure Partners III's net asset value rose 8.4% over the third quarter of 2026, from EUR 380 million to EUR 412 million.",
+            "why": "EUR 380 million to EUR 412 million is a rise of 8.4%, not 12%."
+          },
+          "evidenceSuggestedDirection": "Change '12%' to '8.4%'.",
+          "stampGate": "b607",
+          "reasonExcerpts": [
+            {
+              "sourceRefId": 0,
+              "letter": "A",
+              "sourceLabel": "Calloway Infrastructure Partners III Q3 2026",
+              "passage": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026.",
+              "position": 174
+            }
+          ]
+        },
+        "draftSpan": {
+          "startChar": 0,
+          "endChar": 136
+        }
+      },
+      {
+        "id": "1",
+        "text": "The fund completed three new investments in the quarter, in Haldor Wind and Brennmoor Fibre.",
+        "qcCard": {
+          "index": 1,
+          "statement": "The fund completed three new investments in the quarter, in Haldor Wind and Brennmoor Fibre.",
+          "charStart": 137,
+          "charEnd": 229,
+          "supportState": "conflicting",
+          "hasConflict": true,
+          "primaryExcerpt": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+          "conflictExcerpt": null,
+          "conflictExcerptEmptyReason": "no_distinct_passage",
+          "evidenceSummary": "The source states the Fund completed two new investments in the quarter, Haldor Wind and Brennmoor Fibre, while the sentence says three. Not found in the source: three.",
+          "commentaryUnaddressed": [],
+          "commentaryNotReviewed": false,
+          "commentaryNotReviewedReason": null,
+          "supportRefIds": [],
+          "supportRefTitles": [],
+          "primaryRefId": null,
+          "primaryRefTitle": "Calloway Infrastructure Partners III Q3 2026",
+          "primarySourceOrigin": null,
+          "primaryExcerptText": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+          "excerptNotLocatable": false,
+          "primaryExcerptStart": 438,
+          "primaryExcerptEnd": 685,
+          "primaryExcerptLineIds": [
+            "L7"
+          ],
+          "primaryExcerptParts": [],
+          "excerptLead": false,
+          "excerptTail": false,
+          "excerptCut": false,
+          "secondarySupportCount": 0,
+          "supportingReferenceIds": [],
+          "supportingReferenceTitles": [],
+          "hasRealExcerpt": true,
+          "conflictValues": null,
+          "reasoningHeadline": null,
+          "reasoningParagraph": "The source states the Fund completed two new investments in the quarter, Haldor Wind and Brennmoor Fibre, while the sentence says three. Not found in the source: three.",
+          "evidenceLine": "The source states the Fund completed two new investments in the quarter, Haldor Wind and Brennmoor Fibre, while the sentence says three. Not found in the source: three.",
+          "sourceQuote": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+          "displayMode": "conflicting",
+          "draftSpan": {
+            "startChar": 137,
+            "endChar": 229
+          },
+          "evidenceTrace": [],
+          "selectedExcerptReason": null,
+          "excerptMatchType": "none",
+          "suggestedImprovement": "Change 'three' to 'two'.",
+          "whyItMatters": null,
+          "displayVerdict": "conflict",
+          "factualBadge": true,
+          "displayVerdictReason": null,
+          "evidenceNotReviewedReason": null,
+          "concernLevel": "high",
+          "evidenceConcernLevel": "high",
+          "sentenceSubclaimCount": null,
+          "qcClaimId": null,
+          "originalClaimText": "The fund completed three new investments in the quarter, in Haldor Wind and Brennmoor Fibre.",
+          "citationHovers": [],
+          "primaryExcerptTrusted": false,
+          "conflictEvidence": null,
+          "pipelineVersion": "v4",
+          "supportSpans": [
+            {
+              "sourceRefId": 0,
+              "classification": "conflicting",
+              "statementId": "1",
+              "passage": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+              "start": 438,
+              "end": 685
+            }
+          ],
+          "unsupportedSpans": [
+            {
+              "sourceRefId": 0,
+              "statementId": "1",
+              "classification": "conflicting",
+              "text": "The fund completed three new investments in the quarter",
+              "start": 0,
+              "end": 55
+            }
+          ],
+          "stage2SourceFingerprints": [
+            {
+              "sourceIndex": 0,
+              "sourceLabel": "Calloway Infrastructure Partners III Q3 2026",
+              "classification": "conflicting",
+              "systemFingerprint": "fp_b7b91e2e47",
+              "passage": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+              "gate": {
+                "selected": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre,",
+                "parts": 1,
+                "gated": true
+              }
+            }
+          ],
+          "materiality": {
+            "level": "material",
+            "features": [
+              "named_person_entity_attribution"
+            ]
+          },
+          "houseStyleConcerns": [],
+          "sourceRecencyConcerns": [],
+          "framingFidelityConcerns": [],
+          "supersededSourceNotes": [],
+          "editorialVerdict": "concern",
+          "editorialConcerns": [
+            {
+              "concernCode": "internal_plausibility",
+              "note": "The statement lists three new investments but only names two: Haldor Wind and Brennmoor Fibre. This inconsistency suggests missing information.",
+              "category": "editorial",
+              "suggestedDirection": "Change 'three' to 'two'."
+            }
+          ],
+          "editorialNote": null,
+          "editorialSuggestedDirection": "Change 'three' to 'two'.",
+          "editorialSuggestedRewrite": null,
+          "complianceVerdict": "clean",
+          "complianceConcerns": [],
+          "complianceNote": "No caution concerns identified under the listed rules.",
+          "complianceSuggestedDirection": null,
+          "complianceSuggestedRewrite": null,
+          "suppressInQcWorkbench": false,
+          "editorialNotReviewedReason": null,
+          "complianceNotReviewedReason": null,
+          "matchExplanations": [
+            {
+              "sourceIndex": 0,
+              "sourceLabel": "Calloway Infrastructure Partners III Q3 2026",
+              "role": "facts",
+              "classification": "conflicting",
+              "explanation": "The sentence states that the fund completed three new investments in the quarter, while the source states that only two new investments were completed."
+            }
+          ],
+          "decomposed": false,
+          "claimUpgrade": false,
+          "claims": [],
+          "draftSentences": [
+            "Calloway Infrastructure Partners III's net asset value rose 12% over the third quarter of 2026, from EUR 380 million to EUR 412 million.",
+            "The fund completed three new investments in the quarter, in Haldor Wind and Brennmoor Fibre.",
+            "Distributions to investors totalled EUR 22 million.",
+            "Net IRR since inception was 11.6% at 30 September 2026.",
+            "Haldor Wind, which employs 140 people across its Danish sites, was acquired from its founders in July.",
+            "The addition of Haldor Wind's 160 staff brings the portfolio workforce to more than 2,000.",
+            "With net asset value of EUR 421 million at quarter end, the fund remains on track."
+          ],
+          "statementVerdict": {
+            "state": "conflicts",
+            "tier": "demands",
+            "setBy": {
+              "branch": "reader",
+              "source": "judge"
+            }
+          },
+          "combinedVerdict": {
+            "state": "conflicts",
+            "tone": "red",
+            "tier": "demands",
+            "label": "Conflicts with the source",
+            "setBy": {
+              "source": "judge",
+              "branch": "reader"
+            }
+          },
+          "readingFacts": [
+            {
+              "kind": "name",
+              "surface": "The",
+              "start": 0,
+              "end": 3,
+              "status": "matched",
+              "lineGap": false,
+              "occurrenceCount": 4,
+              "occurrences": [
+                {
+                  "lineId": "L8",
+                  "extract": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.",
+                  "lineBeforeId": "L7",
+                  "lineAfterId": "L9"
+                },
+                {
+                  "lineId": "L10",
+                  "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+                  "lineBeforeId": "L9",
+                  "lineAfterId": "L11"
+                },
+                {
+                  "lineId": "L12",
+                  "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                  "lineBeforeId": "L11",
+                  "lineAfterId": "L13"
+                },
+                {
+                  "lineId": "L14",
+                  "extract": "The investment team expects to complete the integration of Haldor Wind by the end of 2026. Calloway Capital Partners’ view is that the portfolio is well positioned for the year ahead.",
+                  "lineBeforeId": "L13"
+                }
+              ],
+              "lineId": "L8",
+              "extract": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.",
+              "lineBeforeId": "L7",
+              "lineAfterId": "L9",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L8",
+                    "extract": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.",
+                    "lineBeforeId": "L7",
+                    "lineAfterId": "L9"
+                  },
+                  {
+                    "lineId": "L10",
+                    "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+                    "lineBeforeId": "L9",
+                    "lineAfterId": "L11"
+                  },
+                  {
+                    "lineId": "L12",
+                    "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                    "lineBeforeId": "L11",
+                    "lineAfterId": "L13"
+                  }
+                ],
+                "more": "and 1 more",
+                "countOnly": false,
+                "occurrenceCount": 4
+              },
+              "benchmarkCard": null
+            },
+            {
+              "kind": "figure",
+              "surface": "three",
+              "start": 19,
+              "end": 24,
+              "status": "not_found",
+              "shown": {
+                "shown": [],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 0
+              },
+              "benchmarkCard": null
+            },
+            {
+              "kind": "name",
+              "surface": "Haldor Wind",
+              "start": 60,
+              "end": 71,
+              "status": "matched",
+              "lineGap": false,
+              "occurrenceCount": 2,
+              "occurrences": [
+                {
+                  "lineId": "L10",
+                  "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+                  "lineBeforeId": "L9",
+                  "lineAfterId": "L11"
+                },
+                {
+                  "lineId": "L14",
+                  "extract": "The investment team expects to complete the integration of Haldor Wind by the end of 2026. Calloway Capital Partners’ view is that the portfolio is well positioned for the year ahead.",
+                  "lineBeforeId": "L13"
+                }
+              ],
+              "lineId": "L10",
+              "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+              "lineBeforeId": "L9",
+              "lineAfterId": "L11",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L10",
+                    "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+                    "lineBeforeId": "L9",
+                    "lineAfterId": "L11"
+                  },
+                  {
+                    "lineId": "L14",
+                    "extract": "The investment team expects to complete the integration of Haldor Wind by the end of 2026. Calloway Capital Partners’ view is that the portfolio is well positioned for the year ahead.",
+                    "lineBeforeId": "L13"
+                  }
+                ],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 2
+              },
+              "benchmarkCard": null
+            },
+            {
+              "kind": "name",
+              "surface": "Brennmoor Fibre",
+              "start": 76,
+              "end": 92,
+              "status": "matched",
+              "lineGap": false,
+              "occurrenceCount": 1,
+              "occurrences": [
+                {
+                  "lineId": "L10",
+                  "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+                  "lineBeforeId": "L9",
+                  "lineAfterId": "L11"
+                }
+              ],
+              "lineId": "L10",
+              "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+              "lineBeforeId": "L9",
+              "lineAfterId": "L11",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L10",
+                    "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+                    "lineBeforeId": "L9",
+                    "lineAfterId": "L11"
+                  }
+                ],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 1
+              },
+              "benchmarkCard": null
+            }
+          ],
+          "unmatchedElements": [
+            {
+              "kind": "figure",
+              "surface": "three"
+            }
+          ],
+          "shownReason": "The source states the Fund completed two new investments in the quarter, Haldor Wind and Brennmoor Fibre, while the sentence says three. Not found in the source: three.",
+          "displayedEvidenceProse": "The source states the Fund completed two new investments in the quarter, Haldor Wind and Brennmoor Fibre, while the sentence says three. Not found in the source: three.",
+          "evidenceCheckReading": {
+            "stance": "none",
+            "why": ""
+          },
+          "readingNote": {
+            "bucket": "conflicts",
+            "text": "The source states the Fund completed two new investments in the quarter, Haldor Wind and Brennmoor Fibre, while the sentence says three.",
+            "disputedIndices": [
+              1
+            ],
+            "disputedElements": [
+              "three"
+            ],
+            "completion": "none",
+            "statementPeriod": "Q3 2026",
+            "sourcePeriod": "Q3 2026",
+            "documentValues": [
+              {
+                "document": "Calloway Infrastructure Partners III Q3 2026",
+                "value": "two new investments"
+              }
+            ]
+          },
+          "evidenceFindings": [],
+          "wordingLine": null,
+          "sentenceState": "conflicts",
+          "setBy": {
+            "branch": "reader",
+            "source": "judge"
+          },
+          "sentenceLabel": "Conflicts with the source",
+          "tier": "demands",
+          "stampAuthority": "b596",
+          "summaryClass": {
+            "counted": true,
+            "evidence": "conflicting",
+            "editorial": "clean",
+            "compliance": "clean",
+            "needsAttention": true,
+            "cardTone": "red",
+            "turnedOffLine": null
+          },
+          "dealStatus": "",
+          "sourceCorpus": "Calloway Infrastructure Partners III Quarterly report, third quarter 2026 (period ended 30 September 2026) Calloway Capital Partners. Strictly confidential. Net asset value The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter. New investments The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland. Distributions and performance Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026. Outlook The investment team expects to complete the integration of Haldor Wind by the end of 2026. Calloway Capital Partners’ view is that the portfolio is well positioned for the year ahead.",
+          "statusDependent": false,
+          "statusNeedsConfirm": false,
+          "evidenceLabel": "Conflicts with the source",
+          "claimedStatus": "Completed",
+          "statusQuietLine": null,
+          "assessmentFactCount": {
+            "matched": 2,
+            "total": 3,
+            "sourceCount": 1,
+            "line": "2 of 3 figures, dates and names match the source"
+          },
+          "statusAdvice": null,
+          "evidenceProposal": {
+            "kind": "evidence",
+            "proposedChange": "Change 'three' to 'two'.",
+            "suggestedDirection": "Change 'three' to 'two'.",
+            "resultingSentence": "The fund completed two new investments in the quarter, in Haldor Wind and Brennmoor Fibre."
+          },
+          "stampGate": "b607",
+          "reasonExcerpts": [
+            {
+              "sourceRefId": 0,
+              "letter": "A",
+              "sourceLabel": "Calloway Infrastructure Partners III Q3 2026",
+              "passage": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+              "position": 438
+            }
+          ]
+        },
+        "draftSpan": {
+          "startChar": 137,
+          "endChar": 229
+        }
+      },
+      {
+        "id": "2",
+        "text": "Distributions to investors totalled EUR 22 million.",
+        "qcCard": {
+          "index": 2,
+          "statement": "Distributions to investors totalled EUR 22 million.",
+          "charStart": 230,
+          "charEnd": 281,
+          "supportState": "supported",
+          "hasConflict": false,
+          "primaryExcerpt": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities.",
+          "conflictExcerpt": null,
+          "conflictExcerptEmptyReason": null,
+          "evidenceSummary": "The source states distributions to investors totalled EUR 22 million in the quarter, in line with the sentence.",
+          "commentaryUnaddressed": [],
+          "commentaryNotReviewed": false,
+          "commentaryNotReviewedReason": null,
+          "supportRefIds": [
+            0
+          ],
+          "supportRefTitles": [
+            "Calloway Infrastructure Partners III Q3 2026"
+          ],
+          "primaryRefId": null,
+          "primaryRefTitle": "Calloway Infrastructure Partners III Q3 2026",
+          "primarySourceOrigin": null,
+          "primaryExcerptText": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities.",
+          "excerptNotLocatable": false,
+          "primaryExcerptStart": 717,
+          "primaryExcerptEnd": 844,
+          "primaryExcerptLineIds": [
+            "L9"
+          ],
+          "primaryExcerptParts": [],
+          "excerptLead": false,
+          "excerptTail": false,
+          "excerptCut": false,
+          "secondarySupportCount": 0,
+          "supportingReferenceIds": [],
+          "supportingReferenceTitles": [],
+          "hasRealExcerpt": true,
+          "conflictValues": null,
+          "reasoningHeadline": null,
+          "reasoningParagraph": "The source states distributions to investors totalled EUR 22 million in the quarter, in line with the sentence.",
+          "evidenceLine": "The source states distributions to investors totalled EUR 22 million in the quarter, in line with the sentence.",
+          "sourceQuote": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities.",
+          "displayMode": "supported",
+          "draftSpan": {
+            "startChar": 230,
+            "endChar": 281
+          },
+          "evidenceTrace": [],
+          "selectedExcerptReason": null,
+          "excerptMatchType": "none",
+          "suggestedImprovement": null,
+          "whyItMatters": null,
+          "displayVerdict": "supported_full",
+          "factualBadge": true,
+          "displayVerdictReason": null,
+          "evidenceNotReviewedReason": null,
+          "concernLevel": "none",
+          "evidenceConcernLevel": "none",
+          "sentenceSubclaimCount": null,
+          "qcClaimId": null,
+          "originalClaimText": "Distributions to investors totalled EUR 22 million.",
+          "citationHovers": [],
+          "primaryExcerptTrusted": false,
+          "conflictEvidence": null,
+          "pipelineVersion": "v4",
+          "supportSpans": [
+            {
+              "sourceRefId": 0,
+              "classification": "confirmed",
+              "statementId": "2",
+              "passage": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities.",
+              "start": 717,
+              "end": 844
+            }
+          ],
+          "unsupportedSpans": [],
+          "stage2SourceFingerprints": [
+            {
+              "sourceIndex": 0,
+              "sourceLabel": "Calloway Infrastructure Partners III Q3 2026",
+              "classification": "confirmed",
+              "systemFingerprint": "fp_b7b91e2e47",
+              "passage": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities.",
+              "gate": {
+                "selected": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities.",
+                "parts": 1,
+                "gated": true
+              }
+            }
+          ],
+          "materiality": {
+            "level": "mechanical",
+            "features": [
+              "monetary_figure"
+            ]
+          },
+          "houseStyleConcerns": [],
+          "sourceRecencyConcerns": [],
+          "framingFidelityConcerns": [],
+          "supersededSourceNotes": [],
+          "editorialVerdict": "clean",
+          "editorialConcerns": [],
+          "editorialNote": "No editorial or style concerns identified under the listed rules.",
+          "editorialSuggestedDirection": null,
+          "editorialSuggestedRewrite": null,
+          "complianceVerdict": "clean",
+          "complianceConcerns": [],
+          "complianceNote": "No caution concerns identified under the listed rules.",
+          "complianceSuggestedDirection": null,
+          "complianceSuggestedRewrite": null,
+          "suppressInQcWorkbench": false,
+          "editorialNotReviewedReason": null,
+          "complianceNotReviewedReason": null,
+          "matchExplanations": [
+            {
+              "sourceIndex": 0,
+              "sourceLabel": "Calloway Infrastructure Partners III Q3 2026",
+              "role": "facts",
+              "classification": "confirmed",
+              "explanation": "The source states that distributions to investors totalled EUR 22 million, which matches the sentence."
+            }
+          ],
+          "decomposed": false,
+          "claimUpgrade": false,
+          "claims": [],
+          "draftSentences": [
+            "Calloway Infrastructure Partners III's net asset value rose 12% over the third quarter of 2026, from EUR 380 million to EUR 412 million.",
+            "The fund completed three new investments in the quarter, in Haldor Wind and Brennmoor Fibre.",
+            "Distributions to investors totalled EUR 22 million.",
+            "Net IRR since inception was 11.6% at 30 September 2026.",
+            "Haldor Wind, which employs 140 people across its Danish sites, was acquired from its founders in July.",
+            "The addition of Haldor Wind's 160 staff brings the portfolio workforce to more than 2,000.",
+            "With net asset value of EUR 421 million at quarter end, the fund remains on track."
+          ],
+          "statementVerdict": {
+            "state": "nothing_raised",
+            "tier": "quiet",
+            "setBy": {
+              "branch": "reader",
+              "source": "judge"
+            }
+          },
+          "combinedVerdict": {
+            "state": "nothing_raised",
+            "tone": "none",
+            "tier": "quiet",
+            "label": "Nothing raised",
+            "setBy": null
+          },
+          "readingFacts": [
+            {
+              "kind": "name",
+              "surface": "Distributions",
+              "start": 0,
+              "end": 13,
+              "status": "matched",
+              "lineGap": false,
+              "occurrenceCount": 2,
+              "occurrences": [
+                {
+                  "lineId": "L11",
+                  "extract": "Distributions and performance",
+                  "lineBeforeId": "L10",
+                  "lineAfterId": "L12"
+                },
+                {
+                  "lineId": "L12",
+                  "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                  "lineBeforeId": "L11",
+                  "lineAfterId": "L13"
+                }
+              ],
+              "lineId": "L11",
+              "extract": "Distributions and performance",
+              "lineBeforeId": "L10",
+              "lineAfterId": "L12",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L11",
+                    "extract": "Distributions and performance",
+                    "lineBeforeId": "L10",
+                    "lineAfterId": "L12"
+                  },
+                  {
+                    "lineId": "L12",
+                    "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                    "lineBeforeId": "L11",
+                    "lineAfterId": "L13"
+                  }
+                ],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 2
+              },
+              "benchmarkCard": null
+            },
+            {
+              "kind": "figure",
+              "surface": "EUR 22 million",
+              "start": 36,
+              "end": 50,
+              "status": "matched",
+              "lineGap": false,
+              "occurrenceCount": 1,
+              "occurrences": [
+                {
+                  "lineId": "L12",
+                  "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                  "lineBeforeId": "L11",
+                  "lineAfterId": "L13"
+                }
+              ],
+              "lineId": "L12",
+              "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+              "lineBeforeId": "L11",
+              "lineAfterId": "L13",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L12",
+                    "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                    "lineBeforeId": "L11",
+                    "lineAfterId": "L13"
+                  }
+                ],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 1
+              },
+              "benchmarkCard": null
+            }
+          ],
+          "unmatchedElements": [],
+          "evidenceCheckReading": {
+            "stance": "none",
+            "why": ""
+          },
+          "readingNote": {
+            "bucket": "none",
+            "text": "The source states distributions to investors totalled EUR 22 million in the quarter, in line with the sentence.",
+            "disputedIndices": [],
+            "disputedElements": [],
+            "completion": "none",
+            "statementPeriod": "Q3 2026",
+            "sourcePeriod": "Q3 2026",
+            "documentValues": [
+              {
+                "document": "Calloway Infrastructure Partners III Q3 2026",
+                "value": "EUR 22 million"
+              }
+            ]
+          },
+          "evidenceFindings": [],
+          "wordingLine": null,
+          "sentenceState": "nothing_raised",
+          "setBy": {
+            "branch": "reader",
+            "source": "judge"
+          },
+          "sentenceLabel": "Nothing raised",
+          "tier": "quiet",
+          "stampAuthority": "b596",
+          "summaryClass": {
+            "counted": true,
+            "evidence": "nothingRaised",
+            "editorial": "clean",
+            "compliance": "clean",
+            "needsAttention": false,
+            "cardTone": "green",
+            "turnedOffLine": null
+          },
+          "dealStatus": "",
+          "sourceCorpus": "Calloway Infrastructure Partners III Quarterly report, third quarter 2026 (period ended 30 September 2026) Calloway Capital Partners. Strictly confidential. Net asset value The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter. New investments The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland. Distributions and performance Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026. Outlook The investment team expects to complete the integration of Haldor Wind by the end of 2026. Calloway Capital Partners’ view is that the portfolio is well positioned for the year ahead.",
+          "shownReason": "The source states distributions to investors totalled EUR 22 million in the quarter, in line with the sentence.",
+          "displayedEvidenceProse": "The source states distributions to investors totalled EUR 22 million in the quarter, in line with the sentence.",
+          "statusDependent": false,
+          "statusNeedsConfirm": false,
+          "evidenceLabel": "Nothing raised",
+          "claimedStatus": null,
+          "statusQuietLine": null,
+          "assessmentFactCount": {
+            "matched": 2,
+            "total": 2,
+            "sourceCount": 1,
+            "line": "2 of 2 figures, dates and names match the source"
+          },
+          "statusAdvice": null,
+          "stampGate": "b607",
+          "reasonExcerpts": [
+            {
+              "sourceRefId": 0,
+              "letter": "A",
+              "sourceLabel": "Calloway Infrastructure Partners III Q3 2026",
+              "passage": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities.",
+              "position": 717
+            }
+          ]
+        },
+        "draftSpan": {
+          "startChar": 230,
+          "endChar": 281
+        }
+      },
+      {
+        "id": "3",
+        "text": "Net IRR since inception was 11.6% at 30 September 2026.",
+        "qcCard": {
+          "index": 3,
+          "statement": "Net IRR since inception was 11.6% at 30 September 2026.",
+          "charStart": 282,
+          "charEnd": 337,
+          "supportState": "supported",
+          "hasConflict": false,
+          "primaryExcerpt": "Net IRR since inception was 11.6% at 30 September 2026.",
+          "conflictExcerpt": null,
+          "conflictExcerptEmptyReason": null,
+          "evidenceSummary": "The source states net IRR since inception was 11.6% at 30 September 2026, in line with the sentence.",
+          "commentaryUnaddressed": [],
+          "commentaryNotReviewed": false,
+          "commentaryNotReviewedReason": null,
+          "supportRefIds": [
+            0
+          ],
+          "supportRefTitles": [
+            "Calloway Infrastructure Partners III Q3 2026"
+          ],
+          "primaryRefId": null,
+          "primaryRefTitle": "Calloway Infrastructure Partners III Q3 2026",
+          "primarySourceOrigin": null,
+          "primaryExcerptText": "Net IRR since inception was 11.6% at 30 September 2026.",
+          "excerptNotLocatable": false,
+          "primaryExcerptStart": 845,
+          "primaryExcerptEnd": 900,
+          "primaryExcerptLineIds": [
+            "L9"
+          ],
+          "primaryExcerptParts": [],
+          "excerptLead": false,
+          "excerptTail": false,
+          "excerptCut": false,
+          "secondarySupportCount": 0,
+          "supportingReferenceIds": [],
+          "supportingReferenceTitles": [],
+          "hasRealExcerpt": true,
+          "conflictValues": null,
+          "reasoningHeadline": null,
+          "reasoningParagraph": "The source states net IRR since inception was 11.6% at 30 September 2026, in line with the sentence.",
+          "evidenceLine": "The source states net IRR since inception was 11.6% at 30 September 2026, in line with the sentence.",
+          "sourceQuote": "Net IRR since inception was 11.6% at 30 September 2026.",
+          "displayMode": "supported",
+          "draftSpan": {
+            "startChar": 282,
+            "endChar": 337
+          },
+          "evidenceTrace": [],
+          "selectedExcerptReason": null,
+          "excerptMatchType": "none",
+          "suggestedImprovement": null,
+          "whyItMatters": null,
+          "displayVerdict": "supported_full",
+          "factualBadge": true,
+          "displayVerdictReason": null,
+          "evidenceNotReviewedReason": null,
+          "concernLevel": "none",
+          "evidenceConcernLevel": "none",
+          "sentenceSubclaimCount": null,
+          "qcClaimId": null,
+          "originalClaimText": "Net IRR since inception was 11.6% at 30 September 2026.",
+          "citationHovers": [],
+          "primaryExcerptTrusted": false,
+          "conflictEvidence": null,
+          "pipelineVersion": "v4",
+          "supportSpans": [
+            {
+              "sourceRefId": 0,
+              "classification": "confirmed",
+              "statementId": "3",
+              "passage": "Net IRR since inception was 11.6% at 30 September 2026.",
+              "start": 845,
+              "end": 900
+            }
+          ],
+          "unsupportedSpans": [],
+          "stage2SourceFingerprints": [
+            {
+              "sourceIndex": 0,
+              "sourceLabel": "Calloway Infrastructure Partners III Q3 2026",
+              "classification": "confirmed",
+              "systemFingerprint": "fp_b7b91e2e47",
+              "passage": "Net IRR since inception was 11.6% at 30 September 2026.",
+              "gate": {
+                "selected": "Net IRR since inception was 11.6% at 30 September 2026.",
+                "parts": 1,
+                "gated": true
+              }
+            }
+          ],
+          "materiality": {
+            "level": "mechanical",
+            "features": [
+              "percentage_metric",
+              "date_period_claim",
+              "regulated_sensitive"
+            ]
+          },
+          "houseStyleConcerns": [],
+          "sourceRecencyConcerns": [],
+          "framingFidelityConcerns": [],
+          "supersededSourceNotes": [],
+          "editorialVerdict": "clean",
+          "editorialConcerns": [],
+          "editorialNote": "No editorial or style concerns identified under the listed rules.",
+          "editorialSuggestedDirection": null,
+          "editorialSuggestedRewrite": null,
+          "complianceVerdict": "clean",
+          "complianceConcerns": [],
+          "complianceNote": "No caution concerns identified under the listed rules.",
+          "complianceSuggestedDirection": null,
+          "complianceSuggestedRewrite": null,
+          "suppressInQcWorkbench": false,
+          "editorialNotReviewedReason": null,
+          "complianceNotReviewedReason": null,
+          "matchExplanations": [
+            {
+              "sourceIndex": 0,
+              "sourceLabel": "Calloway Infrastructure Partners III Q3 2026",
+              "role": "facts",
+              "classification": "confirmed",
+              "explanation": "The source states the same net IRR of 11.6% since inception at the same date, 30 September 2026, as the sentence."
+            }
+          ],
+          "decomposed": false,
+          "claimUpgrade": false,
+          "claims": [],
+          "draftSentences": [
+            "Calloway Infrastructure Partners III's net asset value rose 12% over the third quarter of 2026, from EUR 380 million to EUR 412 million.",
+            "The fund completed three new investments in the quarter, in Haldor Wind and Brennmoor Fibre.",
+            "Distributions to investors totalled EUR 22 million.",
+            "Net IRR since inception was 11.6% at 30 September 2026.",
+            "Haldor Wind, which employs 140 people across its Danish sites, was acquired from its founders in July.",
+            "The addition of Haldor Wind's 160 staff brings the portfolio workforce to more than 2,000.",
+            "With net asset value of EUR 421 million at quarter end, the fund remains on track."
+          ],
+          "statementVerdict": {
+            "state": "nothing_raised",
+            "tier": "quiet",
+            "setBy": {
+              "branch": "reader",
+              "source": "judge"
+            }
+          },
+          "combinedVerdict": {
+            "state": "nothing_raised",
+            "tone": "none",
+            "tier": "quiet",
+            "label": "Nothing raised",
+            "setBy": null
+          },
+          "readingFacts": [
+            {
+              "kind": "name",
+              "surface": "IRR",
+              "start": 0,
+              "end": 7,
+              "status": "matched",
+              "lineGap": false,
+              "occurrenceCount": 1,
+              "occurrences": [
+                {
+                  "lineId": "L12",
+                  "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                  "lineBeforeId": "L11",
+                  "lineAfterId": "L13"
+                }
+              ],
+              "lineId": "L12",
+              "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+              "lineBeforeId": "L11",
+              "lineAfterId": "L13",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L12",
+                    "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                    "lineBeforeId": "L11",
+                    "lineAfterId": "L13"
+                  }
+                ],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 1
+              },
+              "benchmarkCard": null
+            },
+            {
+              "kind": "figure",
+              "surface": "11.6%",
+              "start": 28,
+              "end": 33,
+              "status": "matched",
+              "lineGap": false,
+              "occurrenceCount": 1,
+              "occurrences": [
+                {
+                  "lineId": "L12",
+                  "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                  "lineBeforeId": "L11",
+                  "lineAfterId": "L13"
+                }
+              ],
+              "lineId": "L12",
+              "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+              "lineBeforeId": "L11",
+              "lineAfterId": "L13",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L12",
+                    "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                    "lineBeforeId": "L11",
+                    "lineAfterId": "L13"
+                  }
+                ],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 1
+              },
+              "benchmarkCard": null
+            },
+            {
+              "kind": "date",
+              "surface": "30 September 2026",
+              "start": 37,
+              "end": 54,
+              "status": "matched",
+              "lineGap": false,
+              "occurrenceCount": 3,
+              "occurrences": [
+                {
+                  "lineId": "L5",
+                  "extract": "Quarterly report, third quarter 2026 (period ended 30 September 2026)",
+                  "lineBeforeId": "L4",
+                  "lineAfterId": "L6"
+                },
+                {
+                  "lineId": "L8",
+                  "extract": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.",
+                  "lineBeforeId": "L7",
+                  "lineAfterId": "L9"
+                },
+                {
+                  "lineId": "L12",
+                  "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                  "lineBeforeId": "L11",
+                  "lineAfterId": "L13"
+                }
+              ],
+              "lineId": "L5",
+              "extract": "Quarterly report, third quarter 2026 (period ended 30 September 2026)",
+              "lineBeforeId": "L4",
+              "lineAfterId": "L6",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L5",
+                    "extract": "Quarterly report, third quarter 2026 (period ended 30 September 2026)",
+                    "lineBeforeId": "L4",
+                    "lineAfterId": "L6"
+                  },
+                  {
+                    "lineId": "L8",
+                    "extract": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.",
+                    "lineBeforeId": "L7",
+                    "lineAfterId": "L9"
+                  },
+                  {
+                    "lineId": "L12",
+                    "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                    "lineBeforeId": "L11",
+                    "lineAfterId": "L13"
+                  }
+                ],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 3
+              },
+              "benchmarkCard": null
+            }
+          ],
+          "unmatchedElements": [],
+          "evidenceCheckReading": {
+            "stance": "none",
+            "why": ""
+          },
+          "readingNote": {
+            "bucket": "none",
+            "text": "The source states net IRR since inception was 11.6% at 30 September 2026, in line with the sentence.",
+            "disputedIndices": [],
+            "disputedElements": [],
+            "completion": "none",
+            "statementPeriod": "Q3 2026",
+            "sourcePeriod": "Q3 2026",
+            "documentValues": [
+              {
+                "document": "Calloway Infrastructure Partners III Q3 2026",
+                "value": "11.6% at 30 September 2026"
+              }
+            ]
+          },
+          "evidenceFindings": [],
+          "wordingLine": null,
+          "sentenceState": "nothing_raised",
+          "setBy": {
+            "branch": "reader",
+            "source": "judge"
+          },
+          "sentenceLabel": "Nothing raised",
+          "tier": "quiet",
+          "stampAuthority": "b596",
+          "summaryClass": {
+            "counted": true,
+            "evidence": "nothingRaised",
+            "editorial": "clean",
+            "compliance": "clean",
+            "needsAttention": false,
+            "cardTone": "green",
+            "turnedOffLine": null
+          },
+          "dealStatus": "",
+          "sourceCorpus": "Calloway Infrastructure Partners III Quarterly report, third quarter 2026 (period ended 30 September 2026) Calloway Capital Partners. Strictly confidential. Net asset value The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter. New investments The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland. Distributions and performance Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026. Outlook The investment team expects to complete the integration of Haldor Wind by the end of 2026. Calloway Capital Partners’ view is that the portfolio is well positioned for the year ahead.",
+          "shownReason": "The source states net IRR since inception was 11.6% at 30 September 2026, in line with the sentence.",
+          "displayedEvidenceProse": "The source states net IRR since inception was 11.6% at 30 September 2026, in line with the sentence.",
+          "statusDependent": false,
+          "statusNeedsConfirm": false,
+          "evidenceLabel": "Nothing raised",
+          "claimedStatus": null,
+          "statusQuietLine": null,
+          "assessmentFactCount": {
+            "matched": 2,
+            "total": 2,
+            "sourceCount": 1,
+            "line": "2 of 2 figures, dates and names match the source"
+          },
+          "statusAdvice": null,
+          "stampGate": "b607",
+          "reasonExcerpts": [
+            {
+              "sourceRefId": 0,
+              "letter": "A",
+              "sourceLabel": "Calloway Infrastructure Partners III Q3 2026",
+              "passage": "Net IRR since inception was 11.6% at 30 September 2026.",
+              "position": 845
+            }
+          ]
+        },
+        "draftSpan": {
+          "startChar": 282,
+          "endChar": 337
+        }
+      },
+      {
+        "id": "4",
+        "text": "Haldor Wind, which employs 140 people across its Danish sites, was acquired from its founders in July.",
+        "qcCard": {
+          "index": 4,
+          "statement": "Haldor Wind, which employs 140 people across its Danish sites, was acquired from its founders in July.",
+          "charStart": 338,
+          "charEnd": 440,
+          "supportState": "partial",
+          "hasConflict": false,
+          "primaryExcerpt": "In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders.",
+          "conflictExcerpt": null,
+          "conflictExcerptEmptyReason": null,
+          "evidenceSummary": "The source states Haldor Wind is an onshore wind operator with sites in Denmark acquired from its founders in July, in line with that part of the sentence, but it gives no employee count, so the figure of 140 people is not backed. Not found in the source: 140.",
+          "commentaryUnaddressed": [],
+          "commentaryNotReviewed": false,
+          "commentaryNotReviewedReason": null,
+          "supportRefIds": [],
+          "supportRefTitles": [],
+          "primaryRefId": null,
+          "primaryRefTitle": "Calloway Infrastructure Partners III Q3 2026",
+          "primarySourceOrigin": null,
+          "primaryExcerptText": "In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders.",
+          "excerptNotLocatable": false,
+          "primaryExcerptStart": 497,
+          "primaryExcerptEnd": 596,
+          "primaryExcerptLineIds": [
+            "L7"
+          ],
+          "primaryExcerptParts": [],
+          "excerptLead": false,
+          "excerptTail": false,
+          "excerptCut": false,
+          "secondarySupportCount": 0,
+          "supportingReferenceIds": [],
+          "supportingReferenceTitles": [],
+          "hasRealExcerpt": true,
+          "conflictValues": null,
+          "reasoningHeadline": null,
+          "reasoningParagraph": "The source states Haldor Wind is an onshore wind operator with sites in Denmark acquired from its founders in July, in line with that part of the sentence, but it gives no employee count, so the figure of 140 people is not backed. Not found in the source: 140.",
+          "evidenceLine": "The source states Haldor Wind is an onshore wind operator with sites in Denmark acquired from its founders in July, in line with that part of the sentence, but it gives no employee count, so the figure of 140 people is not backed. Not found in the source: 140.",
+          "sourceQuote": "In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders.",
+          "displayMode": "partial",
+          "draftSpan": {
+            "startChar": 338,
+            "endChar": 440
+          },
+          "evidenceTrace": [],
+          "selectedExcerptReason": null,
+          "excerptMatchType": "none",
+          "suggestedImprovement": null,
+          "whyItMatters": null,
+          "displayVerdict": "supported_partial",
+          "factualBadge": true,
+          "displayVerdictReason": null,
+          "evidenceNotReviewedReason": null,
+          "concernLevel": "moderate",
+          "evidenceConcernLevel": "moderate",
+          "sentenceSubclaimCount": null,
+          "qcClaimId": null,
+          "originalClaimText": "Haldor Wind, which employs 140 people across its Danish sites, was acquired from its founders in July.",
+          "citationHovers": [],
+          "primaryExcerptTrusted": false,
+          "conflictEvidence": null,
+          "pipelineVersion": "v4",
+          "supportSpans": [
+            {
+              "sourceRefId": 0,
+              "classification": "partially_confirmed",
+              "statementId": "4",
+              "passage": "In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders.",
+              "start": 497,
+              "end": 596
+            }
+          ],
+          "unsupportedSpans": [
+            {
+              "sourceRefId": 0,
+              "statementId": "4",
+              "classification": "partially_confirmed",
+              "text": "which employs 140 people across its Danish sites",
+              "start": 13,
+              "end": 61
+            }
+          ],
+          "stage2SourceFingerprints": [
+            {
+              "sourceIndex": 0,
+              "sourceLabel": "Calloway Infrastructure Partners III Q3 2026",
+              "classification": "partially_confirmed",
+              "systemFingerprint": "fp_b7b91e2e47",
+              "passage": "In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders.",
+              "gate": {
+                "selected": "In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders.",
+                "parts": 1,
+                "gated": true
+              }
+            }
+          ],
+          "materiality": {
+            "level": "material",
+            "features": [
+              "date_period_claim",
+              "named_person_entity_attribution"
+            ]
+          },
+          "houseStyleConcerns": [],
+          "sourceRecencyConcerns": [],
+          "framingFidelityConcerns": [],
+          "supersededSourceNotes": [],
+          "editorialVerdict": "clean",
+          "editorialConcerns": [],
+          "editorialNote": "No editorial or style concerns identified under the listed rules.",
+          "editorialSuggestedDirection": null,
+          "editorialSuggestedRewrite": null,
+          "complianceVerdict": "clean",
+          "complianceConcerns": [],
+          "complianceNote": "No caution concerns identified under the listed rules.",
+          "complianceSuggestedDirection": null,
+          "complianceSuggestedRewrite": null,
+          "suppressInQcWorkbench": false,
+          "editorialNotReviewedReason": null,
+          "complianceNotReviewedReason": null,
+          "partialGround": {
+            "recorded": true,
+            "source": "stage2_explanation",
+            "text": "The source confirms the acquisition of Haldor Wind from its founders in July. However, it does not mention the employment figure of 140 people, which is an additional checkable claim."
+          },
+          "matchExplanations": [
+            {
+              "sourceIndex": 0,
+              "sourceLabel": "Calloway Infrastructure Partners III Q3 2026",
+              "role": "facts",
+              "classification": "partially_confirmed",
+              "explanation": "The source confirms the acquisition of Haldor Wind from its founders in July. However, it does not mention the employment figure of 140 people, which is an additional checkable claim."
+            }
+          ],
+          "decomposed": false,
+          "claimUpgrade": false,
+          "claims": [],
+          "displayedEvidenceProse": "The source states Haldor Wind is an onshore wind operator with sites in Denmark acquired from its founders in July, in line with that part of the sentence, but it gives no employee count, so the figure of 140 people is not backed. Not found in the source: 140.",
+          "draftSentences": [
+            "Calloway Infrastructure Partners III's net asset value rose 12% over the third quarter of 2026, from EUR 380 million to EUR 412 million.",
+            "The fund completed three new investments in the quarter, in Haldor Wind and Brennmoor Fibre.",
+            "Distributions to investors totalled EUR 22 million.",
+            "Net IRR since inception was 11.6% at 30 September 2026.",
+            "Haldor Wind, which employs 140 people across its Danish sites, was acquired from its founders in July.",
+            "The addition of Haldor Wind's 160 staff brings the portfolio workforce to more than 2,000.",
+            "With net asset value of EUR 421 million at quarter end, the fund remains on track."
+          ],
+          "statementVerdict": {
+            "state": "beyond",
+            "tier": "light",
+            "setBy": {
+              "branch": "reader",
+              "source": "judge"
+            }
+          },
+          "combinedVerdict": {
+            "state": "beyond",
+            "tone": "amber",
+            "tier": "light",
+            "label": "Goes beyond the source",
+            "setBy": {
+              "branch": "reader",
+              "source": "judge"
+            }
+          },
+          "readingFacts": [
+            {
+              "kind": "name",
+              "surface": "Haldor Wind",
+              "start": 0,
+              "end": 11,
+              "status": "matched",
+              "lineGap": false,
+              "occurrenceCount": 2,
+              "occurrences": [
+                {
+                  "lineId": "L10",
+                  "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+                  "lineBeforeId": "L9",
+                  "lineAfterId": "L11"
+                },
+                {
+                  "lineId": "L14",
+                  "extract": "The investment team expects to complete the integration of Haldor Wind by the end of 2026. Calloway Capital Partners’ view is that the portfolio is well positioned for the year ahead.",
+                  "lineBeforeId": "L13"
+                }
+              ],
+              "lineId": "L10",
+              "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+              "lineBeforeId": "L9",
+              "lineAfterId": "L11",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L10",
+                    "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+                    "lineBeforeId": "L9",
+                    "lineAfterId": "L11"
+                  },
+                  {
+                    "lineId": "L14",
+                    "extract": "The investment team expects to complete the integration of Haldor Wind by the end of 2026. Calloway Capital Partners’ view is that the portfolio is well positioned for the year ahead.",
+                    "lineBeforeId": "L13"
+                  }
+                ],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 2
+              },
+              "benchmarkCard": null
+            },
+            {
+              "kind": "figure",
+              "surface": "140",
+              "start": 27,
+              "end": 30,
+              "status": "not_found",
+              "shown": {
+                "shown": [],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 0
+              },
+              "benchmarkCard": null
+            },
+            {
+              "kind": "name",
+              "surface": "Danish",
+              "start": 49,
+              "end": 55,
+              "status": "not_found",
+              "shown": {
+                "shown": [],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 0
+              },
+              "benchmarkCard": null
+            },
+            {
+              "kind": "name",
+              "surface": "July",
+              "start": 97,
+              "end": 102,
+              "status": "matched",
+              "lineGap": false,
+              "occurrenceCount": 1,
+              "occurrences": [
+                {
+                  "lineId": "L10",
+                  "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+                  "lineBeforeId": "L9",
+                  "lineAfterId": "L11"
+                }
+              ],
+              "lineId": "L10",
+              "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+              "lineBeforeId": "L9",
+              "lineAfterId": "L11",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L10",
+                    "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+                    "lineBeforeId": "L9",
+                    "lineAfterId": "L11"
+                  }
+                ],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 1
+              },
+              "benchmarkCard": null
+            }
+          ],
+          "unmatchedElements": [
+            {
+              "kind": "figure",
+              "surface": "140"
+            },
+            {
+              "kind": "name",
+              "surface": "Danish"
+            }
+          ],
+          "shownReason": "The source states Haldor Wind is an onshore wind operator with sites in Denmark acquired from its founders in July, in line with that part of the sentence, but it gives no employee count, so the figure of 140 people is not backed. Not found in the source: 140.",
+          "evidenceCheckReading": {
+            "stance": "agrees",
+            "why": "The check correctly identifies that the acquisition details are supported while the 140-employee figure is not in the source."
+          },
+          "readingNote": {
+            "bucket": "beyond",
+            "text": "The source states Haldor Wind is an onshore wind operator with sites in Denmark acquired from its founders in July, in line with that part of the sentence, but it gives no employee count, so the figure of 140 people is not backed.",
+            "disputedIndices": [
+              1
+            ],
+            "disputedElements": [
+              "140"
+            ],
+            "completion": "none",
+            "statementPeriod": "Q3 2026",
+            "sourcePeriod": "Q3 2026"
+          },
+          "evidenceFindings": [
+            {
+              "ref": "partial",
+              "rule": "partial",
+              "quote": "",
+              "note": ""
+            }
+          ],
+          "wordingLine": null,
+          "sentenceState": "beyond",
+          "setBy": {
+            "branch": "reader",
+            "source": "judge"
+          },
+          "sentenceLabel": "Goes beyond the source",
+          "tier": "demands",
+          "stampAuthority": "b596",
+          "summaryClass": {
+            "counted": true,
+            "evidence": "beyond",
+            "editorial": "clean",
+            "compliance": "clean",
+            "needsAttention": true,
+            "cardTone": "amber",
+            "turnedOffLine": null
+          },
+          "dealStatus": "",
+          "sourceCorpus": "Calloway Infrastructure Partners III Quarterly report, third quarter 2026 (period ended 30 September 2026) Calloway Capital Partners. Strictly confidential. Net asset value The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter. New investments The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland. Distributions and performance Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026. Outlook The investment team expects to complete the integration of Haldor Wind by the end of 2026. Calloway Capital Partners’ view is that the portfolio is well positioned for the year ahead.",
+          "statusDependent": false,
+          "statusNeedsConfirm": false,
+          "evidenceLabel": "Goes beyond the source",
+          "claimedStatus": "Completed",
+          "statusQuietLine": null,
+          "assessmentFactCount": {
+            "matched": 2,
+            "total": 4,
+            "sourceCount": 1,
+            "line": "2 of 4 figures, dates and names match the source"
+          },
+          "statusAdvice": null,
+          "stampGate": "b607",
+          "reasonExcerpts": [
+            {
+              "sourceRefId": 0,
+              "letter": "A",
+              "sourceLabel": "Calloway Infrastructure Partners III Q3 2026",
+              "passage": "In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders.",
+              "position": 497
+            }
+          ]
+        },
+        "draftSpan": {
+          "startChar": 338,
+          "endChar": 440
+        }
+      },
+      {
+        "id": "5",
+        "text": "The addition of Haldor Wind's 160 staff brings the portfolio workforce to more than 2,000.",
+        "qcCard": {
+          "index": 5,
+          "statement": "The addition of Haldor Wind's 160 staff brings the portfolio workforce to more than 2,000.",
+          "charStart": 441,
+          "charEnd": 531,
+          "supportState": "not_supported",
+          "hasConflict": false,
+          "primaryExcerpt": "",
+          "conflictExcerpt": null,
+          "conflictExcerptEmptyReason": null,
+          "evidenceSummary": "This sentence is about a subject the sources do not cover.",
+          "commentaryUnaddressed": [],
+          "commentaryNotReviewed": false,
+          "commentaryNotReviewedReason": null,
+          "supportRefIds": [],
+          "supportRefTitles": [],
+          "primaryRefId": null,
+          "primaryRefTitle": null,
+          "primarySourceOrigin": null,
+          "primaryExcerptText": "",
+          "excerptNotLocatable": false,
+          "primaryExcerptStart": null,
+          "primaryExcerptEnd": null,
+          "primaryExcerptLineIds": null,
+          "primaryExcerptParts": [],
+          "excerptLead": false,
+          "excerptTail": false,
+          "excerptCut": false,
+          "secondarySupportCount": 0,
+          "supportingReferenceIds": [],
+          "supportingReferenceTitles": [],
+          "hasRealExcerpt": false,
+          "conflictValues": null,
+          "reasoningHeadline": null,
+          "reasoningParagraph": "This sentence is about a subject the sources do not cover.",
+          "displayMode": "not_supported",
+          "draftSpan": {
+            "startChar": 441,
+            "endChar": 531
+          },
+          "evidenceTrace": [],
+          "selectedExcerptReason": null,
+          "excerptMatchType": "none",
+          "suggestedImprovement": null,
+          "whyItMatters": null,
+          "displayVerdict": "not_supported",
+          "factualBadge": true,
+          "displayVerdictReason": null,
+          "evidenceNotReviewedReason": null,
+          "concernLevel": "high",
+          "evidenceConcernLevel": "high",
+          "sentenceSubclaimCount": null,
+          "qcClaimId": null,
+          "originalClaimText": "The addition of Haldor Wind's 160 staff brings the portfolio workforce to more than 2,000.",
+          "citationHovers": [],
+          "primaryExcerptTrusted": false,
+          "conflictEvidence": null,
+          "pipelineVersion": "v4",
+          "supportSpans": [],
+          "unsupportedSpans": [],
+          "stage2SourceFingerprints": [
+            {
+              "sourceIndex": 0,
+              "sourceLabel": "Calloway Infrastructure Partners III Q3 2026",
+              "classification": "no_support",
+              "systemFingerprint": "fp_b7b91e2e47",
+              "passage": "In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders.",
+              "gate": {
+                "selected": "",
+                "parts": 0,
+                "gated": false
+              }
+            }
+          ],
+          "materiality": {
+            "level": "material",
+            "features": [
+              "named_person_entity_attribution",
+              "comparative_superlative"
+            ]
+          },
+          "houseStyleConcerns": [],
+          "sourceRecencyConcerns": [],
+          "framingFidelityConcerns": [],
+          "supersededSourceNotes": [],
+          "editorialVerdict": "clean",
+          "editorialConcerns": [],
+          "editorialNote": "No editorial or style concerns identified under the listed rules.",
+          "editorialSuggestedDirection": null,
+          "editorialSuggestedRewrite": null,
+          "complianceVerdict": "clean",
+          "complianceConcerns": [],
+          "complianceNote": "No caution concerns identified under the listed rules.",
+          "complianceSuggestedDirection": null,
+          "complianceSuggestedRewrite": null,
+          "suppressInQcWorkbench": false,
+          "editorialNotReviewedReason": null,
+          "complianceNotReviewedReason": null,
+          "matchExplanations": [
+            {
+              "sourceIndex": 0,
+              "sourceLabel": "Calloway Infrastructure Partners III Q3 2026",
+              "role": "facts",
+              "classification": "no_support",
+              "explanation": "The source confirms the acquisition of Haldor Wind but does not address the number of staff added or the total portfolio workforce."
+            }
+          ],
+          "decomposed": false,
+          "claimUpgrade": false,
+          "claims": [],
+          "draftSentences": [
+            "Calloway Infrastructure Partners III's net asset value rose 12% over the third quarter of 2026, from EUR 380 million to EUR 412 million.",
+            "The fund completed three new investments in the quarter, in Haldor Wind and Brennmoor Fibre.",
+            "Distributions to investors totalled EUR 22 million.",
+            "Net IRR since inception was 11.6% at 30 September 2026.",
+            "Haldor Wind, which employs 140 people across its Danish sites, was acquired from its founders in July.",
+            "The addition of Haldor Wind's 160 staff brings the portfolio workforce to more than 2,000.",
+            "With net asset value of EUR 421 million at quarter end, the fund remains on track."
+          ],
+          "statementVerdict": {
+            "state": "beyond",
+            "tier": "light",
+            "setBy": {
+              "branch": "reader",
+              "source": "judge"
+            }
+          },
+          "combinedVerdict": {
+            "state": "beyond",
+            "tone": "amber",
+            "tier": "light",
+            "label": "Goes beyond the source",
+            "setBy": {
+              "branch": "reader",
+              "source": "judge"
+            }
+          },
+          "readingFacts": [
+            {
+              "kind": "name",
+              "surface": "The",
+              "start": 0,
+              "end": 3,
+              "status": "matched",
+              "lineGap": false,
+              "occurrenceCount": 4,
+              "occurrences": [
+                {
+                  "lineId": "L8",
+                  "extract": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.",
+                  "lineBeforeId": "L7",
+                  "lineAfterId": "L9"
+                },
+                {
+                  "lineId": "L10",
+                  "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+                  "lineBeforeId": "L9",
+                  "lineAfterId": "L11"
+                },
+                {
+                  "lineId": "L12",
+                  "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                  "lineBeforeId": "L11",
+                  "lineAfterId": "L13"
+                },
+                {
+                  "lineId": "L14",
+                  "extract": "The investment team expects to complete the integration of Haldor Wind by the end of 2026. Calloway Capital Partners’ view is that the portfolio is well positioned for the year ahead.",
+                  "lineBeforeId": "L13"
+                }
+              ],
+              "lineId": "L8",
+              "extract": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.",
+              "lineBeforeId": "L7",
+              "lineAfterId": "L9",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L8",
+                    "extract": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.",
+                    "lineBeforeId": "L7",
+                    "lineAfterId": "L9"
+                  },
+                  {
+                    "lineId": "L10",
+                    "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+                    "lineBeforeId": "L9",
+                    "lineAfterId": "L11"
+                  },
+                  {
+                    "lineId": "L12",
+                    "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                    "lineBeforeId": "L11",
+                    "lineAfterId": "L13"
+                  }
+                ],
+                "more": "and 1 more",
+                "countOnly": false,
+                "occurrenceCount": 4
+              },
+              "benchmarkCard": null
+            },
+            {
+              "kind": "name",
+              "surface": "Haldor Wind",
+              "start": 16,
+              "end": 29,
+              "status": "matched_disputed",
+              "lineGap": false,
+              "occurrenceCount": 2,
+              "occurrences": [
+                {
+                  "lineId": "L10",
+                  "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+                  "lineBeforeId": "L9",
+                  "lineAfterId": "L11"
+                },
+                {
+                  "lineId": "L14",
+                  "extract": "The investment team expects to complete the integration of Haldor Wind by the end of 2026. Calloway Capital Partners’ view is that the portfolio is well positioned for the year ahead.",
+                  "lineBeforeId": "L13"
+                }
+              ],
+              "lineId": "L10",
+              "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+              "lineBeforeId": "L9",
+              "lineAfterId": "L11",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L10",
+                    "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+                    "lineBeforeId": "L9",
+                    "lineAfterId": "L11"
+                  },
+                  {
+                    "lineId": "L14",
+                    "extract": "The investment team expects to complete the integration of Haldor Wind by the end of 2026. Calloway Capital Partners’ view is that the portfolio is well positioned for the year ahead.",
+                    "lineBeforeId": "L13"
+                  }
+                ],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 2
+              },
+              "benchmarkCard": null
+            },
+            {
+              "kind": "figure",
+              "surface": "160",
+              "start": 30,
+              "end": 33,
+              "status": "not_found",
+              "shown": {
+                "shown": [],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 0
+              },
+              "benchmarkCard": null
+            }
+          ],
+          "unmatchedElements": [
+            {
+              "kind": "figure",
+              "surface": "160"
+            }
+          ],
+          "shownReason": "This sentence is about a subject the sources do not cover.",
+          "displayedEvidenceProse": "This sentence is about a subject the sources do not cover.",
+          "evidenceLine": "This sentence is about a subject the sources do not cover.",
+          "evidenceCheckReading": {
+            "stance": "agrees",
+            "why": "The check correctly notes the source does not address the staff numbers or total workforce."
+          },
+          "readingNote": {
+            "bucket": "beyond",
+            "text": "The source states that the Fund acquired Haldor Wind in July but says nothing about its 160 staff or a portfolio workforce of more than 2,000.",
+            "disputedIndices": [
+              1,
+              2
+            ],
+            "disputedElements": [
+              "Haldor Wind",
+              "160"
+            ],
+            "completion": "none",
+            "statementPeriod": null,
+            "sourcePeriod": null
+          },
+          "evidenceFindings": [],
+          "wordingLine": null,
+          "sentenceState": "beyond",
+          "setBy": {
+            "branch": "reader",
+            "source": "judge"
+          },
+          "sentenceLabel": "Goes beyond the source",
+          "tier": "demands",
+          "stampAuthority": "b596",
+          "summaryClass": {
+            "counted": true,
+            "evidence": "beyond",
+            "editorial": "clean",
+            "compliance": "clean",
+            "needsAttention": true,
+            "cardTone": "amber",
+            "turnedOffLine": null
+          },
+          "dealStatus": "",
+          "sourceCorpus": "Calloway Infrastructure Partners III Quarterly report, third quarter 2026 (period ended 30 September 2026) Calloway Capital Partners. Strictly confidential. Net asset value The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter. New investments The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland. Distributions and performance Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026. Outlook The investment team expects to complete the integration of Haldor Wind by the end of 2026. Calloway Capital Partners’ view is that the portfolio is well positioned for the year ahead.",
+          "statusDependent": false,
+          "statusNeedsConfirm": false,
+          "evidenceLabel": "Goes beyond the source",
+          "claimedStatus": null,
+          "statusQuietLine": null,
+          "assessmentFactCount": {
+            "matched": 1,
+            "total": 2,
+            "sourceCount": 1,
+            "line": "1 of 2 figures, dates and names match the source"
+          },
+          "statusAdvice": null,
+          "evidenceProposal": null,
+          "conflictProposal": null,
+          "stampGate": "b607",
+          "reasonExcerpts": [],
+          "excerptAbsent": true
+        },
+        "draftSpan": {
+          "startChar": 441,
+          "endChar": 531
+        }
+      },
+      {
+        "id": "6",
+        "text": "With net asset value of EUR 421 million at quarter end, the fund remains on track.",
+        "qcCard": {
+          "index": 6,
+          "statement": "With net asset value of EUR 421 million at quarter end, the fund remains on track.",
+          "charStart": 532,
+          "charEnd": 614,
+          "supportState": "conflicting",
+          "hasConflict": true,
+          "primaryExcerpt": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026.",
+          "conflictExcerpt": null,
+          "conflictExcerptEmptyReason": "no_distinct_passage",
+          "evidenceSummary": "The source gives the Fund's net asset value at 30 September 2026 as EUR 412 million, not the EUR 421 million the sentence states. Not found in the source: EUR 421 million.",
+          "commentaryUnaddressed": [],
+          "commentaryNotReviewed": false,
+          "commentaryNotReviewedReason": null,
+          "supportRefIds": [],
+          "supportRefTitles": [],
+          "primaryRefId": null,
+          "primaryRefTitle": "Calloway Infrastructure Partners III Q3 2026",
+          "primarySourceOrigin": null,
+          "primaryExcerptText": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026.",
+          "excerptNotLocatable": false,
+          "primaryExcerptStart": 174,
+          "primaryExcerptEnd": 289,
+          "primaryExcerptLineIds": [
+            "L5"
+          ],
+          "primaryExcerptParts": [],
+          "excerptLead": false,
+          "excerptTail": false,
+          "excerptCut": false,
+          "secondarySupportCount": 0,
+          "supportingReferenceIds": [],
+          "supportingReferenceTitles": [],
+          "hasRealExcerpt": true,
+          "conflictValues": null,
+          "reasoningHeadline": null,
+          "reasoningParagraph": "The source gives the Fund's net asset value at 30 September 2026 as EUR 412 million, not the EUR 421 million the sentence states. Not found in the source: EUR 421 million.",
+          "evidenceLine": "The source gives the Fund's net asset value at 30 September 2026 as EUR 412 million, not the EUR 421 million the sentence states. Not found in the source: EUR 421 million.",
+          "sourceQuote": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026.",
+          "displayMode": "conflicting",
+          "draftSpan": {
+            "startChar": 532,
+            "endChar": 614
+          },
+          "evidenceTrace": [],
+          "selectedExcerptReason": null,
+          "excerptMatchType": "none",
+          "suggestedImprovement": "Change '421' to '2026'.",
+          "whyItMatters": null,
+          "displayVerdict": "conflict",
+          "factualBadge": true,
+          "displayVerdictReason": null,
+          "evidenceNotReviewedReason": null,
+          "concernLevel": "high",
+          "evidenceConcernLevel": "high",
+          "sentenceSubclaimCount": null,
+          "qcClaimId": null,
+          "originalClaimText": "With net asset value of EUR 421 million at quarter end, the fund remains on track.",
+          "citationHovers": [],
+          "primaryExcerptTrusted": false,
+          "conflictEvidence": null,
+          "pipelineVersion": "v4",
+          "supportSpans": [
+            {
+              "sourceRefId": 0,
+              "classification": "conflicting",
+              "statementId": "6",
+              "passage": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026.",
+              "start": 174,
+              "end": 289
+            }
+          ],
+          "unsupportedSpans": [
+            {
+              "sourceRefId": 0,
+              "statementId": "6",
+              "classification": "conflicting",
+              "text": "With net asset value of EUR 421 million at quarter end",
+              "start": 0,
+              "end": 54
+            }
+          ],
+          "stage2SourceFingerprints": [
+            {
+              "sourceIndex": 0,
+              "sourceLabel": "Calloway Infrastructure Partners III Q3 2026",
+              "classification": "conflicting",
+              "systemFingerprint": "fp_b7b91e2e47",
+              "passage": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026.",
+              "gate": {
+                "selected": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026.",
+                "parts": 1,
+                "gated": true
+              }
+            }
+          ],
+          "materiality": {
+            "level": "material",
+            "features": [
+              "monetary_figure"
+            ]
+          },
+          "houseStyleConcerns": [],
+          "sourceRecencyConcerns": [],
+          "framingFidelityConcerns": [],
+          "supersededSourceNotes": [],
+          "editorialVerdict": "clean",
+          "editorialConcerns": [],
+          "editorialNote": "No editorial or style concerns identified under the listed rules.",
+          "editorialSuggestedDirection": "Change '421' to '2026'.",
+          "editorialSuggestedRewrite": null,
+          "complianceVerdict": "clean",
+          "complianceConcerns": [],
+          "complianceNote": "No caution concerns identified under the listed rules.",
+          "complianceSuggestedDirection": null,
+          "complianceSuggestedRewrite": null,
+          "suppressInQcWorkbench": false,
+          "editorialNotReviewedReason": null,
+          "complianceNotReviewedReason": null,
+          "matchExplanations": [
+            {
+              "sourceIndex": 0,
+              "sourceLabel": "Calloway Infrastructure Partners III Q3 2026",
+              "role": "facts",
+              "classification": "conflicting",
+              "explanation": "The source states the net asset value as EUR 412 million at the end of Q3 2026, while the sentence claims it is EUR 421 million. This is a magnitude conflict beyond rounding."
+            }
+          ],
+          "decomposed": false,
+          "claimUpgrade": false,
+          "claims": [],
+          "draftSentences": [
+            "Calloway Infrastructure Partners III's net asset value rose 12% over the third quarter of 2026, from EUR 380 million to EUR 412 million.",
+            "The fund completed three new investments in the quarter, in Haldor Wind and Brennmoor Fibre.",
+            "Distributions to investors totalled EUR 22 million.",
+            "Net IRR since inception was 11.6% at 30 September 2026.",
+            "Haldor Wind, which employs 140 people across its Danish sites, was acquired from its founders in July.",
+            "The addition of Haldor Wind's 160 staff brings the portfolio workforce to more than 2,000.",
+            "With net asset value of EUR 421 million at quarter end, the fund remains on track."
+          ],
+          "statementVerdict": {
+            "state": "conflicts",
+            "tier": "demands",
+            "setBy": {
+              "branch": "reader",
+              "source": "judge"
+            }
+          },
+          "combinedVerdict": {
+            "state": "conflicts",
+            "tone": "red",
+            "tier": "demands",
+            "label": "Conflicts with the source",
+            "setBy": {
+              "source": "judge",
+              "branch": "reader"
+            }
+          },
+          "readingFacts": [
+            {
+              "kind": "figure",
+              "surface": "EUR 421 million",
+              "start": 24,
+              "end": 39,
+              "status": "not_found",
+              "shown": {
+                "shown": [],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 0
+              },
+              "benchmarkCard": null
+            }
+          ],
+          "unmatchedElements": [
+            {
+              "kind": "figure",
+              "surface": "EUR 421 million"
+            }
+          ],
+          "shownReason": "The source gives the Fund's net asset value at 30 September 2026 as EUR 412 million, not the EUR 421 million the sentence states. Not found in the source: EUR 421 million.",
+          "displayedEvidenceProse": "The source gives the Fund's net asset value at 30 September 2026 as EUR 412 million, not the EUR 421 million the sentence states. Not found in the source: EUR 421 million.",
+          "evidenceCheckReading": {
+            "stance": "none",
+            "why": ""
+          },
+          "readingNote": {
+            "bucket": "conflicts",
+            "text": "The source gives the Fund's net asset value at 30 September 2026 as EUR 412 million, not the EUR 421 million the sentence states.",
+            "disputedIndices": [
+              0
+            ],
+            "disputedElements": [
+              "EUR 421 million"
+            ],
+            "completion": "none",
+            "statementPeriod": "Q3 2026",
+            "sourcePeriod": "Q3 2026",
+            "documentValues": [
+              {
+                "document": "Calloway Infrastructure Partners III Q3 2026",
+                "value": "EUR 412 million at 30 September 2026"
+              }
+            ]
+          },
+          "evidenceFindings": [],
+          "wordingLine": null,
+          "sentenceState": "conflicts",
+          "setBy": {
+            "branch": "reader",
+            "source": "judge"
+          },
+          "sentenceLabel": "Conflicts with the source",
+          "tier": "demands",
+          "stampAuthority": "b596",
+          "summaryClass": {
+            "counted": true,
+            "evidence": "conflicting",
+            "editorial": "clean",
+            "compliance": "clean",
+            "needsAttention": true,
+            "cardTone": "red",
+            "turnedOffLine": null
+          },
+          "dealStatus": "",
+          "sourceCorpus": "Calloway Infrastructure Partners III Quarterly report, third quarter 2026 (period ended 30 September 2026) Calloway Capital Partners. Strictly confidential. Net asset value The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter. New investments The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland. Distributions and performance Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026. Outlook The investment team expects to complete the integration of Haldor Wind by the end of 2026. Calloway Capital Partners’ view is that the portfolio is well positioned for the year ahead.",
+          "statusDependent": false,
+          "statusNeedsConfirm": false,
+          "evidenceLabel": "Conflicts with the source",
+          "claimedStatus": null,
+          "statusQuietLine": null,
+          "conflictProposal": {
+            "proposedChange": "Replace 'EUR 421 million' with 'EUR 412 million'.",
+            "resultingSentence": "With net asset value of EUR 412 million at quarter end, the fund remains on track.",
+            "why": "Source figure for the same date or period."
+          },
+          "evidenceSuggestedDirection": "Replace 'EUR 421 million' with 'EUR 412 million'.",
+          "evidenceProposal": {
+            "kind": "evidence",
+            "proposedChange": "Replace 'EUR 421 million' with 'EUR 412 million'.",
+            "resultingSentence": "With net asset value of EUR 412 million at quarter end, the fund remains on track.",
+            "suggestedDirection": "Replace 'EUR 421 million' with 'EUR 412 million'."
+          },
+          "assessmentFactCount": {
+            "matched": 0,
+            "total": 1,
+            "sourceCount": 1,
+            "line": "0 of 1 figures, dates and names match the source"
+          },
+          "statusAdvice": null,
+          "stampGate": "b607",
+          "reasonExcerpts": [
+            {
+              "sourceRefId": 0,
+              "letter": "A",
+              "sourceLabel": "Calloway Infrastructure Partners III Q3 2026",
+              "passage": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026.",
+              "position": 174
+            }
+          ]
+        },
+        "draftSpan": {
+          "startChar": 532,
+          "endChar": 614
+        }
+      }
+    ],
+    "references": [],
+    "sources": [
+      {
+        "index": 0,
+        "id": "b708-calloway-txt",
+        "label": "Calloway Infrastructure Partners III Q3 2026",
+        "text": "Calloway Infrastructure Partners III\nQuarterly report, third quarter 2026 (period ended 30 September 2026)\nCalloway Capital Partners. Strictly confidential.\n\nNet asset value\nThe Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.\n\nNew investments\nThe Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.\n\nDistributions and performance\nDistributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.\n\nOutlook\nThe investment team expects to complete the integration of Haldor Wind by the end of 2026. Calloway Capital Partners’ view is that the portfolio is well positioned for the year ahead.\n",
+        "publicationState": "restricted",
+        "role": "facts",
+        "furnitureLineIndexes": [
+          0
+        ],
+        "displayName": "Calloway Infrastructure Partners III Q3 2026"
+      }
+    ],
+    "reading": {
+      "header": {
+        "stamp": "Source-checked",
+        "numbers": "14 of 19 facts matched · 4 to look at",
+        "line": "5 facts are not in the source. 3 statements conflict with the source.",
+        "footnote": "Every figure, date and name is checked against your sources. Everything else is an assessment of what those sources support."
+      },
+      "writerFeedback": null,
+      "writerFeedbackStatus": "withheld",
+      "writerFeedbackAttempts": [
+        {
+          "text": "The text needs substantial rework before it can go out, because several figures do not match the source and the same NAV is given two different values within the same piece. The sentence on new investments says three but names only two, and the source confirms two, so the count needs to be corrected. The closing sentence gives NAV as EUR 421 million while the opening gives EUR 412 million, which is the figure the source supports; reconcile to EUR 412 million.\n\nThe Haldor Wind employee count appears twice and differs each time, once as 140 and once as 160, and neither is in the source; drop the headcount or support it from a source that gives it. The follow-on claim that portfolio workforce exceeds 2,000 is also unsupported and should come out unless a source carries it. If you have a source that sets out portfolio-level employment or Haldor Wind's staffing, such as a company fact sheet or an acquisition announcement, adding it would let the text keep those points.",
+          "reason": "the source confirms"
+        },
+        {
+          "text": "The text needs substantial rework before it can go out, because several core figures and counts do not match the sources and two of the seven sentences introduce staff numbers the sources do not support. The internal inconsistency on headline NAV alone would stop this going to investors.\n\nThe second sentence says three new investments but names only two, and the source confirms two; make it two. The Haldor Wind description gives 140 employees, which the source does not support, so drop the figure or replace it with a detail the source does carry. The following sentence then shifts to 160 staff and a portfolio workforce of more than 2,000, neither of which appears in the source; remove the sentence unless a headcount figure can be sourced. The closing sentence states NAV of EUR 421 million at quarter end, which contradicts the EUR 412 million used in the opening and given by the source; correct it to EUR 412 million.\n\nOnce those fixes are in, the piece will also need a light pass for order and flow, since the lead, the Haldor Wind paragraph, and the closing all currently touch NAV or headcount in overlapping ways. If you have a source that sets out what drove the quarter, such as a valuation uplift on a specific asset or the contribution from the new investments, adding it would let the text explain the 12% NAV move rather than just report it.",
+          "reason": "the source confirms"
+        }
+      ],
+      "writerFeedbackRefused": "The text needs substantial rework before it can go out, because several core figures and counts do not match the sources and two of the seven sentences introduce staff numbers the sources do not support. The internal inconsistency on headline NAV alone would stop this going to investors.\n\nThe second sentence says three new investments but names only two, and the source confirms two; make it two. The Haldor Wind description gives 140 employees, which the source does not support, so drop the figure or replace it with a detail the source does carry. The following sentence then shifts to 160 staff and a portfolio workforce of more than 2,000, neither of which appears in the source; remove the sentence unless a headcount figure can be sourced. The closing sentence states NAV of EUR 421 million at quarter end, which contradicts the EUR 412 million used in the opening and given by the source; correct it to EUR 412 million.\n\nOnce those fixes are in, the piece will also need a light pass for order and flow, since the lead, the Haldor Wind paragraph, and the closing all currently touch NAV or headcount in overlapping ways. If you have a source that sets out what drove the quarter, such as a valuation uplift on a specific asset or the contribution from the new investments, adding it would let the text explain the 12% NAV move rather than just report it.",
+      "writerFeedbackRefusal": "the source confirms",
+      "writerWithheldLine": "A note on the draft was written and could not be shown. That does not mean there was nothing to say.",
+      "model": "claude-opus-4-7",
+      "spend": {
+        "calls": 9,
+        "inputTokens": 43625,
+        "outputTokens": 3216,
+        "cachedInputTokens": 28855,
+        "costUsd": 0.16867750000000004,
+        "listUsd": 0.29852500000000004
+      },
+      "wordingNotesWithheld": 0,
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Calloway Infrastructure Partners III's net asset value rose 12% over the third quarter of 2026, from EUR 380 million to EUR 412 million.",
+          "tier": "quiet",
+          "sentenceState": "nothing_raised",
+          "sentenceLabel": "Nothing raised",
+          "displayVerdict": "conflict",
+          "wordingLine": null,
+          "note": {
+            "bucket": "none",
+            "text": "The source gives NAV of EUR 380 million at 30 June 2026 rising to EUR 412 million at 30 September 2026, which is an increase of about 12%, in line with the sentence.",
+            "disputedIndices": [],
+            "disputedElements": [],
+            "completion": "none",
+            "statementPeriod": "Q3 2026",
+            "sourcePeriod": "Q3 2026",
+            "documentValues": [
+              {
+                "document": "Calloway Infrastructure Partners III Q3 2026",
+                "value": "NAV EUR 380m at 30 June 2026 to EUR 412m at 30 September 2026 (about 12% increase)"
+              }
+            ]
+          },
+          "facts": [
+            {
+              "kind": "name",
+              "surface": "Calloway Infrastructure Partners III",
+              "start": 0,
+              "end": 38,
+              "status": "matched",
+              "lineGap": false,
+              "occurrenceCount": 2,
+              "occurrences": [
+                {
+                  "lineId": "L1",
+                  "extract": "Document: Calloway Infrastructure Partners III Q3 2026",
+                  "lineAfterId": "L2"
+                },
+                {
+                  "lineId": "L4",
+                  "extract": "Calloway Infrastructure Partners III",
+                  "lineBeforeId": "L3",
+                  "lineAfterId": "L5"
+                }
+              ],
+              "lineId": "L1",
+              "extract": "Document: Calloway Infrastructure Partners III Q3 2026",
+              "lineAfterId": "L2",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L1",
+                    "extract": "Document: Calloway Infrastructure Partners III Q3 2026",
+                    "lineAfterId": "L2"
+                  },
+                  {
+                    "lineId": "L4",
+                    "extract": "Calloway Infrastructure Partners III",
+                    "lineBeforeId": "L3",
+                    "lineAfterId": "L5"
+                  }
+                ],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 2
+              },
+              "benchmarkCard": null
+            },
+            {
+              "kind": "figure",
+              "surface": "12%",
+              "start": 60,
+              "end": 63,
+              "status": "matched",
+              "lineGap": false,
+              "occurrenceCount": 1,
+              "occurrences": [
+                {
+                  "lineId": "L12",
+                  "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                  "lineBeforeId": "L11",
+                  "lineAfterId": "L13"
+                }
+              ],
+              "lineId": "L12",
+              "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+              "lineBeforeId": "L11",
+              "lineAfterId": "L13",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L12",
+                    "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                    "lineBeforeId": "L11",
+                    "lineAfterId": "L13"
+                  }
+                ],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 1
+              },
+              "benchmarkCard": null
+            },
+            {
+              "kind": "date",
+              "surface": "third quarter of 2026",
+              "start": 73,
+              "end": 94,
+              "status": "matched",
+              "lineGap": false,
+              "occurrenceCount": 4,
+              "occurrences": [
+                {
+                  "lineId": "L1",
+                  "extract": "Document: Calloway Infrastructure Partners III Q3 2026",
+                  "lineAfterId": "L2"
+                },
+                {
+                  "lineId": "L5",
+                  "extract": "Quarterly report, third quarter 2026 (period ended 30 September 2026)",
+                  "lineBeforeId": "L4",
+                  "lineAfterId": "L6"
+                },
+                {
+                  "lineId": "L8",
+                  "extract": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.",
+                  "lineBeforeId": "L7",
+                  "lineAfterId": "L9"
+                },
+                {
+                  "lineId": "L12",
+                  "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                  "lineBeforeId": "L11",
+                  "lineAfterId": "L13"
+                }
+              ],
+              "lineId": "L1",
+              "extract": "Document: Calloway Infrastructure Partners III Q3 2026",
+              "lineAfterId": "L2",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L1",
+                    "extract": "Document: Calloway Infrastructure Partners III Q3 2026",
+                    "lineAfterId": "L2"
+                  },
+                  {
+                    "lineId": "L5",
+                    "extract": "Quarterly report, third quarter 2026 (period ended 30 September 2026)",
+                    "lineBeforeId": "L4",
+                    "lineAfterId": "L6"
+                  },
+                  {
+                    "lineId": "L8",
+                    "extract": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.",
+                    "lineBeforeId": "L7",
+                    "lineAfterId": "L9"
+                  }
+                ],
+                "more": "and 1 more",
+                "countOnly": false,
+                "occurrenceCount": 4
+              },
+              "benchmarkCard": null
+            },
+            {
+              "kind": "figure",
+              "surface": "EUR 380 million",
+              "start": 101,
+              "end": 116,
+              "status": "matched",
+              "lineGap": false,
+              "occurrenceCount": 1,
+              "occurrences": [
+                {
+                  "lineId": "L8",
+                  "extract": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.",
+                  "lineBeforeId": "L7",
+                  "lineAfterId": "L9"
+                }
+              ],
+              "lineId": "L8",
+              "extract": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.",
+              "lineBeforeId": "L7",
+              "lineAfterId": "L9",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L8",
+                    "extract": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.",
+                    "lineBeforeId": "L7",
+                    "lineAfterId": "L9"
+                  }
+                ],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 1
+              },
+              "benchmarkCard": null
+            },
+            {
+              "kind": "figure",
+              "surface": "EUR 412 million",
+              "start": 120,
+              "end": 135,
+              "status": "matched",
+              "lineGap": false,
+              "occurrenceCount": 1,
+              "occurrences": [
+                {
+                  "lineId": "L8",
+                  "extract": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.",
+                  "lineBeforeId": "L7",
+                  "lineAfterId": "L9"
+                }
+              ],
+              "lineId": "L8",
+              "extract": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.",
+              "lineBeforeId": "L7",
+              "lineAfterId": "L9",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L8",
+                    "extract": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.",
+                    "lineBeforeId": "L7",
+                    "lineAfterId": "L9"
+                  }
+                ],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 1
+              },
+              "benchmarkCard": null
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "text": "The fund completed three new investments in the quarter, in Haldor Wind and Brennmoor Fibre.",
+          "tier": "demands",
+          "sentenceState": "conflicts",
+          "sentenceLabel": "Conflicts with the source",
+          "displayVerdict": "conflict",
+          "wordingLine": null,
+          "note": {
+            "bucket": "conflicts",
+            "text": "The source states the Fund completed two new investments in the quarter, Haldor Wind and Brennmoor Fibre, while the sentence says three.",
+            "disputedIndices": [
+              1
+            ],
+            "disputedElements": [
+              "three"
+            ],
+            "completion": "none",
+            "statementPeriod": "Q3 2026",
+            "sourcePeriod": "Q3 2026",
+            "documentValues": [
+              {
+                "document": "Calloway Infrastructure Partners III Q3 2026",
+                "value": "two new investments"
+              }
+            ]
+          },
+          "facts": [
+            {
+              "kind": "name",
+              "surface": "The",
+              "start": 0,
+              "end": 3,
+              "status": "matched",
+              "lineGap": false,
+              "occurrenceCount": 4,
+              "occurrences": [
+                {
+                  "lineId": "L8",
+                  "extract": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.",
+                  "lineBeforeId": "L7",
+                  "lineAfterId": "L9"
+                },
+                {
+                  "lineId": "L10",
+                  "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+                  "lineBeforeId": "L9",
+                  "lineAfterId": "L11"
+                },
+                {
+                  "lineId": "L12",
+                  "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                  "lineBeforeId": "L11",
+                  "lineAfterId": "L13"
+                },
+                {
+                  "lineId": "L14",
+                  "extract": "The investment team expects to complete the integration of Haldor Wind by the end of 2026. Calloway Capital Partners’ view is that the portfolio is well positioned for the year ahead.",
+                  "lineBeforeId": "L13"
+                }
+              ],
+              "lineId": "L8",
+              "extract": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.",
+              "lineBeforeId": "L7",
+              "lineAfterId": "L9",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L8",
+                    "extract": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.",
+                    "lineBeforeId": "L7",
+                    "lineAfterId": "L9"
+                  },
+                  {
+                    "lineId": "L10",
+                    "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+                    "lineBeforeId": "L9",
+                    "lineAfterId": "L11"
+                  },
+                  {
+                    "lineId": "L12",
+                    "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                    "lineBeforeId": "L11",
+                    "lineAfterId": "L13"
+                  }
+                ],
+                "more": "and 1 more",
+                "countOnly": false,
+                "occurrenceCount": 4
+              },
+              "benchmarkCard": null
+            },
+            {
+              "kind": "figure",
+              "surface": "three",
+              "start": 19,
+              "end": 24,
+              "status": "not_found",
+              "shown": {
+                "shown": [],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 0
+              },
+              "benchmarkCard": null
+            },
+            {
+              "kind": "name",
+              "surface": "Haldor Wind",
+              "start": 60,
+              "end": 71,
+              "status": "matched",
+              "lineGap": false,
+              "occurrenceCount": 2,
+              "occurrences": [
+                {
+                  "lineId": "L10",
+                  "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+                  "lineBeforeId": "L9",
+                  "lineAfterId": "L11"
+                },
+                {
+                  "lineId": "L14",
+                  "extract": "The investment team expects to complete the integration of Haldor Wind by the end of 2026. Calloway Capital Partners’ view is that the portfolio is well positioned for the year ahead.",
+                  "lineBeforeId": "L13"
+                }
+              ],
+              "lineId": "L10",
+              "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+              "lineBeforeId": "L9",
+              "lineAfterId": "L11",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L10",
+                    "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+                    "lineBeforeId": "L9",
+                    "lineAfterId": "L11"
+                  },
+                  {
+                    "lineId": "L14",
+                    "extract": "The investment team expects to complete the integration of Haldor Wind by the end of 2026. Calloway Capital Partners’ view is that the portfolio is well positioned for the year ahead.",
+                    "lineBeforeId": "L13"
+                  }
+                ],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 2
+              },
+              "benchmarkCard": null
+            },
+            {
+              "kind": "name",
+              "surface": "Brennmoor Fibre",
+              "start": 76,
+              "end": 92,
+              "status": "matched",
+              "lineGap": false,
+              "occurrenceCount": 1,
+              "occurrences": [
+                {
+                  "lineId": "L10",
+                  "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+                  "lineBeforeId": "L9",
+                  "lineAfterId": "L11"
+                }
+              ],
+              "lineId": "L10",
+              "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+              "lineBeforeId": "L9",
+              "lineAfterId": "L11",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L10",
+                    "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+                    "lineBeforeId": "L9",
+                    "lineAfterId": "L11"
+                  }
+                ],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 1
+              },
+              "benchmarkCard": null
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "Distributions to investors totalled EUR 22 million.",
+          "tier": "quiet",
+          "sentenceState": "nothing_raised",
+          "sentenceLabel": "Nothing raised",
+          "displayVerdict": "supported_full",
+          "wordingLine": null,
+          "note": {
+            "bucket": "none",
+            "text": "The source states distributions to investors totalled EUR 22 million in the quarter, in line with the sentence.",
+            "disputedIndices": [],
+            "disputedElements": [],
+            "completion": "none",
+            "statementPeriod": "Q3 2026",
+            "sourcePeriod": "Q3 2026",
+            "documentValues": [
+              {
+                "document": "Calloway Infrastructure Partners III Q3 2026",
+                "value": "EUR 22 million"
+              }
+            ]
+          },
+          "facts": [
+            {
+              "kind": "name",
+              "surface": "Distributions",
+              "start": 0,
+              "end": 13,
+              "status": "matched",
+              "lineGap": false,
+              "occurrenceCount": 2,
+              "occurrences": [
+                {
+                  "lineId": "L11",
+                  "extract": "Distributions and performance",
+                  "lineBeforeId": "L10",
+                  "lineAfterId": "L12"
+                },
+                {
+                  "lineId": "L12",
+                  "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                  "lineBeforeId": "L11",
+                  "lineAfterId": "L13"
+                }
+              ],
+              "lineId": "L11",
+              "extract": "Distributions and performance",
+              "lineBeforeId": "L10",
+              "lineAfterId": "L12",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L11",
+                    "extract": "Distributions and performance",
+                    "lineBeforeId": "L10",
+                    "lineAfterId": "L12"
+                  },
+                  {
+                    "lineId": "L12",
+                    "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                    "lineBeforeId": "L11",
+                    "lineAfterId": "L13"
+                  }
+                ],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 2
+              },
+              "benchmarkCard": null
+            },
+            {
+              "kind": "figure",
+              "surface": "EUR 22 million",
+              "start": 36,
+              "end": 50,
+              "status": "matched",
+              "lineGap": false,
+              "occurrenceCount": 1,
+              "occurrences": [
+                {
+                  "lineId": "L12",
+                  "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                  "lineBeforeId": "L11",
+                  "lineAfterId": "L13"
+                }
+              ],
+              "lineId": "L12",
+              "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+              "lineBeforeId": "L11",
+              "lineAfterId": "L13",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L12",
+                    "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                    "lineBeforeId": "L11",
+                    "lineAfterId": "L13"
+                  }
+                ],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 1
+              },
+              "benchmarkCard": null
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "text": "Net IRR since inception was 11.6% at 30 September 2026.",
+          "tier": "quiet",
+          "sentenceState": "nothing_raised",
+          "sentenceLabel": "Nothing raised",
+          "displayVerdict": "supported_full",
+          "wordingLine": null,
+          "note": {
+            "bucket": "none",
+            "text": "The source states net IRR since inception was 11.6% at 30 September 2026, in line with the sentence.",
+            "disputedIndices": [],
+            "disputedElements": [],
+            "completion": "none",
+            "statementPeriod": "Q3 2026",
+            "sourcePeriod": "Q3 2026",
+            "documentValues": [
+              {
+                "document": "Calloway Infrastructure Partners III Q3 2026",
+                "value": "11.6% at 30 September 2026"
+              }
+            ]
+          },
+          "facts": [
+            {
+              "kind": "name",
+              "surface": "IRR",
+              "start": 0,
+              "end": 7,
+              "status": "matched",
+              "lineGap": false,
+              "occurrenceCount": 1,
+              "occurrences": [
+                {
+                  "lineId": "L12",
+                  "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                  "lineBeforeId": "L11",
+                  "lineAfterId": "L13"
+                }
+              ],
+              "lineId": "L12",
+              "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+              "lineBeforeId": "L11",
+              "lineAfterId": "L13",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L12",
+                    "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                    "lineBeforeId": "L11",
+                    "lineAfterId": "L13"
+                  }
+                ],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 1
+              },
+              "benchmarkCard": null
+            },
+            {
+              "kind": "figure",
+              "surface": "11.6%",
+              "start": 28,
+              "end": 33,
+              "status": "matched",
+              "lineGap": false,
+              "occurrenceCount": 1,
+              "occurrences": [
+                {
+                  "lineId": "L12",
+                  "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                  "lineBeforeId": "L11",
+                  "lineAfterId": "L13"
+                }
+              ],
+              "lineId": "L12",
+              "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+              "lineBeforeId": "L11",
+              "lineAfterId": "L13",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L12",
+                    "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                    "lineBeforeId": "L11",
+                    "lineAfterId": "L13"
+                  }
+                ],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 1
+              },
+              "benchmarkCard": null
+            },
+            {
+              "kind": "date",
+              "surface": "30 September 2026",
+              "start": 37,
+              "end": 54,
+              "status": "matched",
+              "lineGap": false,
+              "occurrenceCount": 3,
+              "occurrences": [
+                {
+                  "lineId": "L5",
+                  "extract": "Quarterly report, third quarter 2026 (period ended 30 September 2026)",
+                  "lineBeforeId": "L4",
+                  "lineAfterId": "L6"
+                },
+                {
+                  "lineId": "L8",
+                  "extract": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.",
+                  "lineBeforeId": "L7",
+                  "lineAfterId": "L9"
+                },
+                {
+                  "lineId": "L12",
+                  "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                  "lineBeforeId": "L11",
+                  "lineAfterId": "L13"
+                }
+              ],
+              "lineId": "L5",
+              "extract": "Quarterly report, third quarter 2026 (period ended 30 September 2026)",
+              "lineBeforeId": "L4",
+              "lineAfterId": "L6",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L5",
+                    "extract": "Quarterly report, third quarter 2026 (period ended 30 September 2026)",
+                    "lineBeforeId": "L4",
+                    "lineAfterId": "L6"
+                  },
+                  {
+                    "lineId": "L8",
+                    "extract": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.",
+                    "lineBeforeId": "L7",
+                    "lineAfterId": "L9"
+                  },
+                  {
+                    "lineId": "L12",
+                    "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                    "lineBeforeId": "L11",
+                    "lineAfterId": "L13"
+                  }
+                ],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 3
+              },
+              "benchmarkCard": null
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "text": "Haldor Wind, which employs 140 people across its Danish sites, was acquired from its founders in July.",
+          "tier": "demands",
+          "sentenceState": "not_in_source",
+          "sentenceLabel": "Not in the source",
+          "displayVerdict": "supported_partial",
+          "wordingLine": null,
+          "note": {
+            "bucket": "beyond",
+            "text": "The source states Haldor Wind is an onshore wind operator with sites in Denmark acquired from its founders in July, in line with that part of the sentence, but it gives no employee count, so the figure of 140 people is not backed.",
+            "disputedIndices": [
+              1
+            ],
+            "disputedElements": [
+              "140"
+            ],
+            "completion": "none",
+            "statementPeriod": "Q3 2026",
+            "sourcePeriod": "Q3 2026"
+          },
+          "facts": [
+            {
+              "kind": "name",
+              "surface": "Haldor Wind",
+              "start": 0,
+              "end": 11,
+              "status": "matched",
+              "lineGap": false,
+              "occurrenceCount": 2,
+              "occurrences": [
+                {
+                  "lineId": "L10",
+                  "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+                  "lineBeforeId": "L9",
+                  "lineAfterId": "L11"
+                },
+                {
+                  "lineId": "L14",
+                  "extract": "The investment team expects to complete the integration of Haldor Wind by the end of 2026. Calloway Capital Partners’ view is that the portfolio is well positioned for the year ahead.",
+                  "lineBeforeId": "L13"
+                }
+              ],
+              "lineId": "L10",
+              "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+              "lineBeforeId": "L9",
+              "lineAfterId": "L11",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L10",
+                    "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+                    "lineBeforeId": "L9",
+                    "lineAfterId": "L11"
+                  },
+                  {
+                    "lineId": "L14",
+                    "extract": "The investment team expects to complete the integration of Haldor Wind by the end of 2026. Calloway Capital Partners’ view is that the portfolio is well positioned for the year ahead.",
+                    "lineBeforeId": "L13"
+                  }
+                ],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 2
+              },
+              "benchmarkCard": null
+            },
+            {
+              "kind": "figure",
+              "surface": "140",
+              "start": 27,
+              "end": 30,
+              "status": "not_found",
+              "shown": {
+                "shown": [],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 0
+              },
+              "benchmarkCard": null
+            },
+            {
+              "kind": "name",
+              "surface": "Danish",
+              "start": 49,
+              "end": 55,
+              "status": "not_found",
+              "shown": {
+                "shown": [],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 0
+              },
+              "benchmarkCard": null
+            },
+            {
+              "kind": "name",
+              "surface": "July",
+              "start": 97,
+              "end": 102,
+              "status": "matched",
+              "lineGap": false,
+              "occurrenceCount": 1,
+              "occurrences": [
+                {
+                  "lineId": "L10",
+                  "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+                  "lineBeforeId": "L9",
+                  "lineAfterId": "L11"
+                }
+              ],
+              "lineId": "L10",
+              "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+              "lineBeforeId": "L9",
+              "lineAfterId": "L11",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L10",
+                    "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+                    "lineBeforeId": "L9",
+                    "lineAfterId": "L11"
+                  }
+                ],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 1
+              },
+              "benchmarkCard": null
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "text": "The addition of Haldor Wind's 160 staff brings the portfolio workforce to more than 2,000.",
+          "tier": "demands",
+          "sentenceState": "conflicts",
+          "sentenceLabel": "Conflicts with the source",
+          "displayVerdict": "not_supported",
+          "wordingLine": null,
+          "note": {
+            "bucket": "beyond",
+            "text": "The source states that the Fund acquired Haldor Wind in July but says nothing about its 160 staff or a portfolio workforce of more than 2,000.",
+            "disputedIndices": [
+              1,
+              2
+            ],
+            "disputedElements": [
+              "Haldor Wind",
+              "160"
+            ],
+            "completion": "none",
+            "statementPeriod": null,
+            "sourcePeriod": null
+          },
+          "facts": [
+            {
+              "kind": "name",
+              "surface": "The",
+              "start": 0,
+              "end": 3,
+              "status": "matched",
+              "lineGap": false,
+              "occurrenceCount": 4,
+              "occurrences": [
+                {
+                  "lineId": "L8",
+                  "extract": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.",
+                  "lineBeforeId": "L7",
+                  "lineAfterId": "L9"
+                },
+                {
+                  "lineId": "L10",
+                  "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+                  "lineBeforeId": "L9",
+                  "lineAfterId": "L11"
+                },
+                {
+                  "lineId": "L12",
+                  "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                  "lineBeforeId": "L11",
+                  "lineAfterId": "L13"
+                },
+                {
+                  "lineId": "L14",
+                  "extract": "The investment team expects to complete the integration of Haldor Wind by the end of 2026. Calloway Capital Partners’ view is that the portfolio is well positioned for the year ahead.",
+                  "lineBeforeId": "L13"
+                }
+              ],
+              "lineId": "L8",
+              "extract": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.",
+              "lineBeforeId": "L7",
+              "lineAfterId": "L9",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L8",
+                    "extract": "The Fund’s net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026. The increase reflects higher valuations at the Fund’s renewable energy holdings and the two acquisitions completed in the quarter.",
+                    "lineBeforeId": "L7",
+                    "lineAfterId": "L9"
+                  },
+                  {
+                    "lineId": "L10",
+                    "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+                    "lineBeforeId": "L9",
+                    "lineAfterId": "L11"
+                  },
+                  {
+                    "lineId": "L12",
+                    "extract": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid’s debt facilities. Net IRR since inception was 11.6% at 30 September 2026.",
+                    "lineBeforeId": "L11",
+                    "lineAfterId": "L13"
+                  }
+                ],
+                "more": "and 1 more",
+                "countOnly": false,
+                "occurrenceCount": 4
+              },
+              "benchmarkCard": null
+            },
+            {
+              "kind": "name",
+              "surface": "Haldor Wind",
+              "start": 16,
+              "end": 29,
+              "status": "matched_disputed",
+              "lineGap": false,
+              "occurrenceCount": 2,
+              "occurrences": [
+                {
+                  "lineId": "L10",
+                  "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+                  "lineBeforeId": "L9",
+                  "lineAfterId": "L11"
+                },
+                {
+                  "lineId": "L14",
+                  "extract": "The investment team expects to complete the integration of Haldor Wind by the end of 2026. Calloway Capital Partners’ view is that the portfolio is well positioned for the year ahead.",
+                  "lineBeforeId": "L13"
+                }
+              ],
+              "lineId": "L10",
+              "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+              "lineBeforeId": "L9",
+              "lineAfterId": "L11",
+              "shown": {
+                "shown": [
+                  {
+                    "lineId": "L10",
+                    "extract": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+                    "lineBeforeId": "L9",
+                    "lineAfterId": "L11"
+                  },
+                  {
+                    "lineId": "L14",
+                    "extract": "The investment team expects to complete the integration of Haldor Wind by the end of 2026. Calloway Capital Partners’ view is that the portfolio is well positioned for the year ahead.",
+                    "lineBeforeId": "L13"
+                  }
+                ],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 2
+              },
+              "benchmarkCard": null
+            },
+            {
+              "kind": "figure",
+              "surface": "160",
+              "start": 30,
+              "end": 33,
+              "status": "not_found",
+              "shown": {
+                "shown": [],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 0
+              },
+              "benchmarkCard": null
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "text": "With net asset value of EUR 421 million at quarter end, the fund remains on track.",
+          "tier": "demands",
+          "sentenceState": "conflicts",
+          "sentenceLabel": "Conflicts with the source",
+          "displayVerdict": "conflict",
+          "wordingLine": null,
+          "note": {
+            "bucket": "conflicts",
+            "text": "The source gives the Fund's net asset value at 30 September 2026 as EUR 412 million, not the EUR 421 million the sentence states.",
+            "disputedIndices": [
+              0
+            ],
+            "disputedElements": [
+              "EUR 421 million"
+            ],
+            "completion": "none",
+            "statementPeriod": "Q3 2026",
+            "sourcePeriod": "Q3 2026",
+            "documentValues": [
+              {
+                "document": "Calloway Infrastructure Partners III Q3 2026",
+                "value": "EUR 412 million at 30 September 2026"
+              }
+            ]
+          },
+          "facts": [
+            {
+              "kind": "figure",
+              "surface": "EUR 421 million",
+              "start": 24,
+              "end": 39,
+              "status": "not_found",
+              "shown": {
+                "shown": [],
+                "more": null,
+                "countOnly": false,
+                "occurrenceCount": 0
+              },
+              "benchmarkCard": null
+            }
+          ]
+        }
+      ]
+    },
+    "recencySummary": [],
+    "draftMarks": [
+      {
+        "start": 156,
+        "end": 161,
+        "statementIndex": 1,
+        "origin": "fact",
+        "severity": "missing",
+        "kind": "fact",
+        "rule": "",
+        "surface": "three",
+        "ref": "fact:1:figure:1"
+      },
+      {
+        "start": 365,
+        "end": 368,
+        "statementIndex": 4,
+        "origin": "fact",
+        "severity": "missing",
+        "kind": "fact",
+        "rule": "",
+        "surface": "140",
+        "ref": "fact:4:figure:1"
+      },
+      {
+        "start": 387,
+        "end": 393,
+        "statementIndex": 4,
+        "origin": "fact",
+        "severity": "missing",
+        "kind": "fact",
+        "rule": "",
+        "surface": "Danish",
+        "ref": "fact:4:name:2"
+      },
+      {
+        "start": 457,
+        "end": 468,
+        "statementIndex": 5,
+        "origin": "fact",
+        "severity": "concern",
+        "kind": "fact",
+        "rule": "",
+        "surface": "Haldor Wind",
+        "ref": "fact:5:name:1"
+      },
+      {
+        "start": 471,
+        "end": 474,
+        "statementIndex": 5,
+        "origin": "fact",
+        "severity": "missing",
+        "kind": "fact",
+        "rule": "",
+        "surface": "160",
+        "ref": "fact:5:figure:2"
+      },
+      {
+        "start": 556,
+        "end": 571,
+        "statementIndex": 6,
+        "origin": "fact",
+        "severity": "missing",
+        "kind": "fact",
+        "rule": "",
+        "surface": "EUR 421 million",
+        "ref": "fact:6:figure:0"
+      }
+    ],
+    "excludedSources": [],
+    "meta": {
+      "pipelineVersion": "v4",
+      "stagesComplete": 7,
+      "traceId": "f2210f68b72ae63fdd5ba13d519fba06",
+      "reviewOptions": {
+        "evidenceEnabled": true,
+        "editorialEnabled": true,
+        "complianceEnabled": true
+      },
+      "reviewSummary": {
+        "version": 1,
+        "statements": 7,
+        "evidence": {
+          "confirmed": 0,
+          "partial": 0,
+          "beyond": 2,
+          "conflicting": 3,
+          "notSupported": 0,
+          "nothingRaised": 2,
+          "unbadged": 0
+        },
+        "editorial": {
+          "concerns": 0,
+          "hardConcerns": 0,
+          "notChecked": 0
+        },
+        "compliance": {
+          "concerns": 0,
+          "hardConcerns": 0,
+          "notChecked": 0
+        },
+        "signalConcerns": 0,
+        "notChecked": 0,
+        "needsAttention": 5,
+        "readiness": "Needs significant work",
+        "readinessReason": "2 claims to reword or support and 3 figures to correct.",
+        "rateLimitBoundHits": {
+          "editorial": 0,
+          "compliance": 0,
+          "commentary": 0,
+          "other": 0,
+          "statements": 0
+        }
+      },
+      "rateLimitBoundHits": {
+        "editorial": 0,
+        "compliance": 0,
+        "commentary": 0,
+        "other": 0,
+        "statements": 0
+      },
+      "capacityWait": {
+        "prelaunchCount": 0,
+        "waitMs": 0
+      },
+      "providerRefusal": null,
+      "rateLimitLastWait": null,
+      "stageSchedules": [
+        {
+          "statementCount": 7,
+          "tokensPerStatement": 13067,
+          "totalTokens": 91469,
+          "remainingTokens": 29993503,
+          "tpmLimit": 30000000,
+          "concurrency": 7,
+          "waves": 1,
+          "why": "fits_remaining_one_wave",
+          "remainingSource": "header",
+          "stage": "stage6"
+        },
+        {
+          "statementCount": 7,
+          "tokensPerStatement": 1800,
+          "totalTokens": 12600,
+          "remainingTokens": 29981011,
+          "tpmLimit": 30000000,
+          "concurrency": 7,
+          "waves": 1,
+          "why": "fits_remaining_one_wave",
+          "remainingSource": "header",
+          "stage": "stage5"
+        }
+      ],
+      "llmSpend": {
+        "calls": 48,
+        "inputTokens": 150325,
+        "cachedInputTokens": 115639,
+        "outputTokens": 5689,
+        "costUsd": 0.35062469999999996,
+        "unpricedCalls": 0,
+        "unpricedModels": [],
+        "byModel": {
+          "openai/gpt-4o-2024-08-06": {
+            "calls": 38,
+            "inputTokens": 106288,
+            "cachedInputTokens": 86784,
+            "outputTokens": 2464,
+            "costUsd": 0.18188,
+            "unpricedCalls": 0
+          },
+          "openai/gpt-4o-mini-2024-07-18": {
+            "calls": 1,
+            "inputTokens": 412,
+            "cachedInputTokens": 0,
+            "outputTokens": 9,
+            "costUsd": 0.0000672,
+            "unpricedCalls": 0
+          },
+          "anthropic/claude-opus-4-7": {
+            "calls": 9,
+            "inputTokens": 43625,
+            "cachedInputTokens": 28855,
+            "outputTokens": 3216,
+            "costUsd": 0.16867750000000004,
+            "unpricedCalls": 0
+          }
+        }
+      },
+      "modelConfig": {
+        "ranAt": "2026-12-12T13:53:02.368Z",
+        "stage2Fingerprints": [
+          "fp_b7b91e2e47"
+        ],
+        "stageModels": {
+          "stage1-splitting": {
+            "provider": "openai",
+            "model": "gpt-4o-2024-08-06"
+          },
+          "stage1b-claim-spans": {
+            "provider": "openai",
+            "model": "gpt-4o-2024-08-06"
+          },
+          "stage2-matching": {
+            "provider": "openai",
+            "model": "gpt-4o-2024-08-06"
+          },
+          "stage5-commentary": {
+            "provider": "openai",
+            "model": "gpt-4o-2024-08-06"
+          },
+          "editorial-review": {
+            "provider": "openai",
+            "model": "gpt-4o-2024-08-06"
+          },
+          "editorial-style-review": {
+            "provider": "openai",
+            "model": "gpt-4o-2024-08-06"
+          },
+          "compliance-review": {
+            "provider": "openai",
+            "model": "gpt-4o-2024-08-06"
+          },
+          "style-review": {
+            "provider": "openai",
+            "model": "gpt-4o-2024-08-06"
+          }
+        }
+      },
+      "build": {
+        "commit": "768c21a",
+        "ref": "main",
+        "source": "vercel-env"
+      },
+      "draftCoverage": {
+        "dropped": [],
+        "uncovered": [],
+        "droppedCount": 0,
+        "uncoveredCount": 0,
+        "uncoveredChars": 0,
+        "draftChars": 615
+      },
+      "analysisRunId": "f2210f68b72ae63fdd5ba13d519fba06",
+      "reviewReference": "R-FD31"
+    },
+    "bannedWordHits": [],
+    "provenanceFlags": []
+  }
+}
