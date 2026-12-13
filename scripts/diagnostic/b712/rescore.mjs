@@ -331,7 +331,7 @@ function planBatches(ids, expectedRoute) {
 async function loadRuntime() {
   const { runPipelineV4 } = await import("../../../lib/qc/pipeline-v4/index.mjs");
   const { isLlmCacheEnabled, beginCacheRun, endCacheRun } = await import("../../../lib/qc/llm-cache.mjs");
-  const { flushObservability, hasProviderApiKey, getLlmSpend, resetLlmSpend, getLlmPricingTable } =
+  const { flushObservability, hasProviderApiKey, getLlmSpend, resetLlmSpend, recordLlmSpend, getLlmPricingTable } =
     await import("../../../lib/observability.js");
   const { writerNoteFields } = await import("../../../lib/qc/reading-review.mjs");
   const { classifyCard } = await import("../../../lib/qc/review-summary.mjs");
@@ -352,6 +352,7 @@ async function loadRuntime() {
     hasProviderApiKey,
     getLlmSpend,
     resetLlmSpend,
+    recordLlmSpend,
     getLlmPricingTable,
     writerNoteFields,
     classifyCard,
@@ -982,13 +983,17 @@ async function main() {
   const done = new Set((doc.fixtures || []).filter((row) => row?.ok).map((row) => pad(row.fixtureId)));
   const priorSpend = doc.spend || null;
   const alreadyRoute = Number(priorSpend?.costUsd) || 0;
-  const sessionCap = Math.round((CEILING - alreadyRoute) * 10000) / 10000;
-  if (!(sessionCap > 0)) {
+  if (alreadyRoute >= CEILING) {
     throw new Error(`b712: route already spent USD ${alreadyRoute.toFixed(2)} is at the ceiling of USD ${CEILING}.`);
   }
   rt.resetLlmSpend();
-  rt.armSpendCap(sessionCap);
-  log(`CAP route USD ${CEILING}. Already spent USD ${alreadyRoute.toFixed(4)}. This session stops at USD ${sessionCap.toFixed(4)}.`);
+  rt.armSpendCap(CEILING);
+  if (alreadyRoute > 0) {
+    const inputTokens = Math.max(1, Math.round((alreadyRoute / 2.5) * 1_000_000));
+    rt.recordLlmSpend("openai", "gpt-4o-2024-08-06", { inputTokens, outputTokens: 0 });
+    rt.resetLlmSpend();
+  }
+  log(`CAP route USD ${CEILING}. Already spent USD ${alreadyRoute.toFixed(4)}. The guard counts that spend.`);
   rt.beginCacheRun();
   const sessionStarted = Date.now();
 

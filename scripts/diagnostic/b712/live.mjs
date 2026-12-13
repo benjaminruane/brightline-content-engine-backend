@@ -567,8 +567,13 @@ async function main() {
     });
     setSessionReaderForTests(() => ({ accountId: account.id, email: account.email, name: account.name }));
     setClerkProfileReaderForTests(() => ({ email: account.email, name: account.name }));
-    const remaining = money(CAP_USD - routeUsd);
-    armSpendCap(remaining > 0 ? remaining : 0.01);
+    const { recordLlmSpend, resetLlmSpend } = await import("../../../lib/observability.js");
+    armSpendCap(CAP_USD);
+    if (routeUsd > 0) {
+      const inputTokens = Math.max(1, Math.round((routeUsd / 2.5) * 1_000_000));
+      recordLlmSpend("openai", "gpt-4o-2024-08-06", { inputTokens, outputTokens: 0 });
+      resetLlmSpend();
+    }
     try {
       for (const item of localJobs()) {
         for (const pass of [1, 2]) {
