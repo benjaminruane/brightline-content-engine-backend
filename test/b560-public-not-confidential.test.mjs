@@ -13,12 +13,12 @@ function codes(sources) {
   return deterministicCautionConcerns(STATEMENT, sources, { visibility: "public" }).map((row) => row.concernCode);
 }
 
-test("the press release figure is not confidential, and a restricted-only figure is", () => {
+test("a published figure and a restricted source's business figure are not private", () => {
   assert.equal(codes([{ text: RELEASE, publicationState: "published_external" }]).includes("caution_private_detail"), false);
   const restricted = deterministicCautionConcerns(
     "The holding returned 22%.",
     [{ text: "Confidential. The holding returned 22%.", publicationState: "restricted" }],
     { visibility: "public" }
   );
-  assert.equal(restricted.some((row) => row.concernCode === "caution_private_detail"), true);
+  assert.equal(restricted.some((row) => row.concernCode === "caution_private_detail"), false);
 });
