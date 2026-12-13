@@ -1,6 +1,7 @@
 # B715 tuning
 
-Stamp cf4f3449352ceaaf. Previous stamp 55409a797234566f.
+Stamp 6f5d49fb967125ef. Previous stamp 55409a797234566f.
+The paid runs used the same reviewer sentences while those sentences still sat in the style-guide rule text. That text is locked, so the sentences now sit in the reviewer rule text. The style-guide model text and the house-style page are unchanged. Drafting briefs stay as they were. The paid runs were not repeated.
 Branch b715-tuning. Not merged. No labelled re-score.
 Local handler, preview database, cache off, test user user_3NNKfbKM5XNd6JicZRhJE0H0BIq.
 Full two-run estimate before round 1: USD 6.48. Cap USD 4. The round started only the texts whose two-run estimate still fit.

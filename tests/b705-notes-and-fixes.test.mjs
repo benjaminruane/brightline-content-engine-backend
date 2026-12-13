@@ -13,7 +13,7 @@ import {
   sourceSettledSwap,
 } from "../lib/qc/note-grounding.mjs";
 
-const STAMP = "cf4f3449352ceaaf";
+const STAMP = "6f5d49fb967125ef";
 const SOURCE = [
   "The Fund completed two new investments during the quarter.",
   "In July it acquired Haldor Wind. In September it acquired Brennmoor Fibre.",
