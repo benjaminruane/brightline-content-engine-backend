@@ -438,6 +438,20 @@ async function handler(req, res) {
       const fromCards = reviewSummary.rateLimitBoundHits;
       reviewSummary.rateLimitBoundHits = fromCards && fromCards.statements > 0 ? fromCards : rateLimitBoundHits;
     }
+    const consistency = pipelineResult?.consistency && typeof pipelineResult.consistency === "object"
+      ? pipelineResult.consistency
+      : null;
+    if (consistency?.status === "reviewed" && Number.isInteger(consistency.count) && consistency.count > 0 && reviewSummary) {
+      reviewSummary.consistencyCount = consistency.count;
+    }
+    if (consistency) {
+      const lines = Array.isArray(consistency.lines) ? consistency.lines : [];
+      for (const stmt of statements) {
+        const index = Number.isFinite(stmt?.qcCard?.index) ? stmt.qcCard.index : null;
+        const line = lines.find((row) => row?.dropped !== true && row?.statementIndex === index);
+        if (line?.id) stmt.lineId = line.id;
+      }
+    }
 
     const ingestionMeta = ingestionMetaFromPrep(prep);
     const sourceIngestionWarning = ingestionMeta.sourceIngestionWarning;
@@ -462,6 +476,7 @@ async function handler(req, res) {
       sources,
       // B604 F72: the reading leaves through the exit gate so the note follows the final cards.
       ...(pipelineResult?.reading ? { reading: gated.reading ?? pipelineResult.reading } : {}),
+      ...(consistency ? { consistency } : {}),
       recencySummary: Array.isArray(pipelineResult?.recencySummary) ? pipelineResult.recencySummary : [],
       ...(Array.isArray(pipelineResult?.draftMarks) ? { draftMarks: pipelineResult.draftMarks } : {}),
       excludedSources,

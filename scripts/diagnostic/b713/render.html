@@ -1,0 +1,18 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>B713 consistency</title>
+<style>
+  body { font-family: Georgia, serif; background: #f8fafc; margin: 32px; color: #0f172a; }
+  .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 16px 18px; max-width: 640px; margin-bottom: 16px; }
+  .label { font-family: ui-sans-serif, system-ui, sans-serif; font-size: 12px; letter-spacing: 0.04em; text-transform: uppercase; color: #64748b; margin: 0 0 8px; }
+  a { color: #075985; }
+  p { margin: 6px 0; }
+</style></head><body>
+<p class="label">Review summary</p>
+<div class="card" id="summary"><p data-consistency-count="true" class="text-[14px] text-slate-800">2 consistency issues</p></div>
+<p class="label">Sentence S1, evidence green</p>
+<div class="card" id="consistency-S1"><p>Calloway NAV up 12% in the third quarter</p><p data-consistency-marker="true" data-consistency-line="S1" data-consistency-other="S2" class="text-[13px] leading-snug text-slate-700"><a href="#consistency-S2" class="font-medium text-sky-800 underline">Consistency</a> This says NAV up 12% in the third quarter; the other line says NAV rose 8.4% in the quarter.</p></div>
+<p class="label">Sentence S2</p>
+<div class="card" id="consistency-S2"><p>NAV rose 8.4% in the quarter, from EUR 380 million at 30 June to EUR 412 million at 30 September.</p><p data-consistency-marker="true" data-consistency-line="S2" data-consistency-other="S8" class="text-[13px] leading-snug text-slate-700"><a href="#consistency-S8" class="font-medium text-sky-800 underline">Consistency</a> This says EUR 412 million at 30 September; the other line says EUR 421 million at quarter end. The source supports EUR 412 million at 30 September 2026.</p></div>
+<p class="label">Reviewer's note</p>
+<div class="card"><p>There are 2 consistency issues in the draft.</p></div>
+</body></html>
