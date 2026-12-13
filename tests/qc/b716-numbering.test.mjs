@@ -74,12 +74,18 @@ describe("B716 numbering", () => {
     assert.match(CONSISTENCY_INSTRUCTION, /The same entity named two different ways is a pair, for example Haldor Wind in one line and Haldor Energy in another, when they are plainly the same company\./);
   });
 
-  test("a saved review keeps S1 and S2 from the claim index", () => {
-    const saved = JSON.parse(readFileSync(new URL("../../lib/examples/saved/northwharf-update.json", import.meta.url), "utf8"));
-    const statements = saved.review.statements;
-    assert.equal(statements.length, 2);
+  test("an old stored review keeps S1 and S2 from the claim index", () => {
+    const statements = [
+      {
+        text: "Northwharf Pantry served 200 neighbours in October and raised GBP 8,000 at the autumn supper on 4 October 2026.",
+        qcCard: { index: 0, draftSpan: { startChar: 0, endChar: 111 } },
+      },
+      {
+        text: "The pantry guarantees a meal for every child in the city.",
+        qcCard: { index: 1, draftSpan: { startChar: 112, endChar: 169 } },
+      },
+    ];
     assert.equal(statements.some((row) => row.lineId), false);
-    assert.equal(saved.review.consistency, undefined);
     const lines = consistencyLines(statements.map((row) => ({
       index: row.qcCard.index,
       text: row.text,
@@ -87,6 +93,15 @@ describe("B716 numbering", () => {
       charEnd: row.qcCard.draftSpan.endChar,
     })), []);
     assert.deepEqual(lines.map((row) => row.name), ["S1", "S2"]);
+    assert.deepEqual(statements.map((row) => `S${row.qcCard.index + 1}`), ["S1", "S2"]);
+  });
+
+  test("the regenerated Northwharf review numbers its two cards S1 and S2", () => {
+    const saved = JSON.parse(readFileSync(new URL("../../lib/examples/saved/northwharf-update.json", import.meta.url), "utf8"));
+    const statements = saved.review.statements;
+    assert.equal(statements.length, 2);
+    assert.equal(statements.some((row) => row.lineId), false);
+    assert.deepEqual((saved.review.consistency?.lines || []).map((row) => row.name), ["S1", "S2"]);
     assert.deepEqual(statements.map((row) => `S${row.qcCard.index + 1}`), ["S1", "S2"]);
   });
 });

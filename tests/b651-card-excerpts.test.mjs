@@ -64,10 +64,10 @@ describe("B651 card excerpts", () => {
     console.log("CARD 1 after:", stake.map((row) => `${row.letter}: ${row.passage}`).join(" | "));
 
     const listings = excerptsForReason(cardAt(harbourline, 7), harbourline.sources);
-    assert.deepEqual(listings.map((row) => row.letter), ["A", "A"]);
-    assert.match(listings[1].passage, /five of the six largest UK grocers/);
-    assert.match(listings[1].passage, /Cork site/);
-    assert.equal(/record level/.test(listings[1].passage), false);
+    assert.deepEqual(listings.map((row) => row.letter), ["A"]);
+    assert.match(listings[0].passage, /five of the six largest UK grocers/);
+    assert.match(listings[0].passage, /Cork site/);
+    assert.equal(/record level/.test(listings[0].passage), false);
     console.log("CARD 2 before:", shown(cardAt(harbourline, 7)));
     console.log("CARD 2 after:", listings.map((row) => `${row.letter}: ${row.passage}`).join(" | "));
 
@@ -78,11 +78,13 @@ describe("B651 card excerpts", () => {
     console.log("CARD 3 before:", shown(cardAt(harbourline, 9)));
     console.log("CARD 3 after:", volumes.map((row) => `${row.letter}: ${row.passage}`).join(" | "));
 
-    const portland = excerptsForReason(cardAt(lumio, 1), lumio.sources);
+    const launch = lumio.statements.find((stmt) => /^Lumio launches the Lumio Kettle/.test(stmt.text || ""));
+    if (!launch?.qcCard) throw new Error("the Lumio launch card is missing");
+    const portland = excerptsForReason(launch.qcCard, lumio.sources);
     assert.deepEqual(portland.map((row) => row.letter), ["A"]);
     assert.equal(portland[0].passage, "Lumio launches the Lumio Kettle on 12 May 2026.");
     assert.equal(/USD 49|four minutes/.test(portland[0].passage), false);
-    console.log("CARD 4 before:", shown(cardAt(lumio, 1)));
+    console.log("CARD 4 before:", shown(launch.qcCard));
     console.log("CARD 4 after:", portland.map((row) => `${row.letter}: ${row.passage}`).join(" | "));
 
     const irr = excerptsForReason(cardAt(harbourline, 12), harbourline.sources);
