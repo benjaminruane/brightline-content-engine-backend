@@ -1,0 +1,38 @@
+2026-12-13T06:03:05.586Z STAMP 55409a797234566f. Cache on. Disk /Users/benjaminruane/CE DEV (local)/GitHub/brightline-content-engine-backend/scripts/diagnostic/.llm-cache.json.
+2026-12-13T06:04:23.078Z F19 cards=14 wallMs=77466 route=0.7472 list=1.3317 calls=74 delta=0.7472
+2026-12-13T06:05:24.103Z clean-text cards=10 wallMs=61024 route=1.4013 list=2.5949 delta=0.6541
+2026-12-13T06:05:24.106Z ESTIMATE sample cards=14 perCard route=0.0534 list=0.0951 projected route=16.0254 list=28.6583 decision=16.0254 cacheHitRate=0.0%
+2026-12-13T06:09:36.285Z STAMP 55409a797234566f. Cache on. Disk /Users/benjaminruane/CE DEV (local)/GitHub/brightline-content-engine-backend/scripts/diagnostic/.llm-cache.json.
+2026-12-13T06:09:36.295Z CAP route USD 17. Already spent USD 1.4013. This session stops at USD 15.5987.
+2026-12-13T06:09:36.300Z ESTIMATE sample cards=14 perCard route=0.0534 list=0.0951 projected route=16.0254 list=28.6583 decision=16.0254 cacheHitRate=0.0%
+2026-12-13T06:09:36.300Z BATCHES 6 for 23 fixtures. Batch cap route USD 3.
+2026-12-13T06:09:36.300Z BATCH 01,02,03,04,05 expected route=2.89 list=4.89 running route=1.40 list=2.59
+2026-12-13T06:10:44.055Z F01 cards=12 wallMs=67755 route=2.1188 list=4.0039 calls=191 delta=0.7175
+2026-12-13T06:11:29.783Z F02 cards=9 wallMs=45727 route=2.5943 list=4.7460 calls=238 delta=0.4754
+2026-12-13T06:12:18.607Z F03 cards=9 wallMs=48822 route=3.0174 list=5.4903 calls=285 delta=0.4232
+2026-12-13T06:13:57.299Z F04 cards=21 wallMs=98691 route=4.0082 list=7.2079 calls=395 delta=0.9908
+2026-12-13T06:14:52.717Z F05 cards=8 wallMs=55417 route=4.3930 list=7.8749 calls=437 delta=0.3847
+2026-12-13T06:14:52.719Z BATCH 06,07,08,09,10 expected route=2.67 list=4.79 running route=4.39 list=7.87
+2026-12-13T06:15:53.018Z F06 cards=12 wallMs=60298 route=4.9294 list=8.8547 calls=499 delta=0.5365
+2026-12-13T06:16:28.504Z F07 cards=7 wallMs=35483 route=5.2825 list=9.4163 calls=538 delta=0.3531
+2026-12-13T06:18:02.440Z F08 cards=18 wallMs=93934 route=6.1586 list=11.1458 calls=633 delta=0.8761
+2026-12-13T06:19:22.740Z F09 cards=15 wallMs=80299 route=6.8399 list=12.4535 calls=711 delta=0.6813
+2026-12-13T06:19:59.877Z F10 cards=7 wallMs=37134 route=7.1630 list=12.9943 calls=747 delta=0.3231
+2026-12-13T06:19:59.877Z BATCH 11,12,13,14 expected route=2.15 list=3.97 running route=7.16 list=12.99
+2026-12-13T06:21:13.869Z F11 cards=14 wallMs=73991 route=7.8423 list=14.2620 calls=820 delta=0.6793
+2026-12-13T06:22:08.443Z F12 cards=10 wallMs=54573 route=8.2643 list=14.9816 calls=872 delta=0.4220
+2026-12-13T06:23:28.423Z F13 cards=16 wallMs=79979 route=8.9636 list=16.3747 calls=954 delta=0.6993
+2026-12-13T06:24:37.412Z F14 cards=13 wallMs=68988 route=9.5187 list=17.4257 calls=1023 delta=0.5551
+2026-12-13T06:24:37.412Z BATCH 15 expected route=2.98 list=4.95 running route=9.52 list=17.43
+2026-12-13T06:27:06.136Z F15 cards=33 wallMs=148723 route=11.5380 list=22.0815 calls=1194 delta=2.0193
+2026-12-13T06:27:06.137Z BATCH 16,17,18,20,22,23,24 expected route=2.68 list=5.01 running route=11.54 list=22.08
+2026-12-13T06:28:17.964Z F16 cards=13 wallMs=71827 route=12.1692 list=23.2358 calls=1265 delta=0.6312
+2026-12-13T06:29:15.024Z F17 cards=11 wallMs=57059 route=12.7146 list=24.2992 calls=1323 delta=0.5453
+2026-12-13T06:30:23.999Z F18 cards=10 wallMs=68973 route=13.2377 list=25.2365 calls=1387 delta=0.5232
+2026-12-13T06:31:08.625Z F20 cards=9 wallMs=44625 route=13.6252 list=25.9020 calls=1434 delta=0.3875
+2026-12-13T06:31:50.885Z F22 cards=5 wallMs=42258 route=13.8750 list=26.3086 calls=1462 delta=0.2498
+2026-12-13T06:32:27.678Z F23 cards=5 wallMs=36791 route=14.1130 list=26.7066 calls=1492 delta=0.2380
+2026-12-13T06:33:11.589Z F24 cards=7 wallMs=43909 route=14.4671 list=27.3065 calls=1534 delta=0.3540
+2026-12-13T06:33:11.590Z BATCH 25 expected route=0.52 list=1.03 running route=14.47 list=27.31
+2026-12-13T06:34:18.212Z F25 cards=10 wallMs=66621 route=14.9589 list=28.2602 calls=1599 delta=0.4918
+2026-12-13T06:34:19.524Z DONE cards=288 route=14.9589 list=28.2602 catch=12/13 groupA=11/11

@@ -11,7 +11,7 @@ import { decisionLooksStatedAsMade, decisionStatedAsMade } from "../../lib/qc/de
 import { applyExitGate } from "../../lib/qc/exit-gate.mjs";
 import { settleApproximationNote } from "../../lib/qc/figure-approximation.mjs";
 import { findGrowthPeriodNotes } from "../../lib/qc/growth-period-check.mjs";
-import { chiefExecutiveAlreadyInSource, sourceSettledSwap } from "../../lib/qc/note-grounding.mjs";
+import { groundNotesAndFixes, sourceSettledSwap } from "../../lib/qc/note-grounding.mjs";
 import { findRangeStyleNotes } from "../../lib/qc/range-style-check.mjs";
 import { applyReadingContract } from "../../lib/qc/reading-contract.mjs";
 import { sameSourceDisagreement } from "../../lib/qc/same-source-figures.mjs";
@@ -413,14 +413,20 @@ describe("B707 removed meaning checks", () => {
   });
 });
 
-describe("B707 consent stopgap", () => {
-  test("the chief executive consent check is unchanged", () => {
+describe("B712 consent stopgap removed", () => {
+  test("a chief executive phrase no longer drops a consent note", () => {
     const sentence = "Ann Lee, the chief executive, approved the plan.";
-    const source = "Ann Lee met the chief executive.";
-    assert.equal(chiefExecutiveAlreadyInSource(
-      sentence,
-      source,
-      { note: "Confirm consent has been obtained before naming Ann Lee." },
-    ), true);
+    const out = groundNotesAndFixes({
+      statement: sentence,
+      sentenceState: "nothing_raised",
+      complianceVerdict: "soft_concern",
+      complianceConcerns: [{
+        concernCode: "named_individual_attribution_in_public_content",
+        note: "Confirm consent has been obtained before naming Ann Lee.",
+      }],
+      editorialConcerns: [],
+      houseStyleConcerns: [],
+    }, { draftText: sentence, sourceText: "Ann Lee met the chief executive." });
+    assert.equal(out.card.complianceConcerns.length, 1);
   });
 });

@@ -13,7 +13,7 @@ import {
   sourceSettledSwap,
 } from "../lib/qc/note-grounding.mjs";
 
-const STAMP = "81fb402ada31691b";
+const STAMP = "55409a797234566f";
 const SOURCE = [
   "The Fund completed two new investments during the quarter.",
   "In July it acquired Haldor Wind. In September it acquired Brennmoor Fibre.",
@@ -184,28 +184,28 @@ describe("B705 notes are grounded", () => {
     assert.equal(kept.card.editorialConcerns.length, 1);
   });
 
-  test("a passive-voice preference is not raised", () => {
+  test("a passive-voice note is kept for the reviewer rule, not dropped by rule id", () => {
     const note = {
       concernCode: "active_voice_preference",
-      note: "The phrase 'Its valuation was marked up by 22 percent' uses passive voice.",
-      suggestedDirection: "Change 'Its valuation was marked up by 22 percent' to 'We marked up its valuation by 22 percent'.",
+      note: "The phrase 'the stake was sold' does not say who sold it.",
+      suggestedDirection: "Name the seller.",
     };
     const out = groundNotesAndFixes({
-      statement: "Its valuation was marked up by 22 percent to the agreed transaction value.",
+      statement: "The stake was sold.",
       sentenceState: "nothing_raised",
       editorialVerdict: "concern",
       editorialConcerns: [note],
       editorialSuggestedDirection: note.suggestedDirection,
       houseStyleConcerns: [],
       complianceConcerns: [],
-    }, { draftText: "Its valuation was marked up by 22 percent to the agreed transaction value.", sourceText: "The valuation increased." });
-    assert.equal(out.card.editorialConcerns.length, 0);
-    assert.equal(out.card.editorialSuggestedDirection, null);
+    }, { draftText: "The stake was sold.", sourceText: "Northshore sold the stake." });
+    assert.equal(out.card.editorialConcerns.length, 1);
+    assert.equal(out.card.editorialSuggestedDirection, note.suggestedDirection);
   });
 
-  test("a chief executive already in the source is not a consent note", () => {
+  test("a consent note is not dropped because the sentence says chief executive", () => {
     const sentence = "Founder Aoife Brennan will remain as chief executive of Brightwell Dental following the investment.";
-    const dropped = groundNotesAndFixes({
+    const kept = groundNotesAndFixes({
       statement: sentence,
       sentenceState: "nothing_raised",
       complianceVerdict: "soft_concern",
@@ -219,22 +219,8 @@ describe("B705 notes are grounded", () => {
       houseStyleConcerns: [],
       primaryExcerpt: "Founder Aoife Brennan remains chief executive.",
     }, { draftText: sentence, sourceText: "Founder Aoife Brennan remains chief executive." });
-    assert.equal(dropped.card.complianceConcerns.length, 0);
-    assert.equal(dropped.card.complianceSuggestedDirection, null);
-
-    const kept = groundNotesAndFixes({
-      statement: "Analyst Priya Shah will comment on the investment.",
-      sentenceState: "nothing_raised",
-      complianceVerdict: "soft_concern",
-      complianceConcerns: [{
-        concernCode: "named_individual_attribution_in_public_content",
-        note: "Priya Shah is attributed in this external press release. Confirm consent has been obtained.",
-        suggestedDirection: "Confirm consent has been obtained for attributing 'Priya Shah'.",
-      }],
-      editorialConcerns: [],
-      houseStyleConcerns: [],
-    }, { draftText: "Analyst Priya Shah will comment on the investment.", sourceText: "The investment has not closed." });
     assert.equal(kept.card.complianceConcerns.length, 1);
+    assert.equal(kept.card.complianceSuggestedDirection, "Confirm consent has been obtained for attributing 'Aoife Brennan'.");
   });
 });
 

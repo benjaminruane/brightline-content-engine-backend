@@ -120,6 +120,10 @@
     "rule": "Use short, clear sentences. Avoid a run-on."
   },
   {
+    "id": "growth_period",
+    "rule": "A growth figure names the period it covers. When it does not, ask for the period. That missing period is not an evidence conflict."
+  },
+  {
     "id": "jargon",
     "rule": "Use plain words. Explain a specialist term on first use, or leave it out."
   },
