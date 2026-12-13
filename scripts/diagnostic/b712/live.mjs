@@ -231,7 +231,8 @@ async function waitForCommit(previewJson, commit, log) {
     const health = await previewJson("/api/health", { method: "GET", timeoutMs: 20000 });
     last = health.status === 200 ? (health.body?.build?.commit || "") : `status ${health.status}`;
     log(`health ${last}`);
-    if (last === commit) return health.body;
+    const same = last === commit || (last.length >= 7 && commit.startsWith(last)) || (commit.length >= 7 && last.startsWith(commit));
+    if (same) return health.body;
     await new Promise((resolve) => setTimeout(resolve, 15000));
   }
   throw new Error(`health did not show ${commit} within 10 minutes. Last seen ${last || "(empty)"}.`);
@@ -297,6 +298,7 @@ async function reviewOnPreview(previewJson, item) {
     pipelineVersion: review.body?.meta?.pipelineVersion ?? null,
     routeUsd: money(spend.costUsd),
     listUsd: money(spend.listUsd),
+    byModel: spend.byModel ?? null,
     calls: spend.calls ?? null,
     inputTokens: spend.inputTokens ?? null,
     cachedInputTokens: spend.cachedInputTokens ?? null,
@@ -613,6 +615,7 @@ async function main() {
             ok: res.statusCode === 200 && body.ok !== false,
             routeUsd: cost,
             listUsd: money(spend.listUsd),
+            byModel: spend.byModel ?? null,
             calls: spend.calls ?? null,
             inputTokens: spend.inputTokens ?? null,
             cachedInputTokens: spend.cachedInputTokens ?? null,

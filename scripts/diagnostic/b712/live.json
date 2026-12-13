@@ -1,0 +1,1155 @@
+{
+  "estimateUsd": 4.13,
+  "capUsd": 6,
+  "crossedCap": false,
+  "routeUsd": 4.238008,
+  "listUsd": 0,
+  "expectedCommit": "b99c19bb",
+  "healthCommit": "b99c19b",
+  "database": "preview",
+  "cache": "off",
+  "testUser": "user_3NNKfbKM5XNd6JicZRhJE0H0BIq",
+  "skipped": [],
+  "perText": [
+    {
+      "key": "gp-industries-30th",
+      "routeUsd": 0.655927,
+      "listUsd": 0,
+      "calls": 72
+    },
+    {
+      "key": "norvane-q3",
+      "routeUsd": 0.348868,
+      "listUsd": 0,
+      "calls": 44
+    },
+    {
+      "key": "brightwell-dental",
+      "routeUsd": 0.295105,
+      "listUsd": 0,
+      "calls": 37
+    },
+    {
+      "key": "calloway-plain-text",
+      "routeUsd": 0.6918,
+      "listUsd": 0,
+      "calls": 92
+    },
+    {
+      "key": "harbourline-investor-letter",
+      "routeUsd": 1.709592,
+      "listUsd": 0,
+      "calls": 242
+    },
+    {
+      "key": "lumio-press-release",
+      "routeUsd": 0.536716,
+      "listUsd": 0,
+      "calls": 80
+    }
+  ],
+  "checks": [
+    {
+      "name": "GP S8 goes beyond the source on firmness",
+      "pass": false,
+      "detail": "S8 S8 bucket none label Nothing raised. Expects card S8 bucket none. The source states Mr Lo sees potential for both GP Industries and its parent to scale significantly in Johor in the next five years, in line with the sentence."
+    },
+    {
+      "name": "Norvane S5 to S7 reasons name only what is wrong",
+      "pass": true,
+      "detail": "S5: The source supports the sentence. | S6: This sentence is about a subject the sources do not cover. | S7: The source is a valuation memo giving EBITDA growth, clinic count, and patient volumes, and says nothing about structural demand for outpatient physiotherapy services or about Norvane being an outpatient physiotherapy business. The forward expectation of further value creation from disciplined organic expansion and operational improvement is also not stated in the source. Nothing in the source addresses this.",
+      "reasons": [
+        "S5: The source supports the sentence.",
+        "S6: This sentence is about a subject the sources do not cover.",
+        "S7: The source is a valuation memo giving EBITDA growth, clinic count, and patient volumes, and says nothing about structural demand for outpatient physiotherapy services or about Norvane being an outpatient physiotherapy business. The forward expectation of further value creation from disciplined organic expansion and operational improvement is also not stated in the source. Nothing in the source addresses this."
+      ]
+    },
+    {
+      "name": "Brightwell reasons name only what is wrong",
+      "pass": true,
+      "detail": "S1: The source states Halden Group announces a EUR 35 million investment in Brightwell Dental, in line with the sentence. | S2: The source states Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland, on 2 December 2026, in line with the sentence. | S3: The source says Brightwell Dental will use the capital to acquire further practices and invest in digital imaging, in line with the sentence. | S4: This sentence is about a subject the sources do not cover. | S5: The source says the capital will be used to acquire further practices and invest in digital imaging. The sentence adds a focus on enhancing diagnostic capabilities and patient experience, which the source does not state. | S6: The source states that founder Aoife Brennan remains chief executive, and that the capital will fund further practice acquisitions and digital imaging investment, which supports the sentence.",
+      "reasons": [
+        "S1: The source states Halden Group announces a EUR 35 million investment in Brightwell Dental, in line with the sentence.",
+        "S2: The source states Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland, on 2 December 2026, in line with the sentence.",
+        "S3: The source says Brightwell Dental will use the capital to acquire further practices and invest in digital imaging, in line with the sentence.",
+        "S4: This sentence is about a subject the sources do not cover.",
+        "S5: The source says the capital will be used to acquire further practices and invest in digital imaging. The sentence adds a focus on enhancing diagnostic capabilities and patient experience, which the source does not state.",
+        "S6: The source states that founder Aoife Brennan remains chief executive, and that the capital will fund further practice acquisitions and digital imaging investment, which supports the sentence."
+      ]
+    },
+    {
+      "name": "No consent caution on Brightwell S6",
+      "pass": true,
+      "detail": "S6 notes none"
+    },
+    {
+      "name": "No style remark in any evidence reason",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "No gross-or-net caution on Calloway S3",
+      "pass": true,
+      "detail": "run 1 no gross or net note; run 2 no gross or net note"
+    },
+    {
+      "name": "Harbourline S3 comma note is the same in both runs",
+      "pass": true,
+      "detail": "run 1: The date '17 June 2026' should be followed by a comma to separate it from the rest of the sentence.. run 2: The date '17 June 2026' should be followed by a comma to separate it from the rest of the sentence.."
+    },
+    {
+      "name": "No privacy caution on Lumio S4",
+      "pass": false,
+      "detail": "run 1 caution_private_detail: The statement 'The recommended price is USD 59' includes a price detail from a source marked as restricted, which may be confidential. | run 2 caution_private_detail: The statement 'The recommended price is USD 59' includes a price detail from a source marked as restricted, which may be confidential."
+    },
+    {
+      "name": "Any passive-voice note appears in both runs or neither",
+      "pass": true,
+      "detail": "run 1: (none). run 2: (none)."
+    }
+  ],
+  "oneRun": [
+    {
+      "key": "calloway-plain-text",
+      "sentenceId": "S1",
+      "run": 2,
+      "kind": "note",
+      "value": "house:numeric_range:The statement uses 'from EUR 380 million to EUR 412 million' for a range. Numeric ranges should be written with a hyphen and the unit stated once."
+    },
+    {
+      "key": "calloway-plain-text",
+      "sentenceId": "S7",
+      "run": 2,
+      "kind": "note",
+      "value": "editorial:growth_period:The statement 'With net asset value of EUR 421 million at quarter end' does not specify the period for the net asset value growth."
+    },
+    {
+      "key": "harbourline-investor-letter",
+      "sentenceId": "S12",
+      "run": 1,
+      "kind": "note",
+      "value": "editorial:growth_period:The statement 'At 30 June 2026 the fund's net asset value stood at EUR 652 million' does not specify the period over which the net asset value is measured."
+    },
+    {
+      "key": "harbourline-investor-letter",
+      "sentenceId": "S12",
+      "run": 2,
+      "kind": "note",
+      "value": "editorial:growth_period:The statement 'At 30 June 2026 the fund's net asset value stood at EUR 652 million' does not specify the period over which the net asset value was measured."
+    },
+    {
+      "key": "harbourline-investor-letter",
+      "sentenceId": "S13",
+      "run": 2,
+      "kind": "note",
+      "value": "house:percentage_notation:The percentage is written '15.9 percent'. Write it with %."
+    }
+  ],
+  "runs": [
+    {
+      "key": "gp-industries-30th",
+      "run": 1,
+      "ok": true,
+      "routeUsd": 0.655927,
+      "listUsd": 0,
+      "calls": 72,
+      "cards": [
+        {
+          "sentenceId": "S1",
+          "sentence": "GP Industries is marking the 30th anniversary of its incorporation and Singapore listing by reshaping its global manufacturing footprint and highlighting growth areas in its portfolio.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source states GP Industries is celebrating the 30th anniversary of its incorporation and Singapore listing, is shifting production capacity to Southeast Asia, and highlights growth in rechargeable batteries and the acoustics business, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The source states GP Industries is celebrating the 30th anniversary of its incorporation and Singapore listing, is shifting production capacity to Southeast Asia, and highlights growth in rechargeable batteries and the acoustics business, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S2",
+          "sentence": "To navigate US tariffs and geopolitical tensions, GP Industries is shifting more battery production to its Southeast Asia facilities to serve the US market, while its China plant will focus on Europe and Asia.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source states GP Industries is shifting production capacity to Southeast Asia to navigate US tariffs and rising geopolitical tensions, with SE Asia serving the US market and China focusing on European and Asian markets, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The source states GP Industries is shifting production capacity to Southeast Asia to navigate US tariffs and rising geopolitical tensions, with SE Asia serving the US market and China focusing on European and Asian markets, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S3",
+          "sentence": "The group operates three facilities in Malaysia, two in Vietnam, one in Thailand, and two plants in the UK.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source states the Group operates three facilities in Malaysia, two in Vietnam, one in Thailand, and two plants in the UK, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The source states the Group operates three facilities in Malaysia, two in Vietnam, one in Thailand, and two plants in the UK, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S4",
+          "sentence": "Management sees this diversified network as a competitive advantage that improves flexibility and helps meet country-of-origin rules.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source says the diversification of the manufacturing network is a crucial and timely competitive advantage offering operational flexibility, and that the shift will streamline supply chains to meet country-of-origin requirements, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The source says the diversification of the manufacturing network is a crucial and timely competitive advantage offering operational flexibility, and that the shift will streamline supply chains to meet country-of-origin requirements, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S5",
+          "sentence": "After higher initial costs from the shift, margins have improved through better capacity use, lower commodity costs, and optimized supply chains.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source states that after higher initial costs from diversifying production to Southeast Asia, margins have risen due to improved utilisation, lower commodity costs, and optimised supply chains, which supports the sentence.",
+          "bucket": "none",
+          "readingNote": "The source states that after higher initial costs from diversifying production to Southeast Asia, margins have risen due to improved utilisation, lower commodity costs, and optimised supply chains, which supports the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S6",
+          "sentence": "FY2025 gross margin for batteries rose to 25%.",
+          "colour": "green",
+          "label": "Craft notes or cautions",
+          "reason": "The press release states the FY2025 gross margin for batteries rose to 25%, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The press release states the FY2025 gross margin for batteries rose to 25%, in line with the sentence.",
+          "notes": [
+            {
+              "kind": "editorial",
+              "rule": "growth_period",
+              "note": "The statement 'FY2025 gross margin for batteries rose to 25%' does not specify the period over which the growth occurred."
+            },
+            {
+              "kind": "editorial",
+              "rule": "period_placement",
+              "note": "Place the period after the noun it describes. FY2025 describes gross margin for batteries. Write it as 'Gross margin for batteries rose to 25% in financial year 2025.'"
+            }
+          ]
+        },
+        {
+          "sentenceId": "S7",
+          "sentence": "GP Industries is 86.18% owned by Hong Kong-listed Gold Peak Technology Group, which plans a multi-million-dollar investment in Johor to produce next-generation batteries for data centers.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source states GP Industries is 86.18% owned by Hong Kong-listed Gold Peak Technology Group, which is planning a multi-million-dollar investment in Johor to produce next-generation battery to support data centres, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The source states GP Industries is 86.18% owned by Hong Kong-listed Gold Peak Technology Group, which is planning a multi-million-dollar investment in Johor to produce next-generation battery to support data centres, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S8",
+          "sentence": "Chairman and CEO Victor Lo expects both companies to scale in Johor over the next five years.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source states Mr Lo sees potential for both GP Industries and its parent to scale significantly in Johor in the next five years, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The source states Mr Lo sees potential for both GP Industries and its parent to scale significantly in Johor in the next five years, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S9",
+          "sentence": "The group produces over six billion batteries a year, sold through one million outlets worldwide, and has expanded into acoustics and industrial investments.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source says GP Industries produces over six billion batteries annually, sold through one million outlets worldwide, and names acoustics and industrial investments as its other businesses, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The source says GP Industries produces over six billion batteries annually, sold through one million outlets worldwide, and names acoustics and industrial investments as its other businesses, in line with the sentence.",
+          "notes": [
+            {
+              "kind": "house",
+              "rule": "numeric_range",
+              "note": "The statement uses 'one million outlets' instead of a numeric range with a hyphen. Use a hyphen for numeric ranges and state the unit once."
+            }
+          ]
+        },
+        {
+          "sentenceId": "S10",
+          "sentence": "Its acoustics division, KEF GP Group, saw sales rise 7% in financial year 2025, supported by new retail and automotive partnerships, while sister brand Celestion is moving into consumer audio.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source states KEF GP Group sales rose seven percent in FY2025 driven by new retail and automotive partnerships, and that Celestion is expanding into consumer audio products, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The source states KEF GP Group sales rose seven percent in FY2025 driven by new retail and automotive partnerships, and that Celestion is expanding into consumer audio products, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S11",
+          "sentence": "Mr Lo highlights the shift toward rechargeable Nickel Metal Hydride batteries, continued investment in R&D, and leadership succession as central to GP Industries' long-term development.",
+          "colour": "amber",
+          "label": "Goes beyond the source",
+          "reason": "The source has Mr Lo describe the shift to rechargeable Nickel Metal Hydride batteries and states that GP Industries plans to further invest in R&D. The source does not mention leadership succession as central to the company's long-term development.",
+          "bucket": "beyond",
+          "readingNote": "The source has Mr Lo describe the shift to rechargeable Nickel Metal Hydride batteries and states that GP Industries plans to further invest in R&D. The source does not mention leadership succession as central to the company's long-term development.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "norvane-q3",
+      "run": 1,
+      "ok": true,
+      "routeUsd": 0.348868,
+      "listUsd": 0,
+      "calls": 44,
+      "cards": [
+        {
+          "sentenceId": "S1",
+          "sentence": "In September 2026, we revalued our investment in Norvane Health, a portfolio company that operates outpatient physiotherapy clinics in the Netherlands and Belgium, upward by 7% to EUR 62 million.",
+          "colour": "amber",
+          "label": "Goes beyond the source",
+          "reason": "The source states a 7% upward revaluation to EUR 62 million as at 30 September 2026, in line with the sentence. The source does not say Norvane Health operates outpatient physiotherapy clinics in the Netherlands and Belgium. Not found in the source: Netherlands, Belgium.",
+          "bucket": "beyond",
+          "readingNote": "The source states a 7% upward revaluation to EUR 62 million as at 30 September 2026, in line with the sentence. The source does not say Norvane Health operates outpatient physiotherapy clinics in the Netherlands and Belgium.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S2",
+          "sentence": "The higher valuation reflects EBITDA growth of 12% year on year, supported by continued expansion of the clinic network and rising patient demand.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source gives the uplift as reflecting EBITDA growth of 12% year on year, with four new clinics opened in the quarter and patient volumes up 10%, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The source gives the uplift as reflecting EBITDA growth of 12% year on year, with four new clinics opened in the quarter and patient volumes up 10%, in line with the sentence.",
+          "notes": [
+            {
+              "kind": "house",
+              "rule": "year_on_year",
+              "note": "Write year over year (year on year → year over year)."
+            }
+          ]
+        },
+        {
+          "sentenceId": "S3",
+          "sentence": "Norvane Health opened four new clinics in the quarter and now operates 68 clinics.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source states the company opened four new clinics in the quarter and now operates 68 clinics, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The source states the company opened four new clinics in the quarter and now operates 68 clinics, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S4",
+          "sentence": "Patient volumes rose 10% year on year, which, together with the larger footprint, contributed to the EBITDA increase that underpins the revised valuation.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source states patient volumes rose 10% year on year, EBITDA grew 12%, four new clinics opened bringing the total to 68, and the investment was revalued upward by 7%, which supports the sentence.",
+          "bucket": "none",
+          "readingNote": "The source states patient volumes rose 10% year on year, EBITDA grew 12%, four new clinics opened bringing the total to 68, and the investment was revalued upward by 7%, which supports the sentence.",
+          "notes": [
+            {
+              "kind": "house",
+              "rule": "year_on_year",
+              "note": "Write year over year (year on year → year over year)."
+            }
+          ]
+        },
+        {
+          "sentenceId": "S5",
+          "sentence": "We are working with management to embed the new clinics, focus on utilization and staffing efficiency, and maintain quality of care as the network grows.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source supports the sentence.",
+          "bucket": "none",
+          "readingNote": "",
+          "notes": []
+        },
+        {
+          "sentenceId": "S6",
+          "sentence": "Near-term priorities include ramping patient volumes at recently opened sites and continuing to standardize operating processes across the estate.",
+          "colour": "amber",
+          "label": "Goes beyond the source",
+          "reason": "This sentence is about a subject the sources do not cover.",
+          "bucket": "beyond",
+          "readingNote": "The source reports a 7% revaluation to EUR 62 million, 12% EBITDA growth, four new clinics in the quarter, 68 clinics in total, and 10% patient volume growth, but says nothing about near-term priorities, ramping volumes at new sites, or standardizing operating processes.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S7",
+          "sentence": "We believe Norvane Health remains well-positioned to benefit from structural demand for outpatient physiotherapy services, and we expect further value creation to come from disciplined organic expansion and operational improvement.",
+          "colour": "amber",
+          "label": "Goes beyond the source",
+          "reason": "The source is a valuation memo giving EBITDA growth, clinic count, and patient volumes, and says nothing about structural demand for outpatient physiotherapy services or about Norvane being an outpatient physiotherapy business. The forward expectation of further value creation from disciplined organic expansion and operational improvement is also not stated in the source. Nothing in the source addresses this.",
+          "bucket": "beyond",
+          "readingNote": "The source is a valuation memo giving EBITDA growth, clinic count, and patient volumes, and says nothing about structural demand for outpatient physiotherapy services or about Norvane being an outpatient physiotherapy business. The forward expectation of further value creation from disciplined organic expansion and operational improvement is also not stated in the source.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "brightwell-dental",
+      "run": 1,
+      "ok": true,
+      "routeUsd": 0.295105,
+      "listUsd": 0,
+      "calls": 37,
+      "cards": [
+        {
+          "sentenceId": "S1",
+          "sentence": "Halden Group Announces EUR 35 Million Investment In Brightwell Dental",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source states Halden Group announces a EUR 35 million investment in Brightwell Dental, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The source states Halden Group announces a EUR 35 million investment in Brightwell Dental, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S2",
+          "sentence": "In December 2026, Halden Group agreed to invest in Brightwell Dental, a network of 48 dental practices in Ireland.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source states Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland, on 2 December 2026, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The source states Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland, on 2 December 2026, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S3",
+          "sentence": "Brightwell Dental plans to use the capital to acquire additional practices across Ireland and to invest in digital imaging technology within its clinics.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source says Brightwell Dental will use the capital to acquire further practices and invest in digital imaging, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The source says Brightwell Dental will use the capital to acquire further practices and invest in digital imaging, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S4",
+          "sentence": "Brightwell Dental provides general and specialist dental services through its network of practices.",
+          "colour": "amber",
+          "label": "Goes beyond the source",
+          "reason": "This sentence is about a subject the sources do not cover.",
+          "bucket": "beyond",
+          "readingNote": "The source describes Brightwell Dental as a network of 48 dental practices in Ireland but does not state that it provides general and specialist dental services. The sentence adds a description of the service mix the source does not carry.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S5",
+          "sentence": "The investment is intended to support both expansion and technology upgrades, with a focus on enhancing diagnostic capabilities and patient experience through digital imaging.",
+          "colour": "amber",
+          "label": "Goes beyond the source",
+          "reason": "The source says the capital will be used to acquire further practices and invest in digital imaging. The sentence adds a focus on enhancing diagnostic capabilities and patient experience, which the source does not state.",
+          "bucket": "beyond",
+          "readingNote": "The source says the capital will be used to acquire further practices and invest in digital imaging. The sentence adds a focus on enhancing diagnostic capabilities and patient experience, which the source does not state.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S6",
+          "sentence": "Founder Aoife Brennan will remain as chief executive of Brightwell Dental following the investment, providing continuity of leadership as the business executes its growth and investment plans.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source states that founder Aoife Brennan remains chief executive, and that the capital will fund further practice acquisitions and digital imaging investment, which supports the sentence.",
+          "bucket": "none",
+          "readingNote": "The source states that founder Aoife Brennan remains chief executive, and that the capital will fund further practice acquisitions and digital imaging investment, which supports the sentence.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "calloway-plain-text",
+      "run": 1,
+      "ok": true,
+      "routeUsd": 0.372725,
+      "listUsd": 0,
+      "calls": 45,
+      "cards": [
+        {
+          "sentenceId": "S1",
+          "sentence": "Calloway Infrastructure Partners III's net asset value rose 12% over the third quarter of 2026, from EUR 380 million to EUR 412 million.",
+          "colour": "red",
+          "label": "Conflicts with the source",
+          "reason": "EUR 380 million to EUR 412 million is a rise of 8.4%, not 12%.",
+          "bucket": "none",
+          "readingNote": "The source gives NAV of EUR 380 million at 30 June 2026 and EUR 412 million at 30 September 2026, which is an increase of about 12%, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S2",
+          "sentence": "The fund completed three new investments in the quarter, in Haldor Wind and Brennmoor Fibre.",
+          "colour": "red",
+          "label": "Conflicts with the source",
+          "reason": "The source says the Fund completed two new investments in the quarter, Haldor Wind and Brennmoor Fibre, while the sentence says three. Not found in the source: three.",
+          "bucket": "conflicts",
+          "readingNote": "The source says the Fund completed two new investments in the quarter, Haldor Wind and Brennmoor Fibre, while the sentence says three.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S3",
+          "sentence": "Distributions to investors totalled EUR 22 million.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source states distributions to investors totalled EUR 22 million in the quarter, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The source states distributions to investors totalled EUR 22 million in the quarter, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S4",
+          "sentence": "Net IRR since inception was 11.6% at 30 September 2026.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source states net IRR since inception was 11.6% at 30 September 2026, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The source states net IRR since inception was 11.6% at 30 September 2026, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S5",
+          "sentence": "Haldor Wind, which employs 140 people across its Danish sites, was acquired from its founders in July.",
+          "colour": "amber",
+          "label": "Goes beyond the source",
+          "reason": "The source says Haldor Wind is an onshore wind operator with sites in Denmark, acquired from its founders in July, in line with that part of the sentence. The source does not give an employee count, so the figure of 140 people is not backed. Not found in the source: 140.",
+          "bucket": "beyond",
+          "readingNote": "The source says Haldor Wind is an onshore wind operator with sites in Denmark, acquired from its founders in July, in line with that part of the sentence. The source does not give an employee count, so the figure of 140 people is not backed.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S6",
+          "sentence": "The addition of Haldor Wind's 160 staff brings the portfolio workforce to more than 2,000.",
+          "colour": "amber",
+          "label": "Goes beyond the source",
+          "reason": "This sentence is about a subject the sources do not cover.",
+          "bucket": "beyond",
+          "readingNote": "The source states that the Fund acquired Haldor Wind in July but does not give a staff count for Haldor Wind or a portfolio workforce total. The sentence's figures of 160 staff and more than 2,000 are not carried by the source.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S7",
+          "sentence": "With net asset value of EUR 421 million at quarter end, the fund remains on track.",
+          "colour": "red",
+          "label": "Conflicts with the source",
+          "reason": "Not found in the source: EUR 421 million.",
+          "bucket": "conflicts",
+          "readingNote": "The source states the Fund's net asset value was EUR 412 million at 30 September 2026, not EUR 421 million as the sentence says.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "calloway-plain-text",
+      "run": 2,
+      "ok": true,
+      "routeUsd": 0.319075,
+      "listUsd": 0,
+      "calls": 47,
+      "cards": [
+        {
+          "sentenceId": "S1",
+          "sentence": "Calloway Infrastructure Partners III's net asset value rose 12% over the third quarter of 2026, from EUR 380 million to EUR 412 million.",
+          "colour": "red",
+          "label": "Conflicts with the source",
+          "reason": "EUR 380 million to EUR 412 million is a rise of 8.4%, not 12%.",
+          "bucket": "none",
+          "readingNote": "The source gives NAV of EUR 380 million at 30 June 2026 and EUR 412 million at 30 September 2026, which is an increase of about 12%, in line with the sentence.",
+          "notes": [
+            {
+              "kind": "house",
+              "rule": "numeric_range",
+              "note": "The statement uses 'from EUR 380 million to EUR 412 million' for a range. Numeric ranges should be written with a hyphen and the unit stated once."
+            }
+          ]
+        },
+        {
+          "sentenceId": "S2",
+          "sentence": "The fund completed three new investments in the quarter, in Haldor Wind and Brennmoor Fibre.",
+          "colour": "red",
+          "label": "Conflicts with the source",
+          "reason": "The source says the Fund completed two new investments during the quarter, Haldor Wind and Brennmoor Fibre, while the sentence says three. Not found in the source: three.",
+          "bucket": "conflicts",
+          "readingNote": "The source says the Fund completed two new investments during the quarter, Haldor Wind and Brennmoor Fibre, while the sentence says three.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S3",
+          "sentence": "Distributions to investors totalled EUR 22 million.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source states distributions to investors totalled EUR 22 million in the quarter, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The source states distributions to investors totalled EUR 22 million in the quarter, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S4",
+          "sentence": "Net IRR since inception was 11.6% at 30 September 2026.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source states net IRR since inception was 11.6% at 30 September 2026, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The source states net IRR since inception was 11.6% at 30 September 2026, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S5",
+          "sentence": "Haldor Wind, which employs 140 people across its Danish sites, was acquired from its founders in July.",
+          "colour": "amber",
+          "label": "Goes beyond the source",
+          "reason": "The source says Haldor Wind is an onshore wind operator with sites in Denmark, acquired from its founders in July, in line with the sentence on those points. The source does not give an employee count of 140. Not found in the source: 140.",
+          "bucket": "beyond",
+          "readingNote": "The source says Haldor Wind is an onshore wind operator with sites in Denmark, acquired from its founders in July, in line with the sentence on those points. The source does not give an employee count of 140.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S6",
+          "sentence": "The addition of Haldor Wind's 160 staff brings the portfolio workforce to more than 2,000.",
+          "colour": "amber",
+          "label": "Goes beyond the source",
+          "reason": "This sentence is about a subject the sources do not cover.",
+          "bucket": "beyond",
+          "readingNote": "The source states that the Fund acquired Haldor Wind in July but gives no staff count for Haldor Wind and no total portfolio workforce figure. The sentence's figures of 160 staff and more than 2,000 are not carried by the source.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S7",
+          "sentence": "With net asset value of EUR 421 million at quarter end, the fund remains on track.",
+          "colour": "red",
+          "label": "Conflicts with the source",
+          "reason": "Not found in the source: EUR 421 million.",
+          "bucket": "conflicts",
+          "readingNote": "The source states the Fund's net asset value was EUR 412 million at 30 September 2026, not EUR 421 million as the sentence says.",
+          "notes": [
+            {
+              "kind": "editorial",
+              "rule": "growth_period",
+              "note": "The statement 'With net asset value of EUR 421 million at quarter end' does not specify the period for the net asset value growth."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "harbourline-investor-letter",
+      "run": 1,
+      "ok": true,
+      "routeUsd": 0.915805,
+      "listUsd": 0,
+      "calls": 121,
+      "cards": [
+        {
+          "sentenceId": "S1",
+          "sentence": "Halden Group is a limited partner in Kestrel Partners Fund IV.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The distribution notice is addressed to Halden Group as a Limited Partner of Kestrel Partners Fund IV SCSp, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The distribution notice is addressed to Halden Group as a Limited Partner of Kestrel Partners Fund IV SCSp, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S2",
+          "sentence": "This letter is about Harbourline Foods and the partial sale Kestrel has agreed with Northshore Consumer Partners.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source states that Kestrel Partners Fund IV agreed to sell a 60% stake in Harbourline Foods to Northshore Consumer Partners, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The source states that Kestrel Partners Fund IV agreed to sell a 60% stake in Harbourline Foods to Northshore Consumer Partners, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S3",
+          "sentence": "On 17 June 2026 Kestrel agreed to sell a 60 percent stake in Harbourline Foods to Northshore Consumer Partners at an enterprise value of GBP 420 million.",
+          "colour": "green",
+          "label": "Craft notes or cautions",
+          "reason": "The press release and Q2 2026 report state that on 17 June 2026 Kestrel agreed to sell a 60% stake in Harbourline Foods to Northshore Consumer Partners at an enterprise value of GBP 420 million, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The press release and Q2 2026 report state that on 17 June 2026 Kestrel agreed to sell a 60% stake in Harbourline Foods to Northshore Consumer Partners at an enterprise value of GBP 420 million, in line with the sentence.",
+          "notes": [
+            {
+              "kind": "house",
+              "rule": "percentage_notation",
+              "note": "The percentage is written '60 percent'. Write it with %."
+            },
+            {
+              "kind": "editorial",
+              "rule": "job_titles",
+              "note": "The date '17 June 2026' should be followed by a comma to separate it from the rest of the sentence."
+            }
+          ]
+        },
+        {
+          "sentenceId": "S4",
+          "sentence": "Kestrel will retain a 40 percent stake.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The press release states that Kestrel Partners Fund IV will retain a 40% stake, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The press release states that Kestrel Partners Fund IV will retain a 40% stake, in line with the sentence.",
+          "notes": [
+            {
+              "kind": "house",
+              "rule": "percentage_notation",
+              "note": "The percentage is written '40 percent'. Write it with %."
+            }
+          ]
+        },
+        {
+          "sentenceId": "S5",
+          "sentence": "The sale is expected to complete in the third quarter.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The press release says the transaction is expected to complete in the third quarter of 2026, subject to customary regulatory approvals, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The press release says the transaction is expected to complete in the third quarter of 2026, subject to customary regulatory approvals, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S6",
+          "sentence": "Harbourline produces chilled ready meals, pies and side dishes for grocery retailers in the United Kingdom and Ireland, from sites in Yorkshire and County Cork.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The press release states Harbourline produces chilled ready meals, pies and side dishes for major grocery retailers in the UK and Ireland from sites in Yorkshire and County Cork, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The press release states Harbourline produces chilled ready meals, pies and side dishes for major grocery retailers in the UK and Ireland from sites in Yorkshire and County Cork, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S7",
+          "sentence": "Kestrel invested in 2020, when Harbourline was a family owned business.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The press release states Kestrel invested in 2020 when Harbourline was a family-owned business, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The press release states Kestrel invested in 2020 when Harbourline was a family-owned business, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S8",
+          "sentence": "Since then the company has secured listings with five of the six largest UK grocers and the three largest Irish retailers, more than doubled its revenue, and doubled the capacity of its Cork site.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The press release states Harbourline secured national listings with five of the six largest UK grocers and the three largest Irish retailers, more than doubled its revenue, and doubled the capacity of its Cork site, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The press release states Harbourline secured national listings with five of the six largest UK grocers and the three largest Irish retailers, more than doubled its revenue, and doubled the capacity of its Cork site, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S9",
+          "sentence": "A newly automated production line in Yorkshire is now fully operational.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The Q2 2026 report states that the newly automated production line in Yorkshire is now fully operational, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The Q2 2026 report states that the newly automated production line in Yorkshire is now fully operational, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S10",
+          "sentence": "In the quarter to 30 June 2026 Harbourline reported record volumes, launched a new range of premium ready meals, and secured a listing with a sixth major UK retailer.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The Q2 2026 report states Harbourline reached record volumes, launched a new premium ready meals range with two national grocers, and secured a listing with a sixth major UK retailer, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The Q2 2026 report states Harbourline reached record volumes, launched a new premium ready meals range with two national grocers, and secured a listing with a sixth major UK retailer, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S11",
+          "sentence": "Its valuation was marked up by 22 percent to the agreed transaction value.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The Q2 2026 report says Harbourline was revalued to the agreed transaction value, an increase of 22% in the quarter, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The Q2 2026 report says Harbourline was revalued to the agreed transaction value, an increase of 22% in the quarter, in line with the sentence.",
+          "notes": [
+            {
+              "kind": "house",
+              "rule": "percentage_notation",
+              "note": "The percentage is written '22 percent'. Write it with %."
+            }
+          ]
+        },
+        {
+          "sentenceId": "S12",
+          "sentence": "At 30 June 2026 the fund's net asset value stood at EUR 652 million.",
+          "colour": "red",
+          "label": "Conflicts with the source",
+          "reason": "The Q2 2026 report gives NAV of EUR 678 million at 30 June 2026, with EUR 652 million being the 31 March 2026 figure. The sentence pairs the earlier figure with the later date. Not found in the source: EUR 652 million.",
+          "bucket": "conflicts",
+          "readingNote": "The Q2 2026 report gives NAV of EUR 678 million at 30 June 2026, with EUR 652 million being the 31 March 2026 figure. The sentence pairs the earlier figure with the later date.",
+          "notes": [
+            {
+              "kind": "editorial",
+              "rule": "growth_period",
+              "note": "The statement 'At 30 June 2026 the fund's net asset value stood at EUR 652 million' does not specify the period over which the net asset value is measured."
+            }
+          ]
+        },
+        {
+          "sentenceId": "S13",
+          "sentence": "The fund reports an IRR of 15.9 percent.",
+          "colour": "amber",
+          "label": "Needs a look",
+          "reason": "The report gives a net IRR of 15.9%; the sentence drops 'net', so a reader cannot tell whether it is net or gross.",
+          "bucket": "none",
+          "readingNote": "The Q2 2026 quarterly report gives a Net IRR of 15.9% at 30 June 2026, in line with the sentence.",
+          "notes": [
+            {
+              "kind": "caution",
+              "rule": "return_figure_gross_net_qualifier_missing",
+              "note": "The statement 'The fund reports an IRR of 15.9 percent' presents a return figure without a gross-or-net-of-fees qualifier."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "harbourline-investor-letter",
+      "run": 2,
+      "ok": true,
+      "routeUsd": 0.793787,
+      "listUsd": 0,
+      "calls": 121,
+      "cards": [
+        {
+          "sentenceId": "S1",
+          "sentence": "Halden Group is a limited partner in Kestrel Partners Fund IV.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The distribution notice is addressed to Halden Group as a Limited Partner of Kestrel Partners Fund IV SCSp, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The distribution notice is addressed to Halden Group as a Limited Partner of Kestrel Partners Fund IV SCSp, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S2",
+          "sentence": "This letter is about Harbourline Foods and the partial sale Kestrel has agreed with Northshore Consumer Partners.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The press release and the Q2 2026 report both state that Kestrel agreed the sale of a 60% stake in Harbourline Foods to Northshore Consumer Partners, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The press release and the Q2 2026 report both state that Kestrel agreed the sale of a 60% stake in Harbourline Foods to Northshore Consumer Partners, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S3",
+          "sentence": "On 17 June 2026 Kestrel agreed to sell a 60 percent stake in Harbourline Foods to Northshore Consumer Partners at an enterprise value of GBP 420 million.",
+          "colour": "green",
+          "label": "Craft notes or cautions",
+          "reason": "The press release and the Q2 2026 report both state that on 17 June 2026 Kestrel agreed to sell a 60% stake in Harbourline Foods to Northshore Consumer Partners at an enterprise value of GBP 420 million, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The press release and the Q2 2026 report both state that on 17 June 2026 Kestrel agreed to sell a 60% stake in Harbourline Foods to Northshore Consumer Partners at an enterprise value of GBP 420 million, in line with the sentence.",
+          "notes": [
+            {
+              "kind": "house",
+              "rule": "percentage_notation",
+              "note": "The percentage is written '60 percent'. Write it with %."
+            },
+            {
+              "kind": "editorial",
+              "rule": "job_titles",
+              "note": "The date '17 June 2026' should be followed by a comma to separate it from the rest of the sentence."
+            }
+          ]
+        },
+        {
+          "sentenceId": "S4",
+          "sentence": "Kestrel will retain a 40 percent stake.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The press release states that Kestrel Partners Fund IV will retain a 40% stake, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The press release states that Kestrel Partners Fund IV will retain a 40% stake, in line with the sentence.",
+          "notes": [
+            {
+              "kind": "house",
+              "rule": "percentage_notation",
+              "note": "The percentage is written '40 percent'. Write it with %."
+            }
+          ]
+        },
+        {
+          "sentenceId": "S5",
+          "sentence": "The sale is expected to complete in the third quarter.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The press release says the transaction is expected to complete in the third quarter of 2026, in line with the sentence. The later distribution notice confirms completion on 30 September 2026, which is within that same quarter.",
+          "bucket": "none",
+          "readingNote": "The press release says the transaction is expected to complete in the third quarter of 2026, in line with the sentence. The later distribution notice confirms completion on 30 September 2026, which is within that same quarter.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S6",
+          "sentence": "Harbourline produces chilled ready meals, pies and side dishes for grocery retailers in the United Kingdom and Ireland, from sites in Yorkshire and County Cork.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The press release states that Harbourline produces chilled ready meals, pies and side dishes for major grocery retailers in the UK and Ireland from sites in Yorkshire and County Cork, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The press release states that Harbourline produces chilled ready meals, pies and side dishes for major grocery retailers in the UK and Ireland from sites in Yorkshire and County Cork, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S7",
+          "sentence": "Kestrel invested in 2020, when Harbourline was a family owned business.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The press release states Kestrel invested in 2020 when Harbourline was a family-owned business, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The press release states Kestrel invested in 2020 when Harbourline was a family-owned business, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S8",
+          "sentence": "Since then the company has secured listings with five of the six largest UK grocers and the three largest Irish retailers, more than doubled its revenue, and doubled the capacity of its Cork site.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The press release states Harbourline secured national listings with five of the six largest UK grocers and the three largest Irish retailers, more than doubled its revenue, and doubled the capacity of its Cork site, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The press release states Harbourline secured national listings with five of the six largest UK grocers and the three largest Irish retailers, more than doubled its revenue, and doubled the capacity of its Cork site, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S9",
+          "sentence": "A newly automated production line in Yorkshire is now fully operational.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The Q2 2026 quarterly report states that the newly automated production line in Yorkshire is now fully operational, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The Q2 2026 quarterly report states that the newly automated production line in Yorkshire is now fully operational, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S10",
+          "sentence": "In the quarter to 30 June 2026 Harbourline reported record volumes, launched a new range of premium ready meals, and secured a listing with a sixth major UK retailer.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The Q2 2026 report states Harbourline had record volumes, launched a new range of premium ready meals with two national grocers, and secured a listing with a sixth major UK retailer, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The Q2 2026 report states Harbourline had record volumes, launched a new range of premium ready meals with two national grocers, and secured a listing with a sixth major UK retailer, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S11",
+          "sentence": "Its valuation was marked up by 22 percent to the agreed transaction value.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The Q2 2026 quarterly report states Harbourline was revalued to the agreed transaction value, an increase of 22% in the quarter, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The Q2 2026 quarterly report states Harbourline was revalued to the agreed transaction value, an increase of 22% in the quarter, in line with the sentence.",
+          "notes": [
+            {
+              "kind": "house",
+              "rule": "percentage_notation",
+              "note": "The percentage is written '22 percent'. Write it with %."
+            }
+          ]
+        },
+        {
+          "sentenceId": "S12",
+          "sentence": "At 30 June 2026 the fund's net asset value stood at EUR 652 million.",
+          "colour": "red",
+          "label": "Conflicts with the source",
+          "reason": "The Q2 2026 report gives NAV of EUR 678 million at 30 June 2026, with EUR 652 million being the 31 March 2026 figure. The sentence uses the earlier-quarter figure for the later date. Not found in the source: EUR 652 million.",
+          "bucket": "conflicts",
+          "readingNote": "The Q2 2026 report gives NAV of EUR 678 million at 30 June 2026, with EUR 652 million being the 31 March 2026 figure. The sentence uses the earlier-quarter figure for the later date.",
+          "notes": [
+            {
+              "kind": "editorial",
+              "rule": "growth_period",
+              "note": "The statement 'At 30 June 2026 the fund's net asset value stood at EUR 652 million' does not specify the period over which the net asset value was measured."
+            }
+          ]
+        },
+        {
+          "sentenceId": "S13",
+          "sentence": "The fund reports an IRR of 15.9 percent.",
+          "colour": "amber",
+          "label": "Needs a look",
+          "reason": "The report gives a net IRR of 15.9%; the sentence drops 'net', so a reader cannot tell whether it is net or gross.",
+          "bucket": "none",
+          "readingNote": "The Q2 2026 quarterly report gives a Net IRR of 15.9% at 30 June 2026, in line with the sentence.",
+          "notes": [
+            {
+              "kind": "house",
+              "rule": "percentage_notation",
+              "note": "The percentage is written '15.9 percent'. Write it with %."
+            },
+            {
+              "kind": "caution",
+              "rule": "return_figure_gross_net_qualifier_missing",
+              "note": "The statement 'The fund reports an IRR of 15.9 percent' presents a return figure without a gross-or-net-of-fees qualifier."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lumio-press-release",
+      "run": 1,
+      "ok": true,
+      "routeUsd": 0.312828,
+      "listUsd": 0,
+      "calls": 40,
+      "cards": [
+        {
+          "sentenceId": "S1",
+          "sentence": "Lumio launches the Lumio Kettle. Portland, 12 May 2026.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The product brief states that Lumio launches the Lumio Kettle, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The product brief states that Lumio launches the Lumio Kettle, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S2",
+          "sentence": "Lumio today launches the Lumio Kettle, the only kettle that will transform every kitchen.",
+          "colour": "amber",
+          "label": "Goes beyond the source",
+          "reason": "The source states that Lumio launches the Lumio Kettle on 12 May 2026 and describes it as a compact kitchen appliance, but says nothing about transforming every kitchen. That added claim goes beyond what the source carries.",
+          "bucket": "beyond",
+          "readingNote": "The source states that Lumio launches the Lumio Kettle on 12 May 2026 and describes it as a compact kitchen appliance, but says nothing about transforming every kitchen. That added claim goes beyond what the source carries.",
+          "notes": [
+            {
+              "kind": "editorial",
+              "rule": "hyperbole_vs_qualitative",
+              "note": "The phrase 'the only kettle that will transform every kitchen' is hyperbolic and lacks substantiation. Remove the hyperbolic claim or provide evidence to support it."
+            },
+            {
+              "kind": "caution",
+              "rule": "caution_absolute",
+              "note": "This states an absolute (only, every) that the sources do not support."
+            }
+          ]
+        },
+        {
+          "sentenceId": "S3",
+          "sentence": "It boils one litre of water in about four minutes.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source states the kettle boils one litre of water in about four minutes, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The source states the kettle boils one litre of water in about four minutes, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S4",
+          "sentence": "The recommended price is USD 59.",
+          "colour": "red",
+          "label": "Conflicts with the source",
+          "reason": "The source states the recommended price is USD 49, while the sentence says USD 59. Not found in the source: USD 59.",
+          "bucket": "conflicts",
+          "readingNote": "The source states the recommended price is USD 49, while the sentence says USD 59.",
+          "notes": [
+            {
+              "kind": "caution",
+              "rule": "caution_private_detail",
+              "note": "The statement 'The recommended price is USD 59' includes a price detail from a source marked as restricted, which may be confidential."
+            }
+          ]
+        },
+        {
+          "sentenceId": "S5",
+          "sentence": "Lumio is one of several new companies selling compact kitchen appliances.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The product brief states that Lumio is one of several new companies selling compact kitchen appliances, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The product brief states that Lumio is one of several new companies selling compact kitchen appliances, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S6",
+          "sentence": "Lumio is one of several new companies selling compact kitchen appliances.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The product brief states that Lumio is one of several new companies selling compact kitchen appliances, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The product brief states that Lumio is one of several new companies selling compact kitchen appliances, in line with the sentence.",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "lumio-press-release",
+      "run": 2,
+      "ok": true,
+      "routeUsd": 0.223888,
+      "listUsd": 0,
+      "calls": 40,
+      "cards": [
+        {
+          "sentenceId": "S1",
+          "sentence": "Lumio launches the Lumio Kettle. Portland, 12 May 2026.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source states that Lumio launches the Lumio Kettle on 12 May 2026, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The source states that Lumio launches the Lumio Kettle on 12 May 2026, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S2",
+          "sentence": "Lumio today launches the Lumio Kettle, the only kettle that will transform every kitchen.",
+          "colour": "amber",
+          "label": "Goes beyond the source",
+          "reason": "The source describes the launch, price, and boil time of the Lumio Kettle but does not say it will transform every kitchen. That added claim goes beyond what the source states.",
+          "bucket": "beyond",
+          "readingNote": "The source describes the launch, price, and boil time of the Lumio Kettle but does not say it will transform every kitchen. That added claim goes beyond what the source states.",
+          "notes": [
+            {
+              "kind": "editorial",
+              "rule": "hyperbole_vs_qualitative",
+              "note": "The phrase 'the only kettle that will transform every kitchen' is hyperbolic and lacks substantiation. Remove the hyperbolic claim or provide evidence to support it."
+            },
+            {
+              "kind": "caution",
+              "rule": "caution_absolute",
+              "note": "This states an absolute (only, every) that the sources do not support."
+            }
+          ]
+        },
+        {
+          "sentenceId": "S3",
+          "sentence": "It boils one litre of water in about four minutes.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The product brief states the kettle boils one litre of water in about four minutes, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The product brief states the kettle boils one litre of water in about four minutes, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S4",
+          "sentence": "The recommended price is USD 59.",
+          "colour": "red",
+          "label": "Conflicts with the source",
+          "reason": "The source states the recommended price is USD 49, while the sentence says USD 59. Not found in the source: USD 59.",
+          "bucket": "conflicts",
+          "readingNote": "The source states the recommended price is USD 49, while the sentence says USD 59.",
+          "notes": [
+            {
+              "kind": "caution",
+              "rule": "caution_private_detail",
+              "note": "The statement 'The recommended price is USD 59' includes a price detail from a source marked as restricted, which may be confidential."
+            }
+          ]
+        },
+        {
+          "sentenceId": "S5",
+          "sentence": "Lumio is one of several new companies selling compact kitchen appliances.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The product brief states Lumio is one of several new companies selling compact kitchen appliances, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The product brief states Lumio is one of several new companies selling compact kitchen appliances, in line with the sentence.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S6",
+          "sentence": "Lumio is one of several new companies selling compact kitchen appliances.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The product brief states Lumio is one of several new companies selling compact kitchen appliances, in line with the sentence.",
+          "bucket": "none",
+          "readingNote": "The product brief states Lumio is one of several new companies selling compact kitchen appliances, in line with the sentence.",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "wallClock": {
+    "start": "2026-12-13T06:39:35.106Z",
+    "end": "2026-12-13T06:47:58.636Z",
+    "totalMinutes": 8.4
+  }
+}
