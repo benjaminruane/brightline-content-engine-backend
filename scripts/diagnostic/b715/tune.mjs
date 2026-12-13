@@ -473,7 +473,8 @@ async function main() {
   });
   setSessionReaderForTests(() => ({ accountId: account.id, email: account.email, name: account.name }));
   setClerkProfileReaderForTests(() => ({ email: account.email, name: account.name }));
-  armSpendCap(money(CAP_USD - already));
+  const remaining = money(CAP_USD - already);
+  armSpendCap(remaining);
 
   const runs = [];
   const skipped = [];
