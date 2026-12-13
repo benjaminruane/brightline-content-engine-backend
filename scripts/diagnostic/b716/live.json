@@ -1,0 +1,554 @@
+{
+  "started": "2026-12-13T11:53:29.244Z",
+  "sharedCapUsd": 6,
+  "spentBeforeUsd": 0.794069,
+  "estimate": {
+    "harbourlineTwo": 2,
+    "gp": 0.72,
+    "calloway": 0.45
+  },
+  "expectedCommit": "f974b94d9a6215ed24c9a568ae2f78ac872fc709",
+  "healthCommit": "f974b94",
+  "routeUsd": 2.734513,
+  "listUsd": 4.940242,
+  "perText": [
+    {
+      "key": "harbourline-investor-letter",
+      "routeUsd": 1.693322,
+      "listUsd": 3.188002,
+      "calls": 238
+    },
+    {
+      "key": "gp-industries-30th",
+      "routeUsd": 0.649566,
+      "listUsd": 1.053435,
+      "calls": 74
+    },
+    {
+      "key": "calloway-consistency",
+      "routeUsd": 0.391625,
+      "listUsd": 0.698805,
+      "calls": 54
+    }
+  ],
+  "checks": [
+    {
+      "name": "Harbourline has no comma note after 17 June 2026",
+      "pass": true,
+      "detail": "run 1 S3: (none) | run 2 S3: (none)"
+    },
+    {
+      "name": "Harbourline percentage-notation note on S13 is the same on both runs",
+      "pass": true,
+      "detail": "run 1 S13 \"The fund reports an IRR of 15.9 percent.\": The percentage is written '15.9 percent'. Write it with %. | run 2 S13 \"The fund reports an IRR of 15.9 percent.\": The percentage is written '15.9 percent'. Write it with %."
+    },
+    {
+      "name": "GP S8 goes beyond on firmness",
+      "pass": true,
+      "detail": "S8 bucket beyond label Goes beyond the source. Expects card S8 bucket beyond. Chairman and CEO Victor Lo expects both companies to scale in Johor over the next five years."
+    },
+    {
+      "name": "Calloway consistency pairs match the three expected pairs",
+      "pass": true,
+      "detail": "themes 12-vs-8.4, haldor-name, 412-vs-421. missing none. extra none. names Headline / S2"
+    },
+    {
+      "name": "Calloway numbering: cards S1 to Sn, headline named Headline",
+      "pass": true,
+      "detail": "cards 8. headline Headline. bad names none"
+    }
+  ],
+  "oneRunOnly": [],
+  "harbourline": [
+    {
+      "run": 1,
+      "ok": true,
+      "routeUsd": 0.907197,
+      "listUsd": 1.600351,
+      "calls": 120,
+      "wallMs": 73846,
+      "inputTokens": 453522,
+      "outputTokens": 13147,
+      "cachedInputTokens": 333284,
+      "cards": [
+        {
+          "sentenceId": "S1",
+          "label": "Nothing raised",
+          "colour": "green",
+          "sentence": "Halden Group is a limited partner in Kestrel Partners Fund IV.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S2",
+          "label": "Nothing raised",
+          "colour": "green",
+          "sentence": "This letter is about Harbourline Foods and the partial sale Kestrel has agreed with Northshore Consumer Partners.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S3",
+          "label": "Nothing raised",
+          "colour": "green",
+          "sentence": "On 17 June 2026 Kestrel agreed to sell a 60 percent stake in Harbourline Foods to Northshore Consumer Partners at an enterprise value of GBP 420 million.",
+          "notes": [
+            {
+              "kind": "house",
+              "rule": "percentage_notation",
+              "note": "The percentage is written '60 percent'. Write it with %."
+            }
+          ]
+        },
+        {
+          "sentenceId": "S4",
+          "label": "Nothing raised",
+          "colour": "green",
+          "sentence": "Kestrel will retain a 40 percent stake.",
+          "notes": [
+            {
+              "kind": "house",
+              "rule": "percentage_notation",
+              "note": "The percentage is written '40 percent'. Write it with %."
+            }
+          ]
+        },
+        {
+          "sentenceId": "S5",
+          "label": "Nothing raised",
+          "colour": "green",
+          "sentence": "The sale is expected to complete in the third quarter.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S6",
+          "label": "Nothing raised",
+          "colour": "green",
+          "sentence": "Harbourline produces chilled ready meals, pies and side dishes for grocery retailers in the United Kingdom and Ireland, from sites in Yorkshire and County Cork.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S7",
+          "label": "Nothing raised",
+          "colour": "green",
+          "sentence": "Kestrel invested in 2020, when Harbourline was a family owned business.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S8",
+          "label": "Nothing raised",
+          "colour": "green",
+          "sentence": "Since then the company has secured listings with five of the six largest UK grocers and the three largest Irish retailers, more than doubled its revenue, and doubled the capacity of its Cork site.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S9",
+          "label": "Nothing raised",
+          "colour": "green",
+          "sentence": "A newly automated production line in Yorkshire is now fully operational.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S10",
+          "label": "Nothing raised",
+          "colour": "green",
+          "sentence": "In the quarter to 30 June 2026 Harbourline reported record volumes, launched a new range of premium ready meals, and secured a listing with a sixth major UK retailer.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S11",
+          "label": "Nothing raised",
+          "colour": "green",
+          "sentence": "Its valuation was marked up by 22 percent to the agreed transaction value.",
+          "notes": [
+            {
+              "kind": "house",
+              "rule": "percentage_notation",
+              "note": "The percentage is written '22 percent'. Write it with %."
+            }
+          ]
+        },
+        {
+          "sentenceId": "S12",
+          "label": "Conflicts with the source",
+          "colour": "red",
+          "sentence": "At 30 June 2026 the fund's net asset value stood at EUR 652 million.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S13",
+          "label": "Needs a look",
+          "colour": "amber",
+          "sentence": "The fund reports an IRR of 15.9 percent.",
+          "notes": [
+            {
+              "kind": "house",
+              "rule": "percentage_notation",
+              "note": "The percentage is written '15.9 percent'. Write it with %."
+            },
+            {
+              "kind": "caution",
+              "rule": "return_figure_gross_net_qualifier_missing",
+              "note": "The statement 'The fund reports an IRR of 15.9 percent' presents a return figure without a gross-or-net-of-fees qualifier."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "ok": true,
+      "routeUsd": 0.786125,
+      "listUsd": 1.587651,
+      "calls": 118,
+      "wallMs": 70623,
+      "inputTokens": 448265,
+      "outputTokens": 13058,
+      "cachedInputTokens": 392588,
+      "cards": [
+        {
+          "sentenceId": "S1",
+          "label": "Nothing raised",
+          "colour": "green",
+          "sentence": "Halden Group is a limited partner in Kestrel Partners Fund IV.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S2",
+          "label": "Nothing raised",
+          "colour": "green",
+          "sentence": "This letter is about Harbourline Foods and the partial sale Kestrel has agreed with Northshore Consumer Partners.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S3",
+          "label": "Nothing raised",
+          "colour": "green",
+          "sentence": "On 17 June 2026 Kestrel agreed to sell a 60 percent stake in Harbourline Foods to Northshore Consumer Partners at an enterprise value of GBP 420 million.",
+          "notes": [
+            {
+              "kind": "house",
+              "rule": "percentage_notation",
+              "note": "The percentage is written '60 percent'. Write it with %."
+            }
+          ]
+        },
+        {
+          "sentenceId": "S4",
+          "label": "Nothing raised",
+          "colour": "green",
+          "sentence": "Kestrel will retain a 40 percent stake.",
+          "notes": [
+            {
+              "kind": "house",
+              "rule": "percentage_notation",
+              "note": "The percentage is written '40 percent'. Write it with %."
+            }
+          ]
+        },
+        {
+          "sentenceId": "S5",
+          "label": "Nothing raised",
+          "colour": "green",
+          "sentence": "The sale is expected to complete in the third quarter.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S6",
+          "label": "Nothing raised",
+          "colour": "green",
+          "sentence": "Harbourline produces chilled ready meals, pies and side dishes for grocery retailers in the United Kingdom and Ireland, from sites in Yorkshire and County Cork.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S7",
+          "label": "Nothing raised",
+          "colour": "green",
+          "sentence": "Kestrel invested in 2020, when Harbourline was a family owned business.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S8",
+          "label": "Nothing raised",
+          "colour": "green",
+          "sentence": "Since then the company has secured listings with five of the six largest UK grocers and the three largest Irish retailers, more than doubled its revenue, and doubled the capacity of its Cork site.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S9",
+          "label": "Nothing raised",
+          "colour": "green",
+          "sentence": "A newly automated production line in Yorkshire is now fully operational.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S10",
+          "label": "Nothing raised",
+          "colour": "green",
+          "sentence": "In the quarter to 30 June 2026 Harbourline reported record volumes, launched a new range of premium ready meals, and secured a listing with a sixth major UK retailer.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S11",
+          "label": "Nothing raised",
+          "colour": "green",
+          "sentence": "Its valuation was marked up by 22 percent to the agreed transaction value.",
+          "notes": [
+            {
+              "kind": "house",
+              "rule": "percentage_notation",
+              "note": "The percentage is written '22 percent'. Write it with %."
+            }
+          ]
+        },
+        {
+          "sentenceId": "S12",
+          "label": "Conflicts with the source",
+          "colour": "red",
+          "sentence": "At 30 June 2026 the fund's net asset value stood at EUR 652 million.",
+          "notes": []
+        },
+        {
+          "sentenceId": "S13",
+          "label": "Needs a look",
+          "colour": "amber",
+          "sentence": "The fund reports an IRR of 15.9 percent.",
+          "notes": [
+            {
+              "kind": "house",
+              "rule": "percentage_notation",
+              "note": "The percentage is written '15.9 percent'. Write it with %."
+            },
+            {
+              "kind": "caution",
+              "rule": "return_figure_gross_net_qualifier_missing",
+              "note": "The statement 'The fund reports an IRR of 15.9 percent' presents a return figure without a gross-or-net-of-fees qualifier."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "deployed": {
+    "gp": {
+      "routeUsd": 0.649566,
+      "listUsd": 1.053435,
+      "calls": 74,
+      "inputTokens": 278480,
+      "outputTokens": 8654,
+      "cachedInputTokens": 159914,
+      "healthCommit": "f974b94",
+      "cards": [
+        {
+          "sentenceId": "S1",
+          "label": "Nothing raised",
+          "bucket": "none",
+          "sentence": "GP Industries is marking the 30th anniversary of its incorporation and Singapore listing by reshaping its global manufacturing footprint and highlighting growth areas in its portfolio."
+        },
+        {
+          "sentenceId": "S2",
+          "label": "Nothing raised",
+          "bucket": "none",
+          "sentence": "To navigate US tariffs and geopolitical tensions, GP Industries is shifting more battery production to its Southeast Asia facilities to serve the US market, while its China plant will focus on Europe and Asia."
+        },
+        {
+          "sentenceId": "S3",
+          "label": "Nothing raised",
+          "bucket": "none",
+          "sentence": "The group operates three facilities in Malaysia, two in Vietnam, one in Thailand, and two plants in the UK."
+        },
+        {
+          "sentenceId": "S4",
+          "label": "Nothing raised",
+          "bucket": "none",
+          "sentence": "Management sees this diversified network as a competitive advantage that improves flexibility and helps meet country-of-origin rules."
+        },
+        {
+          "sentenceId": "S5",
+          "label": "Nothing raised",
+          "bucket": "none",
+          "sentence": "After higher initial costs from the shift, margins have improved through better capacity use, lower commodity costs, and optimized supply chains."
+        },
+        {
+          "sentenceId": "S6",
+          "label": "Craft notes or cautions",
+          "bucket": "none",
+          "sentence": "FY2025 gross margin for batteries rose to 25%."
+        },
+        {
+          "sentenceId": "S7",
+          "label": "Nothing raised",
+          "bucket": "none",
+          "sentence": "GP Industries is 86.18% owned by Hong Kong-listed Gold Peak Technology Group, which plans a multi-million-dollar investment in Johor to produce next-generation batteries for data centers."
+        },
+        {
+          "sentenceId": "S8",
+          "label": "Goes beyond the source",
+          "bucket": "beyond",
+          "sentence": "Chairman and CEO Victor Lo expects both companies to scale in Johor over the next five years."
+        },
+        {
+          "sentenceId": "S9",
+          "label": "Craft notes or cautions",
+          "bucket": "none",
+          "sentence": "The group produces over six billion batteries a year, sold through one million outlets worldwide, and has expanded into acoustics and industrial investments."
+        },
+        {
+          "sentenceId": "S10",
+          "label": "Nothing raised",
+          "bucket": "none",
+          "sentence": "Its acoustics division, KEF GP Group, saw sales rise 7% in financial year 2025, supported by new retail and automotive partnerships, while sister brand Celestion is moving into consumer audio."
+        },
+        {
+          "sentenceId": "S11",
+          "label": "Goes beyond the source",
+          "bucket": "beyond",
+          "sentence": "Mr Lo highlights the shift toward rechargeable Nickel Metal Hydride batteries, continued investment in R&D, and leadership succession as central to GP Industries' long-term development."
+        }
+      ]
+    },
+    "calloway": {
+      "routeUsd": 0.391625,
+      "listUsd": 0.698805,
+      "calls": 54,
+      "inputTokens": 180755,
+      "outputTokens": 6321,
+      "cachedInputTokens": 149336,
+      "healthCommit": "f974b94",
+      "pairs": [
+        {
+          "leftId": "L1",
+          "rightId": "L2",
+          "leftName": "Headline",
+          "rightName": "S2",
+          "leftQuote": "Calloway NAV up 12% in the third quarter",
+          "rightQuote": "NAV rose 8.4% in the quarter",
+          "note": "This says NAV up 12%; the other line says NAV rose 8.4%.",
+          "sourceSupports": ""
+        },
+        {
+          "leftId": "L3",
+          "rightId": "L4",
+          "leftName": "S3",
+          "rightName": "S4",
+          "leftQuote": "Haldor Wind",
+          "rightQuote": "Haldor Energy",
+          "note": "This says Haldor Wind; the other line says Haldor Energy.",
+          "sourceSupports": "Haldor Wind"
+        },
+        {
+          "leftId": "L2",
+          "rightId": "L8",
+          "leftName": "S2",
+          "rightName": "S8",
+          "leftQuote": "EUR 412 million at 30 September",
+          "rightQuote": "EUR 421 million at quarter end",
+          "note": "This says EUR 412 million; the other line says EUR 421 million.",
+          "sourceSupports": "EUR 412 million at 30 September"
+        }
+      ],
+      "lines": [
+        {
+          "id": "L1",
+          "name": "Headline",
+          "dropped": false,
+          "statementIndex": 0,
+          "text": "Calloway NAV up 12% in the third quarter"
+        },
+        {
+          "id": "L2",
+          "name": "S2",
+          "dropped": false,
+          "statementIndex": 1,
+          "text": "NAV rose 8.4% in the quarter, from EUR 380 million at 30 June to EUR 412 million at 30 September."
+        },
+        {
+          "id": "L3",
+          "name": "S3",
+          "dropped": false,
+          "statementIndex": 2,
+          "text": "The fund completed two new investments, Haldor Wind and Brennmoor Fibre."
+        },
+        {
+          "id": "L4",
+          "name": "S4",
+          "dropped": false,
+          "statementIndex": 3,
+          "text": "Haldor Energy, acquired from its founders in July, operates in Denmark."
+        },
+        {
+          "id": "L5",
+          "name": "S5",
+          "dropped": false,
+          "statementIndex": 4,
+          "text": "Distributions to investors totalled EUR 22 million."
+        },
+        {
+          "id": "L6",
+          "name": "S6",
+          "dropped": false,
+          "statementIndex": 5,
+          "text": "The EUR 22 million distributed in the quarter was in line with plan."
+        },
+        {
+          "id": "L7",
+          "name": "S7",
+          "dropped": false,
+          "statementIndex": 6,
+          "text": "Net IRR stood at 11.6% at 30 September 2026."
+        },
+        {
+          "id": "L8",
+          "name": "S8",
+          "dropped": false,
+          "statementIndex": 7,
+          "text": "With NAV of EUR 421 million at quarter end, the fund is on track."
+        }
+      ],
+      "cards": [
+        {
+          "sentenceId": "S1",
+          "label": "Nothing raised",
+          "sentence": "Calloway NAV up 12% in the third quarter"
+        },
+        {
+          "sentenceId": "S2",
+          "label": "Not in the source",
+          "sentence": "NAV rose 8.4% in the quarter, from EUR 380 million at 30 June to EUR 412 million at 30 September."
+        },
+        {
+          "sentenceId": "S3",
+          "label": "Nothing raised",
+          "sentence": "The fund completed two new investments, Haldor Wind and Brennmoor Fibre."
+        },
+        {
+          "sentenceId": "S4",
+          "label": "Conflicts with the source",
+          "sentence": "Haldor Energy, acquired from its founders in July, operates in Denmark."
+        },
+        {
+          "sentenceId": "S5",
+          "label": "Nothing raised",
+          "sentence": "Distributions to investors totalled EUR 22 million."
+        },
+        {
+          "sentenceId": "S6",
+          "label": "Goes beyond the source",
+          "sentence": "The EUR 22 million distributed in the quarter was in line with plan."
+        },
+        {
+          "sentenceId": "S7",
+          "label": "Nothing raised",
+          "sentence": "Net IRR stood at 11.6% at 30 September 2026."
+        },
+        {
+          "sentenceId": "S8",
+          "label": "Conflicts with the source",
+          "sentence": "With NAV of EUR 421 million at quarter end, the fund is on track."
+        }
+      ]
+    }
+  },
+  "stopped": "",
+  "failed": "",
+  "stamp": "7cfc53fbd34f55e9",
+  "finished": "2026-12-13T11:59:03.618Z"
+}

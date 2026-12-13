@@ -1,0 +1,333 @@
+{
+  "fixture": "gp",
+  "testUserId": "user_3NNKfbKM5XNd6JicZRhJE0H0BIq",
+  "reviewId": "f27240cb-c833-4621-9a5c-70d03070b57d",
+  "backend": "https://brightline-content-engine-backend-git-main-brightline-5c69b471.vercel.app",
+  "origin": "https://brightline-content-engine-frontend-git-main-brightline-5c69b471.vercel.app",
+  "estimateUsd": 0.72,
+  "estimateSource": "B712 deployed GP route USD 0.655927, rounded up. B715 local estimate USD 0.72.",
+  "capUsd": 0.9,
+  "crossedCap": false,
+  "cache": "The script does not set QC_LLM_CACHE. The deployed preview keeps its own memory cache, default on. These figures are the provider cache on the response, not a local disk cache.",
+  "probe": {
+    "email": "brightline-test+clerk_test@example.com",
+    "name": null,
+    "isAdmin": false,
+    "allowanceUsd": 20,
+    "spentThisMonthUsd": 2.499689
+  },
+  "spentBefore": 2.499689,
+  "spentAfter": 3.149255,
+  "textCountOnAccount": 7,
+  "reviewStatus": 200,
+  "reviewOk": true,
+  "reviewMs": 70006,
+  "reviewError": "",
+  "cards": [
+    {
+      "sentenceId": "S1",
+      "sentence": "GP Industries is marking the 30th anniversary of its incorporation and Singapore listing by reshaping its global manufacturing footprint and highlighting growth areas in its portfolio.",
+      "colour": "green",
+      "label": "Nothing raised",
+      "shownTone": "green",
+      "storedTone": "none",
+      "reason": "The source states GP Industries is celebrating the 30th anniversary of its incorporation and listing in Singapore, and describes the shift of production to Southeast Asia along with growth in rechargeable batteries and acoustics, in line with the sentence.",
+      "fix": "",
+      "excerpt": "GP Industries, which is celebrating the 30th anniversary of its incorporation and listing in Singapore this month, said production capacity in Southeast Asia will be ramped up to serve the US market while its China facility will now focus primarily on the European and Asian markets.",
+      "bucket": "none",
+      "note": "The source states GP Industries is celebrating the 30th anniversary of its incorporation and listing in Singapore, and describes the shift of production to Southeast Asia along with growth in rechargeable batteries and acoustics, in line with the sentence.",
+      "notes": []
+    },
+    {
+      "sentenceId": "S2",
+      "sentence": "To navigate US tariffs and geopolitical tensions, GP Industries is shifting more battery production to its Southeast Asia facilities to serve the US market, while its China plant will focus on Europe and Asia.",
+      "colour": "green",
+      "label": "Nothing raised",
+      "shownTone": "green",
+      "storedTone": "none",
+      "reason": "The source states that GP Industries is shifting production capacity to its Southeast Asia facilities to serve the US market while its China facility will focus on European and Asian markets, to navigate US tariffs and geopolitical tensions, in line with the sentence.",
+      "fix": "",
+      "excerpt": "GP Industries Limited (GP Industries), the world's second-largest producer of consumer batteries, is shifting production capacity to its manufacturing facilities in Southeast Asia to navigate US tariffs and rising geopolitical tensions.",
+      "bucket": "none",
+      "note": "The source states that GP Industries is shifting production capacity to its Southeast Asia facilities to serve the US market while its China facility will focus on European and Asian markets, to navigate US tariffs and geopolitical tensions, in line with the sentence.",
+      "notes": []
+    },
+    {
+      "sentenceId": "S3",
+      "sentence": "The group operates three facilities in Malaysia, two in Vietnam, one in Thailand, and two plants in the UK.",
+      "colour": "green",
+      "label": "Nothing raised",
+      "shownTone": "green",
+      "storedTone": "none",
+      "reason": "The source states the Group operates three facilities in Malaysia, two in Vietnam, one in Thailand, and two other plants in the UK, in line with the sentence.",
+      "fix": "",
+      "excerpt": "The Group currently operates three facilities in Malaysia, two in Vietnam, and one in Thailand. It also has two other plants in the UK.",
+      "bucket": "none",
+      "note": "The source states the Group operates three facilities in Malaysia, two in Vietnam, one in Thailand, and two other plants in the UK, in line with the sentence.",
+      "notes": []
+    },
+    {
+      "sentenceId": "S4",
+      "sentence": "Management sees this diversified network as a competitive advantage that improves flexibility and helps meet country-of-origin rules.",
+      "colour": "green",
+      "label": "Nothing raised",
+      "shownTone": "green",
+      "storedTone": "none",
+      "reason": "The source states the diversification of its manufacturing network offers operational flexibility amid the changing tariff landscape and streamlines supply chains to meet country-of-origin requirements, in line with the sentence.",
+      "fix": "",
+      "excerpt": "The diversification of its manufacturing network is proving to be a crucial and timely competitive advantage, offering operational flexibility amid the changing tariff landscape, GP Industries said.",
+      "bucket": "none",
+      "note": "The source states the diversification of its manufacturing network offers operational flexibility amid the changing tariff landscape and streamlines supply chains to meet country-of-origin requirements, in line with the sentence.",
+      "notes": []
+    },
+    {
+      "sentenceId": "S5",
+      "sentence": "After higher initial costs from the shift, margins have improved through better capacity use, lower commodity costs, and optimized supply chains.",
+      "colour": "green",
+      "label": "Nothing raised",
+      "shownTone": "green",
+      "storedTone": "none",
+      "reason": "The source says that after higher initial costs from diversifying production to Southeast Asia, margins have risen due to improved utilisation, lower commodity costs, and optimised supply chains, in line with the sentence.",
+      "fix": "",
+      "excerpt": "After higher initial costs from diversifying production to Southeast Asia, GP Industries said margins have risen due to improved utilisation, lower commodity costs, and optimised supply chains.",
+      "bucket": "none",
+      "note": "The source says that after higher initial costs from diversifying production to Southeast Asia, margins have risen due to improved utilisation, lower commodity costs, and optimised supply chains, in line with the sentence.",
+      "notes": []
+    },
+    {
+      "sentenceId": "S6",
+      "sentence": "FY2025 gross margin for batteries rose to 25%.",
+      "colour": "green",
+      "label": "Craft notes or cautions",
+      "shownTone": "green",
+      "storedTone": "grey",
+      "reason": "The source states its FY2025 gross margin for batteries rose to 25%, in line with the sentence.",
+      "fix": "Place the period after the noun it describes. FY2025 describes gross margin for batteries. Write it as 'Gross margin for batteries rose to 25% in financial year 2025.'",
+      "excerpt": "Its FY2025 gross margin for batteries rose to 25%.",
+      "bucket": "none",
+      "note": "The source states its FY2025 gross margin for batteries rose to 25%, in line with the sentence.",
+      "notes": [
+        {
+          "kind": "editorial",
+          "rule": "period_placement",
+          "note": "Place the period after the noun it describes. FY2025 describes gross margin for batteries. Write it as 'Gross margin for batteries rose to 25% in financial year 2025.'"
+        }
+      ]
+    },
+    {
+      "sentenceId": "S7",
+      "sentence": "GP Industries is 86.18% owned by Hong Kong-listed Gold Peak Technology Group, which plans a multi-million-dollar investment in Johor to produce next-generation batteries for data centers.",
+      "colour": "green",
+      "label": "Nothing raised",
+      "shownTone": "green",
+      "storedTone": "none",
+      "reason": "The source states GP Industries is 86.18% owned by Hong Kong-listed Gold Peak Technology Group, which is planning a multi-million-dollar investment in Johor to produce next-generation battery to support data centres, in line with the sentence.",
+      "fix": "Replace 'multi-million-dollar' with a specific range like 'USD 2-5 million'.",
+      "excerpt": "GP Industries is owned 86.18% by Hong Kong-listed Gold Peak Technology Group, which is planning a multi-million-dollar investment in Johor to produce next-generation battery to support data centres.",
+      "bucket": "none",
+      "note": "The source states GP Industries is 86.18% owned by Hong Kong-listed Gold Peak Technology Group, which is planning a multi-million-dollar investment in Johor to produce next-generation battery to support data centres, in line with the sentence.",
+      "notes": [
+        {
+          "kind": "house",
+          "rule": "numeric_range",
+          "note": "The phrase 'multi-million-dollar' should use a hyphen to indicate a range, such as 'USD 2-5 million'."
+        }
+      ]
+    },
+    {
+      "sentenceId": "S8",
+      "sentence": "Chairman and CEO Victor Lo expects both companies to scale in Johor over the next five years.",
+      "colour": "amber",
+      "label": "Goes beyond the source",
+      "shownTone": "amber",
+      "storedTone": "amber",
+      "reason": "The sentence says Mr Lo expects the companies to scale in Johor, while the source says he sees potential for them to scale significantly. Expects is firmer than potential.",
+      "fix": "",
+      "excerpt": "Mr Lo sees potential for the Gold Peak Technology Group, both GP Industries and its parent, to scale significantly in Johor in the next five years.",
+      "bucket": "beyond",
+      "note": "The sentence says Mr Lo expects the companies to scale in Johor, while the source says he sees potential for them to scale significantly. Expects is firmer than potential.",
+      "notes": []
+    },
+    {
+      "sentenceId": "S9",
+      "sentence": "The group produces over six billion batteries a year, sold through one million outlets worldwide, and has expanded into acoustics and industrial investments.",
+      "colour": "green",
+      "label": "Craft notes or cautions",
+      "shownTone": "green",
+      "storedTone": "grey",
+      "reason": "The source states GP Industries produces over six billion batteries annually, sold through one million outlets worldwide, and names acoustics and industrial investments as its other businesses, in line with the sentence.",
+      "fix": "Split the sentence into two: 'The group produces over six billion batteries a year, sold through one million outlets worldwide. It has also expanded into acoustics and industrial investments.'",
+      "excerpt": "It has since grown into a global manufacturer, producing over six billion batteries annually, sold through one million outlets worldwide.",
+      "bucket": "none",
+      "note": "The source states GP Industries produces over six billion batteries annually, sold through one million outlets worldwide, and names acoustics and industrial investments as its other businesses, in line with the sentence.",
+      "notes": [
+        {
+          "kind": "editorial",
+          "rule": "sentence_structure_clarity",
+          "note": "The sentence is complex and could be clearer if broken into shorter sentences. The current structure combines multiple ideas, which may confuse the reader."
+        }
+      ]
+    },
+    {
+      "sentenceId": "S10",
+      "sentence": "Its acoustics division, KEF GP Group, saw sales rise 7% in financial year 2025, supported by new retail and automotive partnerships, while sister brand Celestion is moving into consumer audio.",
+      "colour": "green",
+      "label": "Nothing raised",
+      "shownTone": "green",
+      "storedTone": "none",
+      "reason": "The source states that KEF GP Group, GP Industries' acoustics division, saw sales rise seven percent in FY2025 driven by new retail and automotive partnerships, and that Celestion is expanding into consumer audio products, in line with the sentence.",
+      "fix": "",
+      "excerpt": "KEF GP Group, GP Industries' acoustics division, pioneered the use of computers in loudspeaker design in 1973 and saw sales rise seven percent in FY2025, driven by new retail and automotive partnerships.",
+      "bucket": "none",
+      "note": "The source states that KEF GP Group, GP Industries' acoustics division, saw sales rise seven percent in FY2025 driven by new retail and automotive partnerships, and that Celestion is expanding into consumer audio products, in line with the sentence.",
+      "notes": []
+    },
+    {
+      "sentenceId": "S11",
+      "sentence": "Mr Lo highlights the shift toward rechargeable Nickel Metal Hydride batteries, continued investment in R&D, and leadership succession as central to GP Industries' long-term development.",
+      "colour": "amber",
+      "label": "Goes beyond the source",
+      "shownTone": "amber",
+      "storedTone": "amber",
+      "reason": "Leadership succession is not in the source. The source covers the shift to rechargeable Nickel Metal Hydride batteries and plans to invest further in R&D, but says nothing about succession.",
+      "fix": "",
+      "excerpt": "He added that the biggest shift in the battery industry has been the transition from single-use, low-power batteries to advanced, rechargeable Nickel Metal Hydride batteries, a change that has enabled the rise of portable electronics and the Internet of Things.",
+      "bucket": "beyond",
+      "note": "Leadership succession is not in the source. The source covers the shift to rechargeable Nickel Metal Hydride batteries and plans to invest further in R&D, but says nothing about succession.",
+      "notes": []
+    }
+  ],
+  "consistency": {
+    "pairs": [],
+    "lines": [
+      {
+        "id": "L1",
+        "name": "S1",
+        "dropped": false,
+        "statementIndex": 0,
+        "text": "GP Industries is marking the 30th anniversary of its incorporation and Singapore listing by reshaping its global manufacturing footprint and highlighting growth areas in its portfolio."
+      },
+      {
+        "id": "L2",
+        "name": "S2",
+        "dropped": false,
+        "statementIndex": 1,
+        "text": "To navigate US tariffs and geopolitical tensions, GP Industries is shifting more battery production to its Southeast Asia facilities to serve the US market, while its China plant will focus on Europe and Asia."
+      },
+      {
+        "id": "L3",
+        "name": "S3",
+        "dropped": false,
+        "statementIndex": 2,
+        "text": "The group operates three facilities in Malaysia, two in Vietnam, one in Thailand, and two plants in the UK."
+      },
+      {
+        "id": "L4",
+        "name": "S4",
+        "dropped": false,
+        "statementIndex": 3,
+        "text": "Management sees this diversified network as a competitive advantage that improves flexibility and helps meet country-of-origin rules."
+      },
+      {
+        "id": "L5",
+        "name": "S5",
+        "dropped": false,
+        "statementIndex": 4,
+        "text": "After higher initial costs from the shift, margins have improved through better capacity use, lower commodity costs, and optimized supply chains."
+      },
+      {
+        "id": "L6",
+        "name": "S6",
+        "dropped": false,
+        "statementIndex": 5,
+        "text": "FY2025 gross margin for batteries rose to 25%."
+      },
+      {
+        "id": "L7",
+        "name": "S7",
+        "dropped": false,
+        "statementIndex": 6,
+        "text": "GP Industries is 86.18% owned by Hong Kong-listed Gold Peak Technology Group, which plans a multi-million-dollar investment in Johor to produce next-generation batteries for data centers."
+      },
+      {
+        "id": "L8",
+        "name": "S8",
+        "dropped": false,
+        "statementIndex": 7,
+        "text": "Chairman and CEO Victor Lo expects both companies to scale in Johor over the next five years."
+      },
+      {
+        "id": "L9",
+        "name": "S9",
+        "dropped": false,
+        "statementIndex": 8,
+        "text": "The group produces over six billion batteries a year, sold through one million outlets worldwide, and has expanded into acoustics and industrial investments."
+      },
+      {
+        "id": "L10",
+        "name": "S10",
+        "dropped": false,
+        "statementIndex": 9,
+        "text": "Its acoustics division, KEF GP Group, saw sales rise 7% in financial year 2025, supported by new retail and automotive partnerships, while sister brand Celestion is moving into consumer audio."
+      },
+      {
+        "id": "L11",
+        "name": "S11",
+        "dropped": false,
+        "statementIndex": 10,
+        "text": "Mr Lo highlights the shift toward rechargeable Nickel Metal Hydride batteries, continued investment in R&D, and leadership succession as central to GP Industries' long-term development."
+      }
+    ]
+  },
+  "stamp": {
+    "pipelineVersion": "v4",
+    "build": {
+      "commit": "f974b94",
+      "ref": "main",
+      "source": "vercel-env"
+    },
+    "pipelineStamp": null,
+    "contentStamp": null,
+    "healthBuild": {
+      "commit": "f974b94",
+      "ref": "main",
+      "source": "vercel-env"
+    },
+    "healthVersion": "0.9.16",
+    "healthAuthMode": "on"
+  },
+  "cost": {
+    "routeUsd": 0.649566,
+    "listUsd": 1.053435,
+    "missingModels": [],
+    "calls": 74,
+    "unpricedCalls": 0,
+    "unpricedModels": [],
+    "inputTokens": 278480,
+    "cachedInputTokens": 159914,
+    "outputTokens": 8654,
+    "byModel": {
+      "openai/gpt-4o-2024-08-06": {
+        "calls": 61,
+        "inputTokens": 194742,
+        "cachedInputTokens": 97152,
+        "outputTokens": 4564,
+        "costUsd": 0.411055,
+        "unpricedCalls": 0
+      },
+      "anthropic/claude-opus-4-7": {
+        "calls": 13,
+        "inputTokens": 83738,
+        "cachedInputTokens": 62762,
+        "outputTokens": 4090,
+        "costUsd": 0.23851099999999997,
+        "unpricedCalls": 0
+      }
+    }
+  },
+  "wallClock": {
+    "start": "2026-12-13T11:56:01.519Z",
+    "end": "2026-12-13T11:57:35.674Z",
+    "totalMinutes": 1.6
+  }
+}

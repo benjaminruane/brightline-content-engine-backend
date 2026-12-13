@@ -61,6 +61,42 @@ const FIXTURES = {
     textName: "B707 Ostara",
     load: "ostara",
   },
+  "calloway-consistency": {
+    name: "calloway-consistency",
+    estimateUsd: 0.45,
+    estimateSource: "B716 name-case local runs, route USD 0.444068 and USD 0.350001",
+    capUsd: 0.6,
+    draftFile: "draft.txt",
+    sourceFile: "source.txt",
+    fixtureDir: "scripts/live/fixtures/calloway-consistency",
+    sourceName: "Calloway Infrastructure Partners III Q3 2026",
+    outputType: "reporting_commentary",
+    eventType: "PORTFOLIO_UPDATE",
+    visibility: "complete",
+    outBase: "calloway-consistency-deployed",
+    outDir: "scripts/diagnostic/b716",
+    skipSummary: true,
+    skipResponse: true,
+    detail: true,
+    textName: "B716 Calloway consistency",
+    sourceId: "b716-calloway-txt",
+  },
+  gp: {
+    name: "gp",
+    estimateUsd: 0.72,
+    estimateSource: "B712 deployed GP route USD 0.655927, rounded up. B715 local estimate USD 0.72.",
+    capUsd: 0.9,
+    outputType: "general_text",
+    eventType: "GENERAL",
+    visibility: "complete",
+    outBase: "gp-deployed",
+    outDir: "scripts/diagnostic/b716",
+    skipSummary: true,
+    skipResponse: true,
+    detail: true,
+    textName: "B716 GP Industries",
+    load: "gp",
+  },
 };
 
 const B707_CAP_USD = 1.5;
@@ -77,11 +113,45 @@ function requireFixture(name) {
   return fixture;
 }
 
-function readFixtureText(fileName) {
-  const filePath = path.join(FIXTURE_DIR, fileName);
+function readFixtureText(fileName, dir) {
+  const filePath = dir ? path.resolve(ROOT, dir, fileName) : path.join(FIXTURE_DIR, fileName);
   const text = readFileSync(filePath, "utf8");
   if (!text.trim()) throw new Error(`${fileName} is empty`);
   return text;
+}
+
+async function loadGp() {
+  const url = process.env.PREVIEW_DATABASE_URL_UNPOOLED || process.env.PREVIEW_DATABASE_URL;
+  if (!url) throw new Error("preview database url is missing. GP was not loaded.");
+  const { neon } = await import("@neondatabase/serverless");
+  const sql = neon(url);
+  const draftRow = (await sql.query(
+    `select state from review_state where review_id = $1`,
+    ["8a7b1482-69d7-4246-9a89-fa30ac85aa49"],
+  ))[0]?.state;
+  const pasteRow = (await sql.query(
+    `select state from review_state where review_id = $1`,
+    ["e069cb46-cb43-4ca0-aeed-8d4de30d440c"],
+  ))[0]?.state;
+  const draft = draftRow?.draftText || "";
+  const sourceText = pasteRow?.sources?.[0]?.text || "";
+  if (!draft || !sourceText) {
+    throw new Error("GP Industries is not available as a fixture. The 22 Nov draft or the 25 Nov paste source is missing on preview.");
+  }
+  return {
+    draft,
+    sources: [{
+      id: "b716-gp-source",
+      name: "GP Industries 30th anniversary press release (13 November 2025)",
+      text: sourceText,
+      role: "facts",
+      mimeType: "text/plain",
+      publicationState: "published_external",
+    }],
+    outputType: draftRow.selectedTypes?.[0] || "general_text",
+    eventType: draftRow.scenario || "GENERAL",
+    visibility: draftRow.versionType || "complete",
+  };
 }
 
 function loadOstara() {
@@ -101,11 +171,12 @@ function loadOstara() {
   return { draft, sources };
 }
 
-function loadInputs(fixture) {
+async function loadInputs(fixture) {
+  if (fixture.load === "gp") return loadGp();
   if (fixture.load === "ostara") return loadOstara();
-  const text = readFixtureText(fixture.sourceFile);
+  const text = readFixtureText(fixture.sourceFile, fixture.fixtureDir);
   return {
-    draft: readFixtureText(fixture.draftFile),
+    draft: readFixtureText(fixture.draftFile, fixture.fixtureDir),
     sources: [{
       id: fixture.sourceId || "b708-calloway-txt",
       name: fixture.sourceName,
@@ -243,11 +314,63 @@ function stampFrom(body, health) {
   };
 }
 
+function noteRows(card, kind, list) {
+  return (Array.isArray(list) ? list : []).map((row) => ({
+    kind,
+    rule: row?.ruleId || row?.concernCode || row?.rule || "",
+    note: String(row?.note || row?.concernText || row?.message || "").replace(/\s+/g, " ").trim(),
+  }));
+}
+
+function cardsForFixture(body, fixture) {
+  if (!fixture.detail) return cardsFromBody(body);
+  const rows = Array.isArray(body?.statements) ? body.statements : [];
+  return detailCards(body).map((card, index) => {
+    const qc = rows[index]?.qcCard && typeof rows[index].qcCard === "object" ? rows[index].qcCard : {};
+    return {
+      ...card,
+      notes: [
+        ...noteRows(qc, "house", qc.houseStyleConcerns),
+        ...noteRows(qc, "editorial", qc.editorialConcerns),
+        ...noteRows(qc, "caution", qc.complianceConcerns),
+      ],
+    };
+  });
+}
+
+function consistencyOf(body) {
+  const consistency = body?.consistency && typeof body.consistency === "object" ? body.consistency : {};
+  const clip = (value) => String(value || "").replace(/\s+/g, " ").trim();
+  return {
+    pairs: (Array.isArray(consistency.pairs) ? consistency.pairs : []).map((pair) => ({
+      leftId: pair.leftId || "",
+      rightId: pair.rightId || "",
+      leftName: pair.leftName || "",
+      rightName: pair.rightName || "",
+      leftQuote: clip(pair.leftQuote),
+      rightQuote: clip(pair.rightQuote),
+      note: clip(pair.note),
+      sourceSupports: clip(pair.sourceSupports),
+    })),
+    lines: (Array.isArray(consistency.lines) ? consistency.lines : []).map((line) => ({
+      id: line.id,
+      name: line.name || "",
+      dropped: line.dropped === true,
+      statementIndex: line.statementIndex,
+      text: clip(line.text),
+    })),
+  };
+}
+
 function writeOutputs(fixture, record) {
-  mkdirSync(OUT_DIR, { recursive: true });
-  const json = `${JSON.stringify(record, null, 2)}\n`;
+  const dir = fixture.outDir ? path.resolve(ROOT, fixture.outDir) : OUT_DIR;
+  mkdirSync(dir, { recursive: true });
+  const stored = { ...record };
+  if (fixture.skipResponse) delete stored.response;
+  const json = `${JSON.stringify(stored, null, 2)}\n`;
   assertSafeToWrite(json);
-  writeFileSync(path.join(OUT_DIR, `${fixture.outBase}.json`), json);
+  writeFileSync(path.join(dir, `${fixture.outBase}.json`), json);
+  if (fixture.skipSummary) return;
   const lines = [];
   lines.push("# B708 Calloway on the deployed preview");
   lines.push("");
@@ -299,7 +422,7 @@ function detailCards(body) {
 }
 
 async function runOneReview(fixture) {
-  const loaded = loadInputs(fixture);
+  const loaded = await loadInputs(fixture);
   const draft = loaded.draft;
   const sources = loaded.sources;
   const reviewId = randomUUID();
@@ -481,12 +604,18 @@ async function main() {
     throw new Error(`account email is not the preview test user (${probe.email || "missing"}). No text was created.`);
   }
   const spentBefore = probe.account.spentThisMonthUsd;
-  const loaded = loadInputs(fixture);
+  const loaded = await loadInputs(fixture);
+  const runFixture = {
+    ...fixture,
+    outputType: loaded.outputType || fixture.outputType,
+    eventType: loaded.eventType || fixture.eventType,
+    visibility: loaded.visibility || fixture.visibility,
+  };
   const draft = loaded.draft;
   const sources = loaded.sources;
   const reviewId = randomUUID();
   const ownerKey = randomUUID();
-  const state = editorState(fixture, draft, sources);
+  const state = editorState(runFixture, draft, sources);
   const saved = await previewJson("/api/review-state", {
     method: "POST",
     timeoutMs: 30000,
@@ -512,7 +641,7 @@ async function main() {
     method: "POST",
     timeoutMs: 240000,
     headers: { "content-type": "application/json" },
-    body: JSON.stringify(reviewBody(fixture, draft, sources, reviewId)),
+    body: JSON.stringify(reviewBody(runFixture, draft, sources, reviewId)),
   });
   const reviewMs = Date.now() - reviewStarted;
   const spend = review.body?.meta?.llmSpend && typeof review.body.meta.llmSpend === "object"
@@ -525,7 +654,7 @@ async function main() {
   }
   const routeUsd = spend && Number.isFinite(Number(spend.costUsd)) ? Math.round(Number(spend.costUsd) * 1e6) / 1e6 : null;
   const after = await probeAccount();
-  const cards = cardsFromBody(review.body);
+  const cards = cardsForFixture(review.body, fixture);
   const stamp = stampFrom(review.body, health.status === 200 ? health.body : null);
   const ended = new Date();
   const totalMinutes = Math.round(((ended.getTime() - started.getTime()) / 60000) * 10) / 10;
@@ -549,6 +678,7 @@ async function main() {
     reviewMs,
     reviewError: review.body?.error || "",
     cards,
+    consistency: fixture.detail ? consistencyOf(review.body) : undefined,
     stamp,
     cost: {
       routeUsd,

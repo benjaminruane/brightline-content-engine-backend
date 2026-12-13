@@ -1,0 +1,321 @@
+{
+  "started": "2026-12-13T11:21:12.197Z",
+  "finished": "2026-12-13T11:22:56.041Z",
+  "stamp": "7cfc53fbd34f55e9",
+  "estimateUsd": 0.9,
+  "sharedCapUsd": 6,
+  "routeUsd": 0.794069,
+  "cache": "off",
+  "user": "user_3NNKfbKM5XNd6JicZRhJE0H0BIq",
+  "database": "preview",
+  "instructionSentence": "The same entity named two different ways is a pair, for example Haldor Wind in one line and Haldor Energy in another, when they are plainly the same company.",
+  "failed": "",
+  "runs": [
+    {
+      "run": 1,
+      "ok": true,
+      "routeUsd": 0.444068,
+      "calls": 51,
+      "wallMs": 56385,
+      "consistencyCall": {
+        "costUsd": 0.004895,
+        "ms": 1809,
+        "inputTokens": 762,
+        "outputTokens": 299,
+        "cachedInputTokens": 0
+      },
+      "check": {
+        "pass": true,
+        "themes": [
+          "12-vs-8.4",
+          "haldor-name",
+          "412-vs-421"
+        ],
+        "missing": [],
+        "extra": [],
+        "headlineNames": [
+          "Headline",
+          "S2"
+        ],
+        "pairs": [
+          {
+            "theme": "12-vs-8.4",
+            "leftName": "Headline",
+            "rightName": "S2",
+            "leftQuote": "Calloway NAV up 12% in the third quarter",
+            "rightQuote": "NAV rose 8.4% in the quarter",
+            "note": "This says NAV up 12% in the third quarter; the other line says NAV rose 8.4% in the quarter.",
+            "sourceSupports": ""
+          },
+          {
+            "theme": "haldor-name",
+            "leftName": "S3",
+            "rightName": "S4",
+            "leftQuote": "Haldor Wind",
+            "rightQuote": "Haldor Energy",
+            "note": "This says Haldor Wind; the other line says Haldor Energy.",
+            "sourceSupports": "Haldor Wind"
+          },
+          {
+            "theme": "412-vs-421",
+            "leftName": "S2",
+            "rightName": "S8",
+            "leftQuote": "EUR 412 million at 30 September",
+            "rightQuote": "EUR 421 million at quarter end",
+            "note": "This says EUR 412 million at 30 September; the other line says EUR 421 million at quarter end.",
+            "sourceSupports": "EUR 412 million at 30 September"
+          }
+        ]
+      },
+      "cards": [
+        {
+          "sentenceId": "S1",
+          "label": "Nothing raised",
+          "colour": "green"
+        },
+        {
+          "sentenceId": "S2",
+          "label": "Not in the source",
+          "colour": "red"
+        },
+        {
+          "sentenceId": "S3",
+          "label": "Nothing raised",
+          "colour": "green"
+        },
+        {
+          "sentenceId": "S4",
+          "label": "Conflicts with the source",
+          "colour": "red"
+        },
+        {
+          "sentenceId": "S5",
+          "label": "Nothing raised",
+          "colour": "green"
+        },
+        {
+          "sentenceId": "S6",
+          "label": "Goes beyond the source",
+          "colour": "amber"
+        },
+        {
+          "sentenceId": "S7",
+          "label": "Nothing raised",
+          "colour": "green"
+        },
+        {
+          "sentenceId": "S8",
+          "label": "Conflicts with the source",
+          "colour": "red"
+        }
+      ],
+      "lines": [
+        {
+          "id": "L1",
+          "name": "Headline",
+          "dropped": false,
+          "statementIndex": 0,
+          "text": "Calloway NAV up 12% in the third quarter"
+        },
+        {
+          "id": "L2",
+          "name": "S2",
+          "dropped": false,
+          "statementIndex": 1,
+          "text": "NAV rose 8.4% in the quarter, from EUR 380 million at 30 June to EUR 412 million at 30 September."
+        },
+        {
+          "id": "L3",
+          "name": "S3",
+          "dropped": false,
+          "statementIndex": 2,
+          "text": "The fund completed two new investments, Haldor Wind and Brennmoor Fibre."
+        },
+        {
+          "id": "L4",
+          "name": "S4",
+          "dropped": false,
+          "statementIndex": 3,
+          "text": "Haldor Energy, acquired from its founders in July, operates in Denmark."
+        },
+        {
+          "id": "L5",
+          "name": "S5",
+          "dropped": false,
+          "statementIndex": 4,
+          "text": "Distributions to investors totalled EUR 22 million."
+        },
+        {
+          "id": "L6",
+          "name": "S6",
+          "dropped": false,
+          "statementIndex": 5,
+          "text": "The EUR 22 million distributed in the quarter was in line with plan."
+        },
+        {
+          "id": "L7",
+          "name": "S7",
+          "dropped": false,
+          "statementIndex": 6,
+          "text": "Net IRR stood at 11.6% at 30 September 2026."
+        },
+        {
+          "id": "L8",
+          "name": "S8",
+          "dropped": false,
+          "statementIndex": 7,
+          "text": "With NAV of EUR 421 million at quarter end, the fund is on track."
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "ok": true,
+      "routeUsd": 0.350001,
+      "calls": 50,
+      "wallMs": 47458,
+      "consistencyCall": {
+        "costUsd": 0.004745,
+        "ms": 1666,
+        "inputTokens": 762,
+        "outputTokens": 284,
+        "cachedInputTokens": 0
+      },
+      "check": {
+        "pass": false,
+        "themes": [
+          "12-vs-8.4",
+          "haldor-name"
+        ],
+        "missing": [
+          "412-vs-421"
+        ],
+        "extra": [],
+        "headlineNames": [
+          "Headline",
+          "S2"
+        ],
+        "pairs": [
+          {
+            "theme": "12-vs-8.4",
+            "leftName": "Headline",
+            "rightName": "S2",
+            "leftQuote": "Calloway NAV up 12% in the third quarter",
+            "rightQuote": "NAV rose 8.4% in the quarter",
+            "note": "This says NAV up 12%; the other line says NAV rose 8.4%.",
+            "sourceSupports": ""
+          },
+          {
+            "theme": "haldor-name",
+            "leftName": "S3",
+            "rightName": "S4",
+            "leftQuote": "Haldor Wind",
+            "rightQuote": "Haldor Energy",
+            "note": "This says Haldor Wind; the other line says Haldor Energy.",
+            "sourceSupports": "Haldor Wind"
+          }
+        ]
+      },
+      "cards": [
+        {
+          "sentenceId": "S1",
+          "label": "Nothing raised",
+          "colour": "green"
+        },
+        {
+          "sentenceId": "S2",
+          "label": "Not in the source",
+          "colour": "red"
+        },
+        {
+          "sentenceId": "S3",
+          "label": "Nothing raised",
+          "colour": "green"
+        },
+        {
+          "sentenceId": "S4",
+          "label": "Conflicts with the source",
+          "colour": "red"
+        },
+        {
+          "sentenceId": "S5",
+          "label": "Nothing raised",
+          "colour": "green"
+        },
+        {
+          "sentenceId": "S6",
+          "label": "Goes beyond the source",
+          "colour": "amber"
+        },
+        {
+          "sentenceId": "S7",
+          "label": "Nothing raised",
+          "colour": "green"
+        },
+        {
+          "sentenceId": "S8",
+          "label": "Conflicts with the source",
+          "colour": "red"
+        }
+      ],
+      "lines": [
+        {
+          "id": "L1",
+          "name": "Headline",
+          "dropped": false,
+          "statementIndex": 0,
+          "text": "Calloway NAV up 12% in the third quarter"
+        },
+        {
+          "id": "L2",
+          "name": "S2",
+          "dropped": false,
+          "statementIndex": 1,
+          "text": "NAV rose 8.4% in the quarter, from EUR 380 million at 30 June to EUR 412 million at 30 September."
+        },
+        {
+          "id": "L3",
+          "name": "S3",
+          "dropped": false,
+          "statementIndex": 2,
+          "text": "The fund completed two new investments, Haldor Wind and Brennmoor Fibre."
+        },
+        {
+          "id": "L4",
+          "name": "S4",
+          "dropped": false,
+          "statementIndex": 3,
+          "text": "Haldor Energy, acquired from its founders in July, operates in Denmark."
+        },
+        {
+          "id": "L5",
+          "name": "S5",
+          "dropped": false,
+          "statementIndex": 4,
+          "text": "Distributions to investors totalled EUR 22 million."
+        },
+        {
+          "id": "L6",
+          "name": "S6",
+          "dropped": false,
+          "statementIndex": 5,
+          "text": "The EUR 22 million distributed in the quarter was in line with plan."
+        },
+        {
+          "id": "L7",
+          "name": "S7",
+          "dropped": false,
+          "statementIndex": 6,
+          "text": "Net IRR stood at 11.6% at 30 September 2026."
+        },
+        {
+          "id": "L8",
+          "name": "S8",
+          "dropped": false,
+          "statementIndex": 7,
+          "text": "With NAV of EUR 421 million at quarter end, the fund is on track."
+        }
+      ]
+    }
+  ]
+}
