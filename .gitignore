@@ -31,8 +31,9 @@ scripts/diagnostic/llm-cache/out/
 scripts/diagnostic/backstop-needed/out/
 scripts/diagnostic/.llm-cache.json
 scripts/diagnostic/.llm-cache.json.tmp
-# B712 full pass is over 1 MB. The summary is the committed evidence.
+# B712 and B716 full passes are over 1 MB. The summary is the committed evidence.
 scripts/diagnostic/b712/pass-1.json
+scripts/diagnostic/b716/pass-1.json
 scripts/diagnostic/review/b154-exhibit/.run-cache.json
 scripts/diagnostic/review/b154-exhibit/.run-cache.json.tmp
 node_modules/

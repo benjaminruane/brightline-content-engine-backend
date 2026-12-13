@@ -444,14 +444,9 @@ async function handler(req, res) {
     if (consistency?.status === "reviewed" && Number.isInteger(consistency.count) && consistency.count > 0 && reviewSummary) {
       reviewSummary.consistencyCount = consistency.count;
     }
-    if (consistency) {
-      const lines = Array.isArray(consistency.lines) ? consistency.lines : [];
-      for (const stmt of statements) {
-        const index = Number.isFinite(stmt?.qcCard?.index) ? stmt.qcCard.index : null;
-        const line = lines.find((row) => row?.dropped !== true && row?.statementIndex === index);
-        if (line?.id) stmt.lineId = line.id;
-      }
-    }
+    // Card numbers stay the claim index (S1 to Sn). Consistency links use
+    // consistency.lines[].id, which is not an S number, so a dropped line
+    // cannot shift the number a writer sees.
 
     const ingestionMeta = ingestionMetaFromPrep(prep);
     const sourceIngestionWarning = ingestionMeta.sourceIngestionWarning;

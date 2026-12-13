@@ -31,10 +31,10 @@ const LINES = consistencyLines(
 );
 
 const PASSAGES = {
-  S1: "",
-  S2: "The Fund's net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026.",
-  S3: "",
-  S4: "net asset value of EUR 421 million is not in this passage",
+  L1: "",
+  L2: "The Fund's net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026.",
+  L3: "",
+  L4: "net asset value of EUR 421 million is not in this passage",
 };
 
 function colourOf(card) {
@@ -54,12 +54,15 @@ function colourOf(card) {
 
 describe("B713 consistency", () => {
   test("dropped lines get an id and claim indexes stay put", () => {
-    assert.equal(LINES[0].id, "S1");
+    assert.equal(LINES[0].id, "L1");
     assert.equal(LINES[0].dropped, true);
     assert.equal(LINES[0].statementIndex, null);
-    assert.equal(LINES[1].id, "S2");
+    assert.equal(LINES[0].name, "Headline");
+    assert.equal(LINES[1].id, "L2");
+    assert.equal(LINES[1].name, "S1");
     assert.equal(LINES[1].statementIndex, 0);
     assert.equal(LINES[3].statementIndex, 2);
+    assert.equal(LINES[3].name, "S3");
   });
 
   test("a stubbed model response links the pairs whose quotes locate", async () => {
@@ -67,8 +70,8 @@ describe("B713 consistency", () => {
       pairs: [
         {
           id: "c1",
-          leftId: "S1",
-          rightId: "S2",
+          leftId: "L1",
+          rightId: "L2",
           leftQuote: "12%",
           rightQuote: "8.4%",
           note: "This says 12%; the next sentence says 8.4%.",
@@ -76,8 +79,8 @@ describe("B713 consistency", () => {
         },
         {
           id: "c2",
-          leftId: "S2",
-          rightId: "S4",
+          leftId: "L2",
+          rightId: "L4",
           leftQuote: "EUR 412 million",
           rightQuote: "EUR 421 million",
           note: "This says EUR 421 million; the first paragraph says EUR 412 million.",
@@ -92,8 +95,10 @@ describe("B713 consistency", () => {
     });
     assert.equal(result.status, "reviewed");
     assert.equal(result.pairs.length, 2);
-    assert.equal(result.pairs[0].leftId, "S1");
-    assert.equal(result.pairs[0].rightId, "S2");
+    assert.equal(result.pairs[0].leftId, "L1");
+    assert.equal(result.pairs[0].rightId, "L2");
+    assert.equal(result.pairs[0].leftName, "Headline");
+    assert.equal(result.pairs[0].rightName, "S1");
     assert.equal(result.pairs[1].sourceSupports, "EUR 412 million");
     assert.equal(result.count, 2);
   });
@@ -101,8 +106,8 @@ describe("B713 consistency", () => {
   test("a pair whose quote does not locate is dropped", () => {
     const bound = bindConsistencyPairs({
       pairs: [{
-        leftId: "S2",
-        rightId: "S4",
+        leftId: "L2",
+        rightId: "L4",
         leftQuote: "EUR 999 million",
         rightQuote: "EUR 421 million",
         note: "This says EUR 421 million; the other line says EUR 999 million.",
@@ -115,8 +120,8 @@ describe("B713 consistency", () => {
   test("source supports is dropped when it is not in a cited passage", () => {
     const bound = bindConsistencyPairs({
       pairs: [{
-        leftId: "S1",
-        rightId: "S2",
+        leftId: "L1",
+        rightId: "L2",
         leftQuote: "12%",
         rightQuote: "8.4%",
         note: "This says 12%; the next sentence says 8.4%.",
