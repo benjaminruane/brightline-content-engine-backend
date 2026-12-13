@@ -172,7 +172,7 @@ Still open from the superseded paragraph and not part of that closed front: **B1
 
 ### Release 0.9.17 (2026-12-13)
 
-- **B717.** Production release. Mechanism is the 0.9.16 one: `npm run release` fast-forwards `release`, tags `v0.9.17`, and production builds that branch. No new migration after 021. Saved examples already regenerated under B716 for pipeline stamp `7cfc53fbd34f55e9`. List USD 2.931072. Discounted USD 1.671665. 226 calls, 0 unpriced. Contents since 0.9.16: B702 through B716.
+- **B717.** Production release. Backend tag `v0.9.17` (`980bb744`). Frontend tag `v0.9.17` (`8e0b444`). Mechanism is the 0.9.16 one: `npm run release` fast-forwards `release`, tags `v0.9.17`, and production builds that branch. No new migration after 021. Full `npm run db:migrate` was not run, because 014 would stamp `first_review_alert_sent_at` on accounts that are still null. Saved examples already regenerated under B716 for pipeline stamp `7cfc53fbd34f55e9`. List USD 2.931072. Discounted USD 1.671665. 226 calls, 0 unpriced. Release pass USD 0. Contents since 0.9.16: B702 through B716.
 
 ### Release 0.9.16 (2026-12-11)
 
