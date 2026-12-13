@@ -1,0 +1,813 @@
+{
+  "started": "2026-12-13T09:37:24.825Z",
+  "ended": "2026-12-13T09:41:46.269Z",
+  "minutes": 4.4,
+  "stamp": "742cdc1c801c4687",
+  "estimateUsd": 2.06,
+  "capUsd": 2.2,
+  "routeUsd": 1.827631,
+  "calls": 233,
+  "inputTokens": 793263,
+  "outputTokens": 26872,
+  "cachedInputTokens": 535055,
+  "database": "preview",
+  "cache": "off",
+  "testUser": "user_3NNKfbKM5XNd6JicZRhJE0H0BIq",
+  "failed": "",
+  "skipped": [],
+  "calloway": [
+    {
+      "run": 1,
+      "pass": false,
+      "themes": [
+        "12-vs-8.4",
+        "412-vs-421"
+      ],
+      "support": "EUR 412 million at 30 September 2026",
+      "missing": [
+        "haldor-name"
+      ],
+      "extra": []
+    },
+    {
+      "run": 2,
+      "pass": false,
+      "themes": [
+        "12-vs-8.4",
+        "412-vs-421"
+      ],
+      "support": "EUR 412 million at 30 September 2026",
+      "missing": [
+        "haldor-name"
+      ],
+      "extra": []
+    }
+  ],
+  "norvane": [
+    {
+      "run": 1,
+      "pass": false,
+      "rows": [
+        {
+          "id": "S5",
+          "pass": false,
+          "reason": "The source states patient volumes rose 10% year on year and that four new clinics opened, but it does not tie these to the 12% EBITDA growth as causes. Linking volumes and the larger footprint to the EBITDA increase adds a cause the source does not give.",
+          "first": "The source states patient volumes rose 10% year on year and that four new clinics opened, but it does not tie these to the 12% EBITDA growth as causes."
+        },
+        {
+          "id": "S6",
+          "pass": false,
+          "reason": "Working with management to embed the new clinics, focus on utilization and staffing efficiency, and maintain quality of care is not in the source. The source covers the valuation uplift, EBITDA growth, new clinics, total clinic count, and patient volumes, but says nothing about these management actions or priorities.",
+          "first": "Working with management to embed the new clinics, focus on utilization and staffing efficiency, and maintain quality of care is not in the source."
+        },
+        {
+          "id": "S7",
+          "pass": false,
+          "reason": "Near-term priorities of ramping patient volumes at recently opened sites and standardising operating processes are not in the source. The source gives valuation, EBITDA growth, new clinic openings and patient volumes, but says nothing about forward priorities.",
+          "first": "Near-term priorities of ramping patient volumes at recently opened sites and standardising operating processes are not in the source."
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "pass": false,
+      "rows": [
+        {
+          "id": "S5",
+          "pass": false,
+          "reason": "The source states patient volumes rose 10% year on year and EBITDA grew 12%, but it does not tie the larger clinic footprint or the patient volume rise to the EBITDA increase as causes. The sentence adds that causal link.",
+          "first": "The source states patient volumes rose 10% year on year and EBITDA grew 12%, but it does not tie the larger clinic footprint or the patient volume rise to the EBITDA increase as causes."
+        },
+        {
+          "id": "S6",
+          "pass": false,
+          "reason": "Working with management on embedding new clinics, utilization, staffing efficiency, and quality of care is not in the source. The source covers valuation, EBITDA growth, clinic count, and patient volumes but says nothing about these management workstreams.",
+          "first": "Working with management on embedding new clinics, utilization, staffing efficiency, and quality of care is not in the source."
+        },
+        {
+          "id": "S7",
+          "pass": false,
+          "reason": "Near-term priorities of ramping patient volumes at recently opened sites and standardising operating processes are not in the source. The source gives a revaluation, EBITDA growth, new clinic openings and patient volume growth, but states no forward priorities.",
+          "first": "Near-term priorities of ramping patient volumes at recently opened sites and standardising operating processes are not in the source."
+        }
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "key": "calloway-consistency",
+      "run": 1,
+      "ok": true,
+      "status": 200,
+      "error": "",
+      "wallMs": 59914,
+      "routeUsd": 0.447367,
+      "calls": 52,
+      "inputTokens": 180612,
+      "outputTokens": 6304,
+      "cachedInputTokens": 103512,
+      "consistencyStatus": "reviewed",
+      "consistencyCount": 2,
+      "consistencyCall": {
+        "costUsd": 0.003965,
+        "ms": 1588,
+        "inputTokens": 726,
+        "outputTokens": 215,
+        "cachedInputTokens": 0
+      },
+      "pairs": [
+        {
+          "id": "c1",
+          "leftId": "S1",
+          "rightId": "S2",
+          "leftQuote": "NAV up 12% in the third quarter",
+          "rightQuote": "NAV rose 8.4% in the quarter",
+          "note": "This says NAV up 12% in the third quarter; the other line says NAV rose 8.4% in the quarter."
+        },
+        {
+          "id": "c2",
+          "leftId": "S2",
+          "rightId": "S8",
+          "leftQuote": "EUR 412 million at 30 September",
+          "rightQuote": "EUR 421 million at quarter end",
+          "note": "This says EUR 412 million at 30 September; the other line says EUR 421 million at quarter end.",
+          "sourceSupports": "EUR 412 million at 30 September 2026"
+        }
+      ],
+      "dropped": [],
+      "lines": [
+        {
+          "id": "S1",
+          "dropped": false,
+          "statementIndex": 0,
+          "text": "Calloway NAV up 12% in the third quarter"
+        },
+        {
+          "id": "S2",
+          "dropped": false,
+          "statementIndex": 1,
+          "text": "NAV rose 8.4% in the quarter, from EUR 380 million at 30 June to EUR 412 million at 30 September."
+        },
+        {
+          "id": "S3",
+          "dropped": false,
+          "statementIndex": 2,
+          "text": "The fund completed two new investments, Haldor Wind and Brennmoor Fibre."
+        },
+        {
+          "id": "S4",
+          "dropped": false,
+          "statementIndex": 3,
+          "text": "Haldor Energy, acquired from its founders in July, operates in Denmark."
+        },
+        {
+          "id": "S5",
+          "dropped": false,
+          "statementIndex": 4,
+          "text": "Distributions to investors totalled EUR 22 million."
+        },
+        {
+          "id": "S6",
+          "dropped": false,
+          "statementIndex": 5,
+          "text": "The EUR 22 million distributed in the quarter was in line with plan."
+        },
+        {
+          "id": "S7",
+          "dropped": false,
+          "statementIndex": 6,
+          "text": "Net IRR stood at 11.6% at 30 September 2026."
+        },
+        {
+          "id": "S8",
+          "dropped": false,
+          "statementIndex": 7,
+          "text": "With NAV of EUR 421 million at quarter end, the fund is on track."
+        }
+      ],
+      "writerFeedback": "",
+      "readiness": "Needs work",
+      "cards": [
+        {
+          "sentenceId": "S1",
+          "index": 0,
+          "sentence": "Calloway NAV up 12% in the third quarter",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source reports NAV rising from EUR 380 million at 30 June 2026 to EUR 412 million at 30 September 2026, which is about an 8.4% increase, not 12%. This is a different quantity for the same period. Not found in the source: Calloway NAV."
+        },
+        {
+          "sentenceId": "S2",
+          "index": 1,
+          "sentence": "NAV rose 8.4% in the quarter, from EUR 380 million at 30 June to EUR 412 million at 30 September.",
+          "colour": "red",
+          "label": "Not in the source",
+          "reason": "The source gives NAV of EUR 380 million at 30 June 2026 and EUR 412 million at 30 September 2026, which is an 8.4% rise. Not found in the source: 8.4%."
+        },
+        {
+          "sentenceId": "S3",
+          "index": 2,
+          "sentence": "The fund completed two new investments, Haldor Wind and Brennmoor Fibre.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source states the Fund completed two new investments in the quarter, Haldor Wind and Brennmoor Fibre, in line with the sentence."
+        },
+        {
+          "sentenceId": "S4",
+          "index": 3,
+          "sentence": "Haldor Energy, acquired from its founders in July, operates in Denmark.",
+          "colour": "red",
+          "label": "Conflicts with the source",
+          "reason": "The source names the acquired company Haldor Wind, not Haldor Energy, while agreeing it was acquired from its founders in July and operates in Denmark."
+        },
+        {
+          "sentenceId": "S5",
+          "index": 4,
+          "sentence": "Distributions to investors totalled EUR 22 million.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source states distributions to investors totalled EUR 22 million in the quarter, as the sentence says."
+        },
+        {
+          "sentenceId": "S6",
+          "index": 5,
+          "sentence": "The EUR 22 million distributed in the quarter was in line with plan.",
+          "colour": "amber",
+          "label": "Goes beyond the source",
+          "reason": "The claim that the EUR 22 million distribution was in line with plan is not in the source. The source states the amount and the refinancing that prompted it, but says nothing about a plan or expectation."
+        },
+        {
+          "sentenceId": "S7",
+          "index": 6,
+          "sentence": "Net IRR stood at 11.6% at 30 September 2026.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source states net IRR since inception was 11.6% at 30 September 2026, in line with the sentence."
+        },
+        {
+          "sentenceId": "S8",
+          "index": 7,
+          "sentence": "With NAV of EUR 421 million at quarter end, the fund is on track.",
+          "colour": "red",
+          "label": "Conflicts with the source",
+          "reason": "The source gives NAV of EUR 412 million at 30 September 2026, not the EUR 421 million the sentence states. Not found in the source: EUR 421 million."
+        }
+      ]
+    },
+    {
+      "key": "calloway-consistency",
+      "run": 2,
+      "ok": true,
+      "status": 200,
+      "error": "",
+      "wallMs": 54073,
+      "routeUsd": 0.36799,
+      "calls": 52,
+      "inputTokens": 180659,
+      "outputTokens": 6285,
+      "cachedInputTokens": 147402,
+      "consistencyStatus": "reviewed",
+      "consistencyCount": 2,
+      "consistencyCall": {
+        "costUsd": 0.003965,
+        "ms": 1500,
+        "inputTokens": 726,
+        "outputTokens": 215,
+        "cachedInputTokens": 0
+      },
+      "pairs": [
+        {
+          "id": "c1",
+          "leftId": "S1",
+          "rightId": "S2",
+          "leftQuote": "up 12% in the third quarter",
+          "rightQuote": "rose 8.4% in the quarter",
+          "note": "This says NAV up 12% in the third quarter; the second line says NAV rose 8.4% in the quarter."
+        },
+        {
+          "id": "c2",
+          "leftId": "S2",
+          "rightId": "S8",
+          "leftQuote": "EUR 412 million at 30 September",
+          "rightQuote": "EUR 421 million at quarter end",
+          "note": "This says NAV was EUR 412 million at 30 September; the other line says EUR 421 million at quarter end.",
+          "sourceSupports": "EUR 412 million at 30 September 2026"
+        }
+      ],
+      "dropped": [],
+      "lines": [
+        {
+          "id": "S1",
+          "dropped": false,
+          "statementIndex": 0,
+          "text": "Calloway NAV up 12% in the third quarter"
+        },
+        {
+          "id": "S2",
+          "dropped": false,
+          "statementIndex": 1,
+          "text": "NAV rose 8.4% in the quarter, from EUR 380 million at 30 June to EUR 412 million at 30 September."
+        },
+        {
+          "id": "S3",
+          "dropped": false,
+          "statementIndex": 2,
+          "text": "The fund completed two new investments, Haldor Wind and Brennmoor Fibre."
+        },
+        {
+          "id": "S4",
+          "dropped": false,
+          "statementIndex": 3,
+          "text": "Haldor Energy, acquired from its founders in July, operates in Denmark."
+        },
+        {
+          "id": "S5",
+          "dropped": false,
+          "statementIndex": 4,
+          "text": "Distributions to investors totalled EUR 22 million."
+        },
+        {
+          "id": "S6",
+          "dropped": false,
+          "statementIndex": 5,
+          "text": "The EUR 22 million distributed in the quarter was in line with plan."
+        },
+        {
+          "id": "S7",
+          "dropped": false,
+          "statementIndex": 6,
+          "text": "Net IRR stood at 11.6% at 30 September 2026."
+        },
+        {
+          "id": "S8",
+          "dropped": false,
+          "statementIndex": 7,
+          "text": "With NAV of EUR 421 million at quarter end, the fund is on track."
+        }
+      ],
+      "writerFeedback": "The text is usable once a handful of factual fixes are made. The numbers and names need to line up with the sources before it can go out. The headline figure of 12% does not match the quarter's move; the body correctly gives 8.4%, so the headline should be brought into line. The closing sentence cites NAV of EUR 421 million, which contradicts the EUR 412 million given earlier and in the source, and should be corrected. The acquired company is Haldor Wind, not Haldor Energy, so the third sentence needs the right name. The claim that the EUR 22 million distribution was in line with plan is not in the source and should either be removed or replaced with the supported point that it followed the Ostlund Grid refinancing. One other thought on scope. This type of text usually sets out an investment thesis or value creation angle for new deals, and the Haldor Wind and Brennmoor Fibre entries are currently bare. If you have a source that covers the rationale for either acquisition, such as sector positioning or expected returns, adding it would let the text carry that context. There are 2 consistency issues in the draft.",
+      "readiness": "Needs work",
+      "cards": [
+        {
+          "sentenceId": "S1",
+          "index": 0,
+          "sentence": "Calloway NAV up 12% in the third quarter",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source gives NAV of EUR 380 million at 30 June 2026 rising to EUR 412 million at 30 September 2026, which is an increase of about 8.4%, not 12%. This is a different quantity for the same period. Not found in the source: Calloway NAV."
+        },
+        {
+          "sentenceId": "S2",
+          "index": 1,
+          "sentence": "NAV rose 8.4% in the quarter, from EUR 380 million at 30 June to EUR 412 million at 30 September.",
+          "colour": "red",
+          "label": "Not in the source",
+          "reason": "The source gives NAV of EUR 380 million at 30 June 2026 and EUR 412 million at 30 September 2026, which is an 8.4% increase. Not found in the source: 8.4%."
+        },
+        {
+          "sentenceId": "S3",
+          "index": 2,
+          "sentence": "The fund completed two new investments, Haldor Wind and Brennmoor Fibre.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source states the Fund completed two new investments in the quarter, Haldor Wind and Brennmoor Fibre, in line with the sentence."
+        },
+        {
+          "sentenceId": "S4",
+          "index": 3,
+          "sentence": "Haldor Energy, acquired from its founders in July, operates in Denmark.",
+          "colour": "red",
+          "label": "Conflicts with the source",
+          "reason": "The source names the acquired company as Haldor Wind, not Haldor Energy, though it agrees on the July acquisition from founders and Danish operations."
+        },
+        {
+          "sentenceId": "S5",
+          "index": 4,
+          "sentence": "Distributions to investors totalled EUR 22 million.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source states distributions to investors totalled EUR 22 million in the quarter, in line with the sentence."
+        },
+        {
+          "sentenceId": "S6",
+          "index": 5,
+          "sentence": "The EUR 22 million distributed in the quarter was in line with plan.",
+          "colour": "amber",
+          "label": "Goes beyond the source",
+          "reason": "\"In line with plan\" is not in the source. The source states EUR 22 million was distributed following the Ostlund Grid refinancing, but says nothing about a plan or expectation for that amount."
+        },
+        {
+          "sentenceId": "S7",
+          "index": 6,
+          "sentence": "Net IRR stood at 11.6% at 30 September 2026.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source states net IRR since inception was 11.6% at 30 September 2026, in line with the sentence."
+        },
+        {
+          "sentenceId": "S8",
+          "index": 7,
+          "sentence": "With NAV of EUR 421 million at quarter end, the fund is on track.",
+          "colour": "red",
+          "label": "Conflicts with the source",
+          "reason": "The source gives NAV of EUR 412 million at 30 September 2026, not EUR 421 million as the sentence states. Not found in the source: EUR 421 million."
+        }
+      ]
+    },
+    {
+      "key": "lumio-press-release",
+      "run": 1,
+      "ok": true,
+      "status": 200,
+      "error": "",
+      "wallMs": 38276,
+      "routeUsd": 0.318835,
+      "calls": 40,
+      "inputTokens": 125067,
+      "outputTokens": 3676,
+      "cachedInputTokens": 61212,
+      "consistencyStatus": "reviewed",
+      "consistencyCount": 0,
+      "consistencyCall": {
+        "costUsd": 0.0021425,
+        "ms": 1148,
+        "inputTokens": 521,
+        "outputTokens": 84,
+        "cachedInputTokens": 0
+      },
+      "pairs": [],
+      "dropped": [
+        {
+          "id": "c1",
+          "reason": "the two lines are missing or the same",
+          "leftId": "S6",
+          "rightId": "S6"
+        }
+      ],
+      "lines": [
+        {
+          "id": "S1",
+          "dropped": true,
+          "statementIndex": null,
+          "text": "FOR IMMEDIATE RELEASE"
+        },
+        {
+          "id": "S2",
+          "dropped": false,
+          "statementIndex": 0,
+          "text": "Lumio launches the Lumio Kettle"
+        },
+        {
+          "id": "S3",
+          "dropped": false,
+          "statementIndex": 1,
+          "text": "Portland, 12 May 2026."
+        },
+        {
+          "id": "S4",
+          "dropped": false,
+          "statementIndex": 2,
+          "text": "Lumio today launches the Lumio Kettle, the only kettle that will transform every kitchen."
+        },
+        {
+          "id": "S5",
+          "dropped": false,
+          "statementIndex": 3,
+          "text": "It boils one litre of water in about four minutes."
+        },
+        {
+          "id": "S6",
+          "dropped": false,
+          "statementIndex": 4,
+          "text": "The recommended price is USD 59."
+        },
+        {
+          "id": "S7",
+          "dropped": false,
+          "statementIndex": 5,
+          "text": "Lumio is one of several new companies selling compact kitchen appliances."
+        }
+      ],
+      "writerFeedback": "The text is close to usable once two specific issues are fixed. The lead carries a sweeping claim that the kettle is the only one that will transform every kitchen, which the source does not support and which reads as marketing rather than news; cut it and let the launch, boil time, and price carry the paragraph. The price is also wrong, given as USD 59 where the source has USD 49, and that needs to be corrected before anything goes out. Beyond those fixes, the structure is missing two elements this type of text usually carries. There is no quote or marked placeholder in the second paragraph, and no boilerplate placeholder at the foot; add the bracketed placeholders so the gaps are visible to whoever finalizes the release. If you have a source with an approved quote from a named spokesperson, dropping it in would strengthen the second paragraph, for example a line from a product lead or the chief executive on what the kettle is for.",
+      "readiness": "Needs work",
+      "cards": [
+        {
+          "sentenceId": "S2",
+          "index": 0,
+          "sentence": "Lumio launches the Lumio Kettle. Portland, 12 May 2026.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source states that Lumio launches the Lumio Kettle, in line with the sentence."
+        },
+        {
+          "sentenceId": "S4",
+          "index": 2,
+          "sentence": "Lumio today launches the Lumio Kettle, the only kettle that will transform every kitchen.",
+          "colour": "amber",
+          "label": "Goes beyond the source",
+          "reason": "The claim that the Lumio Kettle is the only kettle that will transform every kitchen is not in the source. The source describes the launch, price, and boil time, but makes no such sweeping claim."
+        },
+        {
+          "sentenceId": "S5",
+          "index": 3,
+          "sentence": "It boils one litre of water in about four minutes.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source says the kettle boils one litre of water in about four minutes, in line with the sentence."
+        },
+        {
+          "sentenceId": "S6",
+          "index": 4,
+          "sentence": "The recommended price is USD 59.",
+          "colour": "red",
+          "label": "Conflicts with the source",
+          "reason": "The source gives the recommended price as USD 49, while the sentence states USD 59. Not found in the source: USD 59."
+        },
+        {
+          "sentenceId": "S7",
+          "index": 5,
+          "sentence": "Lumio is one of several new companies selling compact kitchen appliances.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source states that Lumio is one of several new companies selling compact kitchen appliances, in line with the sentence."
+        },
+        {
+          "sentenceId": "S7",
+          "index": 5,
+          "sentence": "Lumio is one of several new companies selling compact kitchen appliances.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source states that Lumio is one of several new companies selling compact kitchen appliances, in line with the sentence."
+        }
+      ]
+    },
+    {
+      "key": "norvane-q3",
+      "run": 1,
+      "ok": true,
+      "status": 200,
+      "error": "",
+      "wallMs": 47099,
+      "routeUsd": 0.374592,
+      "calls": 44,
+      "inputTokens": 150926,
+      "outputTokens": 5117,
+      "cachedInputTokens": 89126,
+      "consistencyStatus": "reviewed",
+      "consistencyCount": 0,
+      "consistencyCall": {
+        "costUsd": 0.0020225,
+        "ms": 706,
+        "inputTokens": 781,
+        "outputTokens": 7,
+        "cachedInputTokens": 0
+      },
+      "pairs": [],
+      "dropped": [],
+      "lines": [
+        {
+          "id": "S1",
+          "dropped": true,
+          "statementIndex": null,
+          "text": "Dear Investors,"
+        },
+        {
+          "id": "S2",
+          "dropped": false,
+          "statementIndex": 0,
+          "text": "In September 2026, we revalued our investment in Norvane Health, a portfolio company that operates outpatient physiotherapy clinics in the Netherlands and Belgium, upward by 7% to EUR 62 million."
+        },
+        {
+          "id": "S3",
+          "dropped": false,
+          "statementIndex": 1,
+          "text": "The higher valuation reflects EBITDA growth of 12% year on year, supported by continued expansion of the clinic network and rising patient demand."
+        },
+        {
+          "id": "S4",
+          "dropped": false,
+          "statementIndex": 2,
+          "text": "Norvane Health opened four new clinics in the quarter and now operates 68 clinics."
+        },
+        {
+          "id": "S5",
+          "dropped": false,
+          "statementIndex": 3,
+          "text": "Patient volumes rose 10% year on year, which, together with the larger footprint, contributed to the EBITDA increase that underpins the revised valuation."
+        },
+        {
+          "id": "S6",
+          "dropped": false,
+          "statementIndex": 4,
+          "text": "We are working with management to embed the new clinics, focus on utilization and staffing efficiency, and maintain quality of care as the network grows."
+        },
+        {
+          "id": "S7",
+          "dropped": false,
+          "statementIndex": 5,
+          "text": "Near-term priorities include ramping patient volumes at recently opened sites and continuing to standardize operating processes across the estate."
+        },
+        {
+          "id": "S8",
+          "dropped": false,
+          "statementIndex": 6,
+          "text": "We believe Norvane Health remains well-positioned to benefit from structural demand for outpatient physiotherapy services, and we expect further value creation to come from disciplined organic expansion and operational improvement."
+        }
+      ],
+      "writerFeedback": "The text needs substantial rework before it can go out because several passages go beyond what the sources support. The opening sentence describes Norvane Health as operating outpatient physiotherapy clinics in the Netherlands and Belgium, but the source names neither the clinic type nor the countries, so that characterization should be removed or replaced with wording the source carries. The sentence tying patient volumes and the larger footprint to the EBITDA increase introduces a causal link the source does not make; present the 10% volume growth and the four openings alongside the EBITDA figure without asserting they drove it. The paragraph on working with management to embed new clinics, utilization, staffing efficiency, and quality of care has no basis in the source, and the following sentence on near-term priorities of ramping volumes at new sites and standardizing processes is likewise unsupported. Both need to be cut or replaced with priorities the source actually sets out. The closing sentence on structural demand and further value creation from disciplined organic expansion and operational improvement also goes beyond the source and should be reworked into a measured outlook grounded in what is given. If you have a source that sets out the value-creation plan and forward priorities, such as a management update or a deal team memo, adding it would let the text cover the work with management and the outlook this type of letter usually includes.",
+      "readiness": "Needs significant work",
+      "cards": [
+        {
+          "sentenceId": "S2",
+          "index": 0,
+          "sentence": "In September 2026, we revalued our investment in Norvane Health, a portfolio company that operates outpatient physiotherapy clinics in the Netherlands and Belgium, upward by 7% to EUR 62 million.",
+          "colour": "amber",
+          "label": "Goes beyond the source",
+          "reason": "The description of Norvane Health as a company operating outpatient physiotherapy clinics in the Netherlands and Belgium is not in the source, which only refers to clinics without naming the type or the countries. Not found in the source: Netherlands, Belgium."
+        },
+        {
+          "sentenceId": "S3",
+          "index": 1,
+          "sentence": "The higher valuation reflects EBITDA growth of 12% year on year, supported by continued expansion of the clinic network and rising patient demand.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source attributes the upward revaluation to EBITDA growth of 12% year on year, and notes four new clinics opened in the quarter with patient volumes up 10%, in line with the sentence."
+        },
+        {
+          "sentenceId": "S4",
+          "index": 2,
+          "sentence": "Norvane Health opened four new clinics in the quarter and now operates 68 clinics.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source states Norvane Health opened four new clinics in the quarter and now operates 68 clinics, in line with the sentence."
+        },
+        {
+          "sentenceId": "S5",
+          "index": 3,
+          "sentence": "Patient volumes rose 10% year on year, which, together with the larger footprint, contributed to the EBITDA increase that underpins the revised valuation.",
+          "colour": "amber",
+          "label": "Goes beyond the source",
+          "reason": "The source states patient volumes rose 10% year on year and that four new clinics opened, but it does not tie these to the 12% EBITDA growth as causes. Linking volumes and the larger footprint to the EBITDA increase adds a cause the source does not give."
+        },
+        {
+          "sentenceId": "S6",
+          "index": 4,
+          "sentence": "We are working with management to embed the new clinics, focus on utilization and staffing efficiency, and maintain quality of care as the network grows.",
+          "colour": "amber",
+          "label": "Goes beyond the source",
+          "reason": "Working with management to embed the new clinics, focus on utilization and staffing efficiency, and maintain quality of care is not in the source. The source covers the valuation uplift, EBITDA growth, new clinics, total clinic count, and patient volumes, but says nothing about these management actions or priorities."
+        },
+        {
+          "sentenceId": "S7",
+          "index": 5,
+          "sentence": "Near-term priorities include ramping patient volumes at recently opened sites and continuing to standardize operating processes across the estate.",
+          "colour": "amber",
+          "label": "Goes beyond the source",
+          "reason": "Near-term priorities of ramping patient volumes at recently opened sites and standardising operating processes are not in the source. The source gives valuation, EBITDA growth, new clinic openings and patient volumes, but says nothing about forward priorities."
+        },
+        {
+          "sentenceId": "S8",
+          "index": 6,
+          "sentence": "We believe Norvane Health remains well-positioned to benefit from structural demand for outpatient physiotherapy services, and we expect further value creation to come from disciplined organic expansion and operational improvement.",
+          "colour": "amber",
+          "label": "Goes beyond the source",
+          "reason": "The source covers a valuation uplift, EBITDA growth, new clinic openings and patient volumes, but says nothing about structural demand for outpatient physiotherapy services or a forward expectation of further value creation from disciplined organic expansion and operational improvement. Nothing in the source addresses this."
+        }
+      ]
+    },
+    {
+      "key": "norvane-q3",
+      "run": 2,
+      "ok": true,
+      "status": 200,
+      "error": "",
+      "wallMs": 59928,
+      "routeUsd": 0.318847,
+      "calls": 45,
+      "inputTokens": 155999,
+      "outputTokens": 5490,
+      "cachedInputTokens": 133803,
+      "consistencyStatus": "reviewed",
+      "consistencyCount": 0,
+      "consistencyCall": {
+        "costUsd": 0.0019975,
+        "ms": 836,
+        "inputTokens": 771,
+        "outputTokens": 7,
+        "cachedInputTokens": 0
+      },
+      "pairs": [],
+      "dropped": [],
+      "lines": [
+        {
+          "id": "S1",
+          "dropped": true,
+          "statementIndex": null,
+          "text": "Dear Investors,"
+        },
+        {
+          "id": "S2",
+          "dropped": false,
+          "statementIndex": 0,
+          "text": "In September 2026, we revalued our investment in Norvane Health, a portfolio company that operates outpatient physiotherapy clinics in the Netherlands and Belgium, upward by 7% to EUR 62 million."
+        },
+        {
+          "id": "S3",
+          "dropped": false,
+          "statementIndex": 1,
+          "text": "The higher valuation reflects EBITDA growth of 12% year on year, supported by continued expansion of the clinic network and rising patient demand."
+        },
+        {
+          "id": "S4",
+          "dropped": false,
+          "statementIndex": 2,
+          "text": "Norvane Health opened four new clinics in the quarter and now operates 68 clinics."
+        },
+        {
+          "id": "S5",
+          "dropped": false,
+          "statementIndex": 3,
+          "text": "Patient volumes rose 10% year on year, which, together with the larger footprint, contributed to the EBITDA increase that underpins the revised valuation."
+        },
+        {
+          "id": "S6",
+          "dropped": false,
+          "statementIndex": 4,
+          "text": "We are working with management to embed the new clinics, focus on utilization and staffing efficiency, and maintain quality of care as the network grows."
+        },
+        {
+          "id": "S7",
+          "dropped": false,
+          "statementIndex": 5,
+          "text": "Near-term priorities include ramping patient volumes at recently opened sites and continuing to standardize operating processes across the estate."
+        },
+        {
+          "id": "S8",
+          "dropped": false,
+          "statementIndex": 6,
+          "text": "We believe Norvane Health remains well-positioned to benefit from structural demand for outpatient physiotherapy services, and we expect further value creation to come from disciplined organic expansion and operational improvement."
+        }
+      ],
+      "writerFeedback": "",
+      "readiness": "Needs significant work",
+      "cards": [
+        {
+          "sentenceId": "S2",
+          "index": 0,
+          "sentence": "In September 2026, we revalued our investment in Norvane Health, a portfolio company that operates outpatient physiotherapy clinics in the Netherlands and Belgium, upward by 7% to EUR 62 million.",
+          "colour": "amber",
+          "label": "Goes beyond the source",
+          "reason": "The description of Norvane Health as a company that operates outpatient physiotherapy clinics in the Netherlands and Belgium is not in the source, which names clinics but does not say they are physiotherapy clinics or give their countries. Not found in the source: Netherlands, Belgium."
+        },
+        {
+          "sentenceId": "S3",
+          "index": 1,
+          "sentence": "The higher valuation reflects EBITDA growth of 12% year on year, supported by continued expansion of the clinic network and rising patient demand.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source states the revaluation reflects EBITDA growth of 12% year on year, along with four new clinics opened in the quarter and patient volumes up 10%, in line with the sentence."
+        },
+        {
+          "sentenceId": "S4",
+          "index": 2,
+          "sentence": "Norvane Health opened four new clinics in the quarter and now operates 68 clinics.",
+          "colour": "green",
+          "label": "Nothing raised",
+          "reason": "The source states Norvane Health opened four new clinics in the quarter and now operates 68 clinics, in line with the sentence."
+        },
+        {
+          "sentenceId": "S5",
+          "index": 3,
+          "sentence": "Patient volumes rose 10% year on year, which, together with the larger footprint, contributed to the EBITDA increase that underpins the revised valuation.",
+          "colour": "amber",
+          "label": "Goes beyond the source",
+          "reason": "The source states patient volumes rose 10% year on year and EBITDA grew 12%, but it does not tie the larger clinic footprint or the patient volume rise to the EBITDA increase as causes. The sentence adds that causal link."
+        },
+        {
+          "sentenceId": "S6",
+          "index": 4,
+          "sentence": "We are working with management to embed the new clinics, focus on utilization and staffing efficiency, and maintain quality of care as the network grows.",
+          "colour": "amber",
+          "label": "Goes beyond the source",
+          "reason": "Working with management on embedding new clinics, utilization, staffing efficiency, and quality of care is not in the source. The source covers valuation, EBITDA growth, clinic count, and patient volumes but says nothing about these management workstreams."
+        },
+        {
+          "sentenceId": "S7",
+          "index": 5,
+          "sentence": "Near-term priorities include ramping patient volumes at recently opened sites and continuing to standardize operating processes across the estate.",
+          "colour": "amber",
+          "label": "Goes beyond the source",
+          "reason": "Near-term priorities of ramping patient volumes at recently opened sites and standardising operating processes are not in the source. The source gives a revaluation, EBITDA growth, new clinic openings and patient volume growth, but states no forward priorities."
+        },
+        {
+          "sentenceId": "S8",
+          "index": 6,
+          "sentence": "We believe Norvane Health remains well-positioned to benefit from structural demand for outpatient physiotherapy services, and we expect further value creation to come from disciplined organic expansion and operational improvement.",
+          "colour": "amber",
+          "label": "Goes beyond the source",
+          "reason": "The source does not address structural demand for outpatient physiotherapy services, nor does it characterise the company as positioned to benefit from it. The source is a valuation memo covering revaluation, EBITDA growth, clinic openings, and patient volumes, and does not speak to forward value creation drivers. Nothing in the source addresses this."
+        }
+      ]
+    }
+  ]
+}

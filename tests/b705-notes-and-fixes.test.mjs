@@ -13,7 +13,7 @@ import {
   sourceSettledSwap,
 } from "../lib/qc/note-grounding.mjs";
 
-const STAMP = "55409a797234566f";
+const STAMP = "7cfc53fbd34f55e9";
 const SOURCE = [
   "The Fund completed two new investments during the quarter.",
   "In July it acquired Haldor Wind. In September it acquired Brennmoor Fibre.",
@@ -271,8 +271,8 @@ describe("B705 off-topic cards", () => {
       draftText: "Shopify (the \"Company\") is a Canadian e-commerce platform.",
       sourceTexts: ["Ostara European Mid-Market Fund II continued."],
     });
-    assert.equal(gated.shownReason, OFF_TOPIC_REASON);
-    assert.equal(gated.evidenceSummary, OFF_TOPIC_REASON);
+    assert.equal(gated.shownReason, "The sources say nothing about Shopify.");
+    assert.equal(gated.evidenceSummary, "The sources say nothing about Shopify.");
     assert.equal(gated.sentenceState, "beyond");
     assert.equal(gated.houseStyleConcerns.length, 0);
     assert.equal(gated.editorialSuggestedDirection, null);

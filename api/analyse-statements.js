@@ -438,6 +438,15 @@ async function handler(req, res) {
       const fromCards = reviewSummary.rateLimitBoundHits;
       reviewSummary.rateLimitBoundHits = fromCards && fromCards.statements > 0 ? fromCards : rateLimitBoundHits;
     }
+    const consistency = pipelineResult?.consistency && typeof pipelineResult.consistency === "object"
+      ? pipelineResult.consistency
+      : null;
+    if (consistency?.status === "reviewed" && Number.isInteger(consistency.count) && consistency.count > 0 && reviewSummary) {
+      reviewSummary.consistencyCount = consistency.count;
+    }
+    // Card numbers stay the claim index (S1 to Sn). Consistency links use
+    // consistency.lines[].id, which is not an S number, so a dropped line
+    // cannot shift the number a writer sees.
 
     const ingestionMeta = ingestionMetaFromPrep(prep);
     const sourceIngestionWarning = ingestionMeta.sourceIngestionWarning;
@@ -462,6 +471,7 @@ async function handler(req, res) {
       sources,
       // B604 F72: the reading leaves through the exit gate so the note follows the final cards.
       ...(pipelineResult?.reading ? { reading: gated.reading ?? pipelineResult.reading } : {}),
+      ...(consistency ? { consistency } : {}),
       recencySummary: Array.isArray(pipelineResult?.recencySummary) ? pipelineResult.recencySummary : [],
       ...(Array.isArray(pipelineResult?.draftMarks) ? { draftMarks: pipelineResult.draftMarks } : {}),
       excludedSources,

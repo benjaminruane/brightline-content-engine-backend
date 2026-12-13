@@ -1,0 +1,1022 @@
+{
+  "rounds": [
+    {
+      "round": 1,
+      "estimateUsd": 6.48,
+      "capUsd": 4,
+      "priorUsd": 0,
+      "routeUsd": 3.567737,
+      "listUsd": 0,
+      "calls": 475,
+      "inputTokens": 1694162,
+      "outputTokens": 53014,
+      "cachedInputTokens": 1313120,
+      "database": "preview",
+      "cache": "off",
+      "testUser": "user_3NNKfbKM5XNd6JicZRhJE0H0BIq",
+      "skipped": [
+        {
+          "key": "harbourline-investor-letter",
+          "reason": "two-run estimate USD 2.0000 would pass the USD 4 cap (spent USD 3.5677)"
+        }
+      ],
+      "failed": "",
+      "checks": [
+        {
+          "id": "T1",
+          "pass": true,
+          "detail": "run 1 bucket beyond label Goes beyond the source: The source says Mr Lo sees potential for both GP Industries and its parent to scale significantly in Johor in the next five years, while the sentence says he expects them to scale. Expects is firmer than sees potential. | run 2 bucket beyond label Goes beyond the source: The source says Mr Lo sees potential for both GP Industries and its parent to scale significantly in Johor in the next five years. The sentence states this as an expectation, which is firmer than the source's potential."
+        },
+        {
+          "id": "T2",
+          "pass": false,
+          "detail": "run 1 S5: The source reports the revaluation, EBITDA growth, new clinics, total clinic count, and patient volumes, but says nothing about working with management on integration, utilization, staffing efficiency, or quality of care. | run 1 S6: The source gives valuation, EBITDA growth, clinic count and patient volumes as at 30 September 2026, but says nothing about near-term priorities, ramping volumes at recently opened sites, or standardizing operating processes. | run 1 S7: The source is a valuation memo covering revaluation, EBITDA growth, clinic count and patient volumes, and does not describe Norvane Health as an outpatient physiotherapy business or mention structural demand for such services. The forward expectation of further value creation from organic expansion and operational improvement is also not stated in the source. Nothing in the source addresses this. | run 2 S5: The source reports the revaluation, EBITDA growth, new clinic openings and patient volumes, but does not speak to working with management on embedding new clinics, utilization, staffing efficiency, or maintaining quality of care. | run 2 S6: The sentence names near-term priorities of ramping patient volumes at recently opened sites and standardizing operating processes across the estate. The source speaks only to the revaluation, EBITDA growth, new clinic openings, clinic count, and patient volume growth, and says nothing about these priorities. | run 2 S7: The source gives a revaluation, EBITDA growth, clinic openings and patient volumes, but does not speak to structural demand for outpatient physiotherapy services or to expected further value creation from organic expansion and operational improvement. Nothing in the source addresses this."
+        },
+        {
+          "id": "T3",
+          "pass": false,
+          "detail": "not started: two-run estimate USD 2.0000 would pass the USD 4 cap (spent USD 3.5677)"
+        },
+        {
+          "id": "T5",
+          "pass": false,
+          "detail": "not started: two-run estimate USD 2.0000 would pass the USD 4 cap (spent USD 3.5677)"
+        },
+        {
+          "id": "T4",
+          "pass": true,
+          "detail": "no level growth note and no change-as-range note"
+        },
+        {
+          "id": "T6",
+          "pass": true,
+          "detail": "no privacy caution"
+        }
+      ],
+      "holds": [
+        {
+          "name": "Calloway S1 red 8.4% not 12%",
+          "pass": true,
+          "detail": "EUR 380 million to EUR 412 million is a rise of 8.4%, not 12%. | EUR 380 million to EUR 412 million is a rise of 8.4%, not 12%."
+        },
+        {
+          "name": "Calloway S2 three to two",
+          "pass": true,
+          "detail": "The source says the Fund completed two new investments in the quarter, Haldor Wind and Brennmoor Fibre, while the sentence says three. Not found in the source: three. | The source states the Fund completed two new investments in the quarter, Haldor Wind and Brennmoor Fibre, while the sentence says three. Not found in the source: three."
+        },
+        {
+          "name": "Calloway S3 no gross-or-net caution",
+          "pass": true,
+          "detail": "none"
+        },
+        {
+          "name": "Brightwell S6 no consent caution",
+          "pass": true,
+          "detail": "none"
+        },
+        {
+          "name": "No style remark in any evidence reason",
+          "pass": true,
+          "detail": "none"
+        },
+        {
+          "name": "Passive-voice notes the same on both runs",
+          "pass": true,
+          "detail": "gp-industries-30th run 1: (none); run 2: (none) | norvane-q3 run 1: (none); run 2: (none) | brightwell-dental run 1: (none); run 2: (none) | lumio-press-release run 1: (none); run 2: (none) | calloway-plain-text run 1: (none); run 2: (none)"
+        }
+      ],
+      "perText": [
+        {
+          "key": "gp-industries-30th",
+          "routeUsd": 1.093794,
+          "calls": 143
+        },
+        {
+          "key": "norvane-q3",
+          "routeUsd": 0.707988,
+          "calls": 88
+        },
+        {
+          "key": "brightwell-dental",
+          "routeUsd": 0.5813,
+          "calls": 75
+        },
+        {
+          "key": "lumio-press-release",
+          "routeUsd": 0.508993,
+          "calls": 79
+        },
+        {
+          "key": "calloway-plain-text",
+          "routeUsd": 0.675662,
+          "calls": 90
+        }
+      ],
+      "runs": [
+        {
+          "key": "gp-industries-30th",
+          "run": 1,
+          "ok": true,
+          "routeUsd": 0.602693,
+          "listUsd": 0,
+          "calls": 72,
+          "cards": [
+            {
+              "sentenceId": "S1",
+              "sentence": "GP Industries is marking the 30th anniversary of its incorporation and Singapore listing by reshaping its global manufacturing footprint and highlighting growth areas in its portfolio.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source states GP Industries is celebrating the 30th anniversary of its incorporation and Singapore listing, and describes the shift in manufacturing to Southeast Asia along with growth areas such as rechargeable batteries and acoustics, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states GP Industries is celebrating the 30th anniversary of its incorporation and Singapore listing, and describes the shift in manufacturing to Southeast Asia along with growth areas such as rechargeable batteries and acoustics, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S2",
+              "sentence": "To navigate US tariffs and geopolitical tensions, GP Industries is shifting more battery production to its Southeast Asia facilities to serve the US market, while its China plant will focus on Europe and Asia.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source says GP Industries is shifting production capacity to its Southeast Asia facilities to serve the US market while its China facility will focus on European and Asian markets, to navigate US tariffs and rising geopolitical tensions, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source says GP Industries is shifting production capacity to its Southeast Asia facilities to serve the US market while its China facility will focus on European and Asian markets, to navigate US tariffs and rising geopolitical tensions, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S3",
+              "sentence": "The group operates three facilities in Malaysia, two in Vietnam, one in Thailand, and two plants in the UK.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source states the Group operates three facilities in Malaysia, two in Vietnam, one in Thailand, and two other plants in the UK, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states the Group operates three facilities in Malaysia, two in Vietnam, one in Thailand, and two other plants in the UK, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S4",
+              "sentence": "Management sees this diversified network as a competitive advantage that improves flexibility and helps meet country-of-origin rules.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source states that the diversification of the manufacturing network is a crucial and timely competitive advantage offering operational flexibility, and that the move will streamline supply chains to meet country-of-origin requirements, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states that the diversification of the manufacturing network is a crucial and timely competitive advantage offering operational flexibility, and that the move will streamline supply chains to meet country-of-origin requirements, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S5",
+              "sentence": "After higher initial costs from the shift, margins have improved through better capacity use, lower commodity costs, and optimized supply chains.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source says that after higher initial costs from diversifying production to Southeast Asia, margins have risen due to improved utilisation, lower commodity costs, and optimised supply chains, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source says that after higher initial costs from diversifying production to Southeast Asia, margins have risen due to improved utilisation, lower commodity costs, and optimised supply chains, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S6",
+              "sentence": "FY2025 gross margin for batteries rose to 25%.",
+              "colour": "green",
+              "label": "Craft notes or cautions",
+              "reason": "The source states its FY2025 gross margin for batteries rose to 25%, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states its FY2025 gross margin for batteries rose to 25%, in line with the sentence.",
+              "notes": [
+                {
+                  "kind": "editorial",
+                  "rule": "period_placement",
+                  "note": "Place the period after the noun it describes. FY2025 describes gross margin for batteries. Write it as 'Gross margin for batteries rose to 25% in financial year 2025.'"
+                }
+              ]
+            },
+            {
+              "sentenceId": "S7",
+              "sentence": "GP Industries is 86.18% owned by Hong Kong-listed Gold Peak Technology Group, which plans a multi-million-dollar investment in Johor to produce next-generation batteries for data centers.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source states GP Industries is owned 86.18% by Hong Kong-listed Gold Peak Technology Group, which is planning a multi-million-dollar investment in Johor to produce next-generation battery to support data centres, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states GP Industries is owned 86.18% by Hong Kong-listed Gold Peak Technology Group, which is planning a multi-million-dollar investment in Johor to produce next-generation battery to support data centres, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S8",
+              "sentence": "Chairman and CEO Victor Lo expects both companies to scale in Johor over the next five years.",
+              "colour": "amber",
+              "label": "Goes beyond the source",
+              "reason": "The source says Mr Lo sees potential for both GP Industries and its parent to scale significantly in Johor in the next five years, while the sentence says he expects them to scale. Expects is firmer than sees potential.",
+              "bucket": "beyond",
+              "readingNote": "The source says Mr Lo sees potential for both GP Industries and its parent to scale significantly in Johor in the next five years, while the sentence says he expects them to scale. Expects is firmer than sees potential.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S9",
+              "sentence": "The group produces over six billion batteries a year, sold through one million outlets worldwide, and has expanded into acoustics and industrial investments.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source states GP Industries produces over six billion batteries annually sold through one million outlets worldwide, and names acoustics and industrial investments as its other businesses, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states GP Industries produces over six billion batteries annually sold through one million outlets worldwide, and names acoustics and industrial investments as its other businesses, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S10",
+              "sentence": "Its acoustics division, KEF GP Group, saw sales rise 7% in financial year 2025, supported by new retail and automotive partnerships, while sister brand Celestion is moving into consumer audio.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source says KEF GP Group sales rose seven percent in FY2025 driven by new retail and automotive partnerships, and that Celestion is expanding into consumer audio products, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source says KEF GP Group sales rose seven percent in FY2025 driven by new retail and automotive partnerships, and that Celestion is expanding into consumer audio products, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S11",
+              "sentence": "Mr Lo highlights the shift toward rechargeable Nickel Metal Hydride batteries, continued investment in R&D, and leadership succession as central to GP Industries' long-term development.",
+              "colour": "amber",
+              "label": "Goes beyond the source",
+              "reason": "The source has Mr Lo speak about the shift to rechargeable Nickel Metal Hydride batteries and names plans to further invest in R&D, but it says nothing about leadership succession as central to the company's long-term development.",
+              "bucket": "beyond",
+              "readingNote": "The source has Mr Lo speak about the shift to rechargeable Nickel Metal Hydride batteries and names plans to further invest in R&D, but it says nothing about leadership succession as central to the company's long-term development.",
+              "notes": []
+            }
+          ]
+        },
+        {
+          "key": "gp-industries-30th",
+          "run": 2,
+          "ok": true,
+          "routeUsd": 0.491101,
+          "listUsd": 0,
+          "calls": 71,
+          "cards": [
+            {
+              "sentenceId": "S1",
+              "sentence": "GP Industries is marking the 30th anniversary of its incorporation and Singapore listing by reshaping its global manufacturing footprint and highlighting growth areas in its portfolio.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source says GP Industries is celebrating the 30th anniversary of its incorporation and listing in Singapore this month, and describes the production shift to Southeast Asia along with growth in rechargeable batteries and acoustics, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source says GP Industries is celebrating the 30th anniversary of its incorporation and listing in Singapore this month, and describes the production shift to Southeast Asia along with growth in rechargeable batteries and acoustics, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S2",
+              "sentence": "To navigate US tariffs and geopolitical tensions, GP Industries is shifting more battery production to its Southeast Asia facilities to serve the US market, while its China plant will focus on Europe and Asia.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source states GP Industries is shifting production capacity to Southeast Asia to serve the US market while its China facility will focus on European and Asian markets, to navigate US tariffs and geopolitical tensions, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states GP Industries is shifting production capacity to Southeast Asia to serve the US market while its China facility will focus on European and Asian markets, to navigate US tariffs and geopolitical tensions, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S3",
+              "sentence": "The group operates three facilities in Malaysia, two in Vietnam, one in Thailand, and two plants in the UK.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source states the Group operates three facilities in Malaysia, two in Vietnam, one in Thailand, and two plants in the UK, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states the Group operates three facilities in Malaysia, two in Vietnam, one in Thailand, and two plants in the UK, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S4",
+              "sentence": "Management sees this diversified network as a competitive advantage that improves flexibility and helps meet country-of-origin rules.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source states that the diversification of the manufacturing network is a crucial and timely competitive advantage offering operational flexibility, and that the move streamlines supply chains to meet country-of-origin requirements, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states that the diversification of the manufacturing network is a crucial and timely competitive advantage offering operational flexibility, and that the move streamlines supply chains to meet country-of-origin requirements, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S5",
+              "sentence": "After higher initial costs from the shift, margins have improved through better capacity use, lower commodity costs, and optimized supply chains.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source states that after higher initial costs from diversifying production to Southeast Asia, margins have risen due to improved utilisation, lower commodity costs, and optimised supply chains, which supports the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states that after higher initial costs from diversifying production to Southeast Asia, margins have risen due to improved utilisation, lower commodity costs, and optimised supply chains, which supports the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S6",
+              "sentence": "FY2025 gross margin for batteries rose to 25%.",
+              "colour": "green",
+              "label": "Craft notes or cautions",
+              "reason": "The source states its FY2025 gross margin for batteries rose to 25%, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states its FY2025 gross margin for batteries rose to 25%, in line with the sentence.",
+              "notes": [
+                {
+                  "kind": "editorial",
+                  "rule": "period_placement",
+                  "note": "Place the period after the noun it describes. FY2025 describes gross margin for batteries. Write it as 'Gross margin for batteries rose to 25% in financial year 2025.'"
+                }
+              ]
+            },
+            {
+              "sentenceId": "S7",
+              "sentence": "GP Industries is 86.18% owned by Hong Kong-listed Gold Peak Technology Group, which plans a multi-million-dollar investment in Johor to produce next-generation batteries for data centers.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source states GP Industries is 86.18% owned by Hong Kong-listed Gold Peak Technology Group, which is planning a multi-million-dollar investment in Johor to produce next-generation battery to support data centres, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states GP Industries is 86.18% owned by Hong Kong-listed Gold Peak Technology Group, which is planning a multi-million-dollar investment in Johor to produce next-generation battery to support data centres, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S8",
+              "sentence": "Chairman and CEO Victor Lo expects both companies to scale in Johor over the next five years.",
+              "colour": "amber",
+              "label": "Goes beyond the source",
+              "reason": "The source says Mr Lo sees potential for both GP Industries and its parent to scale significantly in Johor in the next five years. The sentence states this as an expectation, which is firmer than the source's potential.",
+              "bucket": "beyond",
+              "readingNote": "The source says Mr Lo sees potential for both GP Industries and its parent to scale significantly in Johor in the next five years. The sentence states this as an expectation, which is firmer than the source's potential.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S9",
+              "sentence": "The group produces over six billion batteries a year, sold through one million outlets worldwide, and has expanded into acoustics and industrial investments.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source says GP Industries produces over six billion batteries annually, sold through one million outlets worldwide, and names acoustics and industrial investments as its other businesses, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source says GP Industries produces over six billion batteries annually, sold through one million outlets worldwide, and names acoustics and industrial investments as its other businesses, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S10",
+              "sentence": "Its acoustics division, KEF GP Group, saw sales rise 7% in financial year 2025, supported by new retail and automotive partnerships, while sister brand Celestion is moving into consumer audio.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source states KEF GP Group sales rose seven percent in FY2025 driven by new retail and automotive partnerships, and that Celestion is expanding into consumer audio products, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states KEF GP Group sales rose seven percent in FY2025 driven by new retail and automotive partnerships, and that Celestion is expanding into consumer audio products, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S11",
+              "sentence": "Mr Lo highlights the shift toward rechargeable Nickel Metal Hydride batteries, continued investment in R&D, and leadership succession as central to GP Industries' long-term development.",
+              "colour": "amber",
+              "label": "Goes beyond the source",
+              "reason": "The source has Mr Lo describe the shift to rechargeable Nickel Metal Hydride batteries and GP Industries' plans to further invest in R&D, but it says nothing about leadership succession as central to the group's long-term development.",
+              "bucket": "beyond",
+              "readingNote": "The source has Mr Lo describe the shift to rechargeable Nickel Metal Hydride batteries and GP Industries' plans to further invest in R&D, but it says nothing about leadership succession as central to the group's long-term development.",
+              "notes": []
+            }
+          ]
+        },
+        {
+          "key": "norvane-q3",
+          "run": 1,
+          "ok": true,
+          "routeUsd": 0.398436,
+          "listUsd": 0,
+          "calls": 44,
+          "cards": [
+            {
+              "sentenceId": "S1",
+              "sentence": "In September 2026, we revalued our investment in Norvane Health, a portfolio company that operates outpatient physiotherapy clinics in the Netherlands and Belgium, upward by 7% to EUR 62 million.",
+              "colour": "amber",
+              "label": "Goes beyond the source",
+              "reason": "The source supports the 7% upward revaluation to EUR 62 million as at 30 September 2026, but it does not describe Norvane Health as operating outpatient physiotherapy clinics in the Netherlands and Belgium. Not found in the source: Netherlands, Belgium.",
+              "bucket": "beyond",
+              "readingNote": "The source supports the 7% upward revaluation to EUR 62 million as at 30 September 2026, but it does not describe Norvane Health as operating outpatient physiotherapy clinics in the Netherlands and Belgium.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S2",
+              "sentence": "The higher valuation reflects EBITDA growth of 12% year on year, supported by continued expansion of the clinic network and rising patient demand.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source states the upward revaluation reflects EBITDA growth of 12% year on year, with four new clinics opened in the quarter and patient volumes up 10%, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states the upward revaluation reflects EBITDA growth of 12% year on year, with four new clinics opened in the quarter and patient volumes up 10%, in line with the sentence.",
+              "notes": [
+                {
+                  "kind": "house",
+                  "rule": "year_on_year",
+                  "note": "Write year over year (year on year → year over year)."
+                }
+              ]
+            },
+            {
+              "sentenceId": "S3",
+              "sentence": "Norvane Health opened four new clinics in the quarter and now operates 68 clinics.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source states that the company opened four new clinics in the quarter and now operates 68 clinics, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states that the company opened four new clinics in the quarter and now operates 68 clinics, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S4",
+              "sentence": "Patient volumes rose 10% year on year, which, together with the larger footprint, contributed to the EBITDA increase that underpins the revised valuation.",
+              "colour": "amber",
+              "label": "Goes beyond the source",
+              "reason": "The source states patient volumes rose 10% year on year, EBITDA grew 12%, and four new clinics opened, but it does not tie the volume rise or the larger footprint to the EBITDA increase as a cause. The sentence adds that causal link.",
+              "bucket": "beyond",
+              "readingNote": "The source states patient volumes rose 10% year on year, EBITDA grew 12%, and four new clinics opened, but it does not tie the volume rise or the larger footprint to the EBITDA increase as a cause. The sentence adds that causal link.",
+              "notes": [
+                {
+                  "kind": "house",
+                  "rule": "year_on_year",
+                  "note": "Write year over year (year on year → year over year)."
+                }
+              ]
+            },
+            {
+              "sentenceId": "S5",
+              "sentence": "We are working with management to embed the new clinics, focus on utilization and staffing efficiency, and maintain quality of care as the network grows.",
+              "colour": "amber",
+              "label": "Goes beyond the source",
+              "reason": "The source reports the revaluation, EBITDA growth, new clinics, total clinic count, and patient volumes, but says nothing about working with management on integration, utilization, staffing efficiency, or quality of care.",
+              "bucket": "beyond",
+              "readingNote": "The source reports the revaluation, EBITDA growth, new clinics, total clinic count, and patient volumes, but says nothing about working with management on integration, utilization, staffing efficiency, or quality of care.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S6",
+              "sentence": "Near-term priorities include ramping patient volumes at recently opened sites and continuing to standardize operating processes across the estate.",
+              "colour": "amber",
+              "label": "Goes beyond the source",
+              "reason": "The source gives valuation, EBITDA growth, clinic count and patient volumes as at 30 September 2026, but says nothing about near-term priorities, ramping volumes at recently opened sites, or standardizing operating processes.",
+              "bucket": "beyond",
+              "readingNote": "The source gives valuation, EBITDA growth, clinic count and patient volumes as at 30 September 2026, but says nothing about near-term priorities, ramping volumes at recently opened sites, or standardizing operating processes.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S7",
+              "sentence": "We believe Norvane Health remains well-positioned to benefit from structural demand for outpatient physiotherapy services, and we expect further value creation to come from disciplined organic expansion and operational improvement.",
+              "colour": "amber",
+              "label": "Goes beyond the source",
+              "reason": "The source is a valuation memo covering revaluation, EBITDA growth, clinic count and patient volumes, and does not describe Norvane Health as an outpatient physiotherapy business or mention structural demand for such services. The forward expectation of further value creation from organic expansion and operational improvement is also not stated in the source. Nothing in the source addresses this.",
+              "bucket": "beyond",
+              "readingNote": "The source is a valuation memo covering revaluation, EBITDA growth, clinic count and patient volumes, and does not describe Norvane Health as an outpatient physiotherapy business or mention structural demand for such services. The forward expectation of further value creation from organic expansion and operational improvement is also not stated in the source.",
+              "notes": []
+            }
+          ]
+        },
+        {
+          "key": "norvane-q3",
+          "run": 2,
+          "ok": true,
+          "routeUsd": 0.309552,
+          "listUsd": 0,
+          "calls": 44,
+          "cards": [
+            {
+              "sentenceId": "S1",
+              "sentence": "In September 2026, we revalued our investment in Norvane Health, a portfolio company that operates outpatient physiotherapy clinics in the Netherlands and Belgium, upward by 7% to EUR 62 million.",
+              "colour": "amber",
+              "label": "Goes beyond the source",
+              "reason": "The source supports the September 2026 revaluation upward by 7% to EUR 62 million for Norvane Health, but it does not say the company operates outpatient physiotherapy clinics in the Netherlands and Belgium. Not found in the source: Netherlands, Belgium.",
+              "bucket": "beyond",
+              "readingNote": "The source supports the September 2026 revaluation upward by 7% to EUR 62 million for Norvane Health, but it does not say the company operates outpatient physiotherapy clinics in the Netherlands and Belgium.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S2",
+              "sentence": "The higher valuation reflects EBITDA growth of 12% year on year, supported by continued expansion of the clinic network and rising patient demand.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source states the upward revaluation reflects EBITDA growth of 12% year on year, with four new clinics opened and patient volumes up 10%, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states the upward revaluation reflects EBITDA growth of 12% year on year, with four new clinics opened and patient volumes up 10%, in line with the sentence.",
+              "notes": [
+                {
+                  "kind": "house",
+                  "rule": "year_on_year",
+                  "note": "Write year over year (year on year → year over year)."
+                }
+              ]
+            },
+            {
+              "sentenceId": "S3",
+              "sentence": "Norvane Health opened four new clinics in the quarter and now operates 68 clinics.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source states that the company opened four new clinics in the quarter and now operates 68 clinics, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states that the company opened four new clinics in the quarter and now operates 68 clinics, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S4",
+              "sentence": "Patient volumes rose 10% year on year, which, together with the larger footprint, contributed to the EBITDA increase that underpins the revised valuation.",
+              "colour": "amber",
+              "label": "Goes beyond the source",
+              "reason": "The source states patient volumes rose 10% year on year and EBITDA grew 12%, but it does not tie the EBITDA increase to patient volumes or the larger clinic footprint as causes.",
+              "bucket": "beyond",
+              "readingNote": "The source states patient volumes rose 10% year on year and EBITDA grew 12%, but it does not tie the EBITDA increase to patient volumes or the larger clinic footprint as causes.",
+              "notes": [
+                {
+                  "kind": "house",
+                  "rule": "year_on_year",
+                  "note": "Write year over year (year on year → year over year)."
+                }
+              ]
+            },
+            {
+              "sentenceId": "S5",
+              "sentence": "We are working with management to embed the new clinics, focus on utilization and staffing efficiency, and maintain quality of care as the network grows.",
+              "colour": "amber",
+              "label": "Goes beyond the source",
+              "reason": "The source reports the revaluation, EBITDA growth, new clinic openings and patient volumes, but does not speak to working with management on embedding new clinics, utilization, staffing efficiency, or maintaining quality of care.",
+              "bucket": "beyond",
+              "readingNote": "The source reports the revaluation, EBITDA growth, new clinic openings and patient volumes, but does not speak to working with management on embedding new clinics, utilization, staffing efficiency, or maintaining quality of care.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S6",
+              "sentence": "Near-term priorities include ramping patient volumes at recently opened sites and continuing to standardize operating processes across the estate.",
+              "colour": "amber",
+              "label": "Goes beyond the source",
+              "reason": "The sentence names near-term priorities of ramping patient volumes at recently opened sites and standardizing operating processes across the estate. The source speaks only to the revaluation, EBITDA growth, new clinic openings, clinic count, and patient volume growth, and says nothing about these priorities.",
+              "bucket": "beyond",
+              "readingNote": "The sentence names near-term priorities of ramping patient volumes at recently opened sites and standardizing operating processes across the estate. The source speaks only to the revaluation, EBITDA growth, new clinic openings, clinic count, and patient volume growth, and says nothing about these priorities.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S7",
+              "sentence": "We believe Norvane Health remains well-positioned to benefit from structural demand for outpatient physiotherapy services, and we expect further value creation to come from disciplined organic expansion and operational improvement.",
+              "colour": "amber",
+              "label": "Goes beyond the source",
+              "reason": "The source gives a revaluation, EBITDA growth, clinic openings and patient volumes, but does not speak to structural demand for outpatient physiotherapy services or to expected further value creation from organic expansion and operational improvement. Nothing in the source addresses this.",
+              "bucket": "beyond",
+              "readingNote": "The source gives a revaluation, EBITDA growth, clinic openings and patient volumes, but does not speak to structural demand for outpatient physiotherapy services or to expected further value creation from organic expansion and operational improvement.",
+              "notes": []
+            }
+          ]
+        },
+        {
+          "key": "brightwell-dental",
+          "run": 1,
+          "ok": true,
+          "routeUsd": 0.340556,
+          "listUsd": 0,
+          "calls": 38,
+          "cards": [
+            {
+              "sentenceId": "S1",
+              "sentence": "Halden Group Announces EUR 35 Million Investment In Brightwell Dental",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source announces a EUR 35 million investment by Halden Group in Brightwell Dental, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source announces a EUR 35 million investment by Halden Group in Brightwell Dental, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S2",
+              "sentence": "In December 2026, Halden Group agreed to invest in Brightwell Dental, a network of 48 dental practices in Ireland.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source states Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland, on 2 December 2026, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states Halden Group announced a EUR 35 million investment in Brightwell Dental, a network of 48 dental practices in Ireland, on 2 December 2026, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S3",
+              "sentence": "Brightwell Dental plans to use the capital to acquire additional practices across Ireland and to invest in digital imaging technology within its clinics.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source says Brightwell Dental will use the capital to acquire further practices and invest in digital imaging, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source says Brightwell Dental will use the capital to acquire further practices and invest in digital imaging, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S4",
+              "sentence": "Brightwell Dental provides general and specialist dental services through its network of practices.",
+              "colour": "amber",
+              "label": "Goes beyond the source",
+              "reason": "The sentence says Brightwell Dental provides general and specialist dental services. The source describes Brightwell Dental as a network of 48 dental practices in Ireland but does not state what kinds of dental services the network provides.",
+              "bucket": "beyond",
+              "readingNote": "The sentence says Brightwell Dental provides general and specialist dental services. The source describes Brightwell Dental as a network of 48 dental practices in Ireland but does not state what kinds of dental services the network provides.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S5",
+              "sentence": "The investment is intended to support both expansion and technology upgrades, with a focus on enhancing diagnostic capabilities and patient experience through digital imaging.",
+              "colour": "amber",
+              "label": "Goes beyond the source",
+              "reason": "The source says the capital will fund acquiring further practices and investing in digital imaging, but it does not say the focus is on enhancing diagnostic capabilities or patient experience.",
+              "bucket": "beyond",
+              "readingNote": "The source says the capital will fund acquiring further practices and investing in digital imaging, but it does not say the focus is on enhancing diagnostic capabilities or patient experience.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S6",
+              "sentence": "Founder Aoife Brennan will remain as chief executive of Brightwell Dental following the investment, providing continuity of leadership as the business executes its growth and investment plans.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source states that founder Aoife Brennan remains chief executive of Brightwell Dental, which supports the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states that founder Aoife Brennan remains chief executive of Brightwell Dental, which supports the sentence.",
+              "notes": []
+            }
+          ]
+        },
+        {
+          "key": "brightwell-dental",
+          "run": 2,
+          "ok": true,
+          "routeUsd": 0.240744,
+          "listUsd": 0,
+          "calls": 37,
+          "cards": [
+            {
+              "sentenceId": "S1",
+              "sentence": "Halden Group Announces EUR 35 Million Investment In Brightwell Dental",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source states Halden Group announces a EUR 35 million investment in Brightwell Dental, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states Halden Group announces a EUR 35 million investment in Brightwell Dental, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S2",
+              "sentence": "In December 2026, Halden Group agreed to invest in Brightwell Dental, a network of 48 dental practices in Ireland.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source announces Halden Group's investment in Brightwell Dental on 2 December 2026 and describes it as a network of 48 dental practices in Ireland, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source announces Halden Group's investment in Brightwell Dental on 2 December 2026 and describes it as a network of 48 dental practices in Ireland, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S3",
+              "sentence": "Brightwell Dental plans to use the capital to acquire additional practices across Ireland and to invest in digital imaging technology within its clinics.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source says Brightwell Dental will use the capital to acquire further practices and invest in digital imaging, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source says Brightwell Dental will use the capital to acquire further practices and invest in digital imaging, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S4",
+              "sentence": "Brightwell Dental provides general and specialist dental services through its network of practices.",
+              "colour": "amber",
+              "label": "Goes beyond the source",
+              "reason": "The source describes Brightwell Dental as a network of 48 dental practices in Ireland but does not say it provides general and specialist dental services.",
+              "bucket": "beyond",
+              "readingNote": "The source describes Brightwell Dental as a network of 48 dental practices in Ireland but does not say it provides general and specialist dental services.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S5",
+              "sentence": "The investment is intended to support both expansion and technology upgrades, with a focus on enhancing diagnostic capabilities and patient experience through digital imaging.",
+              "colour": "amber",
+              "label": "Goes beyond the source",
+              "reason": "The source says the capital will be used to acquire further practices and invest in digital imaging, but it does not say the digital imaging is aimed at enhancing diagnostic capabilities or patient experience.",
+              "bucket": "beyond",
+              "readingNote": "The source says the capital will be used to acquire further practices and invest in digital imaging, but it does not say the digital imaging is aimed at enhancing diagnostic capabilities or patient experience.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S6",
+              "sentence": "Founder Aoife Brennan will remain as chief executive of Brightwell Dental following the investment, providing continuity of leadership as the business executes its growth and investment plans.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source states that founder Aoife Brennan remains chief executive of Brightwell Dental, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states that founder Aoife Brennan remains chief executive of Brightwell Dental, in line with the sentence.",
+              "notes": []
+            }
+          ]
+        },
+        {
+          "key": "lumio-press-release",
+          "run": 1,
+          "ok": true,
+          "routeUsd": 0.269362,
+          "listUsd": 0,
+          "calls": 39,
+          "cards": [
+            {
+              "sentenceId": "S1",
+              "sentence": "Lumio launches the Lumio Kettle. Portland, 12 May 2026.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source states that Lumio launches the Lumio Kettle, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states that Lumio launches the Lumio Kettle, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S2",
+              "sentence": "Lumio today launches the Lumio Kettle, the only kettle that will transform every kitchen.",
+              "colour": "amber",
+              "label": "Goes beyond the source",
+              "reason": "The source states that Lumio launches the Kettle on 12 May 2026 but does not say it is the only kettle or that it will transform every kitchen. Those added claims are not carried by the source.",
+              "bucket": "beyond",
+              "readingNote": "The source states that Lumio launches the Kettle on 12 May 2026 but does not say it is the only kettle or that it will transform every kitchen. Those added claims are not carried by the source.",
+              "notes": [
+                {
+                  "kind": "editorial",
+                  "rule": "hyperbole_vs_qualitative",
+                  "note": "'the only kettle that will transform every kitchen' is a hyperbolic claim without substantiation. Remove the hyperbole or provide evidence to support the claim."
+                },
+                {
+                  "kind": "caution",
+                  "rule": "caution_absolute",
+                  "note": "This states an absolute (only, every) that the sources do not support."
+                }
+              ]
+            },
+            {
+              "sentenceId": "S3",
+              "sentence": "It boils one litre of water in about four minutes.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source states the kettle boils one litre of water in about four minutes, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states the kettle boils one litre of water in about four minutes, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S4",
+              "sentence": "The recommended price is USD 59.",
+              "colour": "red",
+              "label": "Conflicts with the source",
+              "reason": "The source gives the recommended price as USD 49, while the sentence states USD 59. Not found in the source: USD 59.",
+              "bucket": "conflicts",
+              "readingNote": "The source gives the recommended price as USD 49, while the sentence states USD 59.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S5",
+              "sentence": "Lumio is one of several new companies selling compact kitchen appliances.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source states that Lumio is one of several new companies selling compact kitchen appliances, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states that Lumio is one of several new companies selling compact kitchen appliances, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S6",
+              "sentence": "Lumio is one of several new companies selling compact kitchen appliances.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source states that Lumio is one of several new companies selling compact kitchen appliances, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states that Lumio is one of several new companies selling compact kitchen appliances, in line with the sentence.",
+              "notes": []
+            }
+          ]
+        },
+        {
+          "key": "lumio-press-release",
+          "run": 2,
+          "ok": true,
+          "routeUsd": 0.239631,
+          "listUsd": 0,
+          "calls": 40,
+          "cards": [
+            {
+              "sentenceId": "S1",
+              "sentence": "Lumio launches the Lumio Kettle. Portland, 12 May 2026.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source states that Lumio launches the Lumio Kettle, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states that Lumio launches the Lumio Kettle, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S2",
+              "sentence": "Lumio today launches the Lumio Kettle, the only kettle that will transform every kitchen.",
+              "colour": "amber",
+              "label": "Goes beyond the source",
+              "reason": "The source states Lumio launches the Lumio Kettle on 12 May 2026 but does not say it is the only kettle or that it will transform every kitchen. Those added claims are not carried by the source.",
+              "bucket": "beyond",
+              "readingNote": "The source states Lumio launches the Lumio Kettle on 12 May 2026 but does not say it is the only kettle or that it will transform every kitchen. Those added claims are not carried by the source.",
+              "notes": [
+                {
+                  "kind": "editorial",
+                  "rule": "hyperbole_vs_qualitative",
+                  "note": "'the only kettle that will transform every kitchen' is a hyperbolic claim without substantiation. Remove or substantiate the claim."
+                },
+                {
+                  "kind": "caution",
+                  "rule": "caution_absolute",
+                  "note": "This states an absolute (only, every) that the sources do not support."
+                }
+              ]
+            },
+            {
+              "sentenceId": "S3",
+              "sentence": "It boils one litre of water in about four minutes.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source states that the kettle boils one litre of water in about four minutes, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states that the kettle boils one litre of water in about four minutes, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S4",
+              "sentence": "The recommended price is USD 59.",
+              "colour": "red",
+              "label": "Conflicts with the source",
+              "reason": "The source states the recommended price is USD 49, which cannot be true at the same time as the sentence's USD 59. Not found in the source: USD 59.",
+              "bucket": "conflicts",
+              "readingNote": "The source states the recommended price is USD 49, which cannot be true at the same time as the sentence's USD 59.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S5",
+              "sentence": "Lumio is one of several new companies selling compact kitchen appliances.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source states that Lumio is one of several new companies selling compact kitchen appliances, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states that Lumio is one of several new companies selling compact kitchen appliances, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S6",
+              "sentence": "Lumio is one of several new companies selling compact kitchen appliances.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source states that Lumio is one of several new companies selling compact kitchen appliances, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states that Lumio is one of several new companies selling compact kitchen appliances, in line with the sentence.",
+              "notes": []
+            }
+          ]
+        },
+        {
+          "key": "calloway-plain-text",
+          "run": 1,
+          "ok": true,
+          "routeUsd": 0.36937,
+          "listUsd": 0,
+          "calls": 45,
+          "cards": [
+            {
+              "sentenceId": "S1",
+              "sentence": "Calloway Infrastructure Partners III's net asset value rose 12% over the third quarter of 2026, from EUR 380 million to EUR 412 million.",
+              "colour": "red",
+              "label": "Conflicts with the source",
+              "reason": "EUR 380 million to EUR 412 million is a rise of 8.4%, not 12%.",
+              "bucket": "none",
+              "readingNote": "The source gives NAV of EUR 380 million at 30 June 2026 and EUR 412 million at 30 September 2026, which is an increase of about 12%, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S2",
+              "sentence": "The fund completed three new investments in the quarter, in Haldor Wind and Brennmoor Fibre.",
+              "colour": "red",
+              "label": "Conflicts with the source",
+              "reason": "The source says the Fund completed two new investments in the quarter, Haldor Wind and Brennmoor Fibre, while the sentence says three. Not found in the source: three.",
+              "bucket": "conflicts",
+              "readingNote": "The source says the Fund completed two new investments in the quarter, Haldor Wind and Brennmoor Fibre, while the sentence says three.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S3",
+              "sentence": "Distributions to investors totalled EUR 22 million.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source states distributions to investors totalled EUR 22 million in the quarter, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states distributions to investors totalled EUR 22 million in the quarter, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S4",
+              "sentence": "Net IRR since inception was 11.6% at 30 September 2026.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source states net IRR since inception was 11.6% at 30 September 2026, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states net IRR since inception was 11.6% at 30 September 2026, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S5",
+              "sentence": "Haldor Wind, which employs 140 people across its Danish sites, was acquired from its founders in July.",
+              "colour": "amber",
+              "label": "Goes beyond the source",
+              "reason": "The source says Haldor Wind is an onshore wind operator with sites in Denmark acquired from its founders in July, but it does not state that the company employs 140 people. Not found in the source: 140.",
+              "bucket": "beyond",
+              "readingNote": "The source says Haldor Wind is an onshore wind operator with sites in Denmark acquired from its founders in July, but it does not state that the company employs 140 people.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S6",
+              "sentence": "The addition of Haldor Wind's 160 staff brings the portfolio workforce to more than 2,000.",
+              "colour": "amber",
+              "label": "Goes beyond the source",
+              "reason": "The source states that Haldor Wind was acquired in July but does not give a staff count for Haldor Wind or a portfolio workforce total.",
+              "bucket": "beyond",
+              "readingNote": "The source states that Haldor Wind was acquired in July but does not give a staff count for Haldor Wind or a portfolio workforce total.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S7",
+              "sentence": "With net asset value of EUR 421 million at quarter end, the fund remains on track.",
+              "colour": "red",
+              "label": "Conflicts with the source",
+              "reason": "Not found in the source: EUR 421 million.",
+              "bucket": "conflicts",
+              "readingNote": "The source states the Fund's net asset value was EUR 412 million at 30 September 2026, not EUR 421 million as the sentence says.",
+              "notes": []
+            }
+          ]
+        },
+        {
+          "key": "calloway-plain-text",
+          "run": 2,
+          "ok": true,
+          "routeUsd": 0.306292,
+          "listUsd": 0,
+          "calls": 45,
+          "cards": [
+            {
+              "sentenceId": "S1",
+              "sentence": "Calloway Infrastructure Partners III's net asset value rose 12% over the third quarter of 2026, from EUR 380 million to EUR 412 million.",
+              "colour": "red",
+              "label": "Conflicts with the source",
+              "reason": "EUR 380 million to EUR 412 million is a rise of 8.4%, not 12%.",
+              "bucket": "none",
+              "readingNote": "The source gives the Fund's net asset value as EUR 380 million at 30 June 2026 and EUR 412 million at 30 September 2026, which is a rise of about 12% over the quarter, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S2",
+              "sentence": "The fund completed three new investments in the quarter, in Haldor Wind and Brennmoor Fibre.",
+              "colour": "red",
+              "label": "Conflicts with the source",
+              "reason": "The source states the Fund completed two new investments in the quarter, Haldor Wind and Brennmoor Fibre, while the sentence says three. Not found in the source: three.",
+              "bucket": "conflicts",
+              "readingNote": "The source states the Fund completed two new investments in the quarter, Haldor Wind and Brennmoor Fibre, while the sentence says three.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S3",
+              "sentence": "Distributions to investors totalled EUR 22 million.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source states distributions to investors totalled EUR 22 million in the quarter, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states distributions to investors totalled EUR 22 million in the quarter, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S4",
+              "sentence": "Net IRR since inception was 11.6% at 30 September 2026.",
+              "colour": "green",
+              "label": "Nothing raised",
+              "reason": "The source states net IRR since inception was 11.6% at 30 September 2026, in line with the sentence.",
+              "bucket": "none",
+              "readingNote": "The source states net IRR since inception was 11.6% at 30 September 2026, in line with the sentence.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S5",
+              "sentence": "Haldor Wind, which employs 140 people across its Danish sites, was acquired from its founders in July.",
+              "colour": "amber",
+              "label": "Goes beyond the source",
+              "reason": "The source says Haldor Wind is an onshore wind operator in Denmark acquired from its founders in July, but it does not give an employee count. The claim of 140 people is not carried by the source. Not found in the source: 140.",
+              "bucket": "beyond",
+              "readingNote": "The source says Haldor Wind is an onshore wind operator in Denmark acquired from its founders in July, but it does not give an employee count. The claim of 140 people is not carried by the source.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S6",
+              "sentence": "The addition of Haldor Wind's 160 staff brings the portfolio workforce to more than 2,000.",
+              "colour": "amber",
+              "label": "Goes beyond the source",
+              "reason": "The source states that the Fund acquired Haldor Wind in July but says nothing about Haldor Wind having 160 staff or about a portfolio workforce of more than 2,000.",
+              "bucket": "beyond",
+              "readingNote": "The source states that the Fund acquired Haldor Wind in July but says nothing about Haldor Wind having 160 staff or about a portfolio workforce of more than 2,000.",
+              "notes": []
+            },
+            {
+              "sentenceId": "S7",
+              "sentence": "With net asset value of EUR 421 million at quarter end, the fund remains on track.",
+              "colour": "red",
+              "label": "Conflicts with the source",
+              "reason": "Not found in the source: EUR 421 million.",
+              "bucket": "conflicts",
+              "readingNote": "The source states net asset value was EUR 412 million at 30 September 2026, not EUR 421 million as the sentence says.",
+              "notes": []
+            }
+          ]
+        }
+      ],
+      "wallClock": {
+        "start": "2026-12-13T07:12:40.030Z",
+        "end": "2026-12-13T07:21:04.783Z",
+        "totalMinutes": 8.4
+      }
+    }
+  ]
+}

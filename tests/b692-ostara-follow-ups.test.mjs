@@ -62,7 +62,7 @@ describe("B692 silent quotes", () => {
     const gated = applyExitGate(card, { sourceTexts: ["Ostara European Mid-Market Fund II fact sheet."] });
     assert.equal(gated.sentenceState, "beyond");
     assert.equal(String(gated.shownReason || "").includes("Not found in the source"), false);
-    assert.equal(gated.shownReason, "This sentence is about a subject the sources do not cover.");
+    assert.equal(gated.shownReason, "The sources do not cover Shopify.");
     const attached = attachReasonExcerpts(gated, [{ text: "Ostara European Mid-Market Fund II fact sheet.", label: "Fact sheet" }]);
     assert.equal(attached.excerptAbsent, true);
     assert.deepEqual(attached.reasonExcerpts, []);
