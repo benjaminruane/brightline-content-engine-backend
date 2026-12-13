@@ -16,17 +16,17 @@ The launch-relevant rows are marked LAUNCH in BACKLOG.md.
 
 Every "next work" list below this section is superseded by it.
 
-**Position as of 2026-12-11.**
+**Position as of 2026-12-13.**
 
-Real users is done: accounts with sign-in, saved texts per person, the house name per request, a monthly allowance, and friends using the product since 27 November (0.9.9 onward; latest 0.9.16).
+Real users is done: accounts with sign-in, saved texts per person, the house name per request, a monthly allowance, and friends using the product since 27 November (0.9.9 onward; latest 0.9.17).
 
 Still pending with Ben: the first client and what they do with it; cost per review and price.
 
-Next, in order: a backlog clean-up (B701); Review hardening (labelled test set, same colours on two runs, the draft checked against itself, long review under USD 1); then Deeper Editorial Feedback (Pr18). The upload ceiling (B79) waits for a real client document that needs it.
+Next, in order: Deeper Editorial Feedback (Pr18). The upload ceiling (B79) waits for a real client document that needs it.
 
 > **Vision:** Enable investment writers to produce, review, and govern institutional-grade content with speed, auditability, and confidence.
 
-Last updated: 2026-12-11 (B696. Release 0.9.16 to production.)
+Last updated: 2026-12-13 (B717. Release 0.9.17 to production.)
 
 > **Superseded 2026-09-21.** The 2026-09-15 next-work paragraph ended on **B194** to **B197** as the open front. Those four are closed or answered (B194 shipped 17 September; B195 measured 17 September; B196 swept 18 September; B197 answered 18 September). Kept below for history.
 >
@@ -169,6 +169,10 @@ Still open from the superseded paragraph and not part of that closed front: **B1
 ---
 
 ## Recently shipped (closed specs)
+
+### Release 0.9.17 (2026-12-13)
+
+- **B717.** Production release. Mechanism is the 0.9.16 one: `npm run release` fast-forwards `release`, tags `v0.9.17`, and production builds that branch. No new migration after 021. Saved examples already regenerated under B716 for pipeline stamp `7cfc53fbd34f55e9`. List USD 2.931072. Discounted USD 1.671665. 226 calls, 0 unpriced. Contents since 0.9.16: B702 through B716.
 
 ### Release 0.9.16 (2026-12-11)
 
