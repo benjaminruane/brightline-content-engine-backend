@@ -367,8 +367,7 @@ async function main() {
   setSessionReaderForTests(() => ({ accountId: account.id, email: account.email, name: account.name }));
   setClerkProfileReaderForTests(() => ({ email: account.email, name: account.name }));
 
-  const remainingForLocal = money(SHARED_CAP - spentBefore);
-  armSpendCap(remainingForLocal);
+  armSpendCap(SHARED_CAP);
   const pricing = getLlmPricingTable();
   const job = harbourJob();
   let routeUsd = 0;
