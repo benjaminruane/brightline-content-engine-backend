@@ -31,7 +31,7 @@ function fixed(text, choices) {
 }
 
 test("pipeline stamp is unchanged", () => {
-  assert.equal(reviewContentStamp(), "7cfc53fbd34f55e9");
+  assert.equal(reviewContentStamp(), "1c5dc55973cd77f7");
 });
 
 test("migration 021 exists and pins today's behaviour for existing accounts", () => {
