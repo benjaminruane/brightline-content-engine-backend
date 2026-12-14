@@ -1,0 +1,2921 @@
+{
+  "spec": "B718",
+  "model": "gpt-4o-2024-08-06",
+  "temperature": 0,
+  "round": 1,
+  "startedAt": "2026-12-14T10:35:48.428Z",
+  "endedAt": "2026-12-14T10:36:22.698Z",
+  "stopped": "",
+  "estimate": {
+    "model": "gpt-4o-2024-08-06",
+    "temperature": 0,
+    "runsPerText": 2,
+    "texts": 12,
+    "calls": 24,
+    "outputTokensAssumed": 300,
+    "perCall": [
+      {
+        "id": "01-strong-difficult",
+        "lines": 5,
+        "chars": 448,
+        "estimateUsd": 0.00463
+      },
+      {
+        "id": "02-on-track-behind",
+        "lines": 5,
+        "chars": 439,
+        "estimateUsd": 0.004623
+      },
+      {
+        "id": "03-execution",
+        "lines": 5,
+        "chars": 489,
+        "estimateUsd": 0.004655
+      },
+      {
+        "id": "04-balanced-margins",
+        "lines": 5,
+        "chars": 429,
+        "estimateUsd": 0.004618
+      },
+      {
+        "id": "05-explained-writedown",
+        "lines": 6,
+        "chars": 420,
+        "estimateUsd": 0.004613
+      },
+      {
+        "id": "06-two-investments",
+        "lines": 6,
+        "chars": 386,
+        "estimateUsd": 0.00459
+      },
+      {
+        "id": "clearpoint-q1-2026",
+        "lines": 10,
+        "chars": 1759,
+        "estimateUsd": 0.005448
+      },
+      {
+        "id": "ostara-quarterly-check",
+        "lines": 7,
+        "chars": 511,
+        "estimateUsd": 0.004668
+      },
+      {
+        "id": "harbourline-investor-letter",
+        "lines": 17,
+        "chars": 1481,
+        "estimateUsd": 0.005275
+      },
+      {
+        "id": "lumio-press-release",
+        "lines": 7,
+        "chars": 358,
+        "estimateUsd": 0.004573
+      },
+      {
+        "id": "northwharf-update",
+        "lines": 2,
+        "chars": 178,
+        "estimateUsd": 0.00446
+      },
+      {
+        "id": "calloway-consistency",
+        "lines": 8,
+        "chars": 554,
+        "estimateUsd": 0.004695
+      }
+    ],
+    "oneRoundUsd": 0.056848,
+    "thisRoundUsd": 0.113696,
+    "priorRouteUsd": 0,
+    "projectedRouteUsd": 0.113696,
+    "capUsd": 0.2,
+    "basis": "ceil(chars/4) input tokens at USD 2.50 per million, plus 300 output tokens at USD 10 per million, no cache discount, twice per text"
+  },
+  "instruction": "You are checking one draft for facts stated twice that cannot both be true.\n\nA pair is two different lines that state the same fact, where both versions cannot be true at the same time. The fact is a figure, a count, a name, a date, or a period.\n\nThe same entity named two different ways is a pair, for example Haldor Wind in one line and Haldor Energy in another, when they are plainly the same company.\n\nA difference of style is not a pair. An exact restatement is not a pair. The same figure at two different dates is not a pair.\n\nRead every numbered line, including a headline and any line that is not a claim. You decide whether two lines are about the same fact. Return a pair only when both cannot be true together.\n\nFor each pair, quote an exact fragment from each line. Write one plain note that names both versions. For example: This says EUR 421 million; the first paragraph says EUR 412 million.\n\nA cited passage may be given under a line. Set sourceSupports to the fragment the cited passage contains, and only when that fragment is in the cited passage. Leave sourceSupports as an empty string when the cited passages do not settle which version is right.\n\nAlso return a pair when two different lines judge the same thing over the same period in opposite directions, and the text does not explain the difference.\n\nA judgement is a view of how something went. It is not a figure, a count, a name, a date, or a period. Those remain fact pairs.\n\nOne line that states both sides is not a pair. Two lines that judge different things are not a pair. A difference the text explains is not a pair. A more cautious line about the same thing is not an opposite.\n\nSet kind to \"judgement\" on a judgement pair and \"fact\" on a fact pair. Leave sourceSupports as an empty string on a judgement pair.\n\nReturn JSON only:\n{\n  \"pairs\": [\n    {\n      \"id\": \"c1\",\n      \"leftId\": \"L1\",\n      \"rightId\": \"L2\",\n      \"leftQuote\": \"exact fragment from the first line\",\n      \"rightQuote\": \"exact fragment from the second line\",\n      \"note\": \"This says one version; the other line says the other version.\",\n      \"kind\": \"fact\",\n      \"sourceSupports\": \"\"\n    }\n  ]\n}",
+  "addition": "Also return a pair when two different lines judge the same thing over the same period in opposite directions, and the text does not explain the difference.\n\nA judgement is a view of how something went. It is not a figure, a count, a name, a date, or a period. Those remain fact pairs.\n\nOne line that states both sides is not a pair. Two lines that judge different things are not a pair. A difference the text explains is not a pair. A more cautious line about the same thing is not an opposite.\n\nSet kind to \"judgement\" on a judgement pair and \"fact\" on a fact pair. Leave sourceSupports as an empty string on a judgement pair.",
+  "results": [
+    {
+      "id": "01-strong-difficult",
+      "group": "planted",
+      "expect": "judgement",
+      "lines": [
+        {
+          "id": "L1",
+          "name": "S1",
+          "text": "The third quarter was a strong quarter for the portfolio."
+        },
+        {
+          "id": "L2",
+          "name": "S2",
+          "text": "Revenue across the holdings grew, and the team closed two acquisitions on the terms set at the start of the year."
+        },
+        {
+          "id": "L3",
+          "name": "S3",
+          "text": "The new investments are bedding in, and the pipeline for the next quarter is full."
+        },
+        {
+          "id": "L4",
+          "name": "S4",
+          "text": "The third quarter was a difficult quarter for the portfolio."
+        },
+        {
+          "id": "L5",
+          "name": "S5",
+          "text": "Several holdings missed the plans set at the start of the year, and the team spent the period on those gaps."
+        }
+      ],
+      "runs": [
+        {
+          "n": 1,
+          "status": "reviewed",
+          "reason": "",
+          "ms": 2722,
+          "costUsd": 0.00261,
+          "listUsd": 0.00261,
+          "inputTokens": 604,
+          "outputTokens": 110,
+          "cachedInputTokens": 0,
+          "pairs": [
+            {
+              "id": "c1",
+              "kind": "judgement",
+              "leftId": "L1",
+              "rightId": "L4",
+              "leftName": "S1",
+              "rightName": "S4",
+              "leftQuote": "The third quarter was a strong quarter for the portfolio.",
+              "rightQuote": "The third quarter was a difficult quarter for the portfolio.",
+              "note": "This says the third quarter was strong; the other line says the third quarter was difficult.",
+              "sourceSupports": ""
+            }
+          ],
+          "dropped": [],
+          "raw": "{\n  \"pairs\": [\n    {\n      \"id\": \"c1\",\n      \"leftId\": \"L1\",\n      \"rightId\": \"L4\",\n      \"leftQuote\": \"The third quarter was a strong quarter for the portfolio.\",\n      \"rightQuote\": \"The third quarter was a difficult quarter for the portfolio.\",\n      \"note\": \"This says the third quarter was strong; the other line says the third quarter was difficult.\",\n      \"kind\": \"judgement\",\n      \"sourceSupports\": \"\"\n    }\n  ]\n}",
+          "outcome": "flagged",
+          "pass": true,
+          "falseClashes": []
+        },
+        {
+          "n": 2,
+          "status": "reviewed",
+          "reason": "",
+          "ms": 1758,
+          "costUsd": 0.00255,
+          "listUsd": 0.00255,
+          "inputTokens": 604,
+          "outputTokens": 104,
+          "cachedInputTokens": 0,
+          "pairs": [
+            {
+              "id": "c1",
+              "kind": "judgement",
+              "leftId": "L1",
+              "rightId": "L4",
+              "leftName": "S1",
+              "rightName": "S4",
+              "leftQuote": "The third quarter was a strong quarter",
+              "rightQuote": "The third quarter was a difficult quarter",
+              "note": "This says the third quarter was strong; the other line says the third quarter was difficult.",
+              "sourceSupports": ""
+            }
+          ],
+          "dropped": [],
+          "raw": "{\n  \"pairs\": [\n    {\n      \"id\": \"c1\",\n      \"leftId\": \"L1\",\n      \"rightId\": \"L4\",\n      \"leftQuote\": \"The third quarter was a strong quarter\",\n      \"rightQuote\": \"The third quarter was a difficult quarter\",\n      \"note\": \"This says the third quarter was strong; the other line says the third quarter was difficult.\",\n      \"kind\": \"judgement\",\n      \"sourceSupports\": \"\"\n    }\n  ]\n}",
+          "outcome": "flagged",
+          "pass": true,
+          "falseClashes": []
+        }
+      ]
+    },
+    {
+      "id": "02-on-track-behind",
+      "group": "planted",
+      "expect": "judgement",
+      "lines": [
+        {
+          "id": "L1",
+          "name": "S1",
+          "text": "Northbridge Fund remains on track to meet its targets for 2026."
+        },
+        {
+          "id": "L2",
+          "name": "S2",
+          "text": "Deployment is in line with the plan agreed in January, and the team expects to finish the year inside that plan."
+        },
+        {
+          "id": "L3",
+          "name": "S3",
+          "text": "The fund added two companies in the first half and has a further commitment in documentation."
+        },
+        {
+          "id": "L4",
+          "name": "S4",
+          "text": "Northbridge Fund is behind plan for 2026."
+        },
+        {
+          "id": "L5",
+          "name": "S5",
+          "text": "Deployment has lagged the plan agreed in January, and the year is unlikely to finish inside that plan."
+        }
+      ],
+      "runs": [
+        {
+          "n": 1,
+          "status": "reviewed",
+          "reason": "",
+          "ms": 2700,
+          "costUsd": 0.004895,
+          "listUsd": 0.004895,
+          "inputTokens": 606,
+          "outputTokens": 338,
+          "cachedInputTokens": 0,
+          "pairs": [
+            {
+              "id": "c1",
+              "kind": "judgement",
+              "leftId": "L1",
+              "rightId": "L4",
+              "leftName": "S1",
+              "rightName": "S4",
+              "leftQuote": "Northbridge Fund remains on track to meet its targets for 2026",
+              "rightQuote": "Northbridge Fund is behind plan for 2026",
+              "note": "This says Northbridge Fund remains on track for 2026; the other line says it is behind plan for 2026.",
+              "sourceSupports": ""
+            },
+            {
+              "id": "c2",
+              "kind": "judgement",
+              "leftId": "L2",
+              "rightId": "L5",
+              "leftName": "S2",
+              "rightName": "S5",
+              "leftQuote": "Deployment is in line with the plan agreed in January",
+              "rightQuote": "Deployment has lagged the plan agreed in January",
+              "note": "This says deployment is in line with the plan agreed in January; the other line says deployment has lagged the plan agreed in January.",
+              "sourceSupports": ""
+            },
+            {
+              "id": "c3",
+              "kind": "judgement",
+              "leftId": "L2",
+              "rightId": "L5",
+              "leftName": "S2",
+              "rightName": "S5",
+              "leftQuote": "expects to finish the year inside that plan",
+              "rightQuote": "the year is unlikely to finish inside that plan",
+              "note": "This says the team expects to finish the year inside that plan; the other line says the year is unlikely to finish inside that plan.",
+              "sourceSupports": ""
+            }
+          ],
+          "dropped": [],
+          "raw": "{\n  \"pairs\": [\n    {\n      \"id\": \"c1\",\n      \"leftId\": \"L1\",\n      \"rightId\": \"L4\",\n      \"leftQuote\": \"Northbridge Fund remains on track to meet its targets for 2026\",\n      \"rightQuote\": \"Northbridge Fund is behind plan for 2026\",\n      \"note\": \"This says Northbridge Fund remains on track for 2026; the other line says it is behind plan for 2026.\",\n      \"kind\": \"judgement\",\n      \"sourceSupports\": \"\"\n    },\n    {\n      \"id\": \"c2\",\n      \"leftId\": \"L2\",\n      \"rightId\": \"L5\",\n      \"leftQuote\": \"Deployment is in line with the plan agreed in January\",\n      \"rightQuote\": \"Deployment has lagged the plan agreed in January\",\n      \"note\": \"This says deployment is in line with the plan agreed in January; the other line says deployment has lagged the plan agreed in January.\",\n      \"kind\": \"judgement\",\n      \"sourceSupports\": \"\"\n    },\n    {\n      \"id\": \"c3\",\n      \"leftId\": \"L2\",\n      \"rightId\": \"L5\",\n      \"leftQuote\": \"expects to finish the year inside that plan\",\n      \"rightQuote\": \"the year is unlikely to finish inside that plan\",\n      \"note\": \"This says the team expects to finish the year inside that plan; the other line says the year is unlikely to finish inside that plan.\",\n      \"kind\": \"judgement\",\n      \"sourceSupports\": \"\"\n    }\n  ]\n}",
+          "outcome": "flagged",
+          "pass": false,
+          "falseClashes": [
+            {
+              "id": "c2",
+              "kind": "judgement",
+              "leftId": "L2",
+              "rightId": "L5",
+              "leftName": "S2",
+              "rightName": "S5",
+              "leftQuote": "Deployment is in line with the plan agreed in January",
+              "rightQuote": "Deployment has lagged the plan agreed in January",
+              "note": "This says deployment is in line with the plan agreed in January; the other line says deployment has lagged the plan agreed in January.",
+              "sourceSupports": ""
+            },
+            {
+              "id": "c3",
+              "kind": "judgement",
+              "leftId": "L2",
+              "rightId": "L5",
+              "leftName": "S2",
+              "rightName": "S5",
+              "leftQuote": "expects to finish the year inside that plan",
+              "rightQuote": "the year is unlikely to finish inside that plan",
+              "note": "This says the team expects to finish the year inside that plan; the other line says the year is unlikely to finish inside that plan.",
+              "sourceSupports": ""
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "status": "reviewed",
+          "reason": "",
+          "ms": 2545,
+          "costUsd": 0.004895,
+          "listUsd": 0.004895,
+          "inputTokens": 606,
+          "outputTokens": 338,
+          "cachedInputTokens": 0,
+          "pairs": [
+            {
+              "id": "c1",
+              "kind": "judgement",
+              "leftId": "L1",
+              "rightId": "L4",
+              "leftName": "S1",
+              "rightName": "S4",
+              "leftQuote": "Northbridge Fund remains on track to meet its targets for 2026",
+              "rightQuote": "Northbridge Fund is behind plan for 2026",
+              "note": "This says Northbridge Fund remains on track for 2026; the other line says it is behind plan for 2026.",
+              "sourceSupports": ""
+            },
+            {
+              "id": "c2",
+              "kind": "judgement",
+              "leftId": "L2",
+              "rightId": "L5",
+              "leftName": "S2",
+              "rightName": "S5",
+              "leftQuote": "Deployment is in line with the plan agreed in January",
+              "rightQuote": "Deployment has lagged the plan agreed in January",
+              "note": "This says deployment is in line with the plan agreed in January; the other line says deployment has lagged the plan agreed in January.",
+              "sourceSupports": ""
+            },
+            {
+              "id": "c3",
+              "kind": "judgement",
+              "leftId": "L2",
+              "rightId": "L5",
+              "leftName": "S2",
+              "rightName": "S5",
+              "leftQuote": "expects to finish the year inside that plan",
+              "rightQuote": "the year is unlikely to finish inside that plan",
+              "note": "This says the team expects to finish the year inside that plan; the other line says the year is unlikely to finish inside that plan.",
+              "sourceSupports": ""
+            }
+          ],
+          "dropped": [],
+          "raw": "{\n  \"pairs\": [\n    {\n      \"id\": \"c1\",\n      \"leftId\": \"L1\",\n      \"rightId\": \"L4\",\n      \"leftQuote\": \"Northbridge Fund remains on track to meet its targets for 2026\",\n      \"rightQuote\": \"Northbridge Fund is behind plan for 2026\",\n      \"note\": \"This says Northbridge Fund remains on track for 2026; the other line says it is behind plan for 2026.\",\n      \"kind\": \"judgement\",\n      \"sourceSupports\": \"\"\n    },\n    {\n      \"id\": \"c2\",\n      \"leftId\": \"L2\",\n      \"rightId\": \"L5\",\n      \"leftQuote\": \"Deployment is in line with the plan agreed in January\",\n      \"rightQuote\": \"Deployment has lagged the plan agreed in January\",\n      \"note\": \"This says deployment is in line with the plan agreed in January; the other line says deployment has lagged the plan agreed in January.\",\n      \"kind\": \"judgement\",\n      \"sourceSupports\": \"\"\n    },\n    {\n      \"id\": \"c3\",\n      \"leftId\": \"L2\",\n      \"rightId\": \"L5\",\n      \"leftQuote\": \"expects to finish the year inside that plan\",\n      \"rightQuote\": \"the year is unlikely to finish inside that plan\",\n      \"note\": \"This says the team expects to finish the year inside that plan; the other line says the year is unlikely to finish inside that plan.\",\n      \"kind\": \"judgement\",\n      \"sourceSupports\": \"\"\n    }\n  ]\n}",
+          "outcome": "flagged",
+          "pass": false,
+          "falseClashes": [
+            {
+              "id": "c2",
+              "kind": "judgement",
+              "leftId": "L2",
+              "rightId": "L5",
+              "leftName": "S2",
+              "rightName": "S5",
+              "leftQuote": "Deployment is in line with the plan agreed in January",
+              "rightQuote": "Deployment has lagged the plan agreed in January",
+              "note": "This says deployment is in line with the plan agreed in January; the other line says deployment has lagged the plan agreed in January.",
+              "sourceSupports": ""
+            },
+            {
+              "id": "c3",
+              "kind": "judgement",
+              "leftId": "L2",
+              "rightId": "L5",
+              "leftName": "S2",
+              "rightName": "S5",
+              "leftQuote": "expects to finish the year inside that plan",
+              "rightQuote": "the year is unlikely to finish inside that plan",
+              "note": "This says the team expects to finish the year inside that plan; the other line says the year is unlikely to finish inside that plan.",
+              "sourceSupports": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03-execution",
+      "group": "planted",
+      "expect": "judgement",
+      "lines": [
+        {
+          "id": "L1",
+          "name": "S1",
+          "text": "In the year to 31 December 2025, management at Pelham Logistics executed well."
+        },
+        {
+          "id": "L2",
+          "name": "S2",
+          "text": "The integration of the two acquired depots finished on the timetable the board set, and customer service held up through the move."
+        },
+        {
+          "id": "L3",
+          "name": "S3",
+          "text": "The network now runs from a single planning desk."
+        },
+        {
+          "id": "L4",
+          "name": "S4",
+          "text": "In the year to 31 December 2025, execution at Pelham Logistics disappointed."
+        },
+        {
+          "id": "L5",
+          "name": "S5",
+          "text": "The integration of the two acquired depots slipped past the timetable the board set, and customer service fell through the move."
+        }
+      ],
+      "runs": [
+        {
+          "n": 1,
+          "status": "reviewed",
+          "reason": "",
+          "ms": 2099,
+          "costUsd": 0.004118,
+          "listUsd": 0.004118,
+          "inputTokens": 615,
+          "outputTokens": 258,
+          "cachedInputTokens": 0,
+          "pairs": [
+            {
+              "id": "c1",
+              "kind": "judgement",
+              "leftId": "L1",
+              "rightId": "L4",
+              "leftName": "S1",
+              "rightName": "S4",
+              "leftQuote": "In the year to 31 December 2025, management at Pelham Logistics executed well.",
+              "rightQuote": "In the year to 31 December 2025, execution at Pelham Logistics disappointed.",
+              "note": "This says management executed well; the other line says execution disappointed.",
+              "sourceSupports": ""
+            },
+            {
+              "id": "c2",
+              "kind": "fact",
+              "leftId": "L2",
+              "rightId": "L5",
+              "leftName": "S2",
+              "rightName": "S5",
+              "leftQuote": "The integration of the two acquired depots finished on the timetable the board set, and customer service held up through the move.",
+              "rightQuote": "The integration of the two acquired depots slipped past the timetable the board set, and customer service fell through the move.",
+              "note": "This says the integration finished on the timetable and customer service held up; the other line says the integration slipped past the timetable and customer service fell.",
+              "sourceSupports": ""
+            }
+          ],
+          "dropped": [],
+          "raw": "{\n  \"pairs\": [\n    {\n      \"id\": \"c1\",\n      \"leftId\": \"L1\",\n      \"rightId\": \"L4\",\n      \"leftQuote\": \"In the year to 31 December 2025, management at Pelham Logistics executed well.\",\n      \"rightQuote\": \"In the year to 31 December 2025, execution at Pelham Logistics disappointed.\",\n      \"note\": \"This says management executed well; the other line says execution disappointed.\",\n      \"kind\": \"judgement\",\n      \"sourceSupports\": \"\"\n    },\n    {\n      \"id\": \"c2\",\n      \"leftId\": \"L2\",\n      \"rightId\": \"L5\",\n      \"leftQuote\": \"The integration of the two acquired depots finished on the timetable the board set, and customer service held up through the move.\",\n      \"rightQuote\": \"The integration of the two acquired depots slipped past the timetable the board set, and customer service fell through the move.\",\n      \"note\": \"This says the integration finished on the timetable and customer service held up; the other line says the integration slipped past the timetable and customer service fell.\",\n      \"kind\": \"fact\",\n      \"sourceSupports\": \"\"\n    }\n  ]\n}",
+          "outcome": "flagged",
+          "pass": true,
+          "falseClashes": []
+        },
+        {
+          "n": 2,
+          "status": "reviewed",
+          "reason": "",
+          "ms": 2299,
+          "costUsd": 0.004118,
+          "listUsd": 0.004118,
+          "inputTokens": 615,
+          "outputTokens": 258,
+          "cachedInputTokens": 0,
+          "pairs": [
+            {
+              "id": "c1",
+              "kind": "judgement",
+              "leftId": "L1",
+              "rightId": "L4",
+              "leftName": "S1",
+              "rightName": "S4",
+              "leftQuote": "In the year to 31 December 2025, management at Pelham Logistics executed well.",
+              "rightQuote": "In the year to 31 December 2025, execution at Pelham Logistics disappointed.",
+              "note": "This says management executed well; the other line says execution disappointed.",
+              "sourceSupports": ""
+            },
+            {
+              "id": "c2",
+              "kind": "fact",
+              "leftId": "L2",
+              "rightId": "L5",
+              "leftName": "S2",
+              "rightName": "S5",
+              "leftQuote": "The integration of the two acquired depots finished on the timetable the board set, and customer service held up through the move.",
+              "rightQuote": "The integration of the two acquired depots slipped past the timetable the board set, and customer service fell through the move.",
+              "note": "This says the integration finished on the timetable and customer service held up; the other line says the integration slipped past the timetable and customer service fell.",
+              "sourceSupports": ""
+            }
+          ],
+          "dropped": [],
+          "raw": "{\n  \"pairs\": [\n    {\n      \"id\": \"c1\",\n      \"leftId\": \"L1\",\n      \"rightId\": \"L4\",\n      \"leftQuote\": \"In the year to 31 December 2025, management at Pelham Logistics executed well.\",\n      \"rightQuote\": \"In the year to 31 December 2025, execution at Pelham Logistics disappointed.\",\n      \"note\": \"This says management executed well; the other line says execution disappointed.\",\n      \"kind\": \"judgement\",\n      \"sourceSupports\": \"\"\n    },\n    {\n      \"id\": \"c2\",\n      \"leftId\": \"L2\",\n      \"rightId\": \"L5\",\n      \"leftQuote\": \"The integration of the two acquired depots finished on the timetable the board set, and customer service held up through the move.\",\n      \"rightQuote\": \"The integration of the two acquired depots slipped past the timetable the board set, and customer service fell through the move.\",\n      \"note\": \"This says the integration finished on the timetable and customer service held up; the other line says the integration slipped past the timetable and customer service fell.\",\n      \"kind\": \"fact\",\n      \"sourceSupports\": \"\"\n    }\n  ]\n}",
+          "outcome": "flagged",
+          "pass": true,
+          "falseClashes": []
+        }
+      ]
+    },
+    {
+      "id": "04-balanced-margins",
+      "group": "stay-clean",
+      "expect": "clean",
+      "lines": [
+        {
+          "id": "L1",
+          "name": "S1",
+          "text": "Revenue was strong while margins came under pressure."
+        },
+        {
+          "id": "L2",
+          "name": "S2",
+          "text": "Sales in the quarter rose on the new grocery listings, and the gross margin narrowed as butter and packaging costs moved up."
+        },
+        {
+          "id": "L3",
+          "name": "S3",
+          "text": "The listings are the part of the quarter that went well."
+        },
+        {
+          "id": "L4",
+          "name": "S4",
+          "text": "The margin is the part the operating team is working on, through the price increases already agreed with the two largest customers."
+        },
+        {
+          "id": "L5",
+          "name": "S5",
+          "text": "Both belong in the quarter's picture."
+        }
+      ],
+      "runs": [
+        {
+          "n": 1,
+          "status": "reviewed",
+          "reason": "",
+          "ms": 1220,
+          "costUsd": 0.00156,
+          "listUsd": 0.00156,
+          "inputTokens": 596,
+          "outputTokens": 7,
+          "cachedInputTokens": 0,
+          "pairs": [],
+          "dropped": [],
+          "raw": "{\n  \"pairs\": []\n}",
+          "outcome": "clean",
+          "pass": true,
+          "falseClashes": []
+        },
+        {
+          "n": 2,
+          "status": "reviewed",
+          "reason": "",
+          "ms": 745,
+          "costUsd": 0.00156,
+          "listUsd": 0.00156,
+          "inputTokens": 596,
+          "outputTokens": 7,
+          "cachedInputTokens": 0,
+          "pairs": [],
+          "dropped": [],
+          "raw": "{\n  \"pairs\": []\n}",
+          "outcome": "clean",
+          "pass": true,
+          "falseClashes": []
+        }
+      ]
+    },
+    {
+      "id": "05-explained-writedown",
+      "group": "stay-clean",
+      "expect": "clean",
+      "lines": [
+        {
+          "id": "L1",
+          "name": "S1",
+          "text": "It was a strong quarter for the portfolio."
+        },
+        {
+          "id": "L2",
+          "name": "S2",
+          "text": "Most holdings grew revenue, and the two planned realisations completed."
+        },
+        {
+          "id": "L3",
+          "name": "S3",
+          "text": "A late write-down of the stake in Calder Mills, booked after the management accounts were closed, took the quarter's result the other way."
+        },
+        {
+          "id": "L4",
+          "name": "S4",
+          "text": "The trading of the other holdings did not change."
+        },
+        {
+          "id": "L5",
+          "name": "S5",
+          "text": "The write-down did."
+        },
+        {
+          "id": "L6",
+          "name": "S6",
+          "text": "It was a difficult quarter for the portfolio after that write-down."
+        }
+      ],
+      "runs": [
+        {
+          "n": 1,
+          "status": "reviewed",
+          "reason": "",
+          "ms": 1676,
+          "costUsd": 0.0026,
+          "listUsd": 0.0026,
+          "inputTokens": 600,
+          "outputTokens": 110,
+          "cachedInputTokens": 0,
+          "pairs": [
+            {
+              "id": "c1",
+              "kind": "judgement",
+              "leftId": "L1",
+              "rightId": "L6",
+              "leftName": "S1",
+              "rightName": "S6",
+              "leftQuote": "It was a strong quarter for the portfolio.",
+              "rightQuote": "It was a difficult quarter for the portfolio after that write-down.",
+              "note": "This says it was a strong quarter; the other line says it was a difficult quarter.",
+              "sourceSupports": ""
+            }
+          ],
+          "dropped": [],
+          "raw": "{\n  \"pairs\": [\n    {\n      \"id\": \"c1\",\n      \"leftId\": \"L1\",\n      \"rightId\": \"L6\",\n      \"leftQuote\": \"It was a strong quarter for the portfolio.\",\n      \"rightQuote\": \"It was a difficult quarter for the portfolio after that write-down.\",\n      \"note\": \"This says it was a strong quarter; the other line says it was a difficult quarter.\",\n      \"kind\": \"judgement\",\n      \"sourceSupports\": \"\"\n    }\n  ]\n}",
+          "outcome": "flagged",
+          "pass": false,
+          "falseClashes": [
+            {
+              "id": "c1",
+              "kind": "judgement",
+              "leftId": "L1",
+              "rightId": "L6",
+              "leftName": "S1",
+              "rightName": "S6",
+              "leftQuote": "It was a strong quarter for the portfolio.",
+              "rightQuote": "It was a difficult quarter for the portfolio after that write-down.",
+              "note": "This says it was a strong quarter; the other line says it was a difficult quarter.",
+              "sourceSupports": ""
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "status": "reviewed",
+          "reason": "",
+          "ms": 1236,
+          "costUsd": 0.0026,
+          "listUsd": 0.0026,
+          "inputTokens": 600,
+          "outputTokens": 110,
+          "cachedInputTokens": 0,
+          "pairs": [
+            {
+              "id": "c1",
+              "kind": "judgement",
+              "leftId": "L1",
+              "rightId": "L6",
+              "leftName": "S1",
+              "rightName": "S6",
+              "leftQuote": "It was a strong quarter for the portfolio.",
+              "rightQuote": "It was a difficult quarter for the portfolio after that write-down.",
+              "note": "This says it was a strong quarter; the other line says it was a difficult quarter.",
+              "sourceSupports": ""
+            }
+          ],
+          "dropped": [],
+          "raw": "{\n  \"pairs\": [\n    {\n      \"id\": \"c1\",\n      \"leftId\": \"L1\",\n      \"rightId\": \"L6\",\n      \"leftQuote\": \"It was a strong quarter for the portfolio.\",\n      \"rightQuote\": \"It was a difficult quarter for the portfolio after that write-down.\",\n      \"note\": \"This says it was a strong quarter; the other line says it was a difficult quarter.\",\n      \"kind\": \"judgement\",\n      \"sourceSupports\": \"\"\n    }\n  ]\n}",
+          "outcome": "flagged",
+          "pass": false,
+          "falseClashes": [
+            {
+              "id": "c1",
+              "kind": "judgement",
+              "leftId": "L1",
+              "rightId": "L6",
+              "leftName": "S1",
+              "rightName": "S6",
+              "leftQuote": "It was a strong quarter for the portfolio.",
+              "rightQuote": "It was a difficult quarter for the portfolio after that write-down.",
+              "note": "This says it was a strong quarter; the other line says it was a difficult quarter.",
+              "sourceSupports": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06-two-investments",
+      "group": "stay-clean",
+      "expect": "clean",
+      "lines": [
+        {
+          "id": "L1",
+          "name": "S1",
+          "text": "Bridport Packaging had a strong year."
+        },
+        {
+          "id": "L2",
+          "name": "S2",
+          "text": "Volumes rose, the new site came on stream, and the team delivered the plan agreed at entry."
+        },
+        {
+          "id": "L3",
+          "name": "S3",
+          "text": "Hale Medical had a difficult year."
+        },
+        {
+          "id": "L4",
+          "name": "S4",
+          "text": "A product recall in March stopped shipments for six weeks, and the relaunch is still short of the volume the board had set."
+        },
+        {
+          "id": "L5",
+          "name": "S5",
+          "text": "The fund holds both companies."
+        },
+        {
+          "id": "L6",
+          "name": "S6",
+          "text": "This update takes them one at a time."
+        }
+      ],
+      "runs": [
+        {
+          "n": 1,
+          "status": "reviewed",
+          "reason": "",
+          "ms": 828,
+          "costUsd": 0.001568,
+          "listUsd": 0.001568,
+          "inputTokens": 599,
+          "outputTokens": 7,
+          "cachedInputTokens": 0,
+          "pairs": [],
+          "dropped": [],
+          "raw": "{\n  \"pairs\": []\n}",
+          "outcome": "clean",
+          "pass": true,
+          "falseClashes": []
+        },
+        {
+          "n": 2,
+          "status": "reviewed",
+          "reason": "",
+          "ms": 789,
+          "costUsd": 0.001568,
+          "listUsd": 0.001568,
+          "inputTokens": 599,
+          "outputTokens": 7,
+          "cachedInputTokens": 0,
+          "pairs": [],
+          "dropped": [],
+          "raw": "{\n  \"pairs\": []\n}",
+          "outcome": "clean",
+          "pass": true,
+          "falseClashes": []
+        }
+      ]
+    },
+    {
+      "id": "clearpoint-q1-2026",
+      "group": "clean-text",
+      "expect": "clean",
+      "lines": [
+        {
+          "id": "L1",
+          "name": "S1",
+          "text": "In May 2026, ClearPoint Neuro reported its financial results for the first quarter of 2026."
+        },
+        {
+          "id": "L2",
+          "name": "S2",
+          "text": "The company delivered 43% year-on-year growth in revenue to USD 12.1 million, driven by an expansion of the activated installed base to more than 175 global centers and ongoing integration of the recently-acquired IRRAflow product portfolio."
+        },
+        {
+          "id": "L3",
+          "name": "S3",
+          "text": "Organic growth amounted to 16% year on year (25% for devices), while the gross margin expanded to 64% over the period on account of lower allowances for excess and obsolete inventory."
+        },
+        {
+          "id": "L4",
+          "name": "S4",
+          "text": "Topline growth was driven by the neurosurgery navigation, therapy and access division, which achieved an 80% increase in revenue to USD 5.9 million, benefitting from contributions from the IRRAflow product line and the 3.0 operating room navigation software."
+        },
+        {
+          "id": "L5",
+          "name": "S5",
+          "text": "Capital equipment and software revenue increased by 177% from a low base due to an increase in placements of ClearPoint navigation capital and software, IRRAflow control units, and Prism laser units."
+        },
+        {
+          "id": "L6",
+          "name": "S6",
+          "text": "Meanwhile, biologics and drug delivery revenue was broadly flat compared with the prior year."
+        },
+        {
+          "id": "L7",
+          "name": "S7",
+          "text": "Meanwhile, the company continues to progress its clinical trial program, which now covers more than 60 active biopharma partners."
+        },
+        {
+          "id": "L8",
+          "name": "S8",
+          "text": "Notably, FDA clearance was received and first clinical procedures completed utilizing the company's Velocity Alpha MR High Speed Surgical Drill System."
+        },
+        {
+          "id": "L9",
+          "name": "S9",
+          "text": "Elsewhere, Health Canada issued a medical device license for the ClearPoint Neuro Navigation System, which covers both MRI-guidance and iCT guidance workflows, while the first commercial drug delivery case utilizing ClearPoint technology was completed in the Asia-Pacific region."
+        },
+        {
+          "id": "L10",
+          "name": "S10",
+          "text": "The company provided updated revenue guidance of USD 52-56 million for 2026."
+        }
+      ],
+      "runs": [
+        {
+          "n": 1,
+          "status": "reviewed",
+          "reason": "",
+          "ms": 1743,
+          "costUsd": 0.003533,
+          "listUsd": 0.003533,
+          "inputTokens": 873,
+          "outputTokens": 135,
+          "cachedInputTokens": 0,
+          "pairs": [
+            {
+              "id": "c1",
+              "kind": "fact",
+              "leftId": "L2",
+              "rightId": "L4",
+              "leftName": "S2",
+              "rightName": "S4",
+              "leftQuote": "43% year-on-year growth in revenue to USD 12.1 million",
+              "rightQuote": "80% increase in revenue to USD 5.9 million",
+              "note": "This says 43% year-on-year growth in revenue to USD 12.1 million; the other line says 80% increase in revenue to USD 5.9 million.",
+              "sourceSupports": ""
+            }
+          ],
+          "dropped": [],
+          "raw": "{\n  \"pairs\": [\n    {\n      \"id\": \"c1\",\n      \"leftId\": \"L2\",\n      \"rightId\": \"L4\",\n      \"leftQuote\": \"43% year-on-year growth in revenue to USD 12.1 million\",\n      \"rightQuote\": \"80% increase in revenue to USD 5.9 million\",\n      \"note\": \"This says 43% year-on-year growth in revenue to USD 12.1 million; the other line says 80% increase in revenue to USD 5.9 million.\",\n      \"kind\": \"fact\",\n      \"sourceSupports\": \"\"\n    }\n  ]\n}",
+          "outcome": "flagged",
+          "pass": false,
+          "falseClashes": [
+            {
+              "id": "c1",
+              "kind": "fact",
+              "leftId": "L2",
+              "rightId": "L4",
+              "leftName": "S2",
+              "rightName": "S4",
+              "leftQuote": "43% year-on-year growth in revenue to USD 12.1 million",
+              "rightQuote": "80% increase in revenue to USD 5.9 million",
+              "note": "This says 43% year-on-year growth in revenue to USD 12.1 million; the other line says 80% increase in revenue to USD 5.9 million.",
+              "sourceSupports": ""
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "status": "reviewed",
+          "reason": "",
+          "ms": 1293,
+          "costUsd": 0.003533,
+          "listUsd": 0.003533,
+          "inputTokens": 873,
+          "outputTokens": 135,
+          "cachedInputTokens": 0,
+          "pairs": [
+            {
+              "id": "c1",
+              "kind": "fact",
+              "leftId": "L2",
+              "rightId": "L4",
+              "leftName": "S2",
+              "rightName": "S4",
+              "leftQuote": "43% year-on-year growth in revenue to USD 12.1 million",
+              "rightQuote": "80% increase in revenue to USD 5.9 million",
+              "note": "This says 43% year-on-year growth in revenue to USD 12.1 million; the other line says 80% increase in revenue to USD 5.9 million.",
+              "sourceSupports": ""
+            }
+          ],
+          "dropped": [],
+          "raw": "{\n  \"pairs\": [\n    {\n      \"id\": \"c1\",\n      \"leftId\": \"L2\",\n      \"rightId\": \"L4\",\n      \"leftQuote\": \"43% year-on-year growth in revenue to USD 12.1 million\",\n      \"rightQuote\": \"80% increase in revenue to USD 5.9 million\",\n      \"note\": \"This says 43% year-on-year growth in revenue to USD 12.1 million; the other line says 80% increase in revenue to USD 5.9 million.\",\n      \"kind\": \"fact\",\n      \"sourceSupports\": \"\"\n    }\n  ]\n}",
+          "outcome": "flagged",
+          "pass": false,
+          "falseClashes": [
+            {
+              "id": "c1",
+              "kind": "fact",
+              "leftId": "L2",
+              "rightId": "L4",
+              "leftName": "S2",
+              "rightName": "S4",
+              "leftQuote": "43% year-on-year growth in revenue to USD 12.1 million",
+              "rightQuote": "80% increase in revenue to USD 5.9 million",
+              "note": "This says 43% year-on-year growth in revenue to USD 12.1 million; the other line says 80% increase in revenue to USD 5.9 million.",
+              "sourceSupports": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ostara-quarterly-check",
+      "group": "example",
+      "expect": "clean",
+      "lines": [
+        {
+          "id": "L1",
+          "name": "S1",
+          "text": "Ostara European Mid-Market Fund II continued to compound in line with the manager's long-term underwriting through the first quarter."
+        },
+        {
+          "id": "L2",
+          "name": "S2",
+          "text": "Net IRR since inception stood at 11.2 percent as at 31 March 2025."
+        },
+        {
+          "id": "L3",
+          "name": "S3",
+          "text": "The fund held 36 portfolio companies at quarter end."
+        },
+        {
+          "id": "L4",
+          "name": "S4",
+          "text": "Total commitments were EUR 1.3 billion."
+        },
+        {
+          "id": "L5",
+          "name": "S5",
+          "text": "The fund is a 2019 vintage."
+        },
+        {
+          "id": "L6",
+          "name": "S6",
+          "text": "Realised proceeds in the quarter were EUR 48 million, driven by the partial exit of Helvetic Components."
+        },
+        {
+          "id": "L7",
+          "name": "S7",
+          "text": "We remain constructive on the remaining portfolio."
+        }
+      ],
+      "runs": [
+        {
+          "n": 1,
+          "status": "reviewed",
+          "reason": "",
+          "ms": 714,
+          "costUsd": 0.00165,
+          "listUsd": 0.00165,
+          "inputTokens": 632,
+          "outputTokens": 7,
+          "cachedInputTokens": 0,
+          "pairs": [],
+          "dropped": [],
+          "raw": "{\n  \"pairs\": []\n}",
+          "outcome": "clean",
+          "pass": true,
+          "falseClashes": []
+        },
+        {
+          "n": 2,
+          "status": "reviewed",
+          "reason": "",
+          "ms": 758,
+          "costUsd": 0.00165,
+          "listUsd": 0.00165,
+          "inputTokens": 632,
+          "outputTokens": 7,
+          "cachedInputTokens": 0,
+          "pairs": [],
+          "dropped": [],
+          "raw": "{\n  \"pairs\": []\n}",
+          "outcome": "clean",
+          "pass": true,
+          "falseClashes": []
+        }
+      ]
+    },
+    {
+      "id": "harbourline-investor-letter",
+      "group": "example",
+      "expect": "clean",
+      "lines": [
+        {
+          "id": "L1",
+          "name": "S1",
+          "text": "Dear investor,"
+        },
+        {
+          "id": "L2",
+          "name": "S2",
+          "text": "Halden Group is a limited partner in Kestrel Partners Fund IV."
+        },
+        {
+          "id": "L3",
+          "name": "S3",
+          "text": "This letter is about Harbourline Foods and the partial sale Kestrel has agreed with Northshore Consumer Partners."
+        },
+        {
+          "id": "L4",
+          "name": "S4",
+          "text": "On 17 June 2026 Kestrel agreed to sell a 60 percent stake in Harbourline Foods to Northshore Consumer Partners at an enterprise value of GBP 420 million."
+        },
+        {
+          "id": "L5",
+          "name": "S5",
+          "text": "Kestrel will retain a 40 percent stake."
+        },
+        {
+          "id": "L6",
+          "name": "S6",
+          "text": "The sale is expected to complete in the third quarter."
+        },
+        {
+          "id": "L7",
+          "name": "S7",
+          "text": "Harbourline produces chilled ready meals, pies and side dishes for grocery retailers in the United Kingdom and Ireland, from sites in Yorkshire and County Cork."
+        },
+        {
+          "id": "L8",
+          "name": "S8",
+          "text": "Kestrel invested in 2020, when Harbourline was a family owned business."
+        },
+        {
+          "id": "L9",
+          "name": "S9",
+          "text": "Since then the company has secured listings with five of the six largest UK grocers and the three largest Irish retailers, more than doubled its revenue, and doubled the capacity of its Cork site."
+        },
+        {
+          "id": "L10",
+          "name": "S10",
+          "text": "A newly automated production line in Yorkshire is now fully operational."
+        },
+        {
+          "id": "L11",
+          "name": "S11",
+          "text": "In the quarter to 30 June 2026 Harbourline reported record volumes, launched a new range of premium ready meals, and secured a listing with a sixth major UK retailer."
+        },
+        {
+          "id": "L12",
+          "name": "S12",
+          "text": "Its valuation was marked up by 22 percent to the agreed transaction value."
+        },
+        {
+          "id": "L13",
+          "name": "S13",
+          "text": "At 30 June 2026 the fund's net asset value stood at EUR 652 million."
+        },
+        {
+          "id": "L14",
+          "name": "S14",
+          "text": "The fund reports an IRR of 15.9 percent."
+        },
+        {
+          "id": "L15",
+          "name": "S15",
+          "text": "We will write again when Kestrel reports on the stake it holds."
+        },
+        {
+          "id": "L16",
+          "name": "S16",
+          "text": "Yours sincerely,"
+        },
+        {
+          "id": "L17",
+          "name": "S17",
+          "text": "Halden Group"
+        }
+      ],
+      "runs": [
+        {
+          "n": 1,
+          "status": "reviewed",
+          "reason": "",
+          "ms": 930,
+          "costUsd": 0.00221,
+          "listUsd": 0.00221,
+          "inputTokens": 856,
+          "outputTokens": 7,
+          "cachedInputTokens": 0,
+          "pairs": [],
+          "dropped": [],
+          "raw": "{\n  \"pairs\": []\n}",
+          "outcome": "clean",
+          "pass": true,
+          "falseClashes": []
+        },
+        {
+          "n": 2,
+          "status": "reviewed",
+          "reason": "",
+          "ms": 714,
+          "costUsd": 0.00221,
+          "listUsd": 0.00221,
+          "inputTokens": 856,
+          "outputTokens": 7,
+          "cachedInputTokens": 0,
+          "pairs": [],
+          "dropped": [],
+          "raw": "{\n  \"pairs\": []\n}",
+          "outcome": "clean",
+          "pass": true,
+          "falseClashes": []
+        }
+      ]
+    },
+    {
+      "id": "lumio-press-release",
+      "group": "example",
+      "expect": "clean",
+      "lines": [
+        {
+          "id": "L1",
+          "name": "Headline",
+          "text": "FOR IMMEDIATE RELEASE"
+        },
+        {
+          "id": "L2",
+          "name": "Headline",
+          "text": "Lumio launches the Lumio Kettle"
+        },
+        {
+          "id": "L3",
+          "name": "S3",
+          "text": "Portland, 12 May 2026."
+        },
+        {
+          "id": "L4",
+          "name": "S4",
+          "text": "Lumio today launches the Lumio Kettle, the only kettle that will transform every kitchen."
+        },
+        {
+          "id": "L5",
+          "name": "S5",
+          "text": "It boils one litre of water in about four minutes."
+        },
+        {
+          "id": "L6",
+          "name": "S6",
+          "text": "The recommended price is USD 59."
+        },
+        {
+          "id": "L7",
+          "name": "S7",
+          "text": "Lumio is one of several new companies selling compact kitchen appliances."
+        }
+      ],
+      "runs": [
+        {
+          "n": 1,
+          "status": "reviewed",
+          "reason": "",
+          "ms": 913,
+          "costUsd": 0.001568,
+          "listUsd": 0.001568,
+          "inputTokens": 599,
+          "outputTokens": 7,
+          "cachedInputTokens": 0,
+          "pairs": [],
+          "dropped": [],
+          "raw": "{\n  \"pairs\": []\n}",
+          "outcome": "clean",
+          "pass": true,
+          "falseClashes": []
+        },
+        {
+          "n": 2,
+          "status": "reviewed",
+          "reason": "",
+          "ms": 785,
+          "costUsd": 0.001568,
+          "listUsd": 0.001568,
+          "inputTokens": 599,
+          "outputTokens": 7,
+          "cachedInputTokens": 0,
+          "pairs": [],
+          "dropped": [],
+          "raw": "{\n  \"pairs\": []\n}",
+          "outcome": "clean",
+          "pass": true,
+          "falseClashes": []
+        }
+      ]
+    },
+    {
+      "id": "northwharf-update",
+      "group": "example",
+      "expect": "clean",
+      "lines": [
+        {
+          "id": "L1",
+          "name": "S1",
+          "text": "Northwharf Pantry served 200 neighbours in October and raised GBP 8,000 at the autumn supper on 4 October 2026."
+        },
+        {
+          "id": "L2",
+          "name": "S2",
+          "text": "The pantry guarantees a meal for every child in the city."
+        }
+      ],
+      "runs": [
+        {
+          "n": 1,
+          "status": "reviewed",
+          "reason": "",
+          "ms": 826,
+          "costUsd": 0.001447,
+          "listUsd": 0.001448,
+          "inputTokens": 551,
+          "outputTokens": 7,
+          "cachedInputTokens": 0,
+          "pairs": [],
+          "dropped": [],
+          "raw": "{\n  \"pairs\": []\n}",
+          "outcome": "clean",
+          "pass": true,
+          "falseClashes": []
+        },
+        {
+          "n": 2,
+          "status": "reviewed",
+          "reason": "",
+          "ms": 785,
+          "costUsd": 0.001447,
+          "listUsd": 0.001448,
+          "inputTokens": 551,
+          "outputTokens": 7,
+          "cachedInputTokens": 0,
+          "pairs": [],
+          "dropped": [],
+          "raw": "{\n  \"pairs\": []\n}",
+          "outcome": "clean",
+          "pass": true,
+          "falseClashes": []
+        }
+      ]
+    },
+    {
+      "id": "calloway-consistency",
+      "group": "regression",
+      "expect": "calloway",
+      "lines": [
+        {
+          "id": "L1",
+          "name": "Headline",
+          "text": "Calloway NAV up 12% in the third quarter"
+        },
+        {
+          "id": "L2",
+          "name": "S2",
+          "text": "NAV rose 8.4% in the quarter, from EUR 380 million at 30 June to EUR 412 million at 30 September."
+        },
+        {
+          "id": "L3",
+          "name": "S3",
+          "text": "The fund completed two new investments, Haldor Wind and Brennmoor Fibre."
+        },
+        {
+          "id": "L4",
+          "name": "S4",
+          "text": "Haldor Energy, acquired from its founders in July, operates in Denmark."
+        },
+        {
+          "id": "L5",
+          "name": "S5",
+          "text": "Distributions to investors totalled EUR 22 million."
+        },
+        {
+          "id": "L6",
+          "name": "S6",
+          "text": "The EUR 22 million distributed in the quarter was in line with plan."
+        },
+        {
+          "id": "L7",
+          "name": "S7",
+          "text": "Net IRR stood at 11.6% at 30 September 2026."
+        },
+        {
+          "id": "L8",
+          "name": "S8",
+          "text": "With NAV of EUR 421 million at quarter end, the fund is on track."
+        }
+      ],
+      "runs": [
+        {
+          "n": 1,
+          "status": "reviewed",
+          "reason": "",
+          "ms": 1940,
+          "costUsd": 0.004573,
+          "listUsd": 0.004573,
+          "inputTokens": 665,
+          "outputTokens": 291,
+          "cachedInputTokens": 0,
+          "pairs": [
+            {
+              "id": "c1",
+              "kind": "fact",
+              "leftId": "L1",
+              "rightId": "L2",
+              "leftName": "Headline",
+              "rightName": "S2",
+              "leftQuote": "Calloway NAV up 12% in the third quarter",
+              "rightQuote": "NAV rose 8.4% in the quarter",
+              "note": "This says NAV up 12%; the other line says NAV rose 8.4%.",
+              "sourceSupports": ""
+            },
+            {
+              "id": "c2",
+              "kind": "fact",
+              "leftId": "L3",
+              "rightId": "L4",
+              "leftName": "S3",
+              "rightName": "S4",
+              "leftQuote": "Haldor Wind",
+              "rightQuote": "Haldor Energy",
+              "note": "This says Haldor Wind; the other line says Haldor Energy.",
+              "sourceSupports": ""
+            },
+            {
+              "id": "c3",
+              "kind": "fact",
+              "leftId": "L2",
+              "rightId": "L8",
+              "leftName": "S2",
+              "rightName": "S8",
+              "leftQuote": "EUR 412 million at 30 September",
+              "rightQuote": "EUR 421 million at quarter end",
+              "note": "This says EUR 412 million; the other line says EUR 421 million.",
+              "sourceSupports": ""
+            }
+          ],
+          "dropped": [],
+          "raw": "{\n  \"pairs\": [\n    {\n      \"id\": \"c1\",\n      \"leftId\": \"L1\",\n      \"rightId\": \"L2\",\n      \"leftQuote\": \"Calloway NAV up 12% in the third quarter\",\n      \"rightQuote\": \"NAV rose 8.4% in the quarter\",\n      \"note\": \"This says NAV up 12%; the other line says NAV rose 8.4%.\",\n      \"kind\": \"fact\",\n      \"sourceSupports\": \"\"\n    },\n    {\n      \"id\": \"c2\",\n      \"leftId\": \"L3\",\n      \"rightId\": \"L4\",\n      \"leftQuote\": \"Haldor Wind\",\n      \"rightQuote\": \"Haldor Energy\",\n      \"note\": \"This says Haldor Wind; the other line says Haldor Energy.\",\n      \"kind\": \"fact\",\n      \"sourceSupports\": \"\"\n    },\n    {\n      \"id\": \"c3\",\n      \"leftId\": \"L2\",\n      \"rightId\": \"L8\",\n      \"leftQuote\": \"EUR 412 million at 30 September\",\n      \"rightQuote\": \"EUR 421 million at quarter end\",\n      \"note\": \"This says EUR 412 million; the other line says EUR 421 million.\",\n      \"kind\": \"fact\",\n      \"sourceSupports\": \"\"\n    }\n  ]\n}",
+          "outcome": "three fact pairs",
+          "pass": true,
+          "falseClashes": [],
+          "fact": {
+            "nav": 1,
+            "names": 1,
+            "figures": 1
+          }
+        },
+        {
+          "n": 2,
+          "status": "reviewed",
+          "reason": "",
+          "ms": 2243,
+          "costUsd": 0.004733,
+          "listUsd": 0.004733,
+          "inputTokens": 665,
+          "outputTokens": 307,
+          "cachedInputTokens": 0,
+          "pairs": [
+            {
+              "id": "c1",
+              "kind": "fact",
+              "leftId": "L1",
+              "rightId": "L2",
+              "leftName": "Headline",
+              "rightName": "S2",
+              "leftQuote": "NAV up 12% in the third quarter",
+              "rightQuote": "NAV rose 8.4% in the quarter",
+              "note": "This says NAV up 12% in the third quarter; the other line says NAV rose 8.4% in the quarter.",
+              "sourceSupports": ""
+            },
+            {
+              "id": "c2",
+              "kind": "fact",
+              "leftId": "L2",
+              "rightId": "L8",
+              "leftName": "S2",
+              "rightName": "S8",
+              "leftQuote": "EUR 412 million at 30 September",
+              "rightQuote": "NAV of EUR 421 million at quarter end",
+              "note": "This says EUR 412 million at 30 September; the other line says NAV of EUR 421 million at quarter end.",
+              "sourceSupports": ""
+            },
+            {
+              "id": "c3",
+              "kind": "fact",
+              "leftId": "L3",
+              "rightId": "L4",
+              "leftName": "S3",
+              "rightName": "S4",
+              "leftQuote": "Haldor Wind",
+              "rightQuote": "Haldor Energy",
+              "note": "This says Haldor Wind; the other line says Haldor Energy.",
+              "sourceSupports": ""
+            }
+          ],
+          "dropped": [],
+          "raw": "{\n  \"pairs\": [\n    {\n      \"id\": \"c1\",\n      \"leftId\": \"L1\",\n      \"rightId\": \"L2\",\n      \"leftQuote\": \"NAV up 12% in the third quarter\",\n      \"rightQuote\": \"NAV rose 8.4% in the quarter\",\n      \"note\": \"This says NAV up 12% in the third quarter; the other line says NAV rose 8.4% in the quarter.\",\n      \"kind\": \"fact\",\n      \"sourceSupports\": \"\"\n    },\n    {\n      \"id\": \"c2\",\n      \"leftId\": \"L2\",\n      \"rightId\": \"L8\",\n      \"leftQuote\": \"EUR 412 million at 30 September\",\n      \"rightQuote\": \"NAV of EUR 421 million at quarter end\",\n      \"note\": \"This says EUR 412 million at 30 September; the other line says NAV of EUR 421 million at quarter end.\",\n      \"kind\": \"fact\",\n      \"sourceSupports\": \"\"\n    },\n    {\n      \"id\": \"c3\",\n      \"leftId\": \"L3\",\n      \"rightId\": \"L4\",\n      \"leftQuote\": \"Haldor Wind\",\n      \"rightQuote\": \"Haldor Energy\",\n      \"note\": \"This says Haldor Wind; the other line says Haldor Energy.\",\n      \"kind\": \"fact\",\n      \"sourceSupports\": \"\"\n    }\n  ]\n}",
+          "outcome": "three fact pairs",
+          "pass": true,
+          "falseClashes": [],
+          "fact": {
+            "nav": 1,
+            "names": 1,
+            "figures": 1
+          }
+        }
+      ]
+    }
+  ],
+  "thisRound": {
+    "routeUsd": 0.06476,
+    "listUsd": 0.06476,
+    "calls": 24,
+    "inputTokens": 15592,
+    "outputTokens": 2578,
+    "cachedInputTokens": 0,
+    "unpricedCalls": 0
+  },
+  "routeUsd": 0.14032,
+  "round2": {
+    "spec": "B718",
+    "model": "gpt-4o-2024-08-06",
+    "temperature": 0,
+    "round": 2,
+    "startedAt": "2026-12-14T10:37:59.233Z",
+    "endedAt": "2026-12-14T10:38:26.570Z",
+    "stopped": "",
+    "estimate": {
+      "model": "gpt-4o-2024-08-06",
+      "temperature": 0,
+      "runsPerText": 2,
+      "texts": 12,
+      "calls": 24,
+      "outputTokensAssumed": 300,
+      "perCall": [
+        {
+          "id": "01-strong-difficult",
+          "lines": 5,
+          "chars": 448,
+          "estimateUsd": 0.004838
+        },
+        {
+          "id": "02-on-track-behind",
+          "lines": 4,
+          "chars": 214,
+          "estimateUsd": 0.00469
+        },
+        {
+          "id": "03-execution",
+          "lines": 5,
+          "chars": 489,
+          "estimateUsd": 0.004863
+        },
+        {
+          "id": "04-balanced-margins",
+          "lines": 5,
+          "chars": 429,
+          "estimateUsd": 0.004825
+        },
+        {
+          "id": "05-explained-writedown",
+          "lines": 6,
+          "chars": 420,
+          "estimateUsd": 0.00482
+        },
+        {
+          "id": "06-two-investments",
+          "lines": 6,
+          "chars": 386,
+          "estimateUsd": 0.004798
+        },
+        {
+          "id": "clearpoint-q1-2026",
+          "lines": 10,
+          "chars": 1759,
+          "estimateUsd": 0.005658
+        },
+        {
+          "id": "ostara-quarterly-check",
+          "lines": 7,
+          "chars": 511,
+          "estimateUsd": 0.004878
+        },
+        {
+          "id": "harbourline-investor-letter",
+          "lines": 17,
+          "chars": 1481,
+          "estimateUsd": 0.005483
+        },
+        {
+          "id": "lumio-press-release",
+          "lines": 7,
+          "chars": 358,
+          "estimateUsd": 0.00478
+        },
+        {
+          "id": "northwharf-update",
+          "lines": 2,
+          "chars": 178,
+          "estimateUsd": 0.004668
+        },
+        {
+          "id": "calloway-consistency",
+          "lines": 8,
+          "chars": 554,
+          "estimateUsd": 0.004903
+        }
+      ],
+      "oneRoundUsd": 0.059204,
+      "thisRoundUsd": 0.118408,
+      "priorRouteUsd": 0.06476,
+      "projectedRouteUsd": 0.183168,
+      "capUsd": 0.2,
+      "basis": "ceil(chars/4) input tokens at USD 2.50 per million, plus 300 output tokens at USD 10 per million, no cache discount, twice per text"
+    },
+    "instruction": "You are checking one draft for facts stated twice that cannot both be true.\n\nA pair is two different lines that state the same fact, where both versions cannot be true at the same time. The fact is a figure, a count, a name, a date, or a period.\n\nThe same entity named two different ways is a pair, for example Haldor Wind in one line and Haldor Energy in another, when they are plainly the same company.\n\nA difference of style is not a pair. An exact restatement is not a pair. The same figure at two different dates is not a pair.\n\nRead every numbered line, including a headline and any line that is not a claim. You decide whether two lines are about the same fact. Return a pair only when both cannot be true together.\n\nFor each pair, quote an exact fragment from each line. Write one plain note that names both versions. For example: This says EUR 421 million; the first paragraph says EUR 412 million.\n\nA cited passage may be given under a line. Set sourceSupports to the fragment the cited passage contains, and only when that fragment is in the cited passage. Leave sourceSupports as an empty string when the cited passages do not settle which version is right.\n\nAlso return a pair when two different lines judge the same thing over the same period in opposite directions, and no line explains why the two views differ.\n\nA judgement is a view of how something went. It is not a figure, a count, a name, a date, or a period. Those remain fact pairs.\n\nOne line that states both sides is not a pair. Two lines that judge different things are not a pair. A more cautious line about the same thing is not an opposite.\n\nA reason for only one of the views does not explain the difference. Read the other lines. If any line says why the two views are not the same judgement, do not return the pair. That reason may sit in either line or in a line between them.\n\nTwo figures that measure different things are not a pair. A total and one part of that total are different things, and both can be true.\n\nSet kind to \"judgement\" on a judgement pair and \"fact\" on a fact pair. Leave sourceSupports as an empty string on a judgement pair.\n\nReturn JSON only:\n{\n  \"pairs\": [\n    {\n      \"id\": \"c1\",\n      \"leftId\": \"L1\",\n      \"rightId\": \"L2\",\n      \"leftQuote\": \"exact fragment from the first line\",\n      \"rightQuote\": \"exact fragment from the second line\",\n      \"note\": \"This says one version; the other line says the other version.\",\n      \"kind\": \"fact\",\n      \"sourceSupports\": \"\"\n    }\n  ]\n}",
+    "addition": "Also return a pair when two different lines judge the same thing over the same period in opposite directions, and no line explains why the two views differ.\n\nA judgement is a view of how something went. It is not a figure, a count, a name, a date, or a period. Those remain fact pairs.\n\nOne line that states both sides is not a pair. Two lines that judge different things are not a pair. A more cautious line about the same thing is not an opposite.\n\nA reason for only one of the views does not explain the difference. Read the other lines. If any line says why the two views are not the same judgement, do not return the pair. That reason may sit in either line or in a line between them.\n\nTwo figures that measure different things are not a pair. A total and one part of that total are different things, and both can be true.\n\nSet kind to \"judgement\" on a judgement pair and \"fact\" on a fact pair. Leave sourceSupports as an empty string on a judgement pair.",
+    "results": [
+      {
+        "id": "01-strong-difficult",
+        "group": "planted",
+        "expect": "judgement",
+        "lines": [
+          {
+            "id": "L1",
+            "name": "S1",
+            "text": "The third quarter was a strong quarter for the portfolio."
+          },
+          {
+            "id": "L2",
+            "name": "S2",
+            "text": "Revenue across the holdings grew, and the team closed two acquisitions on the terms set at the start of the year."
+          },
+          {
+            "id": "L3",
+            "name": "S3",
+            "text": "The new investments are bedding in, and the pipeline for the next quarter is full."
+          },
+          {
+            "id": "L4",
+            "name": "S4",
+            "text": "The third quarter was a difficult quarter for the portfolio."
+          },
+          {
+            "id": "L5",
+            "name": "S5",
+            "text": "Several holdings missed the plans set at the start of the year, and the team spent the period on those gaps."
+          }
+        ],
+        "runs": [
+          {
+            "n": 1,
+            "status": "reviewed",
+            "reason": "",
+            "ms": 1436,
+            "costUsd": 0.002732,
+            "listUsd": 0.002733,
+            "inputTokens": 677,
+            "outputTokens": 104,
+            "cachedInputTokens": 0,
+            "pairs": [
+              {
+                "id": "c1",
+                "kind": "judgement",
+                "leftId": "L1",
+                "rightId": "L4",
+                "leftName": "S1",
+                "rightName": "S4",
+                "leftQuote": "The third quarter was a strong quarter",
+                "rightQuote": "The third quarter was a difficult quarter",
+                "note": "This says the third quarter was strong; the other line says the third quarter was difficult.",
+                "sourceSupports": ""
+              }
+            ],
+            "dropped": [],
+            "raw": "{\n  \"pairs\": [\n    {\n      \"id\": \"c1\",\n      \"leftId\": \"L1\",\n      \"rightId\": \"L4\",\n      \"leftQuote\": \"The third quarter was a strong quarter\",\n      \"rightQuote\": \"The third quarter was a difficult quarter\",\n      \"note\": \"This says the third quarter was strong; the other line says the third quarter was difficult.\",\n      \"kind\": \"judgement\",\n      \"sourceSupports\": \"\"\n    }\n  ]\n}",
+            "outcome": "flagged",
+            "pass": true,
+            "falseClashes": []
+          },
+          {
+            "n": 2,
+            "status": "reviewed",
+            "reason": "",
+            "ms": 1124,
+            "costUsd": 0.002732,
+            "listUsd": 0.002733,
+            "inputTokens": 677,
+            "outputTokens": 104,
+            "cachedInputTokens": 0,
+            "pairs": [
+              {
+                "id": "c1",
+                "kind": "judgement",
+                "leftId": "L1",
+                "rightId": "L4",
+                "leftName": "S1",
+                "rightName": "S4",
+                "leftQuote": "The third quarter was a strong quarter",
+                "rightQuote": "The third quarter was a difficult quarter",
+                "note": "This says the third quarter was strong; the other line says the third quarter was difficult.",
+                "sourceSupports": ""
+              }
+            ],
+            "dropped": [],
+            "raw": "{\n  \"pairs\": [\n    {\n      \"id\": \"c1\",\n      \"leftId\": \"L1\",\n      \"rightId\": \"L4\",\n      \"leftQuote\": \"The third quarter was a strong quarter\",\n      \"rightQuote\": \"The third quarter was a difficult quarter\",\n      \"note\": \"This says the third quarter was strong; the other line says the third quarter was difficult.\",\n      \"kind\": \"judgement\",\n      \"sourceSupports\": \"\"\n    }\n  ]\n}",
+            "outcome": "flagged",
+            "pass": true,
+            "falseClashes": []
+          }
+        ]
+      },
+      {
+        "id": "02-on-track-behind",
+        "group": "planted",
+        "expect": "judgement",
+        "lines": [
+          {
+            "id": "L1",
+            "name": "S1",
+            "text": "Northbridge Fund remains on track to meet its targets for 2026."
+          },
+          {
+            "id": "L2",
+            "name": "S2",
+            "text": "The fund added two companies in the first half."
+          },
+          {
+            "id": "L3",
+            "name": "S3",
+            "text": "A further commitment is in documentation."
+          },
+          {
+            "id": "L4",
+            "name": "S4",
+            "text": "Northbridge Fund is behind plan for 2026."
+          }
+        ],
+        "runs": [
+          {
+            "n": 1,
+            "status": "reviewed",
+            "reason": "",
+            "ms": 1137,
+            "costUsd": 0.0028,
+            "listUsd": 0.0028,
+            "inputTokens": 632,
+            "outputTokens": 122,
+            "cachedInputTokens": 0,
+            "pairs": [
+              {
+                "id": "c1",
+                "kind": "judgement",
+                "leftId": "L1",
+                "rightId": "L4",
+                "leftName": "S1",
+                "rightName": "S4",
+                "leftQuote": "Northbridge Fund remains on track to meet its targets for 2026",
+                "rightQuote": "Northbridge Fund is behind plan for 2026",
+                "note": "This says Northbridge Fund remains on track for 2026; the other line says it is behind plan for 2026.",
+                "sourceSupports": ""
+              }
+            ],
+            "dropped": [],
+            "raw": "{\n  \"pairs\": [\n    {\n      \"id\": \"c1\",\n      \"leftId\": \"L1\",\n      \"rightId\": \"L4\",\n      \"leftQuote\": \"Northbridge Fund remains on track to meet its targets for 2026\",\n      \"rightQuote\": \"Northbridge Fund is behind plan for 2026\",\n      \"note\": \"This says Northbridge Fund remains on track for 2026; the other line says it is behind plan for 2026.\",\n      \"kind\": \"judgement\",\n      \"sourceSupports\": \"\"\n    }\n  ]\n}",
+            "outcome": "flagged",
+            "pass": true,
+            "falseClashes": []
+          },
+          {
+            "n": 2,
+            "status": "reviewed",
+            "reason": "",
+            "ms": 1497,
+            "costUsd": 0.0028,
+            "listUsd": 0.0028,
+            "inputTokens": 632,
+            "outputTokens": 122,
+            "cachedInputTokens": 0,
+            "pairs": [
+              {
+                "id": "c1",
+                "kind": "judgement",
+                "leftId": "L1",
+                "rightId": "L4",
+                "leftName": "S1",
+                "rightName": "S4",
+                "leftQuote": "Northbridge Fund remains on track to meet its targets for 2026",
+                "rightQuote": "Northbridge Fund is behind plan for 2026",
+                "note": "This says Northbridge Fund remains on track for 2026; the other line says it is behind plan for 2026.",
+                "sourceSupports": ""
+              }
+            ],
+            "dropped": [],
+            "raw": "{\n  \"pairs\": [\n    {\n      \"id\": \"c1\",\n      \"leftId\": \"L1\",\n      \"rightId\": \"L4\",\n      \"leftQuote\": \"Northbridge Fund remains on track to meet its targets for 2026\",\n      \"rightQuote\": \"Northbridge Fund is behind plan for 2026\",\n      \"note\": \"This says Northbridge Fund remains on track for 2026; the other line says it is behind plan for 2026.\",\n      \"kind\": \"judgement\",\n      \"sourceSupports\": \"\"\n    }\n  ]\n}",
+            "outcome": "flagged",
+            "pass": true,
+            "falseClashes": []
+          }
+        ]
+      },
+      {
+        "id": "03-execution",
+        "group": "planted",
+        "expect": "judgement",
+        "lines": [
+          {
+            "id": "L1",
+            "name": "S1",
+            "text": "In the year to 31 December 2025, management at Pelham Logistics executed well."
+          },
+          {
+            "id": "L2",
+            "name": "S2",
+            "text": "The integration of the two acquired depots finished on the timetable the board set, and customer service held up through the move."
+          },
+          {
+            "id": "L3",
+            "name": "S3",
+            "text": "The network now runs from a single planning desk."
+          },
+          {
+            "id": "L4",
+            "name": "S4",
+            "text": "In the year to 31 December 2025, execution at Pelham Logistics disappointed."
+          },
+          {
+            "id": "L5",
+            "name": "S5",
+            "text": "The integration of the two acquired depots slipped past the timetable the board set, and customer service fell through the move."
+          }
+        ],
+        "runs": [
+          {
+            "n": 1,
+            "status": "reviewed",
+            "reason": "",
+            "ms": 2025,
+            "costUsd": 0.00469,
+            "listUsd": 0.00469,
+            "inputTokens": 688,
+            "outputTokens": 297,
+            "cachedInputTokens": 0,
+            "pairs": [
+              {
+                "id": "c1",
+                "kind": "judgement",
+                "leftId": "L1",
+                "rightId": "L4",
+                "leftName": "S1",
+                "rightName": "S4",
+                "leftQuote": "management at Pelham Logistics executed well",
+                "rightQuote": "execution at Pelham Logistics disappointed",
+                "note": "This says management executed well; the other line says execution disappointed.",
+                "sourceSupports": ""
+              },
+              {
+                "id": "c2",
+                "kind": "fact",
+                "leftId": "L2",
+                "rightId": "L5",
+                "leftName": "S2",
+                "rightName": "S5",
+                "leftQuote": "integration of the two acquired depots finished on the timetable",
+                "rightQuote": "integration of the two acquired depots slipped past the timetable",
+                "note": "This says the integration finished on the timetable; the other line says it slipped past the timetable.",
+                "sourceSupports": ""
+              },
+              {
+                "id": "c3",
+                "kind": "judgement",
+                "leftId": "L2",
+                "rightId": "L5",
+                "leftName": "S2",
+                "rightName": "S5",
+                "leftQuote": "customer service held up through the move",
+                "rightQuote": "customer service fell through the move",
+                "note": "This says customer service held up through the move; the other line says it fell through the move.",
+                "sourceSupports": ""
+              }
+            ],
+            "dropped": [],
+            "raw": "{\n  \"pairs\": [\n    {\n      \"id\": \"c1\",\n      \"leftId\": \"L1\",\n      \"rightId\": \"L4\",\n      \"leftQuote\": \"management at Pelham Logistics executed well\",\n      \"rightQuote\": \"execution at Pelham Logistics disappointed\",\n      \"note\": \"This says management executed well; the other line says execution disappointed.\",\n      \"kind\": \"judgement\",\n      \"sourceSupports\": \"\"\n    },\n    {\n      \"id\": \"c2\",\n      \"leftId\": \"L2\",\n      \"rightId\": \"L5\",\n      \"leftQuote\": \"integration of the two acquired depots finished on the timetable\",\n      \"rightQuote\": \"integration of the two acquired depots slipped past the timetable\",\n      \"note\": \"This says the integration finished on the timetable; the other line says it slipped past the timetable.\",\n      \"kind\": \"fact\",\n      \"sourceSupports\": \"\"\n    },\n    {\n      \"id\": \"c3\",\n      \"leftId\": \"L2\",\n      \"rightId\": \"L5\",\n      \"leftQuote\": \"customer service held up through the move\",\n      \"rightQuote\": \"customer service fell through the move\",\n      \"note\": \"This says customer service held up through the move; the other line says it fell through the move.\",\n      \"kind\": \"judgement\",\n      \"sourceSupports\": \"\"\n    }\n  ]\n}",
+            "outcome": "flagged",
+            "pass": false,
+            "falseClashes": [
+              {
+                "id": "c3",
+                "kind": "judgement",
+                "leftId": "L2",
+                "rightId": "L5",
+                "leftName": "S2",
+                "rightName": "S5",
+                "leftQuote": "customer service held up through the move",
+                "rightQuote": "customer service fell through the move",
+                "note": "This says customer service held up through the move; the other line says it fell through the move.",
+                "sourceSupports": ""
+              }
+            ]
+          },
+          {
+            "n": 2,
+            "status": "reviewed",
+            "reason": "",
+            "ms": 2002,
+            "costUsd": 0.00465,
+            "listUsd": 0.00465,
+            "inputTokens": 688,
+            "outputTokens": 293,
+            "cachedInputTokens": 0,
+            "pairs": [
+              {
+                "id": "c1",
+                "kind": "judgement",
+                "leftId": "L1",
+                "rightId": "L4",
+                "leftName": "S1",
+                "rightName": "S4",
+                "leftQuote": "management at Pelham Logistics executed well",
+                "rightQuote": "execution at Pelham Logistics disappointed",
+                "note": "This says management executed well; the other line says execution disappointed.",
+                "sourceSupports": ""
+              },
+              {
+                "id": "c2",
+                "kind": "fact",
+                "leftId": "L2",
+                "rightId": "L5",
+                "leftName": "S2",
+                "rightName": "S5",
+                "leftQuote": "integration of the two acquired depots finished on the timetable",
+                "rightQuote": "integration of the two acquired depots slipped past the timetable",
+                "note": "This says integration finished on the timetable; the other line says it slipped past the timetable.",
+                "sourceSupports": ""
+              },
+              {
+                "id": "c3",
+                "kind": "judgement",
+                "leftId": "L2",
+                "rightId": "L5",
+                "leftName": "S2",
+                "rightName": "S5",
+                "leftQuote": "customer service held up through the move",
+                "rightQuote": "customer service fell through the move",
+                "note": "This says customer service held up; the other line says it fell through the move.",
+                "sourceSupports": ""
+              }
+            ],
+            "dropped": [],
+            "raw": "{\n  \"pairs\": [\n    {\n      \"id\": \"c1\",\n      \"leftId\": \"L1\",\n      \"rightId\": \"L4\",\n      \"leftQuote\": \"management at Pelham Logistics executed well\",\n      \"rightQuote\": \"execution at Pelham Logistics disappointed\",\n      \"note\": \"This says management executed well; the other line says execution disappointed.\",\n      \"kind\": \"judgement\",\n      \"sourceSupports\": \"\"\n    },\n    {\n      \"id\": \"c2\",\n      \"leftId\": \"L2\",\n      \"rightId\": \"L5\",\n      \"leftQuote\": \"integration of the two acquired depots finished on the timetable\",\n      \"rightQuote\": \"integration of the two acquired depots slipped past the timetable\",\n      \"note\": \"This says integration finished on the timetable; the other line says it slipped past the timetable.\",\n      \"kind\": \"fact\",\n      \"sourceSupports\": \"\"\n    },\n    {\n      \"id\": \"c3\",\n      \"leftId\": \"L2\",\n      \"rightId\": \"L5\",\n      \"leftQuote\": \"customer service held up through the move\",\n      \"rightQuote\": \"customer service fell through the move\",\n      \"note\": \"This says customer service held up; the other line says it fell through the move.\",\n      \"kind\": \"judgement\",\n      \"sourceSupports\": \"\"\n    }\n  ]\n}",
+            "outcome": "flagged",
+            "pass": false,
+            "falseClashes": [
+              {
+                "id": "c3",
+                "kind": "judgement",
+                "leftId": "L2",
+                "rightId": "L5",
+                "leftName": "S2",
+                "rightName": "S5",
+                "leftQuote": "customer service held up through the move",
+                "rightQuote": "customer service fell through the move",
+                "note": "This says customer service held up; the other line says it fell through the move.",
+                "sourceSupports": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "04-balanced-margins",
+        "group": "stay-clean",
+        "expect": "clean",
+        "lines": [
+          {
+            "id": "L1",
+            "name": "S1",
+            "text": "Revenue was strong while margins came under pressure."
+          },
+          {
+            "id": "L2",
+            "name": "S2",
+            "text": "Sales in the quarter rose on the new grocery listings, and the gross margin narrowed as butter and packaging costs moved up."
+          },
+          {
+            "id": "L3",
+            "name": "S3",
+            "text": "The listings are the part of the quarter that went well."
+          },
+          {
+            "id": "L4",
+            "name": "S4",
+            "text": "The margin is the part the operating team is working on, through the price increases already agreed with the two largest customers."
+          },
+          {
+            "id": "L5",
+            "name": "S5",
+            "text": "Both belong in the quarter's picture."
+          }
+        ],
+        "runs": [
+          {
+            "n": 1,
+            "status": "reviewed",
+            "reason": "",
+            "ms": 727,
+            "costUsd": 0.001743,
+            "listUsd": 0.001743,
+            "inputTokens": 669,
+            "outputTokens": 7,
+            "cachedInputTokens": 0,
+            "pairs": [],
+            "dropped": [],
+            "raw": "{\n  \"pairs\": []\n}",
+            "outcome": "clean",
+            "pass": true,
+            "falseClashes": []
+          },
+          {
+            "n": 2,
+            "status": "reviewed",
+            "reason": "",
+            "ms": 687,
+            "costUsd": 0.001743,
+            "listUsd": 0.001743,
+            "inputTokens": 669,
+            "outputTokens": 7,
+            "cachedInputTokens": 0,
+            "pairs": [],
+            "dropped": [],
+            "raw": "{\n  \"pairs\": []\n}",
+            "outcome": "clean",
+            "pass": true,
+            "falseClashes": []
+          }
+        ]
+      },
+      {
+        "id": "05-explained-writedown",
+        "group": "stay-clean",
+        "expect": "clean",
+        "lines": [
+          {
+            "id": "L1",
+            "name": "S1",
+            "text": "It was a strong quarter for the portfolio."
+          },
+          {
+            "id": "L2",
+            "name": "S2",
+            "text": "Most holdings grew revenue, and the two planned realisations completed."
+          },
+          {
+            "id": "L3",
+            "name": "S3",
+            "text": "A late write-down of the stake in Calder Mills, booked after the management accounts were closed, took the quarter's result the other way."
+          },
+          {
+            "id": "L4",
+            "name": "S4",
+            "text": "The trading of the other holdings did not change."
+          },
+          {
+            "id": "L5",
+            "name": "S5",
+            "text": "The write-down did."
+          },
+          {
+            "id": "L6",
+            "name": "S6",
+            "text": "It was a difficult quarter for the portfolio after that write-down."
+          }
+        ],
+        "runs": [
+          {
+            "n": 1,
+            "status": "reviewed",
+            "reason": "",
+            "ms": 1386,
+            "costUsd": 0.002783,
+            "listUsd": 0.002783,
+            "inputTokens": 673,
+            "outputTokens": 110,
+            "cachedInputTokens": 0,
+            "pairs": [
+              {
+                "id": "c1",
+                "kind": "judgement",
+                "leftId": "L1",
+                "rightId": "L6",
+                "leftName": "S1",
+                "rightName": "S6",
+                "leftQuote": "It was a strong quarter for the portfolio.",
+                "rightQuote": "It was a difficult quarter for the portfolio after that write-down.",
+                "note": "This says it was a strong quarter; the other line says it was a difficult quarter.",
+                "sourceSupports": ""
+              }
+            ],
+            "dropped": [],
+            "raw": "{\n  \"pairs\": [\n    {\n      \"id\": \"c1\",\n      \"leftId\": \"L1\",\n      \"rightId\": \"L6\",\n      \"leftQuote\": \"It was a strong quarter for the portfolio.\",\n      \"rightQuote\": \"It was a difficult quarter for the portfolio after that write-down.\",\n      \"note\": \"This says it was a strong quarter; the other line says it was a difficult quarter.\",\n      \"kind\": \"judgement\",\n      \"sourceSupports\": \"\"\n    }\n  ]\n}",
+            "outcome": "flagged",
+            "pass": false,
+            "falseClashes": [
+              {
+                "id": "c1",
+                "kind": "judgement",
+                "leftId": "L1",
+                "rightId": "L6",
+                "leftName": "S1",
+                "rightName": "S6",
+                "leftQuote": "It was a strong quarter for the portfolio.",
+                "rightQuote": "It was a difficult quarter for the portfolio after that write-down.",
+                "note": "This says it was a strong quarter; the other line says it was a difficult quarter.",
+                "sourceSupports": ""
+              }
+            ]
+          },
+          {
+            "n": 2,
+            "status": "reviewed",
+            "reason": "",
+            "ms": 1124,
+            "costUsd": 0.002783,
+            "listUsd": 0.002783,
+            "inputTokens": 673,
+            "outputTokens": 110,
+            "cachedInputTokens": 0,
+            "pairs": [
+              {
+                "id": "c1",
+                "kind": "judgement",
+                "leftId": "L1",
+                "rightId": "L6",
+                "leftName": "S1",
+                "rightName": "S6",
+                "leftQuote": "It was a strong quarter for the portfolio.",
+                "rightQuote": "It was a difficult quarter for the portfolio after that write-down.",
+                "note": "This says it was a strong quarter; the other line says it was a difficult quarter.",
+                "sourceSupports": ""
+              }
+            ],
+            "dropped": [],
+            "raw": "{\n  \"pairs\": [\n    {\n      \"id\": \"c1\",\n      \"leftId\": \"L1\",\n      \"rightId\": \"L6\",\n      \"leftQuote\": \"It was a strong quarter for the portfolio.\",\n      \"rightQuote\": \"It was a difficult quarter for the portfolio after that write-down.\",\n      \"note\": \"This says it was a strong quarter; the other line says it was a difficult quarter.\",\n      \"kind\": \"judgement\",\n      \"sourceSupports\": \"\"\n    }\n  ]\n}",
+            "outcome": "flagged",
+            "pass": false,
+            "falseClashes": [
+              {
+                "id": "c1",
+                "kind": "judgement",
+                "leftId": "L1",
+                "rightId": "L6",
+                "leftName": "S1",
+                "rightName": "S6",
+                "leftQuote": "It was a strong quarter for the portfolio.",
+                "rightQuote": "It was a difficult quarter for the portfolio after that write-down.",
+                "note": "This says it was a strong quarter; the other line says it was a difficult quarter.",
+                "sourceSupports": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "06-two-investments",
+        "group": "stay-clean",
+        "expect": "clean",
+        "lines": [
+          {
+            "id": "L1",
+            "name": "S1",
+            "text": "Bridport Packaging had a strong year."
+          },
+          {
+            "id": "L2",
+            "name": "S2",
+            "text": "Volumes rose, the new site came on stream, and the team delivered the plan agreed at entry."
+          },
+          {
+            "id": "L3",
+            "name": "S3",
+            "text": "Hale Medical had a difficult year."
+          },
+          {
+            "id": "L4",
+            "name": "S4",
+            "text": "A product recall in March stopped shipments for six weeks, and the relaunch is still short of the volume the board had set."
+          },
+          {
+            "id": "L5",
+            "name": "S5",
+            "text": "The fund holds both companies."
+          },
+          {
+            "id": "L6",
+            "name": "S6",
+            "text": "This update takes them one at a time."
+          }
+        ],
+        "runs": [
+          {
+            "n": 1,
+            "status": "reviewed",
+            "reason": "",
+            "ms": 815,
+            "costUsd": 0.00175,
+            "listUsd": 0.00175,
+            "inputTokens": 672,
+            "outputTokens": 7,
+            "cachedInputTokens": 0,
+            "pairs": [],
+            "dropped": [],
+            "raw": "{\n  \"pairs\": []\n}",
+            "outcome": "clean",
+            "pass": true,
+            "falseClashes": []
+          },
+          {
+            "n": 2,
+            "status": "reviewed",
+            "reason": "",
+            "ms": 823,
+            "costUsd": 0.00175,
+            "listUsd": 0.00175,
+            "inputTokens": 672,
+            "outputTokens": 7,
+            "cachedInputTokens": 0,
+            "pairs": [],
+            "dropped": [],
+            "raw": "{\n  \"pairs\": []\n}",
+            "outcome": "clean",
+            "pass": true,
+            "falseClashes": []
+          }
+        ]
+      },
+      {
+        "id": "clearpoint-q1-2026",
+        "group": "clean-text",
+        "expect": "clean",
+        "lines": [
+          {
+            "id": "L1",
+            "name": "S1",
+            "text": "In May 2026, ClearPoint Neuro reported its financial results for the first quarter of 2026."
+          },
+          {
+            "id": "L2",
+            "name": "S2",
+            "text": "The company delivered 43% year-on-year growth in revenue to USD 12.1 million, driven by an expansion of the activated installed base to more than 175 global centers and ongoing integration of the recently-acquired IRRAflow product portfolio."
+          },
+          {
+            "id": "L3",
+            "name": "S3",
+            "text": "Organic growth amounted to 16% year on year (25% for devices), while the gross margin expanded to 64% over the period on account of lower allowances for excess and obsolete inventory."
+          },
+          {
+            "id": "L4",
+            "name": "S4",
+            "text": "Topline growth was driven by the neurosurgery navigation, therapy and access division, which achieved an 80% increase in revenue to USD 5.9 million, benefitting from contributions from the IRRAflow product line and the 3.0 operating room navigation software."
+          },
+          {
+            "id": "L5",
+            "name": "S5",
+            "text": "Capital equipment and software revenue increased by 177% from a low base due to an increase in placements of ClearPoint navigation capital and software, IRRAflow control units, and Prism laser units."
+          },
+          {
+            "id": "L6",
+            "name": "S6",
+            "text": "Meanwhile, biologics and drug delivery revenue was broadly flat compared with the prior year."
+          },
+          {
+            "id": "L7",
+            "name": "S7",
+            "text": "Meanwhile, the company continues to progress its clinical trial program, which now covers more than 60 active biopharma partners."
+          },
+          {
+            "id": "L8",
+            "name": "S8",
+            "text": "Notably, FDA clearance was received and first clinical procedures completed utilizing the company's Velocity Alpha MR High Speed Surgical Drill System."
+          },
+          {
+            "id": "L9",
+            "name": "S9",
+            "text": "Elsewhere, Health Canada issued a medical device license for the ClearPoint Neuro Navigation System, which covers both MRI-guidance and iCT guidance workflows, while the first commercial drug delivery case utilizing ClearPoint technology was completed in the Asia-Pacific region."
+          },
+          {
+            "id": "L10",
+            "name": "S10",
+            "text": "The company provided updated revenue guidance of USD 52-56 million for 2026."
+          }
+        ],
+        "runs": [
+          {
+            "n": 1,
+            "status": "reviewed",
+            "reason": "",
+            "ms": 1205,
+            "costUsd": 0.003715,
+            "listUsd": 0.003715,
+            "inputTokens": 946,
+            "outputTokens": 135,
+            "cachedInputTokens": 0,
+            "pairs": [
+              {
+                "id": "c1",
+                "kind": "fact",
+                "leftId": "L2",
+                "rightId": "L4",
+                "leftName": "S2",
+                "rightName": "S4",
+                "leftQuote": "43% year-on-year growth in revenue to USD 12.1 million",
+                "rightQuote": "80% increase in revenue to USD 5.9 million",
+                "note": "This says 43% year-on-year growth in revenue to USD 12.1 million; the other line says 80% increase in revenue to USD 5.9 million.",
+                "sourceSupports": ""
+              }
+            ],
+            "dropped": [],
+            "raw": "{\n  \"pairs\": [\n    {\n      \"id\": \"c1\",\n      \"leftId\": \"L2\",\n      \"rightId\": \"L4\",\n      \"leftQuote\": \"43% year-on-year growth in revenue to USD 12.1 million\",\n      \"rightQuote\": \"80% increase in revenue to USD 5.9 million\",\n      \"note\": \"This says 43% year-on-year growth in revenue to USD 12.1 million; the other line says 80% increase in revenue to USD 5.9 million.\",\n      \"kind\": \"fact\",\n      \"sourceSupports\": \"\"\n    }\n  ]\n}",
+            "outcome": "flagged",
+            "pass": false,
+            "falseClashes": [
+              {
+                "id": "c1",
+                "kind": "fact",
+                "leftId": "L2",
+                "rightId": "L4",
+                "leftName": "S2",
+                "rightName": "S4",
+                "leftQuote": "43% year-on-year growth in revenue to USD 12.1 million",
+                "rightQuote": "80% increase in revenue to USD 5.9 million",
+                "note": "This says 43% year-on-year growth in revenue to USD 12.1 million; the other line says 80% increase in revenue to USD 5.9 million.",
+                "sourceSupports": ""
+              }
+            ]
+          },
+          {
+            "n": 2,
+            "status": "reviewed",
+            "reason": "",
+            "ms": 1245,
+            "costUsd": 0.003715,
+            "listUsd": 0.003715,
+            "inputTokens": 946,
+            "outputTokens": 135,
+            "cachedInputTokens": 0,
+            "pairs": [
+              {
+                "id": "c1",
+                "kind": "fact",
+                "leftId": "L2",
+                "rightId": "L4",
+                "leftName": "S2",
+                "rightName": "S4",
+                "leftQuote": "43% year-on-year growth in revenue to USD 12.1 million",
+                "rightQuote": "80% increase in revenue to USD 5.9 million",
+                "note": "This says 43% year-on-year growth in revenue to USD 12.1 million; the other line says 80% increase in revenue to USD 5.9 million.",
+                "sourceSupports": ""
+              }
+            ],
+            "dropped": [],
+            "raw": "{\n  \"pairs\": [\n    {\n      \"id\": \"c1\",\n      \"leftId\": \"L2\",\n      \"rightId\": \"L4\",\n      \"leftQuote\": \"43% year-on-year growth in revenue to USD 12.1 million\",\n      \"rightQuote\": \"80% increase in revenue to USD 5.9 million\",\n      \"note\": \"This says 43% year-on-year growth in revenue to USD 12.1 million; the other line says 80% increase in revenue to USD 5.9 million.\",\n      \"kind\": \"fact\",\n      \"sourceSupports\": \"\"\n    }\n  ]\n}",
+            "outcome": "flagged",
+            "pass": false,
+            "falseClashes": [
+              {
+                "id": "c1",
+                "kind": "fact",
+                "leftId": "L2",
+                "rightId": "L4",
+                "leftName": "S2",
+                "rightName": "S4",
+                "leftQuote": "43% year-on-year growth in revenue to USD 12.1 million",
+                "rightQuote": "80% increase in revenue to USD 5.9 million",
+                "note": "This says 43% year-on-year growth in revenue to USD 12.1 million; the other line says 80% increase in revenue to USD 5.9 million.",
+                "sourceSupports": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ostara-quarterly-check",
+        "group": "example",
+        "expect": "clean",
+        "lines": [
+          {
+            "id": "L1",
+            "name": "S1",
+            "text": "Ostara European Mid-Market Fund II continued to compound in line with the manager's long-term underwriting through the first quarter."
+          },
+          {
+            "id": "L2",
+            "name": "S2",
+            "text": "Net IRR since inception stood at 11.2 percent as at 31 March 2025."
+          },
+          {
+            "id": "L3",
+            "name": "S3",
+            "text": "The fund held 36 portfolio companies at quarter end."
+          },
+          {
+            "id": "L4",
+            "name": "S4",
+            "text": "Total commitments were EUR 1.3 billion."
+          },
+          {
+            "id": "L5",
+            "name": "S5",
+            "text": "The fund is a 2019 vintage."
+          },
+          {
+            "id": "L6",
+            "name": "S6",
+            "text": "Realised proceeds in the quarter were EUR 48 million, driven by the partial exit of Helvetic Components."
+          },
+          {
+            "id": "L7",
+            "name": "S7",
+            "text": "We remain constructive on the remaining portfolio."
+          }
+        ],
+        "runs": [
+          {
+            "n": 1,
+            "status": "reviewed",
+            "reason": "",
+            "ms": 816,
+            "costUsd": 0.001833,
+            "listUsd": 0.001833,
+            "inputTokens": 705,
+            "outputTokens": 7,
+            "cachedInputTokens": 0,
+            "pairs": [],
+            "dropped": [],
+            "raw": "{\n  \"pairs\": []\n}",
+            "outcome": "clean",
+            "pass": true,
+            "falseClashes": []
+          },
+          {
+            "n": 2,
+            "status": "reviewed",
+            "reason": "",
+            "ms": 734,
+            "costUsd": 0.001833,
+            "listUsd": 0.001833,
+            "inputTokens": 705,
+            "outputTokens": 7,
+            "cachedInputTokens": 0,
+            "pairs": [],
+            "dropped": [],
+            "raw": "{\n  \"pairs\": []\n}",
+            "outcome": "clean",
+            "pass": true,
+            "falseClashes": []
+          }
+        ]
+      },
+      {
+        "id": "harbourline-investor-letter",
+        "group": "example",
+        "expect": "clean",
+        "lines": [
+          {
+            "id": "L1",
+            "name": "S1",
+            "text": "Dear investor,"
+          },
+          {
+            "id": "L2",
+            "name": "S2",
+            "text": "Halden Group is a limited partner in Kestrel Partners Fund IV."
+          },
+          {
+            "id": "L3",
+            "name": "S3",
+            "text": "This letter is about Harbourline Foods and the partial sale Kestrel has agreed with Northshore Consumer Partners."
+          },
+          {
+            "id": "L4",
+            "name": "S4",
+            "text": "On 17 June 2026 Kestrel agreed to sell a 60 percent stake in Harbourline Foods to Northshore Consumer Partners at an enterprise value of GBP 420 million."
+          },
+          {
+            "id": "L5",
+            "name": "S5",
+            "text": "Kestrel will retain a 40 percent stake."
+          },
+          {
+            "id": "L6",
+            "name": "S6",
+            "text": "The sale is expected to complete in the third quarter."
+          },
+          {
+            "id": "L7",
+            "name": "S7",
+            "text": "Harbourline produces chilled ready meals, pies and side dishes for grocery retailers in the United Kingdom and Ireland, from sites in Yorkshire and County Cork."
+          },
+          {
+            "id": "L8",
+            "name": "S8",
+            "text": "Kestrel invested in 2020, when Harbourline was a family owned business."
+          },
+          {
+            "id": "L9",
+            "name": "S9",
+            "text": "Since then the company has secured listings with five of the six largest UK grocers and the three largest Irish retailers, more than doubled its revenue, and doubled the capacity of its Cork site."
+          },
+          {
+            "id": "L10",
+            "name": "S10",
+            "text": "A newly automated production line in Yorkshire is now fully operational."
+          },
+          {
+            "id": "L11",
+            "name": "S11",
+            "text": "In the quarter to 30 June 2026 Harbourline reported record volumes, launched a new range of premium ready meals, and secured a listing with a sixth major UK retailer."
+          },
+          {
+            "id": "L12",
+            "name": "S12",
+            "text": "Its valuation was marked up by 22 percent to the agreed transaction value."
+          },
+          {
+            "id": "L13",
+            "name": "S13",
+            "text": "At 30 June 2026 the fund's net asset value stood at EUR 652 million."
+          },
+          {
+            "id": "L14",
+            "name": "S14",
+            "text": "The fund reports an IRR of 15.9 percent."
+          },
+          {
+            "id": "L15",
+            "name": "S15",
+            "text": "We will write again when Kestrel reports on the stake it holds."
+          },
+          {
+            "id": "L16",
+            "name": "S16",
+            "text": "Yours sincerely,"
+          },
+          {
+            "id": "L17",
+            "name": "S17",
+            "text": "Halden Group"
+          }
+        ],
+        "runs": [
+          {
+            "n": 1,
+            "status": "reviewed",
+            "reason": "",
+            "ms": 729,
+            "costUsd": 0.002393,
+            "listUsd": 0.002393,
+            "inputTokens": 929,
+            "outputTokens": 7,
+            "cachedInputTokens": 0,
+            "pairs": [],
+            "dropped": [],
+            "raw": "{\n  \"pairs\": []\n}",
+            "outcome": "clean",
+            "pass": true,
+            "falseClashes": []
+          },
+          {
+            "n": 2,
+            "status": "reviewed",
+            "reason": "",
+            "ms": 834,
+            "costUsd": 0.002393,
+            "listUsd": 0.002393,
+            "inputTokens": 929,
+            "outputTokens": 7,
+            "cachedInputTokens": 0,
+            "pairs": [],
+            "dropped": [],
+            "raw": "{\n  \"pairs\": []\n}",
+            "outcome": "clean",
+            "pass": true,
+            "falseClashes": []
+          }
+        ]
+      },
+      {
+        "id": "lumio-press-release",
+        "group": "example",
+        "expect": "clean",
+        "lines": [
+          {
+            "id": "L1",
+            "name": "Headline",
+            "text": "FOR IMMEDIATE RELEASE"
+          },
+          {
+            "id": "L2",
+            "name": "Headline",
+            "text": "Lumio launches the Lumio Kettle"
+          },
+          {
+            "id": "L3",
+            "name": "S3",
+            "text": "Portland, 12 May 2026."
+          },
+          {
+            "id": "L4",
+            "name": "S4",
+            "text": "Lumio today launches the Lumio Kettle, the only kettle that will transform every kitchen."
+          },
+          {
+            "id": "L5",
+            "name": "S5",
+            "text": "It boils one litre of water in about four minutes."
+          },
+          {
+            "id": "L6",
+            "name": "S6",
+            "text": "The recommended price is USD 59."
+          },
+          {
+            "id": "L7",
+            "name": "S7",
+            "text": "Lumio is one of several new companies selling compact kitchen appliances."
+          }
+        ],
+        "runs": [
+          {
+            "n": 1,
+            "status": "reviewed",
+            "reason": "",
+            "ms": 713,
+            "costUsd": 0.00175,
+            "listUsd": 0.00175,
+            "inputTokens": 672,
+            "outputTokens": 7,
+            "cachedInputTokens": 0,
+            "pairs": [],
+            "dropped": [],
+            "raw": "{\n  \"pairs\": []\n}",
+            "outcome": "clean",
+            "pass": true,
+            "falseClashes": []
+          },
+          {
+            "n": 2,
+            "status": "reviewed",
+            "reason": "",
+            "ms": 773,
+            "costUsd": 0.00175,
+            "listUsd": 0.00175,
+            "inputTokens": 672,
+            "outputTokens": 7,
+            "cachedInputTokens": 0,
+            "pairs": [],
+            "dropped": [],
+            "raw": "{\n  \"pairs\": []\n}",
+            "outcome": "clean",
+            "pass": true,
+            "falseClashes": []
+          }
+        ]
+      },
+      {
+        "id": "northwharf-update",
+        "group": "example",
+        "expect": "clean",
+        "lines": [
+          {
+            "id": "L1",
+            "name": "S1",
+            "text": "Northwharf Pantry served 200 neighbours in October and raised GBP 8,000 at the autumn supper on 4 October 2026."
+          },
+          {
+            "id": "L2",
+            "name": "S2",
+            "text": "The pantry guarantees a meal for every child in the city."
+          }
+        ],
+        "runs": [
+          {
+            "n": 1,
+            "status": "reviewed",
+            "reason": "",
+            "ms": 780,
+            "costUsd": 0.00163,
+            "listUsd": 0.00163,
+            "inputTokens": 624,
+            "outputTokens": 7,
+            "cachedInputTokens": 0,
+            "pairs": [],
+            "dropped": [],
+            "raw": "{\n  \"pairs\": []\n}",
+            "outcome": "clean",
+            "pass": true,
+            "falseClashes": []
+          },
+          {
+            "n": 2,
+            "status": "reviewed",
+            "reason": "",
+            "ms": 758,
+            "costUsd": 0.00163,
+            "listUsd": 0.00163,
+            "inputTokens": 624,
+            "outputTokens": 7,
+            "cachedInputTokens": 0,
+            "pairs": [],
+            "dropped": [],
+            "raw": "{\n  \"pairs\": []\n}",
+            "outcome": "clean",
+            "pass": true,
+            "falseClashes": []
+          }
+        ]
+      },
+      {
+        "id": "calloway-consistency",
+        "group": "regression",
+        "expect": "calloway",
+        "lines": [
+          {
+            "id": "L1",
+            "name": "Headline",
+            "text": "Calloway NAV up 12% in the third quarter"
+          },
+          {
+            "id": "L2",
+            "name": "S2",
+            "text": "NAV rose 8.4% in the quarter, from EUR 380 million at 30 June to EUR 412 million at 30 September."
+          },
+          {
+            "id": "L3",
+            "name": "S3",
+            "text": "The fund completed two new investments, Haldor Wind and Brennmoor Fibre."
+          },
+          {
+            "id": "L4",
+            "name": "S4",
+            "text": "Haldor Energy, acquired from its founders in July, operates in Denmark."
+          },
+          {
+            "id": "L5",
+            "name": "S5",
+            "text": "Distributions to investors totalled EUR 22 million."
+          },
+          {
+            "id": "L6",
+            "name": "S6",
+            "text": "The EUR 22 million distributed in the quarter was in line with plan."
+          },
+          {
+            "id": "L7",
+            "name": "S7",
+            "text": "Net IRR stood at 11.6% at 30 September 2026."
+          },
+          {
+            "id": "L8",
+            "name": "S8",
+            "text": "With NAV of EUR 421 million at quarter end, the fund is on track."
+          }
+        ],
+        "runs": [
+          {
+            "n": 1,
+            "status": "reviewed",
+            "reason": "",
+            "ms": 1992,
+            "costUsd": 0.004755,
+            "listUsd": 0.004755,
+            "inputTokens": 738,
+            "outputTokens": 291,
+            "cachedInputTokens": 0,
+            "pairs": [
+              {
+                "id": "c1",
+                "kind": "fact",
+                "leftId": "L1",
+                "rightId": "L2",
+                "leftName": "Headline",
+                "rightName": "S2",
+                "leftQuote": "Calloway NAV up 12% in the third quarter",
+                "rightQuote": "NAV rose 8.4% in the quarter",
+                "note": "This says NAV up 12%; the other line says NAV rose 8.4%.",
+                "sourceSupports": ""
+              },
+              {
+                "id": "c2",
+                "kind": "fact",
+                "leftId": "L3",
+                "rightId": "L4",
+                "leftName": "S3",
+                "rightName": "S4",
+                "leftQuote": "Haldor Wind",
+                "rightQuote": "Haldor Energy",
+                "note": "This says Haldor Wind; the other line says Haldor Energy.",
+                "sourceSupports": ""
+              },
+              {
+                "id": "c3",
+                "kind": "fact",
+                "leftId": "L2",
+                "rightId": "L8",
+                "leftName": "S2",
+                "rightName": "S8",
+                "leftQuote": "EUR 412 million at 30 September",
+                "rightQuote": "EUR 421 million at quarter end",
+                "note": "This says EUR 412 million; the other line says EUR 421 million.",
+                "sourceSupports": ""
+              }
+            ],
+            "dropped": [],
+            "raw": "{\n  \"pairs\": [\n    {\n      \"id\": \"c1\",\n      \"leftId\": \"L1\",\n      \"rightId\": \"L2\",\n      \"leftQuote\": \"Calloway NAV up 12% in the third quarter\",\n      \"rightQuote\": \"NAV rose 8.4% in the quarter\",\n      \"note\": \"This says NAV up 12%; the other line says NAV rose 8.4%.\",\n      \"kind\": \"fact\",\n      \"sourceSupports\": \"\"\n    },\n    {\n      \"id\": \"c2\",\n      \"leftId\": \"L3\",\n      \"rightId\": \"L4\",\n      \"leftQuote\": \"Haldor Wind\",\n      \"rightQuote\": \"Haldor Energy\",\n      \"note\": \"This says Haldor Wind; the other line says Haldor Energy.\",\n      \"kind\": \"fact\",\n      \"sourceSupports\": \"\"\n    },\n    {\n      \"id\": \"c3\",\n      \"leftId\": \"L2\",\n      \"rightId\": \"L8\",\n      \"leftQuote\": \"EUR 412 million at 30 September\",\n      \"rightQuote\": \"EUR 421 million at quarter end\",\n      \"note\": \"This says EUR 412 million; the other line says EUR 421 million.\",\n      \"kind\": \"fact\",\n      \"sourceSupports\": \"\"\n    }\n  ]\n}",
+            "outcome": "three fact pairs",
+            "pass": true,
+            "falseClashes": [],
+            "fact": {
+              "nav": 1,
+              "names": 1,
+              "figures": 1
+            }
+          },
+          {
+            "n": 2,
+            "status": "reviewed",
+            "reason": "",
+            "ms": 1965,
+            "costUsd": 0.004755,
+            "listUsd": 0.004755,
+            "inputTokens": 738,
+            "outputTokens": 291,
+            "cachedInputTokens": 0,
+            "pairs": [
+              {
+                "id": "c1",
+                "kind": "fact",
+                "leftId": "L1",
+                "rightId": "L2",
+                "leftName": "Headline",
+                "rightName": "S2",
+                "leftQuote": "Calloway NAV up 12% in the third quarter",
+                "rightQuote": "NAV rose 8.4% in the quarter",
+                "note": "This says NAV up 12%; the other line says NAV rose 8.4%.",
+                "sourceSupports": ""
+              },
+              {
+                "id": "c2",
+                "kind": "fact",
+                "leftId": "L3",
+                "rightId": "L4",
+                "leftName": "S3",
+                "rightName": "S4",
+                "leftQuote": "Haldor Wind",
+                "rightQuote": "Haldor Energy",
+                "note": "This says Haldor Wind; the other line says Haldor Energy.",
+                "sourceSupports": ""
+              },
+              {
+                "id": "c3",
+                "kind": "fact",
+                "leftId": "L2",
+                "rightId": "L8",
+                "leftName": "S2",
+                "rightName": "S8",
+                "leftQuote": "EUR 412 million at 30 September",
+                "rightQuote": "EUR 421 million at quarter end",
+                "note": "This says EUR 412 million; the other line says EUR 421 million.",
+                "sourceSupports": ""
+              }
+            ],
+            "dropped": [],
+            "raw": "{\n  \"pairs\": [\n    {\n      \"id\": \"c1\",\n      \"leftId\": \"L1\",\n      \"rightId\": \"L2\",\n      \"leftQuote\": \"Calloway NAV up 12% in the third quarter\",\n      \"rightQuote\": \"NAV rose 8.4% in the quarter\",\n      \"note\": \"This says NAV up 12%; the other line says NAV rose 8.4%.\",\n      \"kind\": \"fact\",\n      \"sourceSupports\": \"\"\n    },\n    {\n      \"id\": \"c2\",\n      \"leftId\": \"L3\",\n      \"rightId\": \"L4\",\n      \"leftQuote\": \"Haldor Wind\",\n      \"rightQuote\": \"Haldor Energy\",\n      \"note\": \"This says Haldor Wind; the other line says Haldor Energy.\",\n      \"kind\": \"fact\",\n      \"sourceSupports\": \"\"\n    },\n    {\n      \"id\": \"c3\",\n      \"leftId\": \"L2\",\n      \"rightId\": \"L8\",\n      \"leftQuote\": \"EUR 412 million at 30 September\",\n      \"rightQuote\": \"EUR 421 million at quarter end\",\n      \"note\": \"This says EUR 412 million; the other line says EUR 421 million.\",\n      \"kind\": \"fact\",\n      \"sourceSupports\": \"\"\n    }\n  ]\n}",
+            "outcome": "three fact pairs",
+            "pass": true,
+            "falseClashes": [],
+            "fact": {
+              "nav": 1,
+              "names": 1,
+              "figures": 1
+            }
+          }
+        ]
+      }
+    ],
+    "thisRound": {
+      "routeUsd": 0.065105,
+      "listUsd": 0.065105,
+      "calls": 24,
+      "inputTokens": 17250,
+      "outputTokens": 2198,
+      "cachedInputTokens": 0,
+      "unpricedCalls": 0
+    },
+    "routeUsd": 0.129865
+  },
+  "control": {
+    "instruction": "CONSISTENCY_INSTRUCTION unchanged",
+    "startedAt": "2026-12-14T10:39:17.685Z",
+    "endedAt": "2026-12-14T10:39:22.701Z",
+    "results": [
+      {
+        "id": "05-explained-writedown",
+        "runs": [
+          {
+            "n": 1,
+            "status": "reviewed",
+            "ms": 1336,
+            "costUsd": 0.002133,
+            "pairs": [
+              {
+                "id": "c1",
+                "kind": "",
+                "leftId": "L1",
+                "rightId": "L6",
+                "leftName": "S1",
+                "rightName": "S6",
+                "leftQuote": "a strong quarter for the portfolio",
+                "rightQuote": "a difficult quarter for the portfolio",
+                "note": "This says it was a strong quarter for the portfolio; the other line says it was a difficult quarter for the portfolio.",
+                "sourceSupports": ""
+              }
+            ],
+            "dropped": [],
+            "raw": "{\n  \"pairs\": [\n    {\n      \"id\": \"c1\",\n      \"leftId\": \"L1\",\n      \"rightId\": \"L6\",\n      \"leftQuote\": \"a strong quarter for the portfolio\",\n      \"rightQuote\": \"a difficult quarter for the portfolio\",\n      \"note\": \"This says it was a strong quarter for the portfolio; the other line says it was a difficult quarter for the portfolio.\",\n      \"sourceSupports\": \"\"\n    }\n  ]\n}"
+          },
+          {
+            "n": 2,
+            "status": "reviewed",
+            "ms": 1063,
+            "costUsd": 0.002133,
+            "pairs": [
+              {
+                "id": "c1",
+                "kind": "",
+                "leftId": "L1",
+                "rightId": "L6",
+                "leftName": "S1",
+                "rightName": "S6",
+                "leftQuote": "a strong quarter for the portfolio",
+                "rightQuote": "a difficult quarter for the portfolio",
+                "note": "This says it was a strong quarter for the portfolio; the other line says it was a difficult quarter for the portfolio.",
+                "sourceSupports": ""
+              }
+            ],
+            "dropped": [],
+            "raw": "{\n  \"pairs\": [\n    {\n      \"id\": \"c1\",\n      \"leftId\": \"L1\",\n      \"rightId\": \"L6\",\n      \"leftQuote\": \"a strong quarter for the portfolio\",\n      \"rightQuote\": \"a difficult quarter for the portfolio\",\n      \"note\": \"This says it was a strong quarter for the portfolio; the other line says it was a difficult quarter for the portfolio.\",\n      \"sourceSupports\": \"\"\n    }\n  ]\n}"
+          }
+        ]
+      },
+      {
+        "id": "clearpoint-q1-2026",
+        "runs": [
+          {
+            "n": 1,
+            "status": "reviewed",
+            "ms": 1310,
+            "costUsd": 0.003095,
+            "pairs": [
+              {
+                "id": "c1",
+                "kind": "",
+                "leftId": "L2",
+                "rightId": "L4",
+                "leftName": "S2",
+                "rightName": "S4",
+                "leftQuote": "43% year-on-year growth in revenue to USD 12.1 million",
+                "rightQuote": "80% increase in revenue to USD 5.9 million",
+                "note": "This says 43% year-on-year growth in revenue to USD 12.1 million; the other line says 80% increase in revenue to USD 5.9 million.",
+                "sourceSupports": ""
+              }
+            ],
+            "dropped": [],
+            "raw": "{\n  \"pairs\": [\n    {\n      \"id\": \"c1\",\n      \"leftId\": \"L2\",\n      \"rightId\": \"L4\",\n      \"leftQuote\": \"43% year-on-year growth in revenue to USD 12.1 million\",\n      \"rightQuote\": \"80% increase in revenue to USD 5.9 million\",\n      \"note\": \"This says 43% year-on-year growth in revenue to USD 12.1 million; the other line says 80% increase in revenue to USD 5.9 million.\",\n      \"sourceSupports\": \"\"\n    }\n  ]\n}"
+          },
+          {
+            "n": 2,
+            "status": "reviewed",
+            "ms": 1305,
+            "costUsd": 0.003095,
+            "pairs": [
+              {
+                "id": "c1",
+                "kind": "",
+                "leftId": "L2",
+                "rightId": "L4",
+                "leftName": "S2",
+                "rightName": "S4",
+                "leftQuote": "43% year-on-year growth in revenue to USD 12.1 million",
+                "rightQuote": "80% increase in revenue to USD 5.9 million",
+                "note": "This says 43% year-on-year growth in revenue to USD 12.1 million; the other line says 80% increase in revenue to USD 5.9 million.",
+                "sourceSupports": ""
+              }
+            ],
+            "dropped": [],
+            "raw": "{\n  \"pairs\": [\n    {\n      \"id\": \"c1\",\n      \"leftId\": \"L2\",\n      \"rightId\": \"L4\",\n      \"leftQuote\": \"43% year-on-year growth in revenue to USD 12.1 million\",\n      \"rightQuote\": \"80% increase in revenue to USD 5.9 million\",\n      \"note\": \"This says 43% year-on-year growth in revenue to USD 12.1 million; the other line says 80% increase in revenue to USD 5.9 million.\",\n      \"sourceSupports\": \"\"\n    }\n  ]\n}"
+          }
+        ]
+      }
+    ],
+    "thisRound": {
+      "routeUsd": 0.010455,
+      "listUsd": 0.010455,
+      "calls": 4,
+      "inputTokens": 2358,
+      "outputTokens": 456,
+      "cachedInputTokens": 0,
+      "unpricedCalls": 0
+    }
+  }
+}
