@@ -441,8 +441,13 @@ async function handler(req, res) {
     const consistency = pipelineResult?.consistency && typeof pipelineResult.consistency === "object"
       ? pipelineResult.consistency
       : null;
-    if (consistency?.status === "reviewed" && Number.isInteger(consistency.count) && consistency.count > 0 && reviewSummary) {
-      reviewSummary.consistencyCount = consistency.count;
+    if (consistency?.status === "reviewed" && reviewSummary) {
+      if (Number.isInteger(consistency.count) && consistency.count > 0) {
+        reviewSummary.consistencyCount = consistency.count;
+      }
+      if (Number.isInteger(consistency.judgementCount) && consistency.judgementCount > 0) {
+        reviewSummary.mixedMessageCount = consistency.judgementCount;
+      }
     }
     // Card numbers stay the claim index (S1 to Sn). Consistency links use
     // consistency.lines[].id, which is not an S number, so a dropped line

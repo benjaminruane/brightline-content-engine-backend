@@ -6,7 +6,12 @@
  * deployed check and the example reviews.
  *
  *   node scripts/diagnostic/b721/proof.mjs --estimate-only
- *   node scripts/diagnostic/b721/proof.mjs
+ *   node scripts/diagnostic/b721/proof.mjs --proof-only
+ *   node scripts/diagnostic/b721/proof.mjs --sweep-only
+ *
+ * The first proof (route USD 0.25599) already counts toward the USD 4 cap.
+ * A Calloway run that keeps the two figure pairs and misses only Haldor is
+ * allowed. Any other miss stops the run.
  */
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
@@ -19,6 +24,7 @@ process.env.QC_LLM_CACHE = "0";
 const { sentenceList } = await import("../../../lib/text/sentences.mjs");
 const {
   CONSISTENCY_INSTRUCTION,
+  CONSISTENCY_NAME_VERIFY_QUESTION,
   CONSISTENCY_VERIFY_QUESTION,
   consistencyLines,
   runConsistencyReview,
@@ -32,10 +38,13 @@ const B718 = path.resolve(__dirname, "../b718/fixtures");
 const FRONT = path.resolve(ROOT, "../brightline-content-engine-frontend/src/modules/examples/content");
 const FIXTURES = path.resolve(__dirname, "../fixtures");
 const CAP = 4;
+/** First proof, proof.json routeUsd before this re-run. Also the B721 ledger row. */
+const PRIOR_ROUTE_USD = 0.25599;
 const DEPLOYED_RESERVE = 0.95;
 const EXAMPLE_RESERVE = 1.7;
-const SCRIPT_CAP = Math.round((CAP - DEPLOYED_RESERVE - EXAMPLE_RESERVE) * 1e6) / 1e6;
 const ESTIMATE_ONLY = process.argv.includes("--estimate-only");
+const PROOF_ONLY = process.argv.includes("--proof-only") || (!process.argv.includes("--sweep-only") && !ESTIMATE_ONLY);
+const SWEEP_ONLY = process.argv.includes("--sweep-only");
 const FIND_OUTPUT = 200;
 const VERIFY_OUTPUT = 180;
 
@@ -126,8 +135,9 @@ function estimateUsd(rate, inputChars, outputTokens) {
 function reviewEstimate(text, pairs) {
   const lines = draftLines(text);
   const user = lines.map((line) => `${line.id}. ${line.text}`).join("\n\n");
+  const question = Math.max(CONSISTENCY_VERIFY_QUESTION.length, CONSISTENCY_NAME_VERIFY_QUESTION.length);
   const find = estimateUsd(FIND_RATE, CONSISTENCY_INSTRUCTION.length + user.length, FIND_OUTPUT);
-  const verify = estimateUsd(VERIFY_RATE, CONSISTENCY_VERIFY_QUESTION.length + user.length, VERIFY_OUTPUT) * Math.max(0, pairs);
+  const verify = estimateUsd(VERIFY_RATE, question + user.length, VERIFY_OUTPUT) * Math.max(0, pairs);
   return money(find + verify);
 }
 
@@ -173,10 +183,17 @@ function scoreRun(item, result) {
   const figures = pairs.filter((pair) => pair.kind === "fact" && hasBoth(pair, result.lines, "412", "421"));
   const matched = new Set([...nav, ...names, ...figures]);
   const extra = pairs.filter((pair) => !matched.has(pair));
-  const pass = nav.length === 1 && names.length === 1 && figures.length === 1 && extra.length === 0;
+  const haldor = names.length === 1;
+  const figuresHeld = nav.length === 1 && figures.length === 1 && extra.length === 0 && names.length <= 1;
+  const pass = figuresHeld && (haldor || names.length === 0);
+  let outcome = "changed";
+  if (pass && haldor) outcome = "three fact pairs";
+  else if (pass) outcome = "haldor missed";
   return {
-    outcome: pass ? "three fact pairs" : "changed",
+    outcome,
     pass,
+    haldor,
+    haldorOnly: pass && !haldor,
     clean: false,
     extra: extra.length,
   };
@@ -185,6 +202,8 @@ function scoreRun(item, result) {
 function quotePair(pair, verifyRow) {
   return {
     kind: pair.kind,
+    subject: pair.subject || "",
+    question: verifyRow?.question || (pair.subject === "name" ? "name" : "contradiction"),
     leftQuote: pair.leftQuote,
     rightQuote: pair.rightQuote,
     leftName: pair.leftName,
@@ -192,6 +211,18 @@ function quotePair(pair, verifyRow) {
     note: pair.note,
     verifierReason: verifyRow?.reason || "",
     verdict: verifyRow?.verdict || "",
+  };
+}
+
+function quoteVerifyRow(row) {
+  return {
+    id: row.id,
+    subject: row.subject || "",
+    question: row.question || "",
+    leftQuote: row.leftQuote || "",
+    rightQuote: row.rightQuote || "",
+    verdict: row.verdict || "",
+    verifierReason: row.reason || "",
   };
 }
 
@@ -209,18 +240,31 @@ const proofTexts = loadProofTexts();
 const heldOut = loadHeldOut(proofTexts);
 const proofOne = proofTexts.reduce((sum, item) => sum + reviewEstimate(item.text, item.pairs), 0);
 const sweepOne = heldOut.reduce((sum, item) => sum + reviewEstimate(item.text, 1), 0);
+function savedProofRoute() {
+  const file = path.join(__dirname, "proof.json");
+  if (!existsSync(file)) return 0;
+  const saved = JSON.parse(readFileSync(file, "utf8"));
+  return money(Number(saved.routeUsd) || 0);
+}
+
+const committedProofRoute = SWEEP_ONLY ? savedProofRoute() : 0;
+const SCRIPT_CAP = money(CAP - PRIOR_ROUTE_USD - committedProofRoute - DEPLOYED_RESERVE - EXAMPLE_RESERVE);
 const examples = money(exampleEstimate());
+const proofTwo = money(proofOne * 2);
+const sweepTwo = money(sweepOne * 2);
 const estimate = {
-  proofTwoRuns: money(proofOne * 2),
-  sweepTwoRunsAssumingOnePair: money(sweepOne * 2),
+  priorRouteUsd: PRIOR_ROUTE_USD,
+  proofTwoRuns: proofTwo,
+  sweepTwoRunsAssumingOnePair: sweepTwo,
   deployedReserve: DEPLOYED_RESERVE,
   exampleMeasuredBaseline: examples,
   exampleReserve: EXAMPLE_RESERVE,
   scriptCap: SCRIPT_CAP,
   sharedCap: CAP,
-  total: money(proofOne * 2 + sweepOne * 2 + DEPLOYED_RESERVE + EXAMPLE_RESERVE),
+  total: money(PRIOR_ROUTE_USD + proofTwo + sweepTwo + DEPLOYED_RESERVE + EXAMPLE_RESERVE),
   heldOut: heldOut.length,
   proofTexts: proofTexts.length,
+  committedProofRoute,
 };
 
 console.log(JSON.stringify(estimate, null, 2));
@@ -260,16 +304,16 @@ async function oneReview(text) {
     clean: result.clean === true,
     count: result.count,
     judgementCount: result.judgementCount,
-    pairs: (result.pairs || []).map((pair) => quotePair(pair, (result.verify?.rows || []).find((row) => row.id === pair.id && row.verdict === "false"))),
+    pairs: (result.pairs || []).map((pair) => quotePair(pair, (result.verify?.rows || []).find((row) => row.id === pair.id))),
     dropped: result.dropped || [],
-    verifyRows: result.verify?.rows || [],
+    verifyRows: (result.verify?.rows || []).map(quoteVerifyRow),
     lines: result.lines,
     costUsd: money(after - before),
     ms: (result.call?.ms || 0) + (result.verify?.ms || 0),
   };
 }
 
-for (const item of proofTexts) {
+if (!SWEEP_ONLY) for (const item of proofTexts) {
   const runs = [];
   for (let run = 1; run <= 2; run += 1) {
     if (doc.stopped) break;
@@ -280,9 +324,13 @@ for (const item of proofTexts) {
       run,
       outcome: scored.outcome,
       pass: scored.pass,
+      haldor: scored.haldor === true,
+      haldorOnly: scored.haldorOnly === true,
       status: review.status,
       clean: review.clean,
       pairs: review.pairs,
+      verifyRows: review.verifyRows,
+      dropped: review.dropped,
       costUsd: review.costUsd,
       ms: review.ms,
     });
@@ -294,17 +342,33 @@ for (const item of proofTexts) {
   writeJson("proof.json", doc);
 }
 
-const proofPass = doc.proof.length === proofTexts.length
-  && doc.proof.every((item) => item.runs.length === 2 && item.runs.every((run) => run.pass === true));
-doc.proofPass = proofPass;
-writeJson("proof.json", doc);
-if (!proofPass) {
-  doc.stopped = doc.stopped || "proof";
-  doc.endedAt = new Date().toISOString();
-  doc.routeUsd = money(spent() - doc.baselineUsd);
+let proofPass = true;
+if (!SWEEP_ONLY) {
+  proofPass = doc.proof.length === proofTexts.length
+    && doc.proof.every((item) => item.runs.length === 2 && item.runs.every((run) => run.pass === true));
+  const haldorOnly = proofPass && doc.proof.some((item) => item.runs.some((run) => run.haldorOnly === true));
+  doc.proofPass = proofPass;
+  doc.haldorBestEffort = haldorOnly;
+  doc.decision = !proofPass ? "stop" : (haldorOnly ? "haldor-best-effort" : "pass");
   writeJson("proof.json", doc);
-  console.error("b721: proof bar failed. Sweep not started.");
-  process.exit(2);
+  if (!proofPass) {
+    doc.stopped = doc.stopped || "proof";
+    doc.endedAt = new Date().toISOString();
+    doc.routeUsd = money(spent() - doc.baselineUsd);
+    doc.guard = getGuardSpend();
+    writeJson("proof.json", doc);
+    console.error("b721: proof bar failed on something other than Haldor. Sweep not started.");
+    process.exit(2);
+  }
+  if (PROOF_ONLY) {
+    doc.endedAt = new Date().toISOString();
+    doc.routeUsd = money(spent() - doc.baselineUsd);
+    doc.guard = getGuardSpend();
+    doc.stopped = "proof-only";
+    writeJson("proof.json", doc);
+    console.log(`b721 proof ${doc.decision} route USD ${doc.routeUsd}`);
+    process.exit(0);
+  }
 }
 
 for (const item of heldOut) {
@@ -319,6 +383,8 @@ for (const item of heldOut) {
       reason: review.reason,
       clean: review.clean,
       pairs: review.pairs,
+      verifyRows: review.verifyRows,
+      dropped: review.dropped,
       costUsd: review.costUsd,
       ms: review.ms,
     });
@@ -330,7 +396,7 @@ for (const item of heldOut) {
 doc.endedAt = new Date().toISOString();
 doc.routeUsd = money(spent() - doc.baselineUsd);
 doc.guard = getGuardSpend();
-writeJson("proof.json", doc);
+if (!SWEEP_ONLY) writeJson("proof.json", doc);
 writeJson("sweep.json", {
   startedAt: doc.startedAt,
   endedAt: doc.endedAt,

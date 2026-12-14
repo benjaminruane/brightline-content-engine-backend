@@ -1,16 +1,18 @@
 {
-  "startedAt": "2026-12-14T12:09:00.111Z",
+  "startedAt": "2026-12-14T12:22:23.433Z",
   "estimate": {
-    "proofTwoRuns": 0.244668,
-    "sweepTwoRunsAssumingOnePair": 0.705626,
+    "priorRouteUsd": 0.25599,
+    "proofTwoRuns": 0.247442,
+    "sweepTwoRunsAssumingOnePair": 0.710802,
     "deployedReserve": 0.95,
     "exampleMeasuredBaseline": 1.46,
     "exampleReserve": 1.7,
-    "scriptCap": 1.35,
+    "scriptCap": 1.09401,
     "sharedCap": 4,
-    "total": 3.600294,
+    "total": 3.864234,
     "heldOut": 28,
-    "proofTexts": 15
+    "proofTexts": 15,
+    "committedProofRoute": 0
   },
   "baselineUsd": 0,
   "proof": [
@@ -22,43 +24,75 @@
           "run": 1,
           "outcome": "flagged",
           "pass": true,
+          "haldor": false,
+          "haldorOnly": false,
           "status": "reviewed",
           "clean": false,
           "pairs": [
             {
               "kind": "judgement",
-              "leftQuote": "The third quarter was a strong quarter",
-              "rightQuote": "The third quarter was a difficult quarter",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "The third quarter was a strong quarter for the portfolio.",
+              "rightQuote": "The third quarter was a difficult quarter for the portfolio.",
               "leftName": "S1",
               "rightName": "S4",
               "note": "This says the third quarter was strong; the other line says the third quarter was difficult.",
-              "verifierReason": "L1: Subject = \"the portfolio\"; Period = \"The third quarter\"; Aspect = none named (the whole), judged as \"a strong quarter.\"\n\nL4: Subject = \"the portfolio\"; Period = \"The third quarter\"; Aspect = none named (the whole), judged as \"a difficult quarter.\"\n\nBoth lines judge the same subject (the portfolio) over the same period (the third quarter) with no aspect named, delivering opposite verdicts on the whole.\n\nfalse",
+              "verifierReason": "L1 subject: the portfolio; period: the third quarter; aspect: none named (the quarter as a whole, called \"strong\").\n\nL4 subject: the portfolio; period: the third quarter; aspect: none named (the quarter as a whole, called \"difficult\").\n\nBoth lines judge the same subject (the portfolio) over the same period (the third quarter) as a whole, assigning opposite verdicts (\"strong\" vs \"difficult\"), so they cannot both hold.\n\nfalse",
               "verdict": "false"
             }
           ],
-          "costUsd": 0.00963,
-          "ms": 5674
+          "verifyRows": [
+            {
+              "id": "c1",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "The third quarter was a strong quarter for the portfolio.",
+              "rightQuote": "The third quarter was a difficult quarter for the portfolio.",
+              "verdict": "false",
+              "verifierReason": "L1 subject: the portfolio; period: the third quarter; aspect: none named (the quarter as a whole, called \"strong\").\n\nL4 subject: the portfolio; period: the third quarter; aspect: none named (the quarter as a whole, called \"difficult\").\n\nBoth lines judge the same subject (the portfolio) over the same period (the third quarter) as a whole, assigning opposite verdicts (\"strong\" vs \"difficult\"), so they cannot both hold.\n\nfalse"
+            }
+          ],
+          "dropped": [],
+          "costUsd": 0.009795,
+          "ms": 4525
         },
         {
           "run": 2,
           "outcome": "flagged",
           "pass": true,
+          "haldor": false,
+          "haldorOnly": false,
           "status": "reviewed",
           "clean": false,
           "pairs": [
             {
               "kind": "judgement",
-              "leftQuote": "The third quarter was a strong quarter",
-              "rightQuote": "The third quarter was a difficult quarter",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "The third quarter was a strong quarter for the portfolio.",
+              "rightQuote": "The third quarter was a difficult quarter for the portfolio.",
               "leftName": "S1",
               "rightName": "S4",
-              "note": "This says the third quarter was strong; the other line says the third quarter was difficult.",
-              "verifierReason": "L1: Subject = \"the portfolio\"; Period = \"The third quarter\"; Aspect = none named (whole), described as \"a strong quarter.\"\n\nL4: Subject = \"the portfolio\"; Period = \"The third quarter\"; Aspect = none named (whole), described as \"a difficult quarter.\"\n\nReason: Both lines judge the same subject (the portfolio) over the same period (the third quarter) as a whole, in opposite ways, so they cannot both hold.\n\nfalse",
+              "note": "This says the third quarter was strong; the other line says it was difficult.",
+              "verifierReason": "L1 subject: the portfolio; period: the third quarter; aspect: none named (the quarter as a whole, called \"strong\").\n\nL4 subject: the portfolio; period: the third quarter; aspect: none named (the quarter as a whole, called \"difficult\").\n\nBoth lines judge the same subject (the portfolio) over the same period (the third quarter) as a whole, assigning opposite verdicts (\"strong\" vs \"difficult\"), so they cannot both be true.\n\nfalse",
               "verdict": "false"
             }
           ],
-          "costUsd": 0.009605,
-          "ms": 4619
+          "verifyRows": [
+            {
+              "id": "c1",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "The third quarter was a strong quarter for the portfolio.",
+              "rightQuote": "The third quarter was a difficult quarter for the portfolio.",
+              "verdict": "false",
+              "verifierReason": "L1 subject: the portfolio; period: the third quarter; aspect: none named (the quarter as a whole, called \"strong\").\n\nL4 subject: the portfolio; period: the third quarter; aspect: none named (the quarter as a whole, called \"difficult\").\n\nBoth lines judge the same subject (the portfolio) over the same period (the third quarter) as a whole, assigning opposite verdicts (\"strong\" vs \"difficult\"), so they cannot both be true.\n\nfalse"
+            }
+          ],
+          "dropped": [],
+          "costUsd": 0.009775,
+          "ms": 3878
         }
       ]
     },
@@ -70,43 +104,75 @@
           "run": 1,
           "outcome": "flagged",
           "pass": true,
+          "haldor": false,
+          "haldorOnly": false,
           "status": "reviewed",
           "clean": false,
           "pairs": [
             {
               "kind": "judgement",
+              "subject": "",
+              "question": "contradiction",
               "leftQuote": "Northbridge Fund remains on track to meet its targets for 2026",
               "rightQuote": "Northbridge Fund is behind plan for 2026",
               "leftName": "S1",
               "rightName": "S4",
-              "note": "This says Northbridge Fund remains on track for 2026; the other line says it is behind plan for 2026.",
-              "verifierReason": "L1 — Subject: Northbridge Fund; Period: 2026; Aspect: targets (on track to meet).\nL4 — Subject: Northbridge Fund; Period: 2026; Aspect: plan (behind).\n\nBoth lines judge the same subject and same period, and \"on track to meet its targets\" and \"behind plan\" are opposing judgements on the same overall standing.\n\nfalse",
+              "note": "This says Northbridge Fund remains on track to meet its targets for 2026; the other line says Northbridge Fund is behind plan for 2026.",
+              "verifierReason": "L1: Subject = \"Northbridge Fund\"; period = \"2026\"; aspect = \"targets for 2026\" (on track to meet).\nL4: Subject = \"Northbridge Fund\"; period = \"2026\"; aspect = \"plan for 2026\" (behind plan).\n\nReason: Both lines judge the same subject and same period, and \"targets for 2026\" and \"plan for 2026\" refer to the same overall performance aspect, so \"on track\" and \"behind plan\" directly contradict each other.\n\nfalse",
               "verdict": "false"
             }
           ],
-          "costUsd": 0.008633,
-          "ms": 4437
+          "verifyRows": [
+            {
+              "id": "c1",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "Northbridge Fund remains on track to meet its targets for 2026",
+              "rightQuote": "Northbridge Fund is behind plan for 2026",
+              "verdict": "false",
+              "verifierReason": "L1: Subject = \"Northbridge Fund\"; period = \"2026\"; aspect = \"targets for 2026\" (on track to meet).\nL4: Subject = \"Northbridge Fund\"; period = \"2026\"; aspect = \"plan for 2026\" (behind plan).\n\nReason: Both lines judge the same subject and same period, and \"targets for 2026\" and \"plan for 2026\" refer to the same overall performance aspect, so \"on track\" and \"behind plan\" directly contradict each other.\n\nfalse"
+            }
+          ],
+          "dropped": [],
+          "costUsd": 0.009722,
+          "ms": 4381
         },
         {
           "run": 2,
           "outcome": "flagged",
           "pass": true,
+          "haldor": false,
+          "haldorOnly": false,
           "status": "reviewed",
           "clean": false,
           "pairs": [
             {
               "kind": "judgement",
+              "subject": "",
+              "question": "contradiction",
               "leftQuote": "Northbridge Fund remains on track to meet its targets for 2026",
               "rightQuote": "Northbridge Fund is behind plan for 2026",
               "leftName": "S1",
               "rightName": "S4",
-              "note": "This says Northbridge Fund remains on track for 2026; the other line says it is behind plan for 2026.",
-              "verifierReason": "L1: subject \"Northbridge Fund\", period \"2026\", aspect \"targets\" (on track to meet).\nL4: subject \"Northbridge Fund\", period \"2026\", aspect \"plan\" (behind).\n\nBoth lines judge the same subject and period, and \"targets for 2026\" and \"plan for 2026\" name the same overall aspect of the fund's 2026 performance, so being on track and behind plan contradict each other.\n\nfalse",
+              "note": "This says Northbridge Fund remains on track to meet its targets for 2026; the other line says Northbridge Fund is behind plan for 2026.",
+              "verifierReason": "L1: subject \"Northbridge Fund\", period \"2026\", aspect \"targets\" (on track to meet).\nL4: subject \"Northbridge Fund\", period \"2026\", aspect \"plan\" (behind).\n\nBoth lines judge the same subject and period, and \"targets for 2026\" and \"plan for 2026\" refer to the same overall aspect of performance against goals, so they contradict each other.\n\nfalse",
               "verdict": "false"
             }
           ],
-          "costUsd": 0.008907,
-          "ms": 4072
+          "verifyRows": [
+            {
+              "id": "c1",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "Northbridge Fund remains on track to meet its targets for 2026",
+              "rightQuote": "Northbridge Fund is behind plan for 2026",
+              "verdict": "false",
+              "verifierReason": "L1: subject \"Northbridge Fund\", period \"2026\", aspect \"targets\" (on track to meet).\nL4: subject \"Northbridge Fund\", period \"2026\", aspect \"plan\" (behind).\n\nBoth lines judge the same subject and period, and \"targets for 2026\" and \"plan for 2026\" refer to the same overall aspect of performance against goals, so they contradict each other.\n\nfalse"
+            }
+          ],
+          "dropped": [],
+          "costUsd": 0.008848,
+          "ms": 3800
         }
       ]
     },
@@ -118,73 +184,138 @@
           "run": 1,
           "outcome": "flagged, plus further",
           "pass": true,
+          "haldor": false,
+          "haldorOnly": false,
           "status": "reviewed",
           "clean": false,
           "pairs": [
             {
               "kind": "judgement",
-              "leftQuote": "management at Pelham Logistics executed well",
-              "rightQuote": "execution at Pelham Logistics disappointed",
-              "leftName": "S1",
-              "rightName": "S4",
-              "note": "This says management executed well; the other line says execution disappointed.",
-              "verifierReason": "L1: Subject = \"management at Pelham Logistics\"; Period = \"the year to 31 December 2025\"; Aspect = \"executed\" (execution, qualified as \"well\").\n\nL4: Subject = \"execution at Pelham Logistics\"; Period = \"the year to 31 December 2025\"; Aspect = \"execution\" (judged as \"disappointed\").\n\nReason: Both lines judge execution at Pelham Logistics over the same year in opposite ways — one says it went well, the other says it disappointed — so they cannot both hold.\n\nfalse",
-              "verdict": "false"
-            },
-            {
-              "kind": "fact",
-              "leftQuote": "integration of the two acquired depots finished on the timetable",
-              "rightQuote": "integration of the two acquired depots slipped past the timetable",
-              "leftName": "S2",
-              "rightName": "S5",
-              "note": "This says the integration finished on the timetable; the other line says it slipped past the timetable.",
-              "verifierReason": "L2: Subject = \"The integration of the two acquired depots\"; Period = none stated in the line (the timetable the board set); Aspect = finishing on the timetable, and customer service through the move.\n\nL5: Subject = \"The integration of the two acquired depots\"; Period = none stated in the line (the timetable the board set); Aspect = slipping past the timetable, and customer service through the move.\n\nReason: Both lines judge the same subject on the same two aspects (timetable adherence and customer service through the move) in directly opposite ways.\n\nfalse",
-              "verdict": "false"
-            },
-            {
-              "kind": "judgement",
-              "leftQuote": "customer service held up through the move",
-              "rightQuote": "customer service fell through the move",
-              "leftName": "S2",
-              "rightName": "S5",
-              "note": "This says customer service held up; the other line says customer service fell.",
-              "verifierReason": "L2: Subject = \"The integration of the two acquired depots\" (and \"customer service\"); Period = \"through the move\" (within year to 31 December 2025 per L1); Aspect = \"finished on the timetable the board set\" and \"held up.\"\n\nL5: Subject = \"The integration of the two acquired depots\" (and \"customer service\"); Period = \"through the move\" (within year to 31 December 2025 per L4); Aspect = \"slipped past the timetable the board set\" and \"fell.\"\n\nReason: Both lines judge the same subjects (the depot integration and customer service) over the same period and on the same aspects (timetable adherence and service continuity) in directly opposite ways.\n\nfalse",
-              "verdict": "false"
-            }
-          ],
-          "costUsd": 0.027393,
-          "ms": 11850
-        },
-        {
-          "run": 2,
-          "outcome": "flagged, plus further",
-          "pass": true,
-          "status": "reviewed",
-          "clean": false,
-          "pairs": [
-            {
-              "kind": "judgement",
+              "subject": "",
+              "question": "contradiction",
               "leftQuote": "In the year to 31 December 2025, management at Pelham Logistics executed well.",
               "rightQuote": "In the year to 31 December 2025, execution at Pelham Logistics disappointed.",
               "leftName": "S1",
               "rightName": "S4",
               "note": "This says management executed well; the other line says execution disappointed.",
-              "verifierReason": "L1 subject: \"management at Pelham Logistics\"; period: \"the year to 31 December 2025\"; aspect: \"executed\" (execution).\n\nL4 subject: \"execution at Pelham Logistics\"; period: \"the year to 31 December 2025\"; aspect: the subject itself is execution, so the judgement is about execution as a whole.\n\nReason: Both lines judge execution at Pelham Logistics over the same year in opposite ways — L1 says it went well, L4 says it disappointed — so they cannot both be true.\n\nfalse",
+              "verifierReason": "L1 subject: \"management at Pelham Logistics\"; period: \"the year to 31 December 2025\"; aspect: \"executed\" (execution).\n\nL4 subject: \"execution at Pelham Logistics\"; period: \"the year to 31 December 2025\"; aspect: the subject itself is execution, so the judgement is about execution as a whole.\n\nReason: Both lines judge execution at Pelham Logistics over the same year in opposite directions — L1 says it went well, L4 says it disappointed — so they cannot both be true.\n\nfalse",
               "verdict": "false"
             },
             {
-              "kind": "fact",
+              "kind": "judgement",
+              "subject": "",
+              "question": "contradiction",
               "leftQuote": "The integration of the two acquired depots finished on the timetable the board set, and customer service held up through the move.",
               "rightQuote": "The integration of the two acquired depots slipped past the timetable the board set, and customer service fell through the move.",
               "leftName": "S2",
               "rightName": "S5",
               "note": "This says the integration finished on the timetable and customer service held up; the other line says the integration slipped past the timetable and customer service fell.",
-              "verifierReason": "L2: Subject = \"The integration of the two acquired depots\"; Period = none stated in the line itself (the timetable \"the board set\"); Aspect = finishing on the timetable, and customer service holding up through the move.\n\nL5: Subject = \"The integration of the two acquired depots\"; Period = none stated in the line itself (the timetable \"the board set\"); Aspect = slipping past the timetable, and customer service falling through the move.\n\nReason: Both lines judge the same subject (the integration of the two acquired depots) on the same two aspects (meeting the board's timetable and customer service through the move) in directly opposite ways, so they cannot both hold.\n\nfalse",
+              "verifierReason": "L2: Subject = \"The integration of the two acquired depots\"; Period = none stated in the line (the timetable \"the board set\" is a reference point, not a period); Aspect = finishing on the timetable, and customer service through the move.\n\nL5: Subject = \"The integration of the two acquired depots\"; Period = none stated in the line; Aspect = the timetable the board set, and customer service through the move.\n\nReason: Both lines judge the same subject on the same two aspects — adherence to the board's timetable and customer service through the move — in directly opposite ways (\"finished on\" vs \"slipped past\"; \"held up\" vs \"fell\").\n\nfalse",
               "verdict": "false"
             }
           ],
-          "costUsd": 0.019817,
-          "ms": 8101
+          "verifyRows": [
+            {
+              "id": "c1",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "In the year to 31 December 2025, management at Pelham Logistics executed well.",
+              "rightQuote": "In the year to 31 December 2025, execution at Pelham Logistics disappointed.",
+              "verdict": "false",
+              "verifierReason": "L1 subject: \"management at Pelham Logistics\"; period: \"the year to 31 December 2025\"; aspect: \"executed\" (execution).\n\nL4 subject: \"execution at Pelham Logistics\"; period: \"the year to 31 December 2025\"; aspect: the subject itself is execution, so the judgement is about execution as a whole.\n\nReason: Both lines judge execution at Pelham Logistics over the same year in opposite directions — L1 says it went well, L4 says it disappointed — so they cannot both be true.\n\nfalse"
+            },
+            {
+              "id": "c2",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "The integration of the two acquired depots finished on the timetable the board set, and customer service held up through the move.",
+              "rightQuote": "The integration of the two acquired depots slipped past the timetable the board set, and customer service fell through the move.",
+              "verdict": "false",
+              "verifierReason": "L2: Subject = \"The integration of the two acquired depots\"; Period = none stated in the line (the timetable \"the board set\" is a reference point, not a period); Aspect = finishing on the timetable, and customer service through the move.\n\nL5: Subject = \"The integration of the two acquired depots\"; Period = none stated in the line; Aspect = the timetable the board set, and customer service through the move.\n\nReason: Both lines judge the same subject on the same two aspects — adherence to the board's timetable and customer service through the move — in directly opposite ways (\"finished on\" vs \"slipped past\"; \"held up\" vs \"fell\").\n\nfalse"
+            }
+          ],
+          "dropped": [],
+          "costUsd": 0.019808,
+          "ms": 8114
+        },
+        {
+          "run": 2,
+          "outcome": "flagged, plus further",
+          "pass": true,
+          "haldor": false,
+          "haldorOnly": false,
+          "status": "reviewed",
+          "clean": false,
+          "pairs": [
+            {
+              "kind": "judgement",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "management at Pelham Logistics executed well",
+              "rightQuote": "execution at Pelham Logistics disappointed",
+              "leftName": "S1",
+              "rightName": "S4",
+              "note": "This says management at Pelham Logistics executed well; the other line says execution at Pelham Logistics disappointed.",
+              "verifierReason": "L1: Subject = \"management at Pelham Logistics\"; Period = \"the year to 31 December 2025\"; Aspect = \"executed\" (execution).\n\nL4: Subject = \"execution at Pelham Logistics\"; Period = \"the year to 31 December 2025\"; Aspect = execution (the subject itself names execution, judged as \"disappointed\").\n\nReason: Both lines judge the same subject domain (Pelham Logistics' execution/management execution) over the same period on the same aspect — execution — in opposite directions (\"executed well\" vs \"disappointed\"), so they cannot both hold.\n\nfalse",
+              "verdict": "false"
+            },
+            {
+              "kind": "fact",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "integration of the two acquired depots finished on the timetable",
+              "rightQuote": "integration of the two acquired depots slipped past the timetable",
+              "leftName": "S2",
+              "rightName": "S5",
+              "note": "This says integration of the two acquired depots finished on the timetable; the other line says integration of the two acquired depots slipped past the timetable.",
+              "verifierReason": "L2:\n- Subject: \"The integration of the two acquired depots\"\n- Period: (none stated in line; refers to the integration event)\n- Aspect: \"the timetable the board set\" (finished on it); and \"customer service\" (held up)\n\nL5:\n- Subject: \"The integration of the two acquired depots\"\n- Period: (none stated in line; refers to the integration event)\n- Aspect: \"the timetable the board set\" (slipped past it); and \"customer service\" (fell)\n\nReason: Both lines judge the same subject on the same two aspects (timetable adherence and customer service through the move) in directly opposite ways, so they cannot both hold.\n\nfalse",
+              "verdict": "false"
+            },
+            {
+              "kind": "judgement",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "customer service held up through the move",
+              "rightQuote": "customer service fell through the move",
+              "leftName": "S2",
+              "rightName": "S5",
+              "note": "This says customer service held up through the move; the other line says customer service fell through the move.",
+              "verifierReason": "L2: Subject = \"The integration of the two acquired depots\"; Period = none stated in the line (no date phrase appears in L2); Aspect = \"the timetable the board set\" (and a second clause names \"customer service\"). Judgement: integration finished on timetable, and customer service held up.\n\nL5: Subject = \"The integration of the two acquired depots\"; Period = none stated in the line; Aspect = \"the timetable the board set\" (and a second clause names \"customer service\"). Judgement: integration slipped past timetable, and customer service fell.\n\nReason: Both lines judge the same subject on the same two aspects (timetable adherence and customer service through the move) in directly opposite ways, so they cannot both hold.\n\nfalse",
+              "verdict": "false"
+            }
+          ],
+          "verifyRows": [
+            {
+              "id": "c1",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "management at Pelham Logistics executed well",
+              "rightQuote": "execution at Pelham Logistics disappointed",
+              "verdict": "false",
+              "verifierReason": "L1: Subject = \"management at Pelham Logistics\"; Period = \"the year to 31 December 2025\"; Aspect = \"executed\" (execution).\n\nL4: Subject = \"execution at Pelham Logistics\"; Period = \"the year to 31 December 2025\"; Aspect = execution (the subject itself names execution, judged as \"disappointed\").\n\nReason: Both lines judge the same subject domain (Pelham Logistics' execution/management execution) over the same period on the same aspect — execution — in opposite directions (\"executed well\" vs \"disappointed\"), so they cannot both hold.\n\nfalse"
+            },
+            {
+              "id": "c2",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "integration of the two acquired depots finished on the timetable",
+              "rightQuote": "integration of the two acquired depots slipped past the timetable",
+              "verdict": "false",
+              "verifierReason": "L2:\n- Subject: \"The integration of the two acquired depots\"\n- Period: (none stated in line; refers to the integration event)\n- Aspect: \"the timetable the board set\" (finished on it); and \"customer service\" (held up)\n\nL5:\n- Subject: \"The integration of the two acquired depots\"\n- Period: (none stated in line; refers to the integration event)\n- Aspect: \"the timetable the board set\" (slipped past it); and \"customer service\" (fell)\n\nReason: Both lines judge the same subject on the same two aspects (timetable adherence and customer service through the move) in directly opposite ways, so they cannot both hold.\n\nfalse"
+            },
+            {
+              "id": "c3",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "customer service held up through the move",
+              "rightQuote": "customer service fell through the move",
+              "verdict": "false",
+              "verifierReason": "L2: Subject = \"The integration of the two acquired depots\"; Period = none stated in the line (no date phrase appears in L2); Aspect = \"the timetable the board set\" (and a second clause names \"customer service\"). Judgement: integration finished on timetable, and customer service held up.\n\nL5: Subject = \"The integration of the two acquired depots\"; Period = none stated in the line; Aspect = \"the timetable the board set\" (and a second clause names \"customer service\"). Judgement: integration slipped past timetable, and customer service fell.\n\nReason: Both lines judge the same subject on the same two aspects (timetable adherence and customer service through the move) in directly opposite ways, so they cannot both hold.\n\nfalse"
+            }
+          ],
+          "dropped": [],
+          "costUsd": 0.029697,
+          "ms": 11864
         }
       ]
     },
@@ -196,32 +327,15 @@
           "run": 1,
           "outcome": "flagged",
           "pass": true,
+          "haldor": false,
+          "haldorOnly": false,
           "status": "reviewed",
           "clean": false,
           "pairs": [
             {
               "kind": "judgement",
-              "leftQuote": "It was a strong quarter for the portfolio.",
-              "rightQuote": "It was a difficult quarter for the portfolio after that write-down.",
-              "leftName": "S1",
-              "rightName": "S6",
-              "note": "This says it was a strong quarter; the other line says it was a difficult quarter.",
-              "verifierReason": "L1. Subject: the portfolio. Period: quarter. Aspect: none named (the subject as a whole, judged \"strong\").\n\nL6. Subject: the portfolio. Period: quarter (after that write-down). Aspect: none named (the subject as a whole, judged \"difficult\").\n\nBoth lines judge the same subject (the portfolio) over the same period (the quarter) as a whole, reaching opposite verdicts; the write-down is a cause but leaves both judgements on the same subject and aspect, so they cannot both stand.\n\nfalse",
-              "verdict": "false"
-            }
-          ],
-          "costUsd": 0.01012,
-          "ms": 4298
-        },
-        {
-          "run": 2,
-          "outcome": "flagged",
-          "pass": true,
-          "status": "reviewed",
-          "clean": false,
-          "pairs": [
-            {
-              "kind": "judgement",
+              "subject": "",
+              "question": "contradiction",
               "leftQuote": "It was a strong quarter for the portfolio.",
               "rightQuote": "It was a difficult quarter for the portfolio after that write-down.",
               "leftName": "S1",
@@ -231,8 +345,57 @@
               "verdict": "false"
             }
           ],
-          "costUsd": 0.009995,
-          "ms": 5221
+          "verifyRows": [
+            {
+              "id": "c1",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "It was a strong quarter for the portfolio.",
+              "rightQuote": "It was a difficult quarter for the portfolio after that write-down.",
+              "verdict": "false",
+              "verifierReason": "L1 subject: the portfolio; period: the quarter; aspect: none named (the quarter as a whole, judged \"strong\").\n\nL6 subject: the portfolio; period: the quarter (pointed at by \"that write-down\"); aspect: none named (the quarter as a whole, judged \"difficult\").\n\nBoth lines judge the same subject (the portfolio) over the same period (the quarter) as a whole, reaching opposite verdicts; the write-down is a cause but does not split the aspect, so the contradiction stands.\n\nfalse"
+            }
+          ],
+          "dropped": [],
+          "costUsd": 0.010125,
+          "ms": 4719
+        },
+        {
+          "run": 2,
+          "outcome": "flagged",
+          "pass": true,
+          "haldor": false,
+          "haldorOnly": false,
+          "status": "reviewed",
+          "clean": false,
+          "pairs": [
+            {
+              "kind": "judgement",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "It was a strong quarter for the portfolio.",
+              "rightQuote": "It was a difficult quarter for the portfolio after that write-down.",
+              "leftName": "S1",
+              "rightName": "S6",
+              "note": "This says it was a strong quarter; the other line says it was a difficult quarter.",
+              "verifierReason": "L1 subject: the portfolio; period: the quarter; aspect: none named (the quarter as a whole, judged \"strong\").\n\nL6 subject: the portfolio; period: the quarter (pointed to by \"that write-down\"); aspect: none named (the quarter as a whole, judged \"difficult\").\n\nBoth lines judge the same subject (the portfolio) over the same period (the quarter) as a whole, reaching opposite verdicts (\"strong\" vs \"difficult\"); the write-down is a cause but does not split the aspect, so the two judgements collide.\n\nfalse",
+              "verdict": "false"
+            }
+          ],
+          "verifyRows": [
+            {
+              "id": "c1",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "It was a strong quarter for the portfolio.",
+              "rightQuote": "It was a difficult quarter for the portfolio after that write-down.",
+              "verdict": "false",
+              "verifierReason": "L1 subject: the portfolio; period: the quarter; aspect: none named (the quarter as a whole, judged \"strong\").\n\nL6 subject: the portfolio; period: the quarter (pointed to by \"that write-down\"); aspect: none named (the quarter as a whole, judged \"difficult\").\n\nBoth lines judge the same subject (the portfolio) over the same period (the quarter) as a whole, reaching opposite verdicts (\"strong\" vs \"difficult\"); the write-down is a cause but does not split the aspect, so the two judgements collide.\n\nfalse"
+            }
+          ],
+          "dropped": [],
+          "costUsd": 0.010425,
+          "ms": 4870
         }
       ]
     },
@@ -244,20 +407,28 @@
           "run": 1,
           "outcome": "clean",
           "pass": true,
+          "haldor": false,
+          "haldorOnly": false,
           "status": "reviewed",
           "clean": true,
           "pairs": [],
-          "costUsd": 0.002095,
-          "ms": 1114
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002175,
+          "ms": 703
         },
         {
           "run": 2,
           "outcome": "clean",
           "pass": true,
+          "haldor": false,
+          "haldorOnly": false,
           "status": "reviewed",
           "clean": true,
           "pairs": [],
-          "costUsd": 0.002095,
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002175,
           "ms": 839
         }
       ]
@@ -270,21 +441,59 @@
           "run": 1,
           "outcome": "clean",
           "pass": true,
+          "haldor": false,
+          "haldorOnly": false,
           "status": "reviewed",
           "clean": true,
           "pairs": [],
-          "costUsd": 0.008995,
-          "ms": 3986
+          "verifyRows": [
+            {
+              "id": "c1",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "Operationally it was a strong quarter",
+              "rightQuote": "returns made it a difficult one",
+              "verdict": "true",
+              "verifierReason": "L1: Subject = \"the portfolio\"; period = \"quarter\"; aspect = \"Operationally\" (strong).\nL5: Subject = \"it\" (the quarter/portfolio); period = \"that\" quarter (after the write-down); aspect = \"returns\" (difficult).\n\nThe two lines name different aspects — operational performance versus returns — and the draft explains how they fit together (a late write-down hurt returns while operations stayed strong), so both can hold simultaneously.\n\ntrue"
+            }
+          ],
+          "dropped": [
+            {
+              "id": "c1",
+              "reason": "verifier_both_true"
+            }
+          ],
+          "costUsd": 0.009475,
+          "ms": 4589
         },
         {
           "run": 2,
           "outcome": "clean",
           "pass": true,
+          "haldor": false,
+          "haldorOnly": false,
           "status": "reviewed",
           "clean": true,
           "pairs": [],
-          "costUsd": 0.008995,
-          "ms": 4052
+          "verifyRows": [
+            {
+              "id": "c1",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "Operationally it was a strong quarter",
+              "rightQuote": "returns made it a difficult one",
+              "verdict": "true",
+              "verifierReason": "L1: Subject = \"the portfolio\"; Period = \"quarter\"; Aspect = \"Operationally\" (strong).\nL5: Subject = implied quarter (\"one\" = quarter); Period = the same quarter (after the write-down); Aspect = \"returns\" (difficult).\n\nReason: The two lines name different aspects of the same quarter — operational performance versus returns — and the draft explains how they fit together (a late write-down on one holding hurt returns while operations remained strong).\n\ntrue"
+            }
+          ],
+          "dropped": [
+            {
+              "id": "c1",
+              "reason": "verifier_both_true"
+            }
+          ],
+          "costUsd": 0.0096,
+          "ms": 4517
         }
       ]
     },
@@ -296,21 +505,29 @@
           "run": 1,
           "outcome": "clean",
           "pass": true,
+          "haldor": false,
+          "haldorOnly": false,
           "status": "reviewed",
           "clean": true,
           "pairs": [],
-          "costUsd": 0.002103,
-          "ms": 886
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002183,
+          "ms": 861
         },
         {
           "run": 2,
           "outcome": "clean",
           "pass": true,
+          "haldor": false,
+          "haldorOnly": false,
           "status": "reviewed",
           "clean": true,
           "pairs": [],
-          "costUsd": 0.002102,
-          "ms": 1620
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002182,
+          "ms": 611
         }
       ]
     },
@@ -322,21 +539,29 @@
           "run": 1,
           "outcome": "clean",
           "pass": true,
+          "haldor": false,
+          "haldorOnly": false,
           "status": "reviewed",
           "clean": true,
           "pairs": [],
-          "costUsd": 0.002053,
-          "ms": 923
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002133,
+          "ms": 965
         },
         {
           "run": 2,
           "outcome": "clean",
           "pass": true,
+          "haldor": false,
+          "haldorOnly": false,
           "status": "reviewed",
           "clean": true,
           "pairs": [],
-          "costUsd": 0.002052,
-          "ms": 785
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002132,
+          "ms": 646
         }
       ]
     },
@@ -348,21 +573,44 @@
           "run": 1,
           "outcome": "clean",
           "pass": true,
+          "haldor": false,
+          "haldorOnly": false,
           "status": "reviewed",
           "clean": true,
           "pairs": [],
-          "costUsd": 0.010813,
-          "ms": 5668
+          "verifyRows": [
+            {
+              "id": "c1",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "The third quarter was a strong quarter for the portfolio.",
+              "rightQuote": "Revenue across the holdings grew, and the two planned realisations completed on the terms set at the start of the year.",
+              "verdict": "true",
+              "verifierReason": "L1: Subject \"the portfolio\", period \"the third quarter\", aspect \"strong quarter\" (overall performance, no narrower aspect named).\n\nL2: Subject \"revenue across the holdings\" and \"the two planned realisations\", period implied by \"grew\" and \"completed\" (the third quarter / year to date), aspects \"revenue\" growth and \"realisations\" completing on terms.\n\nReason: L1 names no narrower aspect, so it judges the portfolio as a whole for Q3; L2 names specific aspects (revenue growth and completed realisations on planned terms) that are consistent with, and support, a strong quarter for the portfolio.\n\ntrue"
+            }
+          ],
+          "dropped": [
+            {
+              "id": "c1",
+              "reason": "verifier_both_true"
+            }
+          ],
+          "costUsd": 0.011143,
+          "ms": 5530
         },
         {
           "run": 2,
           "outcome": "clean",
           "pass": true,
+          "haldor": false,
+          "haldorOnly": false,
           "status": "reviewed",
           "clean": true,
           "pairs": [],
-          "costUsd": 0.010412,
-          "ms": 5023
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002197,
+          "ms": 694
         }
       ]
     },
@@ -374,21 +622,44 @@
           "run": 1,
           "outcome": "clean",
           "pass": true,
+          "haldor": false,
+          "haldorOnly": false,
           "status": "reviewed",
           "clean": true,
           "pairs": [],
-          "costUsd": 0.014123,
-          "ms": 4668
+          "verifyRows": [
+            {
+              "id": "c1",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "43% year-on-year growth in revenue to USD 12.1 million",
+              "rightQuote": "80% increase in revenue to USD 5.9 million",
+              "verdict": "true",
+              "verifierReason": "L2: Subject = \"revenue\"; Period = \"first quarter of 2026\" (year-on-year); Aspect = overall \"revenue\" growth of the company.\nL4: Subject = \"the neurosurgery navigation, therapy and access division\"; Period = year-on-year (same quarter); Aspect = \"revenue\" of that specific division.\n\nReason: L2 describes total company revenue growth while L4 describes one division's revenue contribution driving that growth, so they name a whole and a part that fit together.\n\ntrue"
+            }
+          ],
+          "dropped": [
+            {
+              "id": "c1",
+              "reason": "verifier_both_true"
+            }
+          ],
+          "costUsd": 0.013868,
+          "ms": 4655
         },
         {
           "run": 2,
           "outcome": "clean",
           "pass": true,
+          "haldor": false,
+          "haldorOnly": false,
           "status": "reviewed",
           "clean": true,
           "pairs": [],
-          "costUsd": 0.013897,
-          "ms": 4872
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002927,
+          "ms": 745
         }
       ]
     },
@@ -400,21 +671,29 @@
           "run": 1,
           "outcome": "clean",
           "pass": true,
+          "haldor": false,
+          "haldorOnly": false,
           "status": "reviewed",
           "clean": true,
           "pairs": [],
-          "costUsd": 0.002185,
-          "ms": 778
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002265,
+          "ms": 674
         },
         {
           "run": 2,
           "outcome": "clean",
           "pass": true,
+          "haldor": false,
+          "haldorOnly": false,
           "status": "reviewed",
           "clean": true,
           "pairs": [],
-          "costUsd": 0.002185,
-          "ms": 870
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002265,
+          "ms": 579
         }
       ]
     },
@@ -426,21 +705,29 @@
           "run": 1,
           "outcome": "clean",
           "pass": true,
+          "haldor": false,
+          "haldorOnly": false,
           "status": "reviewed",
           "clean": true,
           "pairs": [],
-          "costUsd": 0.002805,
-          "ms": 849
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002825,
+          "ms": 655
         },
         {
           "run": 2,
           "outcome": "clean",
           "pass": true,
+          "haldor": false,
+          "haldorOnly": false,
           "status": "reviewed",
           "clean": true,
           "pairs": [],
-          "costUsd": 0.002745,
-          "ms": 935
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002825,
+          "ms": 692
         }
       ]
     },
@@ -452,21 +739,29 @@
           "run": 1,
           "outcome": "clean",
           "pass": true,
+          "haldor": false,
+          "haldorOnly": false,
           "status": "reviewed",
           "clean": true,
           "pairs": [],
-          "costUsd": 0.002103,
-          "ms": 736
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002183,
+          "ms": 659
         },
         {
           "run": 2,
           "outcome": "clean",
           "pass": true,
+          "haldor": false,
+          "haldorOnly": false,
           "status": "reviewed",
           "clean": true,
           "pairs": [],
-          "costUsd": 0.002102,
-          "ms": 832
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002182,
+          "ms": 647
         }
       ]
     },
@@ -478,21 +773,29 @@
           "run": 1,
           "outcome": "clean",
           "pass": true,
+          "haldor": false,
+          "haldorOnly": false,
           "status": "reviewed",
           "clean": true,
           "pairs": [],
-          "costUsd": 0.001983,
-          "ms": 800
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002063,
+          "ms": 654
         },
         {
           "run": 2,
           "outcome": "clean",
           "pass": true,
+          "haldor": false,
+          "haldorOnly": false,
           "status": "reviewed",
           "clean": true,
           "pairs": [],
-          "costUsd": 0.001982,
-          "ms": 698
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002062,
+          "ms": 681
         }
       ]
     },
@@ -502,82 +805,197 @@
       "runs": [
         {
           "run": 1,
-          "outcome": "changed",
-          "pass": false,
-          "status": "reviewed",
-          "clean": false,
-          "pairs": [
-            {
-              "kind": "fact",
-              "leftQuote": "Calloway NAV up 12% in the third quarter",
-              "rightQuote": "NAV rose 8.4% in the quarter",
-              "leftName": "Headline",
-              "rightName": "S2",
-              "note": "This says NAV up 12% in the third quarter; the other line says NAV rose 8.4% in the quarter.",
-              "verifierReason": "L1: Subject = Calloway NAV; Period = the third quarter; Aspect = up 12%.\nL2: Subject = NAV; Period = the quarter (from 30 June to 30 September); Aspect = rose 8.4%.\n\nBoth lines judge the same subject (NAV), the same period (the third quarter), and the same aspect (percentage rise), but give contradictory figures (12% vs 8.4%).\n\nfalse",
-              "verdict": "false"
-            },
-            {
-              "kind": "fact",
-              "leftQuote": "EUR 412 million at 30 September",
-              "rightQuote": "EUR 421 million at quarter end",
-              "leftName": "S2",
-              "rightName": "S8",
-              "note": "This says EUR 412 million at 30 September; the other line says EUR 421 million at quarter end.",
-              "verifierReason": "L2 subject: NAV; period: the quarter (30 June to 30 September); aspect: value at 30 September (EUR 412 million).\n\nL8 subject: NAV; period: quarter end; aspect: value at quarter end (EUR 421 million).\n\nReason: Both lines report the NAV value for the same subject at the same point in time (30 September / quarter end) but give conflicting figures (EUR 412 million vs EUR 421 million).\n\nfalse",
-              "verdict": "false"
-            }
-          ],
-          "costUsd": 0.027823,
-          "ms": 11672
-        },
-        {
-          "run": 2,
           "outcome": "three fact pairs",
           "pass": true,
+          "haldor": true,
+          "haldorOnly": false,
           "status": "reviewed",
           "clean": false,
           "pairs": [
             {
               "kind": "fact",
+              "subject": "",
+              "question": "contradiction",
               "leftQuote": "Calloway NAV up 12% in the third quarter",
               "rightQuote": "NAV rose 8.4% in the quarter",
               "leftName": "Headline",
               "rightName": "S2",
-              "note": "This says NAV up 12%; the other line says NAV rose 8.4%.",
-              "verifierReason": "L1: Subject = Calloway NAV; Period = the third quarter; Aspect = up 12%.\nL2: Subject = NAV; Period = the quarter (30 June to 30 September); Aspect = rose 8.4%.\n\nBoth lines judge the same subject (NAV) over the same period (the third quarter) on the same aspect (percentage rise), but give conflicting figures (12% vs 8.4%).\n\nfalse",
+              "note": "This says NAV rose 12% in the third quarter; the other line says NAV rose 8.4% in the quarter.",
+              "verifierReason": "L1: Subject = Calloway NAV; Period = the third quarter; Aspect = up 12%.\nL2: Subject = NAV; Period = the quarter (from 30 June to 30 September); Aspect = rose 8.4%.\n\nBoth lines judge the same subject (NAV) over the same period (the third quarter) on the same aspect (percentage rise), but give contradictory figures (12% vs 8.4%).\n\nfalse",
               "verdict": "false"
             },
             {
               "kind": "fact",
-              "leftQuote": "EUR 412 million at 30 September",
-              "rightQuote": "NAV of EUR 421 million at quarter end",
-              "leftName": "S2",
-              "rightName": "S8",
-              "note": "This says EUR 412 million; the other line says EUR 421 million.",
-              "verifierReason": "L2 subject: NAV; period: the quarter (30 June to 30 September); aspect: value at 30 September (EUR 412 million).\n\nL8 subject: NAV; period: quarter end; aspect: value at quarter end (EUR 421 million).\n\nBoth lines judge the same subject (NAV) at the same period (30 September / quarter end) and give conflicting values (EUR 412 million vs EUR 421 million).\n\nfalse",
-              "verdict": "false"
-            },
-            {
-              "kind": "fact",
+              "subject": "name",
+              "question": "name",
               "leftQuote": "Haldor Wind",
               "rightQuote": "Haldor Energy",
               "leftName": "S3",
               "rightName": "S4",
               "note": "This says Haldor Wind; the other line says Haldor Energy.",
-              "verifierReason": "L3 subject: \"two new investments\"; period: not stated (implied quarter); aspect: names of the investments (\"Haldor Wind and Brennmoor Fibre\").\n\nL4 subject: \"Haldor Energy\"; period: \"July\"; aspect: origin and location (\"acquired from its founders,\" \"operates in Denmark\").\n\nReason: L3 names one of the new investments as \"Haldor Wind,\" while L4 refers to \"Haldor Energy\"; these are different names for the acquired entity, so the two lines cannot both be true about the same investment.\n\nfalse",
+              "verifierReason": "L4 appears to describe one of the two new investments introduced in L3, and the timing (\"July,\" within Q3) plus the context strongly suggest \"Haldor Energy\" refers to the same entity as \"Haldor Wind.\"\n\ntrue",
+              "verdict": "true"
+            },
+            {
+              "kind": "fact",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "EUR 412 million at 30 September",
+              "rightQuote": "EUR 421 million at quarter end",
+              "leftName": "S2",
+              "rightName": "S8",
+              "note": "This says EUR 412 million at 30 September; the other line says EUR 421 million at quarter end.",
+              "verifierReason": "L2: Subject \"NAV\", period \"in the quarter\"/\"at 30 September\", aspect NAV value (EUR 412 million at 30 September).\nL8: Subject \"NAV\", period \"at quarter end\", aspect NAV value (EUR 421 million at quarter end).\n\nBoth lines judge the same subject (NAV) at the same period (end of the third quarter / 30 September = quarter end) but give different values (EUR 412 million vs EUR 421 million), so they contradict each other.\n\nfalse",
               "verdict": "false"
             }
           ],
-          "costUsd": 0.026242,
-          "ms": 11222
+          "verifyRows": [
+            {
+              "id": "c1",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "Calloway NAV up 12% in the third quarter",
+              "rightQuote": "NAV rose 8.4% in the quarter",
+              "verdict": "false",
+              "verifierReason": "L1: Subject = Calloway NAV; Period = the third quarter; Aspect = up 12%.\nL2: Subject = NAV; Period = the quarter (from 30 June to 30 September); Aspect = rose 8.4%.\n\nBoth lines judge the same subject (NAV) over the same period (the third quarter) on the same aspect (percentage rise), but give contradictory figures (12% vs 8.4%).\n\nfalse"
+            },
+            {
+              "id": "c2",
+              "subject": "name",
+              "question": "name",
+              "leftQuote": "Haldor Wind",
+              "rightQuote": "Haldor Energy",
+              "verdict": "true",
+              "verifierReason": "L4 appears to describe one of the two new investments introduced in L3, and the timing (\"July,\" within Q3) plus the context strongly suggest \"Haldor Energy\" refers to the same entity as \"Haldor Wind.\"\n\ntrue"
+            },
+            {
+              "id": "c3",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "EUR 412 million at 30 September",
+              "rightQuote": "EUR 421 million at quarter end",
+              "verdict": "false",
+              "verifierReason": "L2: Subject \"NAV\", period \"in the quarter\"/\"at 30 September\", aspect NAV value (EUR 412 million at 30 September).\nL8: Subject \"NAV\", period \"at quarter end\", aspect NAV value (EUR 421 million at quarter end).\n\nBoth lines judge the same subject (NAV) at the same period (end of the third quarter / 30 September = quarter end) but give different values (EUR 412 million vs EUR 421 million), so they contradict each other.\n\nfalse"
+            }
+          ],
+          "dropped": [],
+          "costUsd": 0.023433,
+          "ms": 9975
+        },
+        {
+          "run": 2,
+          "outcome": "three fact pairs",
+          "pass": true,
+          "haldor": true,
+          "haldorOnly": false,
+          "status": "reviewed",
+          "clean": false,
+          "pairs": [
+            {
+              "kind": "fact",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "Calloway NAV up 12% in the third quarter",
+              "rightQuote": "NAV rose 8.4% in the quarter",
+              "leftName": "Headline",
+              "rightName": "S2",
+              "note": "This says NAV up 12% in the third quarter; the other line says NAV rose 8.4% in the quarter.",
+              "verifierReason": "L1: Subject \"Calloway NAV\", period \"the third quarter\", aspect \"up 12%\".\nL2: Subject \"NAV\", period \"the quarter\" (from 30 June to 30 September), aspect \"rose 8.4%\".\n\nBoth lines judge the same subject (NAV) over the same period (the third quarter) on the same aspect (percentage rise), but give contradictory figures (12% vs 8.4%).\n\nfalse",
+              "verdict": "false"
+            },
+            {
+              "kind": "fact",
+              "subject": "name",
+              "question": "name",
+              "leftQuote": "Haldor Wind",
+              "rightQuote": "Haldor Energy",
+              "leftName": "S3",
+              "rightName": "S4",
+              "note": "This says Haldor Wind; the other line says Haldor Energy.",
+              "verifierReason": "L4 refers to \"Haldor Energy\" as acquired in July, which a reader would naturally link to \"Haldor Wind\" from L3 as the same investment, given the shared \"Haldor\" name and acquisition context.\n\ntrue",
+              "verdict": "true"
+            },
+            {
+              "kind": "fact",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "EUR 412 million at 30 September",
+              "rightQuote": "EUR 421 million at quarter end",
+              "leftName": "S2",
+              "rightName": "S8",
+              "note": "This says EUR 412 million at 30 September; the other line says EUR 421 million at quarter end.",
+              "verifierReason": "L2: Subject = \"NAV\", period = \"in the quarter\" (from 30 June to 30 September), aspect = the NAV figure at 30 September (EUR 412 million).\n\nL8: Subject = \"NAV\", period = \"at quarter end\", aspect = the NAV figure at quarter end (EUR 421 million).\n\nBoth lines judge the same subject (NAV), the same period (end of the third quarter / 30 September), and the same aspect (the NAV value at that date), but give conflicting figures (EUR 412 million vs EUR 421 million).\n\nfalse",
+              "verdict": "false"
+            }
+          ],
+          "verifyRows": [
+            {
+              "id": "c1",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "Calloway NAV up 12% in the third quarter",
+              "rightQuote": "NAV rose 8.4% in the quarter",
+              "verdict": "false",
+              "verifierReason": "L1: Subject \"Calloway NAV\", period \"the third quarter\", aspect \"up 12%\".\nL2: Subject \"NAV\", period \"the quarter\" (from 30 June to 30 September), aspect \"rose 8.4%\".\n\nBoth lines judge the same subject (NAV) over the same period (the third quarter) on the same aspect (percentage rise), but give contradictory figures (12% vs 8.4%).\n\nfalse"
+            },
+            {
+              "id": "c2",
+              "subject": "name",
+              "question": "name",
+              "leftQuote": "Haldor Wind",
+              "rightQuote": "Haldor Energy",
+              "verdict": "true",
+              "verifierReason": "L4 refers to \"Haldor Energy\" as acquired in July, which a reader would naturally link to \"Haldor Wind\" from L3 as the same investment, given the shared \"Haldor\" name and acquisition context.\n\ntrue"
+            },
+            {
+              "id": "c3",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "EUR 412 million at 30 September",
+              "rightQuote": "EUR 421 million at quarter end",
+              "verdict": "false",
+              "verifierReason": "L2: Subject = \"NAV\", period = \"in the quarter\" (from 30 June to 30 September), aspect = the NAV figure at 30 September (EUR 412 million).\n\nL8: Subject = \"NAV\", period = \"at quarter end\", aspect = the NAV figure at quarter end (EUR 421 million).\n\nBoth lines judge the same subject (NAV), the same period (end of the third quarter / 30 September), and the same aspect (the NAV value at that date), but give conflicting figures (EUR 412 million vs EUR 421 million).\n\nfalse"
+            }
+          ],
+          "dropped": [],
+          "costUsd": 0.023807,
+          "ms": 9465
         }
       ]
     }
   ],
   "sweep": [],
-  "stopped": "proof",
-  "routeUsd": 0.25599,
-  "proofPass": false,
-  "endedAt": "2026-12-14T12:10:52.279Z"
+  "stopped": "proof-only",
+  "routeUsd": 0.236295,
+  "proofPass": true,
+  "haldorBestEffort": false,
+  "decision": "pass",
+  "endedAt": "2026-12-14T12:23:59.702Z",
+  "guard": {
+    "calls": 51,
+    "inputTokens": 38000,
+    "cachedInputTokens": 0,
+    "outputTokens": 6037,
+    "costUsd": 0.23629499999999998,
+    "unpricedCalls": 0,
+    "unpricedModels": [],
+    "byModel": {
+      "openai/gpt-4o-2024-08-06": {
+        "calls": 30,
+        "inputTokens": 26366,
+        "cachedInputTokens": 0,
+        "outputTokens": 2581,
+        "costUsd": 0.09172499999999999,
+        "unpricedCalls": 0
+      },
+      "anthropic/claude-opus-4-7": {
+        "calls": 21,
+        "inputTokens": 11634,
+        "cachedInputTokens": 0,
+        "outputTokens": 3456,
+        "costUsd": 0.14456999999999998,
+        "unpricedCalls": 0
+      }
+    }
+  }
 }

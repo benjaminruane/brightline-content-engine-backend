@@ -67,6 +67,7 @@ describe("B716 numbering", () => {
         leftQuote: "12%",
         rightQuote: "8.4%",
         note: "This says 12%; the other line says 8.4%.",
+        kind: "fact",
       }],
     }, CALLOWAY, {});
     assert.equal(bound.pairs[0].leftName, "Headline");

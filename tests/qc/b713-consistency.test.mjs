@@ -75,6 +75,7 @@ describe("B713 consistency", () => {
           leftQuote: "12%",
           rightQuote: "8.4%",
           note: "This says 12%; the next sentence says 8.4%.",
+          kind: "fact",
           sourceSupports: "",
         },
         {
@@ -84,6 +85,7 @@ describe("B713 consistency", () => {
           leftQuote: "EUR 412 million",
           rightQuote: "EUR 421 million",
           note: "This says EUR 421 million; the first paragraph says EUR 412 million.",
+          kind: "fact",
           sourceSupports: "EUR 412 million",
         },
       ],
@@ -91,7 +93,13 @@ describe("B713 consistency", () => {
     const result = await runConsistencyReview({
       lines: LINES,
       passagesById: PASSAGES,
-      complete: async () => raw,
+      complete: async (messages) => {
+        const blob = (Array.isArray(messages) ? messages : []).map((row) => row?.content || "").join("\n");
+        if (blob.includes("The last line of your answer must be only the word true")) {
+          return "The two lines name the same figure.\nfalse";
+        }
+        return raw;
+      },
     });
     assert.equal(result.status, "reviewed");
     assert.equal(result.pairs.length, 2);
@@ -111,6 +119,7 @@ describe("B713 consistency", () => {
         leftQuote: "EUR 999 million",
         rightQuote: "EUR 421 million",
         note: "This says EUR 421 million; the other line says EUR 999 million.",
+        kind: "fact",
       }],
     }, LINES, PASSAGES);
     assert.equal(bound.pairs.length, 0);
@@ -125,6 +134,7 @@ describe("B713 consistency", () => {
         leftQuote: "12%",
         rightQuote: "8.4%",
         note: "This says 12%; the next sentence says 8.4%.",
+        kind: "fact",
         sourceSupports: "EUR 999 million",
       }],
     }, LINES, PASSAGES);
