@@ -370,6 +370,8 @@ function consistencyOf(body) {
       leftQuote: clip(pair.leftQuote),
       rightQuote: clip(pair.rightQuote),
       note: clip(pair.note),
+      kind: pair.kind || "",
+      subject: pair.subject || "",
       sourceSupports: clip(pair.sourceSupports),
     })),
     lines: (Array.isArray(consistency.lines) ? consistency.lines : []).map((line) => ({

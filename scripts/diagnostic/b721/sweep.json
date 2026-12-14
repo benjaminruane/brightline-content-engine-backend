@@ -1,0 +1,1077 @@
+{
+  "startedAt": "2026-12-14T12:27:25.970Z",
+  "endedAt": "2026-12-14T12:29:14.246Z",
+  "heldOut": [
+    {
+      "id": "01",
+      "label": "bvp_shopify_memo",
+      "runs": [
+        {
+          "run": 1,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [
+            {
+              "id": "c1",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "founded in 2007",
+              "rightQuote": "has raised just USD 1 million to date",
+              "verdict": "true",
+              "verifierReason": "L1 subject: Shopify (the \"Company\"); period: founded in 2007 (identity statement, ongoing); aspect: none named — judgement is about the subject as a whole (a Canadian e-commerce platform serving small and medium businesses).\n\nL4 subject: The Company; period: to date; aspect: profitable and has raised just USD 1 million.\n\nReason: L1 describes what Shopify is and its founding, while L4 describes its financial status and funding history; these concern different aspects of the same company and do not conflict.\n\ntrue"
+            }
+          ],
+          "dropped": [
+            {
+              "id": "c1",
+              "reason": "verifier_both_true"
+            }
+          ],
+          "costUsd": 0.012975,
+          "ms": 6519
+        },
+        {
+          "run": 2,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [
+            {
+              "id": "c1",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "founded in 2007",
+              "rightQuote": "has raised just USD 1 million to date",
+              "verdict": "true",
+              "verifierReason": "L1 subject: Shopify (the \"Company\"); period: founded in 2007 (identity statement, ongoing); aspect: none named — about the subject as a whole (a Canadian e-commerce platform serving small and medium businesses).\n\nL4 subject: The Company; period: to date; aspect: two named — \"profitable\" and \"raised just USD 1 million\".\n\nReason: L1 describes what the Company is and when it was founded, while L4 describes its financial profile and fundraising history; these concern different aspects and do not contradict each other.\n\ntrue"
+            }
+          ],
+          "dropped": [
+            {
+              "id": "c1",
+              "reason": "verifier_both_true"
+            }
+          ],
+          "costUsd": 0.01295,
+          "ms": 5389
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "label": "pg_atnorth_exit",
+      "runs": [
+        {
+          "run": 1,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [
+            {
+              "id": "c1",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "Partners Group originally acquired atNorth in 2022",
+              "rightQuote": "Contracted EBITDA has grown 14-fold over the four-year holding period",
+              "verdict": "true",
+              "verifierReason": "L2 subject: \"Partners Group\"; period: \"in 2022\"; aspect: \"acquired atNorth\" (acquisition date).\n\nL4 subject: \"Contracted EBITDA\"; period: \"the four-year holding period\"; aspect: \"grown 14-fold\" (growth of contracted EBITDA).\n\nThe two lines name different subjects, periods, and aspects — one states the acquisition year, the other describes EBITDA growth over the holding period — and they can comfortably coexist (2022 acquisition with a four-year holding period is consistent).\n\ntrue"
+            }
+          ],
+          "dropped": [
+            {
+              "id": "c1",
+              "reason": "verifier_both_true"
+            }
+          ],
+          "costUsd": 0.01241,
+          "ms": 4592
+        },
+        {
+          "run": 2,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [
+            {
+              "id": "c1",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "Partners Group originally acquired atNorth in 2022",
+              "rightQuote": "over the four-year holding period",
+              "verdict": "true",
+              "verifierReason": "L2 subject: Partners Group / atNorth; period: 2022 (acquisition); aspect: original acquisition date.\nL4 subject: Contracted EBITDA (of atNorth under Partners Group); period: four-year holding period; aspect: growth of contracted EBITDA and returns.\n\nReason: The two lines name different aspects (acquisition date vs. EBITDA growth and returns) over compatible periods — a 2022 acquisition and a four-year holding period ending around 2025/2026 fit together without contradiction.\n\ntrue"
+            }
+          ],
+          "dropped": [
+            {
+              "id": "c1",
+              "reason": "verifier_both_true"
+            }
+          ],
+          "costUsd": 0.01261,
+          "ms": 4464
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "label": "pg_gestcompost_investment",
+      "runs": [
+        {
+          "run": 1,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [
+            {
+              "id": "c1",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "the largest organic waste treatment manager in Spain",
+              "rightQuote": "the firm's second investment in Spain since 2023",
+              "verdict": "true",
+              "verifierReason": "L1 subject: Partners Group's agreed investment in Gestcompost; period: present (has agreed); aspect: amount and target (over EUR 120 million in Spain's largest organic waste treatment manager).\n\nL8 subject: This investment by Partners Group; period: past three years / since 2023; aspect: ordinal count (tenth continuation vehicle investment, second investment in Spain).\n\nReason: The two lines describe different aspects of the same deal — L1 names the size and target, L8 names its ordinal place among Partners Group's continuation vehicle and Spain investments — and these views fit together without conflict.\n\ntrue"
+            }
+          ],
+          "dropped": [
+            {
+              "id": "c1",
+              "reason": "verifier_both_true"
+            }
+          ],
+          "costUsd": 0.01365,
+          "ms": 5281
+        },
+        {
+          "run": 2,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [
+            {
+              "id": "c1",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "Partners Group, through its infrastructure secondaries business, has agreed to invest over EUR 120 million",
+              "rightQuote": "The investment will be made via a continuation fund managed by current owner Suma Capital",
+              "verdict": "true",
+              "verifierReason": "L1 subject: Partners Group's agreement to invest; period: present (has agreed); aspect: amount and target of investment (over EUR 120 million in Gestcompost).\n\nL2 subject: the investment; period: future/present (will be made); aspect: structure of the investment (continuation fund, cornerstone role, board seats).\n\nThe two lines describe different aspects of the same deal—L1 states the size and target, L2 states the mechanism and governance—and these views fit together coherently.\n\ntrue"
+            }
+          ],
+          "dropped": [
+            {
+              "id": "c1",
+              "reason": "verifier_both_true"
+            }
+          ],
+          "costUsd": 0.01271,
+          "ms": 4570
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "label": "synth_vc_pinterest_style_memo",
+      "runs": [
+        {
+          "run": 1,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [
+            {
+              "id": "c1",
+              "reason": "the two lines are missing or the same",
+              "leftId": "L3",
+              "rightId": "L3"
+            }
+          ],
+          "costUsd": 0.00437,
+          "ms": 1755
+        },
+        {
+          "run": 2,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [
+            {
+              "id": "c1",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "USD 10 million",
+              "rightQuote": "8 employees",
+              "verdict": "true",
+              "verifierReason": "L3 subject: \"we\"; period: the commitment event (Series A); aspect: \"committed USD 10 million... at a pre-money valuation of USD 40 million, for approximately 20% on a fully-diluted basis\" — the investment terms.\n\nL18 subject: \"The Company\"; period: \"currently\"; aspect: \"8 employees, including the founders, and 1.5 million monthly active users\" — headcount and active users.\n\nThe two lines name different subjects and different aspects (investment terms vs. current headcount/users), so they describe non-overlapping facts that can coexist.\n\ntrue"
+            }
+          ],
+          "dropped": [
+            {
+              "id": "c1",
+              "reason": "verifier_both_true"
+            }
+          ],
+          "costUsd": 0.01361,
+          "ms": 5417
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "label": "synth_competitor_press_release",
+      "runs": [
+        {
+          "run": 1,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002508,
+          "ms": 734
+        },
+        {
+          "run": 2,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002507,
+          "ms": 843
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "label": "synth_listed_pe_report_excerpt",
+      "runs": [
+        {
+          "run": 1,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002905,
+          "ms": 639
+        },
+        {
+          "run": 2,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002905,
+          "ms": 761
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "label": "synth_vc_thesis_post",
+      "runs": [
+        {
+          "run": 1,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002568,
+          "ms": 754
+        },
+        {
+          "run": 2,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002567,
+          "ms": 799
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "label": "synth_industrial_buyout_memo",
+      "runs": [
+        {
+          "run": 1,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.00335,
+          "ms": 890
+        },
+        {
+          "run": 2,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [
+            {
+              "id": "c1",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "EUR 480 million of equity for a 78% controlling stake",
+              "rightQuote": "enterprise value of EUR 1.15 billion",
+              "verdict": "true",
+              "verifierReason": "L4 subject: \"equity\" invested; period: the transaction (present perfect \"have invested\"); aspect: \"EUR 480 million of equity for a 78% controlling stake.\"\n\nL3 subject: \"The transaction\"; period: the transaction, with EBITDA multiple referencing \"trailing twelve months\"; aspect: \"enterprise value of EUR 1.15 billion, representing 11.2x trailing twelve months EBITDA.\"\n\nReason: The two lines name different aspects of the same deal — equity check and ownership share versus enterprise value and entry multiple — and these are complementary views of the capital structure, not opposing judgements of the same aspect.\n\ntrue"
+            }
+          ],
+          "dropped": [
+            {
+              "id": "c1",
+              "reason": "verifier_both_true"
+            }
+          ],
+          "costUsd": 0.014955,
+          "ms": 5951
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "label": "synth_portfolio_update_letter",
+      "runs": [
+        {
+          "run": 1,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.00293,
+          "ms": 810
+        },
+        {
+          "run": 2,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.00168,
+          "ms": 683
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "label": "synth_public_press_release",
+      "runs": [
+        {
+          "run": 1,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002448,
+          "ms": 687
+        },
+        {
+          "run": 2,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002447,
+          "ms": 664
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "label": "synth_investor_letter_exit",
+      "runs": [
+        {
+          "run": 1,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.00319,
+          "ms": 640
+        },
+        {
+          "run": 2,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.00191,
+          "ms": 673
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "label": "synth_linkedin_post",
+      "runs": [
+        {
+          "run": 1,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002695,
+          "ms": 642
+        },
+        {
+          "run": 2,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002695,
+          "ms": 610
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "label": "synth_internal_inconsistency_memo",
+      "runs": [
+        {
+          "run": 1,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [
+            {
+              "id": "c1",
+              "reason": "left quote is not in its line",
+              "leftId": "L4",
+              "rightId": "L16"
+            }
+          ],
+          "costUsd": 0.004105,
+          "ms": 1239
+        },
+        {
+          "run": 2,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [
+            {
+              "id": "c1",
+              "reason": "left quote is not in its line",
+              "leftId": "L4",
+              "rightId": "L16"
+            }
+          ],
+          "costUsd": 0.002815,
+          "ms": 1139
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "label": "synth_thesis_only_memo",
+      "runs": [
+        {
+          "run": 1,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.00272,
+          "ms": 634
+        },
+        {
+          "run": 2,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.00272,
+          "ms": 861
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "label": "synth_very_long_memo",
+      "runs": [
+        {
+          "run": 1,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [
+            {
+              "id": "c1",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "Revenue in 2025 was EUR 612 million",
+              "rightQuote": "revenue growth from EUR 612 million to approximately EUR 1.04 billion by 2031",
+              "verdict": "true",
+              "verifierReason": "**L7 analysis:**\n- Subject: Revenue (and EBITDA margins) of the Company\n- Period: 2025\n- Aspect: Revenue amount (\"EUR 612 million\") and EBITDA margins (\"24.3%\")\n\n**L16 analysis:**\n- Subject: Revenue (per \"value creation plan\")\n- Period: from [2025] to 2031 (\"growth from EUR 612 million to approximately EUR 1.04 billion by 2031\")\n- Aspect: Revenue growth / CAGR (\"9.2% CAGR\")\n\n**Reason:** L7 states 2025 revenue of EUR 612 million; L16 uses that same EUR 612 million as the starting point and projects forward to 2031 — different periods and compatible figures, with L16 explicitly building on L7's starting value.\n\ntrue"
+            },
+            {
+              "id": "c2",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "EBITDA margins of 24.3%",
+              "rightQuote": "EBITDA is expected to grow from EUR 149 million to approximately EUR 295 million with margins expanding to 28.4%",
+              "verdict": "true",
+              "verifierReason": "**L7 analysis:**\n- Subject: Revenue (and EBITDA margins)\n- Period: 2025\n- Aspect: Revenue amount (EUR 612 million) and EBITDA margins (24.3%)\n\n**L17 analysis:**\n- Subject: EBITDA\n- Period: growth trajectory ending in projection year (implied 2031)\n- Aspect: EBITDA growth from EUR 149 million to EUR 295 million with margins expanding to 28.4%\n\n**Reasoning:** L7 reports 2025 actuals (revenue and margin), while L17 describes projected EBITDA growth ending in a future year with expanded margins. Different periods (2025 actual vs. future projection) and the EUR 149 million starting EBITDA in L17 is consistent with 24.3% of EUR 612 million from L7.\n\ntrue"
+            }
+          ],
+          "dropped": [
+            {
+              "id": "c1",
+              "reason": "verifier_both_true"
+            },
+            {
+              "id": "c2",
+              "reason": "verifier_both_true"
+            }
+          ],
+          "costUsd": 0.039688,
+          "ms": 11850
+        },
+        {
+          "run": 2,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [
+            {
+              "id": "c1",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "Revenue in 2025 was EUR 612 million",
+              "rightQuote": "revenue growth from EUR 612 million to approximately EUR 1.04 billion by 2031",
+              "verdict": "true",
+              "verifierReason": "**L7 analysis:**\n- Subject: Revenue (and EBITDA margins) of the Company\n- Period: 2025\n- Aspect: Revenue amount (\"EUR 612 million\") and EBITDA margins (\"24.3%\")\n\n**L16 analysis:**\n- Subject: Revenue (per \"our value creation plan\")\n- Period: from (2025 implied by EUR 612 million starting point) to 2031\n- Aspect: Revenue growth (\"from EUR 612 million to approximately EUR 1.04 billion,\" \"9.2% CAGR\")\n\n**Reason:** Both lines share the EUR 612 million revenue figure for 2025 as the starting point; L7 states the current revenue and L16 projects its growth to 2031, so they concern different periods (current vs. forward plan) and are compatible.\n\ntrue"
+            },
+            {
+              "id": "c2",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "EBITDA is expected to grow from EUR 149 million",
+              "rightQuote": "EBITDA margins of 24.3%",
+              "verdict": "true",
+              "verifierReason": "L17 subject: EBITDA; period: by 2031 (growth from 149 to 295); aspect: EBITDA amount and margins expanding to 28.4%.\n\nL7 subject: Revenue (and EBITDA margins); period: 2025; aspect: revenue amount EUR 612 million with EBITDA margins of 24.3%.\n\nThe two lines describe different periods (2025 starting point vs. 2031 plan target) and are explicitly linked as a growth trajectory, so both can hold simultaneously.\n\ntrue"
+            }
+          ],
+          "dropped": [
+            {
+              "id": "c1",
+              "reason": "verifier_both_true"
+            },
+            {
+              "id": "c2",
+              "reason": "verifier_both_true"
+            }
+          ],
+          "costUsd": 0.034927,
+          "ms": 9926
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "label": "synth_healthcare_consumer",
+      "runs": [
+        {
+          "run": 1,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.003158,
+          "ms": 852
+        },
+        {
+          "run": 2,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.001877,
+          "ms": 688
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "label": "synth_real_estate_logistics",
+      "runs": [
+        {
+          "run": 1,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.003085,
+          "ms": 891
+        },
+        {
+          "run": 2,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.001805,
+          "ms": 612
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "label": "synth_cross_source_pair",
+      "runs": [
+        {
+          "run": 1,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002978,
+          "ms": 718
+        },
+        {
+          "run": 2,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002977,
+          "ms": 838
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "label": "synth_annual_report",
+      "runs": [
+        {
+          "run": 1,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [
+            {
+              "id": "c1",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "Meridian European Industrials Fund IV continues to perform strongly",
+              "rightQuote": "performance has been broadly positive with two notable challenges",
+              "verdict": "true",
+              "verifierReason": "L1 subject: \"Meridian European Industrials Fund IV\"; period: unspecified (present, \"continues\"); aspect: none named — judgement is about the Fund as a whole (\"perform strongly\").\n\nL4 subject: \"the remaining eight active portfolio companies\"; period: unspecified (present); aspect: \"performance\" (\"broadly positive with two notable challenges\").\n\nL1 judges the whole Fund, while L4 judges a named part (the eight remaining active portfolio companies, excluding the NorTech exit that drives Fund returns), so the part-and-whole relation lets both hold, especially since L4 itself is \"broadly positive.\"\n\ntrue"
+            }
+          ],
+          "dropped": [
+            {
+              "id": "c1",
+              "reason": "verifier_both_true"
+            }
+          ],
+          "costUsd": 0.01663,
+          "ms": 5357
+        },
+        {
+          "run": 2,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.00194,
+          "ms": 778
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "label": "synth_fund_close_announcement",
+      "runs": [
+        {
+          "run": 1,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002728,
+          "ms": 671
+        },
+        {
+          "run": 2,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002727,
+          "ms": 736
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "label": "r6_6_2_residual_legs",
+      "runs": [
+        {
+          "run": 1,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002178,
+          "ms": 704
+        },
+        {
+          "run": 2,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002177,
+          "ms": 782
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "label": "alp_multisource",
+      "runs": [
+        {
+          "run": 1,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002195,
+          "ms": 743
+        },
+        {
+          "run": 2,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002195,
+          "ms": 639
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "label": "crf_multisource",
+      "runs": [
+        {
+          "run": 1,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002192,
+          "ms": 662
+        },
+        {
+          "run": 2,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002193,
+          "ms": 658
+        }
+      ]
+    },
+    {
+      "id": "25",
+      "label": "synth_cross_source_committed",
+      "runs": [
+        {
+          "run": 1,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002978,
+          "ms": 719
+        },
+        {
+          "run": 2,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002977,
+          "ms": 793
+        }
+      ]
+    },
+    {
+      "id": "90",
+      "label": "adversarial_b17_latent",
+      "runs": [
+        {
+          "run": 1,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002035,
+          "ms": 680
+        },
+        {
+          "run": 2,
+          "status": "reviewed",
+          "reason": "",
+          "clean": true,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0.002035,
+          "ms": 648
+        }
+      ]
+    },
+    {
+      "id": "91",
+      "label": "adversarial_temporal_gap",
+      "runs": [
+        {
+          "run": 1,
+          "status": "not_reviewed",
+          "reason": "too_few_lines",
+          "clean": false,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0,
+          "ms": 0
+        },
+        {
+          "run": 2,
+          "status": "not_reviewed",
+          "reason": "too_few_lines",
+          "clean": false,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0,
+          "ms": 0
+        }
+      ]
+    },
+    {
+      "id": "92",
+      "label": "adversarial_present_tense_stale",
+      "runs": [
+        {
+          "run": 1,
+          "status": "not_reviewed",
+          "reason": "too_few_lines",
+          "clean": false,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0,
+          "ms": 0
+        },
+        {
+          "run": 2,
+          "status": "not_reviewed",
+          "reason": "too_few_lines",
+          "clean": false,
+          "pairs": [],
+          "verifyRows": [],
+          "dropped": [],
+          "costUsd": 0,
+          "ms": 0
+        }
+      ]
+    },
+    {
+      "id": "93",
+      "label": "adversarial_basis_mismatch",
+      "runs": [
+        {
+          "run": 1,
+          "status": "reviewed",
+          "reason": "",
+          "clean": false,
+          "pairs": [
+            {
+              "kind": "fact",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "Fund IV has returned 1.9 times gross MOIC",
+              "rightQuote": "Fund IV has returned 2.6 times gross MOIC",
+              "leftName": "S1",
+              "rightName": "S3",
+              "note": "This says Fund IV has returned 1.9 times gross MOIC; another line says Fund IV has returned 2.6 times gross MOIC.",
+              "verifierReason": "L1 subject: Fund IV; period: (implied to date, \"has returned\"); aspect: gross MOIC (1.9x) and gross IRR (24 per cent).\n\nL3 subject: Fund IV; period: (implied to date, \"has returned\"); aspect: gross MOIC (2.6x).\n\nBoth lines judge the same subject (Fund IV) over the same period on the same aspect (gross MOIC), but give contradictory figures (1.9x vs 2.6x).\n\nfalse",
+              "verdict": "false"
+            }
+          ],
+          "verifyRows": [
+            {
+              "id": "c1",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "Fund IV has returned 1.9 times gross MOIC",
+              "rightQuote": "Fund IV has returned 2.6 times gross MOIC",
+              "verdict": "false",
+              "verifierReason": "L1 subject: Fund IV; period: (implied to date, \"has returned\"); aspect: gross MOIC (1.9x) and gross IRR (24 per cent).\n\nL3 subject: Fund IV; period: (implied to date, \"has returned\"); aspect: gross MOIC (2.6x).\n\nBoth lines judge the same subject (Fund IV) over the same period on the same aspect (gross MOIC), but give contradictory figures (1.9x vs 2.6x).\n\nfalse"
+            }
+          ],
+          "dropped": [],
+          "costUsd": 0.01001,
+          "ms": 4592
+        },
+        {
+          "run": 2,
+          "status": "reviewed",
+          "reason": "",
+          "clean": false,
+          "pairs": [
+            {
+              "kind": "fact",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "Fund IV has returned 1.9 times gross MOIC",
+              "rightQuote": "Fund IV has returned 2.6 times gross MOIC",
+              "leftName": "S1",
+              "rightName": "S3",
+              "note": "This says Fund IV has returned 1.9 times gross MOIC; another line says Fund IV has returned 2.6 times gross MOIC.",
+              "verifierReason": "L1 subject: Fund IV; period: (has returned, to date); aspect: gross MOIC (1.9 times) and gross IRR (24 per cent).\nL3 subject: Fund IV; period: (has returned, to date); aspect: gross MOIC (2.6 times).\n\nBoth lines judge the same subject (Fund IV), the same period (returns to date), and share the aspect gross MOIC, but give conflicting figures (1.9 times vs 2.6 times).\n\nfalse",
+              "verdict": "false"
+            }
+          ],
+          "verifyRows": [
+            {
+              "id": "c1",
+              "subject": "",
+              "question": "contradiction",
+              "leftQuote": "Fund IV has returned 1.9 times gross MOIC",
+              "rightQuote": "Fund IV has returned 2.6 times gross MOIC",
+              "verdict": "false",
+              "verifierReason": "L1 subject: Fund IV; period: (has returned, to date); aspect: gross MOIC (1.9 times) and gross IRR (24 per cent).\nL3 subject: Fund IV; period: (has returned, to date); aspect: gross MOIC (2.6 times).\n\nBoth lines judge the same subject (Fund IV), the same period (returns to date), and share the aspect gross MOIC, but give conflicting figures (1.9 times vs 2.6 times).\n\nfalse"
+            }
+          ],
+          "dropped": [],
+          "costUsd": 0.01001,
+          "ms": 4002
+        }
+      ]
+    }
+  ],
+  "stopped": "",
+  "routeUsd": 0.3196,
+  "guard": {
+    "calls": 67,
+    "inputTokens": 74543,
+    "cachedInputTokens": 10112,
+    "outputTokens": 5566,
+    "costUsd": 0.31959999999999994,
+    "unpricedCalls": 0,
+    "unpricedModels": [],
+    "byModel": {
+      "openai/gpt-4o-2024-08-06": {
+        "calls": 52,
+        "inputTokens": 56580,
+        "cachedInputTokens": 10112,
+        "outputTokens": 2545,
+        "costUsd": 0.15426000000000006,
+        "unpricedCalls": 0
+      },
+      "anthropic/claude-opus-4-7": {
+        "calls": 15,
+        "inputTokens": 17963,
+        "cachedInputTokens": 0,
+        "outputTokens": 3021,
+        "costUsd": 0.16534000000000001,
+        "unpricedCalls": 0
+      }
+    }
+  }
+}

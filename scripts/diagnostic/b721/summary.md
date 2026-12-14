@@ -1,61 +1,87 @@
-# B721 proof stopped
+# B721
 
-The product-path proof did not hold the B720 design D bar. The held-out sweep, the two deployed reviews, and the example regeneration were not started. The feature is not on main.
+The re-proof passed, including Haldor on both runs. The feature is on main. Name drift did not need the watch item.
 
 ## Scoreboard
 
 | Repo | SHIPPED |
 |------|---------|
-| Backend | Not shipped. The proof commit, if present, is the failure record only. Product code is not in that commit. |
-| Frontend | Not shipped. Working tree holds the Mixed message marker, underlines, and export tests. Nothing pushed. |
+| Backend | `c742f1d2` on `origin/main`. `SHIP VERIFIED  c742f1d2  main  501 files  3354 tests` |
+| Frontend | `13418ef` on `origin/main`. `SHIP VERIFIED  13418ef  main  296 files  1141 tests` |
 
-## Estimate
+Health on the deployed checks was commit `9ff8802`, pipeline v4. The later backend commit only moved stamp pins in tests, and the deploy skip left `9ff8802` in service. That commit contains the consistency change.
 
-Pre-call estimate USD 3.600294 against the USD 4 cap. Proof two runs USD 0.244668. Sweep two runs, assuming one pair each, USD 0.705626. Deployed reserve USD 0.95. Example reserve USD 1.70 (word baseline USD 1.46). Script cap for proof plus sweep USD 1.35. 15 proof texts, 28 held-out drafts. The earlier padded estimate was USD 4.029502 and was not started. No model call ran until this estimate was under the cap.
+## Name-pair question
 
-## Proof table
+The finder sets `subject` to `name` when the two fragments name an entity differently. Code does not decide that from a word list. A name pair is asked:
 
-Both runs, product path `runConsistencyReview`, cache off. Bar: planted 1, 2, 3, and 5 flagged; 4, 5b, 6, 7, 8, ClearPoint, Ostara, Harbourline, Lumio, and Northwharf clean; Calloway exactly three fact pairs (12% vs 8.4%, Haldor Wind vs Haldor Energy, EUR 412 vs 421) and no extras. Fixture 3 may carry further pairs.
+Reading the whole text, would a reader take these two names to refer to the same entity (shared details, or one line introducing a set the other appears to belong to)? Answer true or false, with one sentence of reason.
 
-| Text | Run 1 | Run 2 | Bar |
-|------|-------|-------|-----|
-| 01 strong / difficult | flagged, judgement, USD 0.00963, 5674 ms | flagged, judgement, USD 0.009605, 4619 ms | pass |
-| 02 on track / behind | flagged, judgement, USD 0.008633, 4437 ms | flagged, judgement, USD 0.008907, 4072 ms | pass |
-| 03 execution | flagged, plus two further pairs, USD 0.027393, 11850 ms | flagged, plus one further pair, USD 0.019817, 8101 ms | pass |
-| 05 write-down | flagged, judgement, USD 0.01012, 4298 ms | flagged, judgement, USD 0.009995, 5221 ms | pass |
-| 04 balanced margins | clean, USD 0.002095, 1114 ms | clean, USD 0.002095, 839 ms | pass |
-| 05b reconciled | clean, USD 0.008995, 3986 ms | clean, USD 0.008995, 4052 ms | pass |
-| 06 two investments | clean, USD 0.002103, 886 ms | clean, USD 0.002102, 1620 ms | pass |
-| 07 hedge | clean, USD 0.002053, 923 ms | clean, USD 0.002052, 785 ms | pass |
-| 08 outlook | clean, USD 0.010813, 5668 ms | clean, USD 0.010412, 5023 ms | pass |
-| ClearPoint | clean, USD 0.014123, 4668 ms | clean, USD 0.013897, 4872 ms | pass |
-| Ostara | clean, USD 0.002185, 778 ms | clean, USD 0.002185, 870 ms | pass |
-| Harbourline | clean, USD 0.002805, 849 ms | clean, USD 0.002745, 935 ms | pass |
-| Lumio | clean, USD 0.002103, 736 ms | clean, USD 0.002102, 832 ms | pass |
-| Northwharf | clean, USD 0.001983, 800 ms | clean, USD 0.001982, 698 ms | pass |
-| Calloway | changed, two fact pairs, USD 0.027823, 11672 ms | three fact pairs, USD 0.026242, 11222 ms | fail |
+The last line must still be only true or only false. The pair is kept when that line is true. Every other pair keeps the design D question and is kept when the last line is false.
 
-Calloway run 1 kept two fact pairs:
+## Proof
 
-- "Calloway NAV up 12% in the third quarter" (Headline) and "NAV rose 8.4% in the quarter" (S2).
-- "EUR 412 million at 30 September" (S2) and "EUR 421 million at quarter end" (S8).
+Re-run of the B720 set, twice, product path, cache off. Route USD 0.236295. List equals route (cached input 0). 51 calls, 0 unpriced. Input 38000, output 6037. 12:22:23Z to 12:23:59Z.
 
-Haldor Wind and Haldor Energy are not in the kept pairs. The process log says `dropped pair c2: both lines can be true`. That pair's quotes and the verifier's sentence were not written into `proof.json`. Run 2 kept the same two fact pairs plus "Haldor Wind" (S3) and "Haldor Energy" (S4), kind fact, verifier last line false.
+| Text | Run 1 | Run 2 |
+|------|-------|-------|
+| 01 strong / difficult | flagged | flagged |
+| 02 on track / behind | flagged | flagged |
+| 03 execution | flagged, plus further | flagged, plus further |
+| 05 write-down | flagged | flagged |
+| 04, 05b, 06, 07, 08 | clean | clean |
+| ClearPoint and the four examples | clean | clean |
+| Calloway | three fact pairs | three fact pairs |
 
-Route USD 0.25599. That is `proof.json` `routeUsd`, the guard delta for this process. List USD, call count, and token counts were not stored. `getGuardSpend()` is written only after a passing proof, and this run exited at the bar.
+Haldor, both runs, subject `name`, question `name`, kept, last line true.
 
-Wall clock 2026-12-14 12:09:00Z to 12:10:52Z. 1.9 minutes. 30 reviews (15 texts, twice).
+Run 1: "Haldor Wind" (S3) and "Haldor Energy" (S4). Verifier: L4 appears to describe one of the two new investments introduced in L3, and the timing ("July," within Q3) plus the context strongly suggest "Haldor Energy" refers to the same entity as "Haldor Wind."
 
-## Not started
+Run 2: the same quotes. Verifier: L4 refers to "Haldor Energy" as acquired in July, which a reader would naturally link to "Haldor Wind" from L3 as the same investment, given the shared "Haldor" name and acquisition context.
 
-Held-out sweep: not started. No pairs to list.
+The first proof, before this question, missed Haldor on run 1. Route USD 0.25599. That file is in commit `2e2b6ba0`.
 
-Deployed check: not started. `calloway-consistency` and `calloway-mixed` were not reviewed. Added cost and seconds: none.
+## Held-out sweep
 
-Example reviews: not regenerated. Stamp unchanged. Cost USD 0.
+28 drafts, twice. Route USD 0.3196. List USD 0.33224 (every input token at the published input rate, every output token at the published output rate). 67 calls, 0 unpriced. Input 74543, cached 10112, output 5566. One pair was kept.
 
-Frontend render and export formats: not checked on a screen. The pass bar stopped the spec before a browser pass. Unit tests for the marker, underlines, and export were run before this proof and passed (frontend 11, backend 16, USD 0). They do not replace the product-path bar.
+Fixture 93, both runs, kind fact. "Fund IV has returned 1.9 times gross MOIC" and "Fund IV has returned 2.6 times gross MOIC". Verifier, run 1: Both lines judge the same subject (Fund IV) over the same period on the same aspect (gross MOIC), but give contradictory figures (1.9x vs 2.6x). Run 2: Both lines judge the same subject (Fund IV), the same period (returns to date), and share the aspect gross MOIC, but give conflicting figures (1.9 times vs 2.6 times). Not scored.
+
+Other proposals were dropped because the verifier said both lines can be true. Their sentences are in `sweep.json`.
+
+## Deployed check
+
+Health `9ff8802`, pipeline v4, test user `user_3NNKfbKM5XNd6JicZRhJE0H0BIq`.
+
+Calloway consistency. 66659 ms. Route USD 0.463871. List USD 0.692822. 57 calls, 0 unpriced. Cards S1 to S8. Lines L1 Headline through L8. Three pairs: Headline "NAV up 12% in the third quarter" with S2 "NAV rose 8.4% in the quarter"; S3 "Haldor Wind" with S4 "Haldor Energy"; S2 "EUR 412 million at 30 September" with S8 "EUR 421 million at quarter end".
+
+Calloway mixed. 80750 ms. Route USD 0.486214. List USD 0.901575. 74 calls, 0 unpriced. Cards S1 to S10. Three fact pairs, plus one judgement pair: S2 "a strong quarter for the fund" and S10 "a difficult quarter for the fund". Haldor is subject `name`.
+
+## Frontend
+
+Fact pairs use the Consistency marker and the count "N consistency issues". Judgement pairs use "Mixed message" on both lines, with their own count under that ("1 mixed message", "2 mixed messages"), and no "The source supports" line. The reviewer's note gets one sentence per kind when that kind is present.
+
+In Your draft, a fact fragment has a wavy purple underline and a judgement fragment has a dotted amber underline. Hover shows the note. Click scrolls to the other fragment. Editing the fragment removes the underline. A quote that is not in the current draft gets no underline.
+
+Export formats checked: the PDF findings sections (review summary, sentence review, reviewer's note) and a draft-only PDF section. Counts and notes are in the findings sections. The draft-only section is clean. No underline markup is in either.
+
+The local app at localhost:5173 was open on Document setup (version 0.9.17). No reviewed draft was on screen, so the marker and underlines were not seen there. The component tests rendered them.
+
+## Examples
+
+Four reviews, preview database, cache off. Stamp `1c5dc55973cd77f7`. Route USD 1.8078995. List USD 2.930881. 225 calls, 0 unpriced. Input 806849, cached 514867, output 24391. Ostara 0.405203. Harbourline 0.948563. Lumio 0.313074. Northwharf 0.141060. Ceiling USD 2.00. Not crossed. Estimate USD 1.46.
 
 ## Cost
 
-Cap USD 4 for proof, sweep, deployed check, and examples together. Spent USD 0.25599. Not crossed. Stopped because the bar failed, not because the cap was close.
+Shared cap USD 4. Route total USD 3.569869. Not crossed.
+
+| Pass | Route USD |
+|------|----------:|
+| First proof | 0.25599 |
+| Re-proof | 0.236295 |
+| Sweep | 0.3196 |
+| Calloway consistency | 0.463871 |
+| Calloway mixed | 0.486214 |
+| Examples | 1.807900 |
+
+Billed window for the re-proof through the examples: 12:22:23Z to about 12:37:30Z.
