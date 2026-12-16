@@ -423,17 +423,25 @@ function consistencyOf(body) {
       statementIndex: line.statementIndex,
       text: clip(line.text),
     })),
+    findCalls: Number.isFinite(consistency.findCalls) ? consistency.findCalls : null,
+    addedCostUsd: Number.isFinite(Number(consistency.addedCostUsd)) ? Number(consistency.addedCostUsd) : null,
+    findCostUsd: Number.isFinite(Number(consistency.call?.costUsd)) ? Number(consistency.call.costUsd) : null,
   };
 }
 
 function writeOutputs(fixture, record) {
-  const dir = fixture.outDir ? path.resolve(ROOT, fixture.outDir) : OUT_DIR;
+  const overrideDir = typeof process.env.PREVIEW_REVIEW_OUT_DIR === "string" ? process.env.PREVIEW_REVIEW_OUT_DIR.trim() : "";
+  const overrideBase = typeof process.env.PREVIEW_REVIEW_OUT_BASE === "string" ? process.env.PREVIEW_REVIEW_OUT_BASE.trim() : "";
+  const dir = overrideDir
+    ? path.resolve(ROOT, overrideDir)
+    : (fixture.outDir ? path.resolve(ROOT, fixture.outDir) : OUT_DIR);
+  const base = overrideBase || fixture.outBase;
   mkdirSync(dir, { recursive: true });
   const stored = { ...record };
   if (fixture.skipResponse) delete stored.response;
   const json = `${JSON.stringify(stored, null, 2)}\n`;
   assertSafeToWrite(json);
-  writeFileSync(path.join(dir, `${fixture.outBase}.json`), json);
+  writeFileSync(path.join(dir, `${base}.json`), json);
   if (fixture.skipSummary) return;
   const lines = [];
   lines.push("# B708 Calloway on the deployed preview");
