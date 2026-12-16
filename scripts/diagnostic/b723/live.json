@@ -1,0 +1,37 @@
+{
+  "capUsd": 1.2,
+  "estimateUsd": 0.5,
+  "runs": [
+    {
+      "file": "run-1.json",
+      "health": "59ae828",
+      "reviewId": "2bb0972c-c026-4795-a79c-4e1460e34bac",
+      "routeUsd": 0.611109,
+      "listUsd": 0.910585,
+      "calls": 75,
+      "addedCostUsd": 0.0060375,
+      "findCalls": 2,
+      "s1": "red. EUR 380 million to EUR 412 million is a rise of 8.4%, not 12%.",
+      "s3": "green. Reason still ended: Not found in the source: 8.4%. Facts for 8.4%, 30 June and 30 September were matched.",
+      "s4Oxford": false,
+      "pairs": 4,
+      "noteStatus": "shown"
+    },
+    {
+      "file": "run-2.json",
+      "health": "232e67a",
+      "reviewId": "34cbaf73-0250-4f25-993b-4e72abc2d24d",
+      "routeUsd": 0.455968,
+      "listUsd": 0.876448,
+      "calls": 74,
+      "addedCostUsd": 0.0062075,
+      "findCalls": 2,
+      "s1": "red. EUR 380 million to EUR 412 million is a rise of 8.4%, not 12%.",
+      "s3": "green. No 'not in the source'. 8.4%, 30 June and 30 September matched.",
+      "s4Oxford": false,
+      "pairs": 4,
+      "noteStatus": "shown"
+    }
+  ],
+  "thirdRun": "not started. 0.611109 + 0.455968 + 0.50 estimate = 1.567, over the USD 1.20 cap."
+}
