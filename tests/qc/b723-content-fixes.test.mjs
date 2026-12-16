@@ -108,7 +108,10 @@ describe("B723 dates and an accepted percent", () => {
       sourceCorpus: SOURCE,
       displayVerdict: "supported_full",
       readingFacts: facts,
+      unmatchedElements: [{ kind: "figure", surface: "8.4%" }, { kind: "name", surface: "Ostlund Grid" }],
     });
+    assert.equal((gated.unmatchedElements || []).some((el) => el.surface === "8.4%"), false);
+    assert.match(gated.shownReason || "", /Ostlund Grid/);
     assert.notEqual(gated.sentenceState, "not_in_source");
     assert.notEqual(gated.combinedVerdict.tone, "red");
     assert.doesNotMatch(gated.shownReason || "", /not in the source/i);
