@@ -57,7 +57,7 @@ describe("B713 consistency", () => {
     assert.equal(LINES[0].id, "L1");
     assert.equal(LINES[0].dropped, true);
     assert.equal(LINES[0].statementIndex, null);
-    assert.equal(LINES[0].name, "Headline");
+    assert.equal(LINES[0].name, "the headline");
     assert.equal(LINES[1].id, "L2");
     assert.equal(LINES[1].name, "S1");
     assert.equal(LINES[1].statementIndex, 0);
@@ -105,7 +105,7 @@ describe("B713 consistency", () => {
     assert.equal(result.pairs.length, 2);
     assert.equal(result.pairs[0].leftId, "L1");
     assert.equal(result.pairs[0].rightId, "L2");
-    assert.equal(result.pairs[0].leftName, "Headline");
+    assert.equal(result.pairs[0].leftName, "the headline");
     assert.equal(result.pairs[0].rightName, "S1");
     assert.equal(result.pairs[1].sourceSupports, "EUR 412 million");
     assert.equal(result.count, 2);

@@ -1,6 +1,6 @@
 /**
  * B716. Claim cards stay S1 to Sn. Consistency links use a separate line id.
- * A line with no card is Headline or a short quote, never an S number.
+ * A line with no card is the headline or a short quote, never an S number.
  */
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
@@ -54,10 +54,10 @@ describe("B716 numbering", () => {
     assert.deepEqual(cards.map((row) => row.name), ["S1", "S2"]);
   });
 
-  test("the Calloway headline pair is named Headline, not an S number", () => {
+  test("the Calloway headline pair is named the headline, not an S number", () => {
     const headline = CALLOWAY.find((row) => row.dropped);
     const body = CALLOWAY.find((row) => row.statementIndex === 0);
-    assert.equal(headline.name, "Headline");
+    assert.equal(headline.name, "the headline");
     assert.equal(/^S\d+$/.test(headline.name), false);
     assert.equal(body.name, "S1");
     const bound = bindConsistencyPairs({
@@ -70,7 +70,7 @@ describe("B716 numbering", () => {
         kind: "fact",
       }],
     }, CALLOWAY, {});
-    assert.equal(bound.pairs[0].leftName, "Headline");
+    assert.equal(bound.pairs[0].leftName, "the headline");
     assert.equal(bound.pairs[0].rightName, "S1");
     assert.match(CONSISTENCY_INSTRUCTION, /The same entity named two different ways is a pair, for example Haldor Wind in one line and Haldor Energy in another, when they are plainly the same company\./);
   });

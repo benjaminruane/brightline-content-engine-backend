@@ -64,8 +64,8 @@ const FIXTURES = {
   "calloway-mixed": {
     name: "calloway-mixed",
     estimateUsd: 0.5,
-    estimateSource: "B716 Calloway consistency route USD 0.391625, plus one verifier call, rounded up",
-    capUsd: 0.7,
+    estimateSource: "B721 Calloway mixed route USD 0.486214, rounded up. B716 Calloway consistency route USD 0.391625 was the earlier figure.",
+    capUsd: 0.8,
     draftFile: "draft.txt",
     sourceFile: "source.txt",
     fixtureDir: "scripts/live/fixtures/calloway-mixed",
@@ -73,8 +73,8 @@ const FIXTURES = {
     outputType: "reporting_commentary",
     eventType: "PORTFOLIO_UPDATE",
     visibility: "complete",
-    outBase: "calloway-mixed-deployed",
-    outDir: "scripts/diagnostic/b721",
+    outBase: "live",
+    outDir: "scripts/diagnostic/b722",
     skipSummary: true,
     skipResponse: true,
     detail: true,
@@ -356,6 +356,48 @@ function cardsForFixture(body, fixture) {
       ],
     };
   });
+}
+
+function faultSlice(body) {
+  const rows = Array.isArray(body?.statements) ? body.statements : [];
+  const reading = body?.reading && typeof body.reading === "object" ? body.reading : {};
+  const clip = (value) => String(value || "").replace(/\s+/g, " ").trim();
+  return {
+    writerFeedback: typeof reading.writerFeedback === "string" ? reading.writerFeedback : null,
+    writerFeedbackStatus: reading.writerFeedbackStatus ?? null,
+    writerFeedbackRefusal: reading.writerFeedbackRefusal ?? null,
+    writerFeedbackRefused: typeof reading.writerFeedbackRefused === "string" ? clip(reading.writerFeedbackRefused) : null,
+    writerFeedbackAttempts: Array.isArray(reading.writerFeedbackAttempts)
+      ? reading.writerFeedbackAttempts.map((row) => ({
+        reason: row?.reason ?? null,
+        text: clip(row?.text),
+      }))
+      : null,
+    cards: rows.map((row, index) => {
+      const card = row?.qcCard && typeof row.qcCard === "object" ? row.qcCard : {};
+      return {
+        sentenceId: `S${index + 1}`,
+        sentence: clip(card.statement || row?.text),
+        sentenceState: card.sentenceState || card.statementVerdict?.state || "",
+        label: card.sentenceLabel || card?.combinedVerdict?.label || "",
+        bucket: card.readingNote?.bucket || "",
+        setBy: card.setBy || card.statementVerdict?.setBy || null,
+        silences: Array.isArray(card.silences) ? card.silences : [],
+        noteRejections: Array.isArray(card.noteRejections) ? card.noteRejections : [],
+        wordingNoteWithheld: card.wordingNoteWithheld || null,
+        facts: (Array.isArray(card.readingFacts) ? card.readingFacts : []).map((fact) => ({
+          kind: fact?.kind || "",
+          surface: fact?.surface || "",
+          status: fact?.status || "",
+        })),
+        house: (Array.isArray(card.houseStyleConcerns) ? card.houseStyleConcerns : []).map((concern) => ({
+          rule: concern?.concernCode || concern?.rule || "",
+          note: clip(concern?.note || concern?.text),
+          judgement: concern?.judgement === true,
+        })),
+      };
+    }),
+  };
 }
 
 function consistencyOf(body) {
@@ -701,6 +743,7 @@ async function main() {
     reviewError: review.body?.error || "",
     cards,
     consistency: fixture.detail ? consistencyOf(review.body) : undefined,
+    faults: fixture.detail ? faultSlice(review.body) : undefined,
     stamp,
     cost: {
       routeUsd,
