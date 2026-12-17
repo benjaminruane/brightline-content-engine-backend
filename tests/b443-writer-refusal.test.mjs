@@ -109,8 +109,8 @@ describe("B443 writer refusal record", () => {
         seen.push(messages);
         calls += 1;
         if (calls === 1) return noneNote();
-        if (calls === 2) return JSON.stringify({ note: "The source confirms the opening." });
-        return JSON.stringify({ note: "The figures are verified against the source." });
+        if (calls === 2) return JSON.stringify({ note: "To fix: the opening." });
+        return JSON.stringify({ note: "To fix: the figures." });
       },
     });
     if (previous == null) delete process.env.QC_READING_VIEW;
@@ -119,8 +119,8 @@ describe("B443 writer refusal record", () => {
     assert.deepEqual(attached.cards[0].editorialConcerns, concerns);
     assert.equal(attached.reading.writerFeedback, null);
     assert.equal(attached.reading.writerFeedbackStatus, "withheld");
-    assert.equal(attached.reading.writerFeedbackAttempts[0].reason, "the source confirms");
-    assert.equal(attached.reading.writerFeedbackAttempts[1].reason, "verified against the source");
+    assert.equal(attached.reading.writerFeedbackAttempts[0].reason, "To fix:");
+    assert.equal(attached.reading.writerFeedbackAttempts[1].reason, "To fix:");
     assert.equal(typeof attached.reading.writerWithheldLine, "string");
     const retry = seen[2];
     assert.equal(retry[1].content.endsWith(RETRY), true);

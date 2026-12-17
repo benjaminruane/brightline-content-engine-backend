@@ -217,6 +217,7 @@ describe("B723 consistency recall", () => {
     assert.equal(verifies, 2);
     assert.equal(result.pairs[0].leftId, "L1");
     assert.equal(result.pairs[1].leftId, "L2");
-    assert.equal(result.dropped.some((row) => row.reason === "same_line_pair"), true);
+    assert.equal(result.dropped.some((row) => row.reason === "same_line_pair"), false);
+    assert.equal(result.dropped.some((row) => row.leftId === "L1" && row.rightId === "L2"), false);
   });
 });
