@@ -15,7 +15,7 @@ import { applyExitGate, applyExitGateToResponse } from "../lib/qc/exit-gate.mjs"
 import { fixedClaims, settleApproximationNote } from "../lib/qc/figure-approximation.mjs";
 import { reviewContentStamp } from "../lib/examples/review-stamp.mjs";
 
-const STAMP = "5ecdb75203496efc";
+const STAMP = "5cd4867e8527ce85";
 
 function figureOf(statement) {
   return extractElements(statement).find((row) => row.kind === "figure");

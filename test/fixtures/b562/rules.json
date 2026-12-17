@@ -121,7 +121,7 @@
   },
   {
     "id": "growth_period",
-    "rule": "A growth figure names the period it covers. When it does not, ask for the period. That missing period is not an evidence conflict."
+    "rule": "A growth figure names the period it covers. A sentence that already names its period, such as Calloway NAV up 12% in the third quarter, is not a note. You decide whether the period is named. When it does not, ask for the period. That missing period is not an evidence conflict."
   },
   {
     "id": "jargon",
