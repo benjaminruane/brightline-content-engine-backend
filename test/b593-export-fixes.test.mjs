@@ -134,8 +134,8 @@ test("house style appears once; how-to-read lines; verdict in header; draft para
   const draft = blocks.find((block) => block.kind === "draft");
   assert.match(draft.sentences[0].text, /\n\n/);
   const passage = blocks.find((block) => block.kind === "passage");
-  assert.equal((String(passage.inline).match(/\(line /g) || []).length, 1);
-  assert.match(passage.inline, /\(line 15\)$/);
+  assert.equal(String(passage.inline || passage.text).includes("(line"), false);
+  assert.equal(String(passage.text).includes("(line"), false);
 });
 
 test("footer writing does not create footer-only pages", async () => {

@@ -1,0 +1,119 @@
+/**
+ * B726. Export layout on stored R-8FEA, checked by rendering the PDF.
+ */
+import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
+import { mkdtempSync, readFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { test } from "vitest";
+import { exportBlocks } from "../lib/export/export-blocks.mjs";
+
+const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
+const FE = path.resolve(ROOT, "../brightline-content-engine-frontend");
+const VITE_NODE = path.join(FE, "node_modules/.bin/vite-node");
+const RENDER = path.join(ROOT, "scripts/diagnostic/b726/render-r8fea.mjs");
+
+function paint(out, json = false) {
+  execFileSync(VITE_NODE, json ? [RENDER, out, "--json"] : [RENDER, out], {
+    cwd: FE,
+    encoding: "utf8",
+  });
+}
+
+function inspectPdf(file) {
+  const script = `
+import json, sys, fitz
+SHADE = (248, 250, 252)
+doc = fitz.open(sys.argv[1])
+pages = []
+for page in doc:
+    pix = page.get_pixmap(matrix=fitz.Matrix(2, 2), alpha=False)
+    w, h = pix.width, pix.height
+    s = pix.samples
+    top = bottom = None
+    for y in range(h):
+        hit = False
+        for x in range(0, w, 4):
+            i = (y * w + x) * 3
+            if s[i] == SHADE[0] and s[i+1] == SHADE[1] and s[i+2] == SHADE[2]:
+                hit = True
+                break
+        if hit:
+            if top is None:
+                top = y
+            bottom = y
+    pages.append({
+        "text": page.get_text(),
+        "words": [{"x0": w[0], "y0": w[1], "x1": w[2], "y1": w[3], "text": w[4]} for w in page.get_text("words")],
+        "shade": None if top is None else {"topPt": top / 2, "bottomPt": (bottom + 1) / 2},
+    })
+json.dump({"pageCount": doc.page_count, "pages": pages}, sys.stdout)
+`;
+  const raw = execFileSync("python3", ["-c", script, file], { encoding: "utf8", maxBuffer: 16 * 1024 * 1024 });
+  return JSON.parse(raw);
+}
+
+test("R-8FEA export card lines match the stored screen findings", () => {
+  const dir = mkdtempSync(path.join(tmpdir(), "b726-"));
+  const jsonFile = path.join(dir, "doc.json");
+  paint(jsonFile, true);
+  const doc = JSON.parse(readFileSync(jsonFile, "utf8"));
+  assert.equal(doc.cards[0].passages.length, 0);
+  assert.equal(doc.cards[1].passages.length, 0);
+  assert.equal(doc.cards[9].passages.length, 0);
+  assert.equal((doc.cards[1].concerns || []).some((row) => /evaluative statement/.test(row.text)), false);
+  assert.equal(JSON.stringify(doc.cards).includes("(line"), false);
+  assert.equal(JSON.stringify(doc.cards).includes("Also in the source"), false);
+  const blocks = exportBlocks(doc, { cards: true });
+  assert.equal(blocks.some((block) => /\(line \d+\)/.test(String(block.text || block.inline || ""))), false);
+});
+
+test("rendered R-8FEA PDF keeps shade, spacing, pair lines, summary bullets, and how-to-read together", () => {
+  const dir = mkdtempSync(path.join(tmpdir(), "b726-"));
+  const file = path.join(dir, "R-8FEA-export.pdf");
+  paint(file);
+  const rendered = inspectPdf(file);
+  const page1 = rendered.pages[0];
+  assert.ok(page1.shade, "draft shade is painted");
+  const sources = page1.words.filter((word) => word.text === "Sources" && word.y0 > 200);
+  assert.ok(sources.length, "Sources heading after the draft");
+  const lastDraft = page1.words.filter((word) => word.y0 > 190 && word.y0 < sources[0].y0);
+  const lastBottom = Math.max(...lastDraft.map((word) => word.y1));
+  assert.ok(page1.shade.bottomPt >= lastBottom - 1, `shade ${page1.shade.bottomPt} covers last draft ${lastBottom}`);
+  assert.ok(page1.shade.bottomPt < sources[0].y0, `shade ${page1.shade.bottomPt} ends before Sources ${sources[0].y0}`);
+
+  const draftWords = page1.words.filter((word) => word.y0 > 190 && word.y0 < sources[0].y0);
+  const tops = [...new Set(draftWords.map((word) => Math.round(word.y0 * 10) / 10))].sort((a, b) => a - b);
+  const s3 = draftWords.find((word) => String(word.text).includes("September"));
+  const s4 = draftWords.find((word) => word.text === "The" && word.y0 > s3.y0);
+  assert.ok(s3 && s4);
+  assert.ok(s4.y0 - s3.y0 < 22, `S3 to S4 gap ${s4.y0 - s3.y0}`);
+  for (let i = 1; i < tops.length; i += 1) {
+    if (tops[i] < sources[0].y0 - 1) {
+      assert.ok(tops[i] - tops[i - 1] < 22, `draft lines ${tops[i - 1]} and ${tops[i]}`);
+    }
+  }
+
+  const cardPage = rendered.pages.find((page) => page.text.includes("S3 · Nothing raised"));
+  const comments = cardPage.words.filter((word) => word.text === "Comment");
+  const comment = comments[comments.length - 1];
+  const consistency = cardPage.words.find((word) => word.text === "Consistency:");
+  const quote = cardPage.words.find((word) => word.text === "[A]");
+  assert.ok(comment && consistency && quote);
+  assert.ok(consistency.y0 > quote.y0, "Consistency sits after the Source quote");
+  assert.ok(Math.abs(consistency.x0 - comment.x0) < 1.5, `Consistency x ${consistency.x0} Comment x ${comment.x0}`);
+  assert.ok(consistency.x0 < quote.x0, "Consistency sits outside the quote indent");
+
+  const count = page1.words.find((word) => word.text === "consistency");
+  const bullet = page1.words.find((word) => word.text === "•" && word.y0 > count.y0);
+  assert.ok(count && bullet);
+  assert.ok(bullet.x0 > count.x0, `pair bullet ${bullet.x0} indented past count ${count.x0}`);
+
+  const howPage = rendered.pages.find((page) => page.text.includes("How to read this review"));
+  assert.ok(howPage);
+  assert.equal(howPage.text.includes("Conflicts with the source"), true);
+  assert.equal(howPage.text.includes("Goes beyond the source"), true);
+  assert.equal(howPage.text.includes("Needs a look"), true);
+});

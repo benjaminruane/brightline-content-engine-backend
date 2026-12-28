@@ -155,7 +155,7 @@ test("export block order, card order, headings, line refs, cut ellipsis, house s
   assert.equal(lines.includes("Statement"), true);
   assert.equal(lines.includes("Comment"), true);
   assert.equal(lines.includes("Source"), true);
-  assert.ok(lines.some((line) => /\(line 15\)/.test(line)));
+  assert.equal(lines.some((line) => /\(line 15\)/.test(line)), false);
   assert.ok(lines.some((line) => /3\.1% \(31 …/.test(line)));
   assert.ok(lines.some((line) => /5\.5% \(31 …/.test(line)));
   assert.equal(lines.includes("House style: 1 note"), true);
