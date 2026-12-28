@@ -92,8 +92,8 @@ test("the export shows the reason under the pill and in the summary box for Need
     draft: [], fullDraft: "", cards: [], sources: [], disclaimer: "d",
     howToRead: { title: "How", labels: [], lineNote: "x", disclaimer: "d" },
   }, { draft: false, reviewSummary: true });
-  const all = JSON.stringify(blocks);
-  assert.match(all, /"kind":"titleLine","text":"The sources disagree on 1 sentence\."/);
+  assert.equal(blocks.some((block) => block.kind === "titleLine" && block.text === "The sources disagree on 1 sentence."), false);
   const summary = blocks.find((block) => block.kind === "summary");
-  assert.deepEqual(summary.rows.slice(0, 2), ["Needs significant work", "The sources disagree on 1 sentence."]);
+  assert.equal(summary.rows.includes("The sources disagree on 1 sentence."), false);
+  assert.deepEqual(summary.rows.slice(0, 2), ["Needs significant work", "9 of 10"]);
 });

@@ -24,12 +24,13 @@ test("Needs work: no reason under the pill or in the summary rows", () => {
     "35 of 36 figures, dates and names match the source",
     "2 sentences need a look",
   ]);
+  const metaAt = blocks.findIndex((block) => block.kind === "titleLine");
   const pillAt = blocks.findIndex((block) => block.kind === "assessmentPill");
-  assert.equal(blocks[pillAt + 1].kind, "titleLine");
-  assert.equal(blocks[pillAt + 1].text, "investor letter · v1");
+  assert.ok(metaAt > 0 && pillAt > metaAt);
+  assert.equal(blocks[metaAt].text, "investor letter · v1");
 });
 
-test("Needs significant work: reason under the pill and as the second summary row", () => {
+test("Needs significant work: no readiness reason under the pill or in the summary", () => {
   const reason = "The sources disagree on 2 sentences.";
   const blocks = exportBlocks({
     title: { name: "Ostara: review", verdict: "Needs significant work", verdictReason: reason, sourceNames: ["Fact sheet"], detail: "reporting commentary · v1" },
@@ -37,15 +38,14 @@ test("Needs significant work: reason under the pill and as the second summary ro
     draft: [], fullDraft: "", cards: [], sources: [], disclaimer: "d",
     howToRead,
   }, { draft: false, reviewSummary: true });
+  const metaAt = blocks.findIndex((block) => block.kind === "titleLine");
   const pillAt = blocks.findIndex((block) => block.kind === "assessmentPill");
-  assert.equal(blocks[pillAt + 1].kind, "titleLine");
-  assert.equal(blocks[pillAt + 1].text, reason);
-  assert.equal(blocks[pillAt + 2].kind, "titleLine");
-  assert.equal(blocks[pillAt + 2].text, "reporting commentary · v1");
+  assert.ok(metaAt > 0 && pillAt > metaAt);
+  assert.equal(blocks[metaAt].text, "reporting commentary · v1");
+  assert.equal(blocks.some((block) => block.kind === "titleLine" && block.text === reason), false);
   const summary = blocks.find((block) => block.kind === "summary");
-  assert.deepEqual(summary.rows.slice(0, 3), [
+  assert.deepEqual(summary.rows.slice(0, 2), [
     "Needs significant work",
-    reason,
     "8 of 10 figures, dates and names match the sources.",
   ]);
 });
