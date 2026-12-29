@@ -126,7 +126,7 @@ test("house style appears once; how-to-read lines; verdict in header; draft para
   for (const label of HOW_TO_READ_LABELS) {
     assert.equal(lines.includes(label), true, label);
   }
-  assert.equal(lines.includes(HOW_TO_READ_LINE_NOTE), true);
+  assert.equal(lines.includes(HOW_TO_READ_LINE_NOTE), false);
   assert.ok(lines.some((line) => /First paragraph/.test(line)));
   assert.ok(lines.some((line) => /Second paragraph keeps its break/.test(line)));
 

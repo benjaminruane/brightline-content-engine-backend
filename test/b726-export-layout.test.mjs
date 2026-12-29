@@ -60,7 +60,8 @@ test("R-8FEA export card lines match the stored screen findings", () => {
   const jsonFile = path.join(dir, "doc.json");
   paint(jsonFile, true);
   const doc = JSON.parse(readFileSync(jsonFile, "utf8"));
-  assert.equal(doc.cards[0].passages.length, 0);
+  assert.equal(doc.cards[0].passages.length, 1);
+  assert.match(doc.cards[0].passages[0].text, /EUR 412 million/);
   assert.equal(doc.cards[1].passages.length, 0);
   assert.equal(doc.cards[9].passages.length, 0);
   assert.equal((doc.cards[1].concerns || []).some((row) => /evaluative statement/.test(row.text)), false);
