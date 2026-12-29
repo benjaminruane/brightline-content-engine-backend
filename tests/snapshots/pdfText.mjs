@@ -16,6 +16,7 @@ const FE = path.resolve(ROOT, "../brightline-content-engine-frontend");
 
 export const SNAPSHOT_FILE = path.join(HERE, "export-r8fea.txt");
 export const DIFF_FILE = path.join(HERE, "diff-export-r8fea.txt");
+export const ACCEPTED_SNAPSHOT_FILE = path.join(HERE, "export-r8fea-accepted.txt");
 
 function isVolatileLine(line) {
   const text = String(line || "").trim();
@@ -35,6 +36,26 @@ export function normalisePdfText(raw) {
   }
   while (kept.length && kept[kept.length - 1] === "") kept.pop();
   return `${kept.join("\n")}\n`;
+}
+
+async function pdfTextFromDocument(document) {
+  const pdf = await renderPdf(document, {
+    reviewSummary: true,
+    draft: true,
+    cards: true,
+    note: true,
+    sources: true,
+  });
+  const dir = mkdtempSync(path.join(tmpdir(), "b728-"));
+  const file = path.join(dir, "R-8FEA-export.pdf");
+  writeFileSync(file, pdf);
+  const script = `
+import sys, fitz
+doc = fitz.open(sys.argv[1])
+print("\\n".join(page.get_text() for page in doc), end="")
+`;
+  const raw = execFileSync("python3", ["-c", script, file], { encoding: "utf8", maxBuffer: 16 * 1024 * 1024 });
+  return normalisePdfText(raw);
 }
 
 export async function buildR8feaPdfText() {
@@ -62,23 +83,12 @@ export async function buildR8feaPdfText() {
     accountName: "Snapshot",
     appVersion: "snapshot",
   });
-  const pdf = await renderPdf(document, {
-    reviewSummary: true,
-    draft: true,
-    cards: true,
-    note: true,
-    sources: true,
-  });
-  const dir = mkdtempSync(path.join(tmpdir(), "b728-"));
-  const file = path.join(dir, "R-8FEA-export.pdf");
-  writeFileSync(file, pdf);
-  const script = `
-import sys, fitz
-doc = fitz.open(sys.argv[1])
-print("\\n".join(page.get_text() for page in doc), end="")
-`;
-  const raw = execFileSync("python3", ["-c", script, file], { encoding: "utf8", maxBuffer: 16 * 1024 * 1024 });
-  return normalisePdfText(raw);
+  return pdfTextFromDocument(document);
+}
+
+export async function buildR8feaAcceptedPdfText() {
+  const document = JSON.parse(readFileSync(path.join(ROOT, "tests/fixtures/export-payload-r8fea-accepted.json"), "utf8"));
+  return pdfTextFromDocument(document);
 }
 
 export function readR8feaPdfText() {

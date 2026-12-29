@@ -1,0 +1,159 @@
+Reporting commentary: review
+Reporting commentary · Complete · v1 · 109 words · Ref R-8FEA
+Reviewed 17/12/2026, 11:26 GMT+8
+Assessment: Needs significant work
+Sources reviewed: Pasted source 1
+Draft
+Calloway NAV up 8.4% in the third quarterS1
+It was a strong quarter for the fund.S2
+NAV rose 8.4% in the quarter, from EUR 380 million at 30 June to EUR 412 million at 30 September.S3
+The fund completed two new investments, Haldor Wind and Brennmoor Fibre.S4
+Haldor Energy, acquired from its founders in July, operates in Denmark.S5
+Distributions to investors totalled EUR 22 million.S6
+The EUR 22 million distributed in the quarter was in line with plan.S7
+Net IRR stood at 11.6% at 30 September 2026.S8
+With NAV of EUR 412 million at quarter end, the fund is on track.S9
+It was a difficult quarter for the fund.S10
+Sources
+Pasted source 1
+Restricted.
+Review summary
+Needs significant work
+17 of 21 figures, dates and names match the source.
+1 sentence conflicts with the source
+3 sentences go beyond the source
+1 inconsistency
+• S5 says "Haldor Energy". S4 says "Haldor Wind".
+S1 and S3: resolved by the accepted change.
+S9 and S3: resolved by the accepted change.
+1 mixed message
+• S2 says "a strong quarter for the fund". S10 says "a difficult quarter for the fund".
+Editorial notes and cautions: none
+Reviewer's note
+Your draft needs substantial rework before it can go out. The numbers, the company name, and the
+overall characterization of the quarter all need to be corrected before this is usable. The headline figure
+is wrong: the move from EUR 380 million to EUR 412 million is 8.4%, not 12%, and the body of the text
+Page 1 of 5
+
+already gives the correct figure. The closing line then introduces a third NAV figure of EUR 421 million,
+which does not match the source and should be removed so a single quarter-end NAV stands. The July
+acquisition is named Haldor Wind in the source, so the reference to Haldor Energy should be corrected
+to match the earlier mention. The opening and closing sentences contradict each other, one calling the
+quarter strong and the other calling it difficult, and neither judgment is in the source. Both should go,
+and in their place the text can note what the source actually attributes the NAV rise to, namely higher
+valuations at the renewable energy holdings and the two acquisitions completed in the quarter. The
+claim that the EUR 22 million distribution was in line with plan is not in the source and should be cut or
+replaced with the source's point that it followed the refinancing of Ostlund Grid's debt facilities. There
+are 3 consistency issues in the draft. There is 1 mixed message in the draft.
+Sentence review
+S1
+Calloway NAV up 8.4% in the third quarter
+Evidence  Nothing raised
+Changed to match the source.
+Source
+[A] The Fund's net asset value was EUR 412 million at 30 September 2026, compared with
+EUR 380 million at 30 June 2026.
+Inconsistencies: Resolved
+Clash with S3 resolved by the accepted change.
+S2
+It was a strong quarter for the fund.
+Evidence  Goes beyond the source
+The judgement that it was a strong quarter is not in the source. The source reports a rise in net
+asset value, two new investments, distributions of EUR 22 million, and an 11.6% net IRR since
+inception, but it does not characterise the quarter as strong. Nothing in the source addresses
+this.
+Mixed message: 1
+• This says a strong quarter for the fund. S10 says a difficult quarter for the fund.
+Reporting commentary: review · v1 · R-8FEA
+Page 2 of 5
+
+S3
+NAV rose 8.4% in the quarter, from EUR 380 million at 30 June to EUR 412 million at 30
+September.
+Evidence  Nothing raised
+The source gives NAV of EUR 380 million at 30 June 2026 and EUR 412 million at 30
+September 2026, and the 8.4% rise follows from those figures, in line with the sentence.
+Source
+[A] The Fund's net asset value was EUR 412 million at 30 September 2026, compared with
+EUR 380 million at 30 June 2026.
+Inconsistencies: Resolved
+Clash with S1 resolved by the accepted change.
+Clash with S9 resolved by the accepted change.
+S4
+The fund completed two new investments, Haldor Wind and Brennmoor Fibre.
+Evidence  Nothing raised
+The source says the Fund completed two new investments in the quarter, Haldor Wind and
+Brennmoor Fibre, in line with the sentence.
+Source
+[A] The Fund completed two new investments during the quarter. In July it acquired Haldor
+Wind, an onshore wind operator with sites in Denmark, from its founders. In September it
+acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.
+Inconsistencies: 1
+• This says Haldor Wind. S5 says Haldor Energy.
+S5
+Haldor Energy, acquired from its founders in July, operates in Denmark.
+Evidence  Conflicts with the source
+The source names the acquired company Haldor Wind, not Haldor Energy, though it agrees the
+company was acquired from its founders in July and operates in Denmark.
+Source
+[A] In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its
+founders.
+Reporting commentary: review · v1 · R-8FEA
+Page 3 of 5
+
+S6
+Distributions to investors totalled EUR 22 million.
+Evidence  Nothing raised
+The source states distributions to investors totalled EUR 22 million in the quarter, in line with the
+sentence.
+Source
+[A] Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of
+Ostlund Grid's debt facilities.
+S7
+The EUR 22 million distributed in the quarter was in line with plan.
+Evidence  Goes beyond the source
+The source states distributions totalled EUR 22 million in the quarter following the refinancing of
+Ostlund Grid's debt facilities, but says nothing about whether this was in line with plan.
+Source
+[A] Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of
+Ostlund Grid's debt facilities.
+S8
+Net IRR stood at 11.6% at 30 September 2026.
+Evidence  Nothing raised
+The source states net IRR since inception was 11.6% at 30 September 2026, in line with the
+sentence.
+Source
+[A] Net IRR since inception was 11.6% at 30 September 2026.
+S9
+With NAV of EUR 412 million at quarter end, the fund is on track.
+Evidence  Nothing raised
+Changed to match the source.
+Source
+[A] The Fund's net asset value was EUR 412 million at 30 September 2026, compared with
+EUR 380 million at 30 June 2026.
+Inconsistencies: Resolved
+Clash with S3 resolved by the accepted change.
+Reporting commentary: review · v1 · R-8FEA
+Page 4 of 5
+
+S10
+It was a difficult quarter for the fund.
+Evidence  Goes beyond the source
+The sentence calls the quarter difficult for the fund. The source describes NAV rising, two new
+investments completed, EUR 22 million distributed, and a positive outlook, none of which
+supports a difficult quarter. Nothing in the source addresses this.
+Mixed message: 1
+• This says a difficult quarter for the fund. S2 says a strong quarter for the fund.
+How to read this review
+• Conflicts with the source: a figure, date or claim differs from what the source says.
+• Goes beyond the source: the draft adds a claim the source does not make.
+• Needs a look: the check could not settle the point from the source alone.
+• Nothing raised: the sentence sits with the source.
+• Craft notes or cautions: house style or wording points for the writer.
+• Consistency: two lines in the draft state the same fact two ways that cannot both be true.
+• Mixed message: two lines give opposite judgements on the same thing over the same period.
+Evidence flags compare this draft with the sources you provided; they do not check facts beyond those sources. Editorial flags apply your
+house style and ordinary writing practice. Caution flags mark wording that may overpromise or create risk; they are common-sense prompts,
+not legal advice for any jurisdiction. Confirm every flag before you publish.
+Reporting commentary: review · v1 · R-8FEA
+Page 5 of 5

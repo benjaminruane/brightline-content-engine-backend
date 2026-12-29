@@ -98,9 +98,9 @@ test("the export prints the confirmation and the honest reason", () => {
       passages: [],
     }],
   }, { cards: true });
-  const bodies = blocks.filter((block) => block.kind === "body").map((block) => block.text);
-  assert.equal(bodies.includes(HONEST), true);
-  assert.equal(bodies.includes("Status confirmed: Completed (your choice)"), true);
+  const painted = blocks.find((block) => block.kind === "card");
+  assert.equal(painted?.reason, HONEST);
+  assert.equal(painted?.statusConfirmedLine, "Status confirmed: Completed (your choice)");
 });
 
 test("a silent card does not gain the stock sentence, and another subject still does", () => {

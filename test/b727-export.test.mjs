@@ -52,7 +52,8 @@ test("R-8FEA export document restores S1 Source and proposed change", () => {
   assert.equal(doc.cards[8].passages.length, 1);
   assert.equal(doc.howToRead.lineNote, undefined);
   const blocks = exportBlocks(doc, { cards: true });
-  assert.equal(blocks.some((block) => block.text === "Proposed change: Calloway NAV up 8.4% in the third quarter"), true);
+  const s1 = blocks.find((block) => block.kind === "card" && block.number === "S1");
+  assert.equal(s1?.proposedChange, "Calloway NAV up 8.4% in the third quarter");
   assert.equal(blocks.some((block) => String(block.lineNote || "").includes("Line numbers refer")), false);
 });
 
@@ -63,8 +64,9 @@ test("rendered R-8FEA PDF shows S1 Source, proposed change, tidy how-to-read and
   const rendered = inspectPdf(file);
   const all = rendered.pages.map((page) => page.text).join("\n");
   assert.equal(all.includes("The Fund's net asset value was EUR 412 million at 30 September 2026"), true);
-  assert.equal(all.includes("Proposed change: Calloway NAV up 8.4% in the third quarter"), true);
-  assert.equal(all.includes("Proposed change: With NAV of EUR 412 million at quarter end, the fund is on track."), true);
+  assert.equal(all.includes("Proposed change"), true);
+  assert.equal(all.includes("Calloway NAV up 8.4% in the third quarter"), true);
+  assert.equal(all.includes("With NAV of EUR 412 million at quarter end, the fund is on track."), true);
   assert.equal(all.includes("Line numbers refer to the source text as Content Engine read it."), false);
 
   const page1 = rendered.pages[0];
@@ -77,22 +79,22 @@ test("rendered R-8FEA PDF shows S1 Source, proposed change, tidy how-to-read and
   });
   assert.equal(orphan, undefined, "GMT+8 is not alone on its own line");
 
-  const s1Page = rendered.pages.find((page) => page.text.includes("S1 · Conflicts with the source"));
+  const s1Page = rendered.pages.find((page) => page.text.includes("Conflicts with the source") && page.text.includes("S1"));
   assert.ok(s1Page);
   const s1 = s1Page.text;
   const sourceAt = s1.indexOf("Source");
   const quoteAt = s1.indexOf("EUR 412 million at 30 September 2026");
-  const changeAt = s1.indexOf("Proposed change: Calloway NAV up 8.4% in the third quarter");
+  const changeAt = s1.indexOf("Proposed change");
   assert.ok(sourceAt >= 0 && quoteAt > sourceAt && changeAt > quoteAt);
 
-  const s2At = s1.indexOf("S2 ·");
+  const s2At = s1.indexOf("\nS2\n");
   const s1Block = s2At > 0 ? s1.slice(0, s2At) : s1;
   assert.equal(s1Block.includes("Source"), true);
 
-  const s2Page = rendered.pages.find((page) => page.text.includes("S2 ·"));
+  const s2Page = rendered.pages.find((page) => /\nS2\n/.test(page.text));
   const s2Text = s2Page.text;
-  const s2Start = s2Text.indexOf("S2 ·");
-  const s3Start = s2Text.indexOf("S3 ·");
+  const s2Start = s2Text.indexOf("\nS2\n");
+  const s3Start = s2Text.indexOf("\nS3\n");
   const s2Block = s2Text.slice(s2Start, s3Start > s2Start ? s3Start : undefined);
   assert.equal(s2Block.includes("\nSource\n"), false);
 

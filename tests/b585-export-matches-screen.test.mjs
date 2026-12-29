@@ -96,7 +96,7 @@ test("pdf prints the shared sections from the shared style", async () => {
   const document = sampleDocument();
   const lines = exportLines(document, ALL);
   const pdf = pdfText(await renderPdf(document, ALL));
-  for (const heading of ["Reporting commentary review", "Review summary", "Needs work", "Draft", "Sentence review", "S1 · Needs a look", "S2 · Nothing raised", "Reviewer's note", "Sources", "Half-year report", "How to read this review"]) {
+  for (const heading of ["Reporting commentary review", "Review summary", "Needs work", "Draft", "Sentence review", "S1", "Needs a look", "S2", "Nothing raised", "Reviewer's note", "Sources", "Half-year report", "How to read this review"]) {
     assert.equal(pdf.includes(heading), true, heading);
   }
   const order = ["Draft", "Sources", "Review summary", "Reviewer's note", "Sentence review", "How to read this review"];
@@ -107,8 +107,9 @@ test("pdf prints the shared sections from the shared style", async () => {
     cursor = at;
   }
   const attention = exportLines(document, { ...ALL, attentionOnly: true });
-  assert.equal(attention.includes("S2 · Nothing raised"), false);
-  assert.equal(attention.includes("S1 · Needs a look"), true);
+  assert.equal(attention.includes("S2"), false);
+  assert.equal(attention.includes("S1"), true);
+  assert.equal(attention.includes("Needs a look"), true);
   assert.equal(pdf.includes("evidence concern"), false);
   assert.equal(lines.join("\n").includes("|"), false);
 });

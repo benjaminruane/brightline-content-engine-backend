@@ -180,10 +180,11 @@ test("the export no longer refuses a table-row or bulleted passage", () => {
     { heading: "Also relevant", text: "· From a private equity perspective | slower M&A", lines: "L120" }
   );
   const blocks = exportBlocks(doc, { cards: true });
-  const passageText = blocks
-    .filter((b) => b.kind === "passage" || b.kind === "also")
-    .map((b) => b.text)
-    .join("\n");
+  const card = blocks.find((b) => b.kind === "card");
+  const passageText = [
+    ...(card?.passages || []).map((b) => b.text),
+    card?.also?.text || "",
+  ].join("\n");
   assert.ok(passageText.length > 0);
   assert.doesNotMatch(passageText, /\|/);
   assert.doesNotMatch(passageText, /[·•]/);

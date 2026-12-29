@@ -152,8 +152,8 @@ test("export block order, card order, headings, line refs, cut ellipsis, house s
     cursor = at;
   }
   assert.equal(lines.includes("Needs attention"), false);
-  assert.equal(lines.includes("Statement"), true);
-  assert.equal(lines.includes("Comment"), true);
+  assert.equal(lines.includes("S1"), true);
+  assert.equal(lines.includes("Evidence"), true);
   assert.equal(lines.includes("Source"), true);
   assert.equal(lines.some((line) => /\(line 15\)/.test(line)), false);
   assert.ok(lines.some((line) => /3\.1% \(31 …/.test(line)));
@@ -162,7 +162,7 @@ test("export block order, card order, headings, line refs, cut ellipsis, house s
   assert.equal(lines.includes("PPET-half-year.pdf"), true);
   assert.equal(lines.includes("Untitled source"), false);
   assert.equal(lines.some((line) => /\bcompliance\b/i.test(line)), false);
-  assert.equal(lines.indexOf("S1 · Needs a look") < lines.indexOf("S2 · Nothing raised"), true);
+  assert.equal(lines.indexOf("S1") < lines.indexOf("S2"), true);
 
   const blocks = exportBlocks(document, { cards: true });
   assert.equal(blocks.some((block) => block.kind === "howToRead"), true);

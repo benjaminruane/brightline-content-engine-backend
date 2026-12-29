@@ -1,0 +1,1614 @@
+{
+  "reference": "R-8FEA",
+  "filename": "Reporting commentary v1 review 2026-12-29 R-8FEA.pdf",
+  "title": {
+    "name": "Reporting commentary: review",
+    "verdict": "Needs significant work",
+    "verdictReason": "",
+    "detail": "Reporting commentary · Complete · v1 · 109 words",
+    "metaLine": "Reporting commentary · Complete · v1 · 109 words · Ref R-8FEA · Reviewed 17/12/2026, 11:26 GMT+8",
+    "writingFor": "",
+    "reviewed": "Reviewed 17/12/2026, 11:26 GMT+8 · Ref R-8FEA",
+    "sourceNames": [
+      "Pasted source 1"
+    ],
+    "exported": "Exported 29/12/2026, 08:00 GMT+8 by Snapshot · Brightline Content Engine snapshot"
+  },
+  "summary": {
+    "readiness": "Needs significant work",
+    "readinessReason": "",
+    "facts": "14 of 21 figures, dates and names match the source.",
+    "counts": [
+      "3 sentences conflict with the source",
+      "3 sentences go beyond the source",
+      "3 inconsistencies",
+      "• S1 says \"NAV up 12% in the third quarter\". S3 says \"NAV rose 8.4% in the quarter\".",
+      "• S5 says \"Haldor Energy\". S4 says \"Haldor Wind\".",
+      "• S9 says \"NAV of EUR 421 million at quarter end\". S3 says \"EUR 412 million at 30 September\".",
+      "1 mixed message",
+      "• S2 says \"a strong quarter for the fund\". S10 says \"a difficult quarter for the fund\"."
+    ],
+    "governingChoices": [],
+    "sourceDates": [],
+    "houseStyle": "",
+    "editorial": "Editorial notes and cautions: none",
+    "noteCount": 0
+  },
+  "draft": [
+    {
+      "text": "Calloway NAV up 12% in the third quarter\n",
+      "marker": "S1"
+    },
+    {
+      "text": "It was a strong quarter for the fund.\n",
+      "marker": "S2"
+    },
+    {
+      "text": "NAV rose 8.4% in the quarter, from EUR 380 million at 30 June to EUR 412 million at 30 September.\n",
+      "marker": "S3"
+    },
+    {
+      "text": "The fund completed two new investments, Haldor Wind and Brennmoor Fibre.\n",
+      "marker": "S4"
+    },
+    {
+      "text": "Haldor Energy, acquired from its founders in July, operates in Denmark.\n",
+      "marker": "S5"
+    },
+    {
+      "text": "Distributions to investors totalled EUR 22 million.\n",
+      "marker": "S6"
+    },
+    {
+      "text": "The EUR 22 million distributed in the quarter was in line with plan.\n",
+      "marker": "S7"
+    },
+    {
+      "text": "Net IRR stood at 11.6% at 30 September 2026.\n",
+      "marker": "S8"
+    },
+    {
+      "text": "With NAV of EUR 421 million at quarter end, the fund is on track.\n",
+      "marker": "S9"
+    },
+    {
+      "text": "It was a difficult quarter for the fund.",
+      "marker": "S10"
+    }
+  ],
+  "fullDraft": "Calloway NAV up 12% in the third quarter\nIt was a strong quarter for the fund.\nNAV rose 8.4% in the quarter, from EUR 380 million at 30 June to EUR 412 million at 30 September.\nThe fund completed two new investments, Haldor Wind and Brennmoor Fibre.\nHaldor Energy, acquired from its founders in July, operates in Denmark.\nDistributions to investors totalled EUR 22 million.\nThe EUR 22 million distributed in the quarter was in line with plan.\nNet IRR stood at 11.6% at 30 September 2026.\nWith NAV of EUR 421 million at quarter end, the fund is on track.\nIt was a difficult quarter for the fund.",
+  "cards": [
+    {
+      "number": "S1",
+      "label": "Conflicts with the source",
+      "tone": "red",
+      "heading": "S1 · Conflicts with the source",
+      "statementHeading": "Statement",
+      "commentHeading": "Comment",
+      "sourceHeading": "Source",
+      "sentence": "Calloway NAV up 12% in the third quarter",
+      "reason": "EUR 380 million to EUR 412 million is a rise of 8.4%, not 12%.",
+      "statusConfirmedLine": "",
+      "passages": [
+        {
+          "text": "The Fund's net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026.",
+          "lines": "L5",
+          "sourceNumber": 1
+        }
+      ],
+      "also": null,
+      "concerns": [],
+      "consistencyLines": [],
+      "mixedLines": [],
+      "proposedChange": "Calloway NAV up 8.4% in the third quarter",
+      "attention": true,
+      "consistencyRows": [],
+      "mixedRows": [],
+      "wordingRows": [],
+      "editorialRows": [],
+      "cautionRows": []
+    },
+    {
+      "number": "S2",
+      "label": "Goes beyond the source",
+      "tone": "amber",
+      "heading": "S2 · Goes beyond the source",
+      "statementHeading": "Statement",
+      "commentHeading": "Comment",
+      "sourceHeading": "Source",
+      "sentence": "It was a strong quarter for the fund.",
+      "reason": "The judgement that it was a strong quarter is not in the source. The source reports a rise in net asset value, two new investments, distributions of EUR 22 million, and an 11.6% net IRR since inception, but it does not characterise the quarter as strong. Nothing in the source addresses this.",
+      "statusConfirmedLine": "",
+      "passages": [],
+      "also": null,
+      "concerns": [],
+      "consistencyLines": [],
+      "mixedLines": [
+        "S10 says a difficult quarter for the fund."
+      ],
+      "proposedChange": "",
+      "attention": true,
+      "consistencyRows": [],
+      "mixedRows": [
+        {
+          "pairId": "c4",
+          "text": "S10 says a difficult quarter for the fund.",
+          "screenText": "This says a strong quarter for the fund. S10 says a difficult quarter for the fund.",
+          "status": "open",
+          "statusCopy": "",
+          "tick": false
+        }
+      ],
+      "wordingRows": [],
+      "editorialRows": [],
+      "cautionRows": []
+    },
+    {
+      "number": "S3",
+      "label": "Nothing raised",
+      "tone": "green",
+      "heading": "S3 · Nothing raised",
+      "statementHeading": "Statement",
+      "commentHeading": "Comment",
+      "sourceHeading": "Source",
+      "sentence": "NAV rose 8.4% in the quarter, from EUR 380 million at 30 June to EUR 412 million at 30 September.",
+      "reason": "The source gives NAV of EUR 380 million at 30 June 2026 and EUR 412 million at 30 September 2026, and the 8.4% rise follows from those figures, in line with the sentence.",
+      "statusConfirmedLine": "",
+      "passages": [
+        {
+          "text": "The Fund's net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026.",
+          "lines": "",
+          "sourceNumber": 1
+        }
+      ],
+      "also": null,
+      "concerns": [],
+      "consistencyLines": [
+        "S1 says NAV up 12% in the third quarter.",
+        "S9 says NAV of EUR 421 million at quarter end. The source supports EUR 412 million at 30 September."
+      ],
+      "mixedLines": [],
+      "proposedChange": "",
+      "attention": false,
+      "consistencyRows": [
+        {
+          "pairId": "c1",
+          "text": "S1 says NAV up 12% in the third quarter.",
+          "screenText": "This says NAV rose 8.4% in the quarter. S1 says NAV up 12% in the third quarter.",
+          "status": "open",
+          "statusCopy": "",
+          "tick": false
+        },
+        {
+          "pairId": "c3",
+          "text": "S9 says NAV of EUR 421 million at quarter end. The source supports EUR 412 million at 30 September.",
+          "screenText": "This says EUR 412 million at 30 September. S9 says NAV of EUR 421 million at quarter end.",
+          "status": "open",
+          "statusCopy": "",
+          "tick": false
+        }
+      ],
+      "mixedRows": [],
+      "wordingRows": [],
+      "editorialRows": [],
+      "cautionRows": []
+    },
+    {
+      "number": "S4",
+      "label": "Nothing raised",
+      "tone": "green",
+      "heading": "S4 · Nothing raised",
+      "statementHeading": "Statement",
+      "commentHeading": "Comment",
+      "sourceHeading": "Source",
+      "sentence": "The fund completed two new investments, Haldor Wind and Brennmoor Fibre.",
+      "reason": "The source says the Fund completed two new investments in the quarter, Haldor Wind and Brennmoor Fibre, in line with the sentence.",
+      "statusConfirmedLine": "",
+      "passages": [
+        {
+          "text": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+          "lines": "",
+          "sourceNumber": 1
+        }
+      ],
+      "also": null,
+      "concerns": [],
+      "consistencyLines": [
+        "S5 says Haldor Energy."
+      ],
+      "mixedLines": [],
+      "proposedChange": "",
+      "attention": false,
+      "consistencyRows": [
+        {
+          "pairId": "c2",
+          "text": "S5 says Haldor Energy.",
+          "screenText": "This says Haldor Wind. S5 says Haldor Energy.",
+          "status": "open",
+          "statusCopy": "",
+          "tick": false
+        }
+      ],
+      "mixedRows": [],
+      "wordingRows": [],
+      "editorialRows": [],
+      "cautionRows": []
+    },
+    {
+      "number": "S5",
+      "label": "Conflicts with the source",
+      "tone": "red",
+      "heading": "S5 · Conflicts with the source",
+      "statementHeading": "Statement",
+      "commentHeading": "Comment",
+      "sourceHeading": "Source",
+      "sentence": "Haldor Energy, acquired from its founders in July, operates in Denmark.",
+      "reason": "The source names the acquired company Haldor Wind, not Haldor Energy, though it agrees the company was acquired from its founders in July and operates in Denmark.",
+      "statusConfirmedLine": "",
+      "passages": [
+        {
+          "text": "In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders.",
+          "lines": "",
+          "sourceNumber": 1
+        }
+      ],
+      "also": null,
+      "concerns": [],
+      "consistencyLines": [],
+      "mixedLines": [],
+      "proposedChange": "",
+      "attention": true,
+      "consistencyRows": [],
+      "mixedRows": [],
+      "wordingRows": [],
+      "editorialRows": [],
+      "cautionRows": []
+    },
+    {
+      "number": "S6",
+      "label": "Nothing raised",
+      "tone": "green",
+      "heading": "S6 · Nothing raised",
+      "statementHeading": "Statement",
+      "commentHeading": "Comment",
+      "sourceHeading": "Source",
+      "sentence": "Distributions to investors totalled EUR 22 million.",
+      "reason": "The source states distributions to investors totalled EUR 22 million in the quarter, in line with the sentence.",
+      "statusConfirmedLine": "",
+      "passages": [
+        {
+          "text": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid's debt facilities.",
+          "lines": "",
+          "sourceNumber": 1
+        }
+      ],
+      "also": null,
+      "concerns": [],
+      "consistencyLines": [],
+      "mixedLines": [],
+      "proposedChange": "",
+      "attention": false,
+      "consistencyRows": [],
+      "mixedRows": [],
+      "wordingRows": [],
+      "editorialRows": [],
+      "cautionRows": []
+    },
+    {
+      "number": "S7",
+      "label": "Goes beyond the source",
+      "tone": "amber",
+      "heading": "S7 · Goes beyond the source",
+      "statementHeading": "Statement",
+      "commentHeading": "Comment",
+      "sourceHeading": "Source",
+      "sentence": "The EUR 22 million distributed in the quarter was in line with plan.",
+      "reason": "The source states distributions totalled EUR 22 million in the quarter following the refinancing of Ostlund Grid's debt facilities, but says nothing about whether this was in line with plan.",
+      "statusConfirmedLine": "",
+      "passages": [
+        {
+          "text": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid's debt facilities.",
+          "lines": "",
+          "sourceNumber": 1
+        }
+      ],
+      "also": null,
+      "concerns": [],
+      "consistencyLines": [],
+      "mixedLines": [],
+      "proposedChange": "",
+      "attention": true,
+      "consistencyRows": [],
+      "mixedRows": [],
+      "wordingRows": [],
+      "editorialRows": [],
+      "cautionRows": []
+    },
+    {
+      "number": "S8",
+      "label": "Nothing raised",
+      "tone": "green",
+      "heading": "S8 · Nothing raised",
+      "statementHeading": "Statement",
+      "commentHeading": "Comment",
+      "sourceHeading": "Source",
+      "sentence": "Net IRR stood at 11.6% at 30 September 2026.",
+      "reason": "The source states net IRR since inception was 11.6% at 30 September 2026, in line with the sentence.",
+      "statusConfirmedLine": "",
+      "passages": [
+        {
+          "text": "Net IRR since inception was 11.6% at 30 September 2026.",
+          "lines": "",
+          "sourceNumber": 1
+        }
+      ],
+      "also": null,
+      "concerns": [],
+      "consistencyLines": [],
+      "mixedLines": [],
+      "proposedChange": "",
+      "attention": false,
+      "consistencyRows": [],
+      "mixedRows": [],
+      "wordingRows": [],
+      "editorialRows": [],
+      "cautionRows": []
+    },
+    {
+      "number": "S9",
+      "label": "Conflicts with the source",
+      "tone": "red",
+      "heading": "S9 · Conflicts with the source",
+      "statementHeading": "Statement",
+      "commentHeading": "Comment",
+      "sourceHeading": "Source",
+      "sentence": "With NAV of EUR 421 million at quarter end, the fund is on track.",
+      "reason": "The source gives net asset value of EUR 412 million at 30 September 2026, not the EUR 421 million the sentence states for quarter end.",
+      "statusConfirmedLine": "",
+      "passages": [
+        {
+          "text": "The Fund's net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026.",
+          "lines": "",
+          "sourceNumber": 1
+        }
+      ],
+      "also": null,
+      "concerns": [],
+      "consistencyLines": [],
+      "mixedLines": [],
+      "proposedChange": "With NAV of EUR 412 million at quarter end, the fund is on track.",
+      "attention": true,
+      "consistencyRows": [],
+      "mixedRows": [],
+      "wordingRows": [],
+      "editorialRows": [],
+      "cautionRows": []
+    },
+    {
+      "number": "S10",
+      "label": "Goes beyond the source",
+      "tone": "amber",
+      "heading": "S10 · Goes beyond the source",
+      "statementHeading": "Statement",
+      "commentHeading": "Comment",
+      "sourceHeading": "Source",
+      "sentence": "It was a difficult quarter for the fund.",
+      "reason": "The sentence calls the quarter difficult for the fund. The source describes NAV rising, two new investments completed, EUR 22 million distributed, and a positive outlook, none of which supports a difficult quarter. Nothing in the source addresses this.",
+      "statusConfirmedLine": "",
+      "passages": [],
+      "also": null,
+      "concerns": [],
+      "consistencyLines": [],
+      "mixedLines": [
+        "S2 says a strong quarter for the fund."
+      ],
+      "proposedChange": "",
+      "attention": true,
+      "consistencyRows": [],
+      "mixedRows": [
+        {
+          "pairId": "c4",
+          "text": "S2 says a strong quarter for the fund.",
+          "screenText": "This says a difficult quarter for the fund. S2 says a strong quarter for the fund.",
+          "status": "open",
+          "statusCopy": "",
+          "tick": false
+        }
+      ],
+      "wordingRows": [],
+      "editorialRows": [],
+      "cautionRows": []
+    }
+  ],
+  "sentenceReview": [
+    {
+      "number": "S1",
+      "label": "Conflicts with the source",
+      "tone": "red",
+      "heading": "S1 · Conflicts with the source",
+      "statementHeading": "Statement",
+      "commentHeading": "Comment",
+      "sourceHeading": "Source",
+      "sentence": "Calloway NAV up 12% in the third quarter",
+      "reason": "EUR 380 million to EUR 412 million is a rise of 8.4%, not 12%.",
+      "statusConfirmedLine": "",
+      "passages": [
+        {
+          "text": "The Fund's net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026.",
+          "lines": "L5",
+          "sourceNumber": 1
+        }
+      ],
+      "also": null,
+      "concerns": [],
+      "consistencyLines": [],
+      "mixedLines": [],
+      "proposedChange": "Calloway NAV up 8.4% in the third quarter",
+      "attention": true,
+      "consistencyRows": [],
+      "mixedRows": [],
+      "wordingRows": [],
+      "editorialRows": [],
+      "cautionRows": []
+    },
+    {
+      "number": "S2",
+      "label": "Goes beyond the source",
+      "tone": "amber",
+      "heading": "S2 · Goes beyond the source",
+      "statementHeading": "Statement",
+      "commentHeading": "Comment",
+      "sourceHeading": "Source",
+      "sentence": "It was a strong quarter for the fund.",
+      "reason": "The judgement that it was a strong quarter is not in the source. The source reports a rise in net asset value, two new investments, distributions of EUR 22 million, and an 11.6% net IRR since inception, but it does not characterise the quarter as strong. Nothing in the source addresses this.",
+      "statusConfirmedLine": "",
+      "passages": [],
+      "also": null,
+      "concerns": [],
+      "consistencyLines": [],
+      "mixedLines": [
+        "S10 says a difficult quarter for the fund."
+      ],
+      "proposedChange": "",
+      "attention": true,
+      "consistencyRows": [],
+      "mixedRows": [
+        {
+          "pairId": "c4",
+          "text": "S10 says a difficult quarter for the fund.",
+          "screenText": "This says a strong quarter for the fund. S10 says a difficult quarter for the fund.",
+          "status": "open",
+          "statusCopy": "",
+          "tick": false
+        }
+      ],
+      "wordingRows": [],
+      "editorialRows": [],
+      "cautionRows": []
+    },
+    {
+      "number": "S3",
+      "label": "Nothing raised",
+      "tone": "green",
+      "heading": "S3 · Nothing raised",
+      "statementHeading": "Statement",
+      "commentHeading": "Comment",
+      "sourceHeading": "Source",
+      "sentence": "NAV rose 8.4% in the quarter, from EUR 380 million at 30 June to EUR 412 million at 30 September.",
+      "reason": "The source gives NAV of EUR 380 million at 30 June 2026 and EUR 412 million at 30 September 2026, and the 8.4% rise follows from those figures, in line with the sentence.",
+      "statusConfirmedLine": "",
+      "passages": [
+        {
+          "text": "The Fund's net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026.",
+          "lines": "",
+          "sourceNumber": 1
+        }
+      ],
+      "also": null,
+      "concerns": [],
+      "consistencyLines": [
+        "S1 says NAV up 12% in the third quarter.",
+        "S9 says NAV of EUR 421 million at quarter end. The source supports EUR 412 million at 30 September."
+      ],
+      "mixedLines": [],
+      "proposedChange": "",
+      "attention": false,
+      "consistencyRows": [
+        {
+          "pairId": "c1",
+          "text": "S1 says NAV up 12% in the third quarter.",
+          "screenText": "This says NAV rose 8.4% in the quarter. S1 says NAV up 12% in the third quarter.",
+          "status": "open",
+          "statusCopy": "",
+          "tick": false
+        },
+        {
+          "pairId": "c3",
+          "text": "S9 says NAV of EUR 421 million at quarter end. The source supports EUR 412 million at 30 September.",
+          "screenText": "This says EUR 412 million at 30 September. S9 says NAV of EUR 421 million at quarter end.",
+          "status": "open",
+          "statusCopy": "",
+          "tick": false
+        }
+      ],
+      "mixedRows": [],
+      "wordingRows": [],
+      "editorialRows": [],
+      "cautionRows": []
+    },
+    {
+      "number": "S4",
+      "label": "Nothing raised",
+      "tone": "green",
+      "heading": "S4 · Nothing raised",
+      "statementHeading": "Statement",
+      "commentHeading": "Comment",
+      "sourceHeading": "Source",
+      "sentence": "The fund completed two new investments, Haldor Wind and Brennmoor Fibre.",
+      "reason": "The source says the Fund completed two new investments in the quarter, Haldor Wind and Brennmoor Fibre, in line with the sentence.",
+      "statusConfirmedLine": "",
+      "passages": [
+        {
+          "text": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+          "lines": "",
+          "sourceNumber": 1
+        }
+      ],
+      "also": null,
+      "concerns": [],
+      "consistencyLines": [
+        "S5 says Haldor Energy."
+      ],
+      "mixedLines": [],
+      "proposedChange": "",
+      "attention": false,
+      "consistencyRows": [
+        {
+          "pairId": "c2",
+          "text": "S5 says Haldor Energy.",
+          "screenText": "This says Haldor Wind. S5 says Haldor Energy.",
+          "status": "open",
+          "statusCopy": "",
+          "tick": false
+        }
+      ],
+      "mixedRows": [],
+      "wordingRows": [],
+      "editorialRows": [],
+      "cautionRows": []
+    },
+    {
+      "number": "S5",
+      "label": "Conflicts with the source",
+      "tone": "red",
+      "heading": "S5 · Conflicts with the source",
+      "statementHeading": "Statement",
+      "commentHeading": "Comment",
+      "sourceHeading": "Source",
+      "sentence": "Haldor Energy, acquired from its founders in July, operates in Denmark.",
+      "reason": "The source names the acquired company Haldor Wind, not Haldor Energy, though it agrees the company was acquired from its founders in July and operates in Denmark.",
+      "statusConfirmedLine": "",
+      "passages": [
+        {
+          "text": "In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders.",
+          "lines": "",
+          "sourceNumber": 1
+        }
+      ],
+      "also": null,
+      "concerns": [],
+      "consistencyLines": [],
+      "mixedLines": [],
+      "proposedChange": "",
+      "attention": true,
+      "consistencyRows": [],
+      "mixedRows": [],
+      "wordingRows": [],
+      "editorialRows": [],
+      "cautionRows": []
+    },
+    {
+      "number": "S6",
+      "label": "Nothing raised",
+      "tone": "green",
+      "heading": "S6 · Nothing raised",
+      "statementHeading": "Statement",
+      "commentHeading": "Comment",
+      "sourceHeading": "Source",
+      "sentence": "Distributions to investors totalled EUR 22 million.",
+      "reason": "The source states distributions to investors totalled EUR 22 million in the quarter, in line with the sentence.",
+      "statusConfirmedLine": "",
+      "passages": [
+        {
+          "text": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid's debt facilities.",
+          "lines": "",
+          "sourceNumber": 1
+        }
+      ],
+      "also": null,
+      "concerns": [],
+      "consistencyLines": [],
+      "mixedLines": [],
+      "proposedChange": "",
+      "attention": false,
+      "consistencyRows": [],
+      "mixedRows": [],
+      "wordingRows": [],
+      "editorialRows": [],
+      "cautionRows": []
+    },
+    {
+      "number": "S7",
+      "label": "Goes beyond the source",
+      "tone": "amber",
+      "heading": "S7 · Goes beyond the source",
+      "statementHeading": "Statement",
+      "commentHeading": "Comment",
+      "sourceHeading": "Source",
+      "sentence": "The EUR 22 million distributed in the quarter was in line with plan.",
+      "reason": "The source states distributions totalled EUR 22 million in the quarter following the refinancing of Ostlund Grid's debt facilities, but says nothing about whether this was in line with plan.",
+      "statusConfirmedLine": "",
+      "passages": [
+        {
+          "text": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid's debt facilities.",
+          "lines": "",
+          "sourceNumber": 1
+        }
+      ],
+      "also": null,
+      "concerns": [],
+      "consistencyLines": [],
+      "mixedLines": [],
+      "proposedChange": "",
+      "attention": true,
+      "consistencyRows": [],
+      "mixedRows": [],
+      "wordingRows": [],
+      "editorialRows": [],
+      "cautionRows": []
+    },
+    {
+      "number": "S8",
+      "label": "Nothing raised",
+      "tone": "green",
+      "heading": "S8 · Nothing raised",
+      "statementHeading": "Statement",
+      "commentHeading": "Comment",
+      "sourceHeading": "Source",
+      "sentence": "Net IRR stood at 11.6% at 30 September 2026.",
+      "reason": "The source states net IRR since inception was 11.6% at 30 September 2026, in line with the sentence.",
+      "statusConfirmedLine": "",
+      "passages": [
+        {
+          "text": "Net IRR since inception was 11.6% at 30 September 2026.",
+          "lines": "",
+          "sourceNumber": 1
+        }
+      ],
+      "also": null,
+      "concerns": [],
+      "consistencyLines": [],
+      "mixedLines": [],
+      "proposedChange": "",
+      "attention": false,
+      "consistencyRows": [],
+      "mixedRows": [],
+      "wordingRows": [],
+      "editorialRows": [],
+      "cautionRows": []
+    },
+    {
+      "number": "S9",
+      "label": "Conflicts with the source",
+      "tone": "red",
+      "heading": "S9 · Conflicts with the source",
+      "statementHeading": "Statement",
+      "commentHeading": "Comment",
+      "sourceHeading": "Source",
+      "sentence": "With NAV of EUR 421 million at quarter end, the fund is on track.",
+      "reason": "The source gives net asset value of EUR 412 million at 30 September 2026, not the EUR 421 million the sentence states for quarter end.",
+      "statusConfirmedLine": "",
+      "passages": [
+        {
+          "text": "The Fund's net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026.",
+          "lines": "",
+          "sourceNumber": 1
+        }
+      ],
+      "also": null,
+      "concerns": [],
+      "consistencyLines": [],
+      "mixedLines": [],
+      "proposedChange": "With NAV of EUR 412 million at quarter end, the fund is on track.",
+      "attention": true,
+      "consistencyRows": [],
+      "mixedRows": [],
+      "wordingRows": [],
+      "editorialRows": [],
+      "cautionRows": []
+    },
+    {
+      "number": "S10",
+      "label": "Goes beyond the source",
+      "tone": "amber",
+      "heading": "S10 · Goes beyond the source",
+      "statementHeading": "Statement",
+      "commentHeading": "Comment",
+      "sourceHeading": "Source",
+      "sentence": "It was a difficult quarter for the fund.",
+      "reason": "The sentence calls the quarter difficult for the fund. The source describes NAV rising, two new investments completed, EUR 22 million distributed, and a positive outlook, none of which supports a difficult quarter. Nothing in the source addresses this.",
+      "statusConfirmedLine": "",
+      "passages": [],
+      "also": null,
+      "concerns": [],
+      "consistencyLines": [],
+      "mixedLines": [
+        "S2 says a strong quarter for the fund."
+      ],
+      "proposedChange": "",
+      "attention": true,
+      "consistencyRows": [],
+      "mixedRows": [
+        {
+          "pairId": "c4",
+          "text": "S2 says a strong quarter for the fund.",
+          "screenText": "This says a difficult quarter for the fund. S2 says a strong quarter for the fund.",
+          "status": "open",
+          "statusCopy": "",
+          "tick": false
+        }
+      ],
+      "wordingRows": [],
+      "editorialRows": [],
+      "cautionRows": []
+    }
+  ],
+  "views": [],
+  "needsAttention": [
+    {
+      "number": "S1",
+      "label": "Conflicts with the source",
+      "tone": "red",
+      "heading": "S1 · Conflicts with the source",
+      "statementHeading": "Statement",
+      "commentHeading": "Comment",
+      "sourceHeading": "Source",
+      "sentence": "Calloway NAV up 12% in the third quarter",
+      "reason": "EUR 380 million to EUR 412 million is a rise of 8.4%, not 12%.",
+      "statusConfirmedLine": "",
+      "passages": [
+        {
+          "text": "The Fund's net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026.",
+          "lines": "L5",
+          "sourceNumber": 1
+        }
+      ],
+      "also": null,
+      "concerns": [],
+      "consistencyLines": [],
+      "mixedLines": [],
+      "proposedChange": "Calloway NAV up 8.4% in the third quarter",
+      "attention": true,
+      "consistencyRows": [],
+      "mixedRows": [],
+      "wordingRows": [],
+      "editorialRows": [],
+      "cautionRows": []
+    },
+    {
+      "number": "S5",
+      "label": "Conflicts with the source",
+      "tone": "red",
+      "heading": "S5 · Conflicts with the source",
+      "statementHeading": "Statement",
+      "commentHeading": "Comment",
+      "sourceHeading": "Source",
+      "sentence": "Haldor Energy, acquired from its founders in July, operates in Denmark.",
+      "reason": "The source names the acquired company Haldor Wind, not Haldor Energy, though it agrees the company was acquired from its founders in July and operates in Denmark.",
+      "statusConfirmedLine": "",
+      "passages": [
+        {
+          "text": "In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders.",
+          "lines": "",
+          "sourceNumber": 1
+        }
+      ],
+      "also": null,
+      "concerns": [],
+      "consistencyLines": [],
+      "mixedLines": [],
+      "proposedChange": "",
+      "attention": true,
+      "consistencyRows": [],
+      "mixedRows": [],
+      "wordingRows": [],
+      "editorialRows": [],
+      "cautionRows": []
+    },
+    {
+      "number": "S9",
+      "label": "Conflicts with the source",
+      "tone": "red",
+      "heading": "S9 · Conflicts with the source",
+      "statementHeading": "Statement",
+      "commentHeading": "Comment",
+      "sourceHeading": "Source",
+      "sentence": "With NAV of EUR 421 million at quarter end, the fund is on track.",
+      "reason": "The source gives net asset value of EUR 412 million at 30 September 2026, not the EUR 421 million the sentence states for quarter end.",
+      "statusConfirmedLine": "",
+      "passages": [
+        {
+          "text": "The Fund's net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026.",
+          "lines": "",
+          "sourceNumber": 1
+        }
+      ],
+      "also": null,
+      "concerns": [],
+      "consistencyLines": [],
+      "mixedLines": [],
+      "proposedChange": "With NAV of EUR 412 million at quarter end, the fund is on track.",
+      "attention": true,
+      "consistencyRows": [],
+      "mixedRows": [],
+      "wordingRows": [],
+      "editorialRows": [],
+      "cautionRows": []
+    },
+    {
+      "number": "S2",
+      "label": "Goes beyond the source",
+      "tone": "amber",
+      "heading": "S2 · Goes beyond the source",
+      "statementHeading": "Statement",
+      "commentHeading": "Comment",
+      "sourceHeading": "Source",
+      "sentence": "It was a strong quarter for the fund.",
+      "reason": "The judgement that it was a strong quarter is not in the source. The source reports a rise in net asset value, two new investments, distributions of EUR 22 million, and an 11.6% net IRR since inception, but it does not characterise the quarter as strong. Nothing in the source addresses this.",
+      "statusConfirmedLine": "",
+      "passages": [],
+      "also": null,
+      "concerns": [],
+      "consistencyLines": [],
+      "mixedLines": [
+        "S10 says a difficult quarter for the fund."
+      ],
+      "proposedChange": "",
+      "attention": true,
+      "consistencyRows": [],
+      "mixedRows": [
+        {
+          "pairId": "c4",
+          "text": "S10 says a difficult quarter for the fund.",
+          "screenText": "This says a strong quarter for the fund. S10 says a difficult quarter for the fund.",
+          "status": "open",
+          "statusCopy": "",
+          "tick": false
+        }
+      ],
+      "wordingRows": [],
+      "editorialRows": [],
+      "cautionRows": []
+    },
+    {
+      "number": "S7",
+      "label": "Goes beyond the source",
+      "tone": "amber",
+      "heading": "S7 · Goes beyond the source",
+      "statementHeading": "Statement",
+      "commentHeading": "Comment",
+      "sourceHeading": "Source",
+      "sentence": "The EUR 22 million distributed in the quarter was in line with plan.",
+      "reason": "The source states distributions totalled EUR 22 million in the quarter following the refinancing of Ostlund Grid's debt facilities, but says nothing about whether this was in line with plan.",
+      "statusConfirmedLine": "",
+      "passages": [
+        {
+          "text": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid's debt facilities.",
+          "lines": "",
+          "sourceNumber": 1
+        }
+      ],
+      "also": null,
+      "concerns": [],
+      "consistencyLines": [],
+      "mixedLines": [],
+      "proposedChange": "",
+      "attention": true,
+      "consistencyRows": [],
+      "mixedRows": [],
+      "wordingRows": [],
+      "editorialRows": [],
+      "cautionRows": []
+    },
+    {
+      "number": "S10",
+      "label": "Goes beyond the source",
+      "tone": "amber",
+      "heading": "S10 · Goes beyond the source",
+      "statementHeading": "Statement",
+      "commentHeading": "Comment",
+      "sourceHeading": "Source",
+      "sentence": "It was a difficult quarter for the fund.",
+      "reason": "The sentence calls the quarter difficult for the fund. The source describes NAV rising, two new investments completed, EUR 22 million distributed, and a positive outlook, none of which supports a difficult quarter. Nothing in the source addresses this.",
+      "statusConfirmedLine": "",
+      "passages": [],
+      "also": null,
+      "concerns": [],
+      "consistencyLines": [],
+      "mixedLines": [
+        "S2 says a strong quarter for the fund."
+      ],
+      "proposedChange": "",
+      "attention": true,
+      "consistencyRows": [],
+      "mixedRows": [
+        {
+          "pairId": "c4",
+          "text": "S2 says a strong quarter for the fund.",
+          "screenText": "This says a difficult quarter for the fund. S2 says a strong quarter for the fund.",
+          "status": "open",
+          "statusCopy": "",
+          "tick": false
+        }
+      ],
+      "wordingRows": [],
+      "editorialRows": [],
+      "cautionRows": []
+    }
+  ],
+  "nothingRaised": [
+    {
+      "number": "S3",
+      "label": "Nothing raised",
+      "tone": "green",
+      "heading": "S3 · Nothing raised",
+      "statementHeading": "Statement",
+      "commentHeading": "Comment",
+      "sourceHeading": "Source",
+      "sentence": "NAV rose 8.4% in the quarter, from EUR 380 million at 30 June to EUR 412 million at 30 September.",
+      "reason": "The source gives NAV of EUR 380 million at 30 June 2026 and EUR 412 million at 30 September 2026, and the 8.4% rise follows from those figures, in line with the sentence.",
+      "statusConfirmedLine": "",
+      "passages": [
+        {
+          "text": "The Fund's net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026.",
+          "lines": "",
+          "sourceNumber": 1
+        }
+      ],
+      "also": null,
+      "concerns": [],
+      "consistencyLines": [
+        "S1 says NAV up 12% in the third quarter.",
+        "S9 says NAV of EUR 421 million at quarter end. The source supports EUR 412 million at 30 September."
+      ],
+      "mixedLines": [],
+      "proposedChange": "",
+      "attention": false,
+      "consistencyRows": [
+        {
+          "pairId": "c1",
+          "text": "S1 says NAV up 12% in the third quarter.",
+          "screenText": "This says NAV rose 8.4% in the quarter. S1 says NAV up 12% in the third quarter.",
+          "status": "open",
+          "statusCopy": "",
+          "tick": false
+        },
+        {
+          "pairId": "c3",
+          "text": "S9 says NAV of EUR 421 million at quarter end. The source supports EUR 412 million at 30 September.",
+          "screenText": "This says EUR 412 million at 30 September. S9 says NAV of EUR 421 million at quarter end.",
+          "status": "open",
+          "statusCopy": "",
+          "tick": false
+        }
+      ],
+      "mixedRows": [],
+      "wordingRows": [],
+      "editorialRows": [],
+      "cautionRows": []
+    },
+    {
+      "number": "S4",
+      "label": "Nothing raised",
+      "tone": "green",
+      "heading": "S4 · Nothing raised",
+      "statementHeading": "Statement",
+      "commentHeading": "Comment",
+      "sourceHeading": "Source",
+      "sentence": "The fund completed two new investments, Haldor Wind and Brennmoor Fibre.",
+      "reason": "The source says the Fund completed two new investments in the quarter, Haldor Wind and Brennmoor Fibre, in line with the sentence.",
+      "statusConfirmedLine": "",
+      "passages": [
+        {
+          "text": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+          "lines": "",
+          "sourceNumber": 1
+        }
+      ],
+      "also": null,
+      "concerns": [],
+      "consistencyLines": [
+        "S5 says Haldor Energy."
+      ],
+      "mixedLines": [],
+      "proposedChange": "",
+      "attention": false,
+      "consistencyRows": [
+        {
+          "pairId": "c2",
+          "text": "S5 says Haldor Energy.",
+          "screenText": "This says Haldor Wind. S5 says Haldor Energy.",
+          "status": "open",
+          "statusCopy": "",
+          "tick": false
+        }
+      ],
+      "mixedRows": [],
+      "wordingRows": [],
+      "editorialRows": [],
+      "cautionRows": []
+    },
+    {
+      "number": "S6",
+      "label": "Nothing raised",
+      "tone": "green",
+      "heading": "S6 · Nothing raised",
+      "statementHeading": "Statement",
+      "commentHeading": "Comment",
+      "sourceHeading": "Source",
+      "sentence": "Distributions to investors totalled EUR 22 million.",
+      "reason": "The source states distributions to investors totalled EUR 22 million in the quarter, in line with the sentence.",
+      "statusConfirmedLine": "",
+      "passages": [
+        {
+          "text": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid's debt facilities.",
+          "lines": "",
+          "sourceNumber": 1
+        }
+      ],
+      "also": null,
+      "concerns": [],
+      "consistencyLines": [],
+      "mixedLines": [],
+      "proposedChange": "",
+      "attention": false,
+      "consistencyRows": [],
+      "mixedRows": [],
+      "wordingRows": [],
+      "editorialRows": [],
+      "cautionRows": []
+    },
+    {
+      "number": "S8",
+      "label": "Nothing raised",
+      "tone": "green",
+      "heading": "S8 · Nothing raised",
+      "statementHeading": "Statement",
+      "commentHeading": "Comment",
+      "sourceHeading": "Source",
+      "sentence": "Net IRR stood at 11.6% at 30 September 2026.",
+      "reason": "The source states net IRR since inception was 11.6% at 30 September 2026, in line with the sentence.",
+      "statusConfirmedLine": "",
+      "passages": [
+        {
+          "text": "Net IRR since inception was 11.6% at 30 September 2026.",
+          "lines": "",
+          "sourceNumber": 1
+        }
+      ],
+      "also": null,
+      "concerns": [],
+      "consistencyLines": [],
+      "mixedLines": [],
+      "proposedChange": "",
+      "attention": false,
+      "consistencyRows": [],
+      "mixedRows": [],
+      "wordingRows": [],
+      "editorialRows": [],
+      "cautionRows": []
+    }
+  ],
+  "reviewerNote": "Your draft needs substantial rework before it can go out. The numbers, the company name, and the overall characterization of the quarter all need to be corrected before this is usable. The headline figure is wrong: the move from EUR 380 million to EUR 412 million is 8.4%, not 12%, and the body of the text already gives the correct figure. The closing line then introduces a third NAV figure of EUR 421 million, which does not match the source and should be removed so a single quarter-end NAV stands. The July acquisition is named Haldor Wind in the source, so the reference to Haldor Energy should be corrected to match the earlier mention. The opening and closing sentences contradict each other, one calling the quarter strong and the other calling it difficult, and neither judgment is in the source. Both should go, and in their place the text can note what the source actually attributes the NAV rise to, namely higher valuations at the renewable energy holdings and the two acquisitions completed in the quarter. The claim that the EUR 22 million distribution was in line with plan is not in the source and should be cut or replaced with the source's point that it followed the refinancing of Ostlund Grid's debt facilities. There are 3 consistency issues in the draft. There is 1 mixed message in the draft.",
+  "sources": [
+    {
+      "name": "Pasted source 1",
+      "publication": "Restricted",
+      "fileType": "",
+      "description": ""
+    }
+  ],
+  "howToRead": {
+    "title": "How to read this review",
+    "labels": [
+      "Conflicts with the source: a figure, date or claim differs from what the source says.",
+      "Goes beyond the source: the draft adds a claim the source does not make.",
+      "Needs a look: the check could not settle the point from the source alone.",
+      "Nothing raised: the sentence sits with the source.",
+      "Craft notes or cautions: house style or wording points for the writer.",
+      "Consistency: two lines in the draft state the same fact two ways that cannot both be true.",
+      "Mixed message: two lines give opposite judgements on the same thing over the same period."
+    ],
+    "disclaimer": "Evidence flags compare this draft with the sources you provided; they do not check facts beyond those sources. Editorial flags apply your house style and ordinary writing practice. Caution flags mark wording that may overpromise or create risk; they are common-sense prompts, not legal advice for any jurisdiction. Confirm every flag before you publish."
+  },
+  "cardState": {
+    "cards": [
+      {
+        "sNumber": "S1",
+        "statement": "Calloway NAV up 12% in the third quarter",
+        "evidenceStatus": "Conflicts with the source",
+        "reason": "EUR 380 million to EUR 412 million is a rise of 8.4%, not 12%.",
+        "sourcePassages": [
+          {
+            "heading": "Source",
+            "passage": "The Fund's net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026.",
+            "sourceLabel": "Pasted source 1",
+            "sourceNumber": null,
+            "lineIds": [
+              "L5"
+            ],
+            "pieces": [],
+            "role": "primary"
+          }
+        ],
+        "proposedChange": {
+          "text": "Calloway NAV up 8.4% in the third quarter",
+          "state": "open"
+        },
+        "consistencyRows": [],
+        "mixedRows": [],
+        "wordingRows": [],
+        "editorialRows": [],
+        "cautionRows": []
+      },
+      {
+        "sNumber": "S2",
+        "statement": "It was a strong quarter for the fund.",
+        "evidenceStatus": "Goes beyond the source",
+        "reason": "The judgement that it was a strong quarter is not in the source. The source reports a rise in net asset value, two new investments, distributions of EUR 22 million, and an 11.6% net IRR since inception, but it does not characterise the quarter as strong. Nothing in the source addresses this.",
+        "sourcePassages": [],
+        "proposedChange": {
+          "text": "",
+          "state": ""
+        },
+        "consistencyRows": [],
+        "mixedRows": [
+          {
+            "pairId": "c4",
+            "text": "S10 says a difficult quarter for the fund.",
+            "screenText": "This says a strong quarter for the fund. S10 says a difficult quarter for the fund.",
+            "status": "open",
+            "statusCopy": "",
+            "tick": false
+          }
+        ],
+        "wordingRows": [],
+        "editorialRows": [],
+        "cautionRows": []
+      },
+      {
+        "sNumber": "S3",
+        "statement": "NAV rose 8.4% in the quarter, from EUR 380 million at 30 June to EUR 412 million at 30 September.",
+        "evidenceStatus": "Nothing raised",
+        "reason": "The source gives NAV of EUR 380 million at 30 June 2026 and EUR 412 million at 30 September 2026, and the 8.4% rise follows from those figures, in line with the sentence.",
+        "sourcePassages": [
+          {
+            "heading": "Source",
+            "passage": "The Fund's net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026.",
+            "sourceLabel": "Pasted source 1",
+            "sourceNumber": 1,
+            "lineIds": [],
+            "pieces": [],
+            "role": "primary"
+          }
+        ],
+        "proposedChange": {
+          "text": "",
+          "state": ""
+        },
+        "consistencyRows": [
+          {
+            "pairId": "c1",
+            "text": "S1 says NAV up 12% in the third quarter.",
+            "screenText": "This says NAV rose 8.4% in the quarter. S1 says NAV up 12% in the third quarter.",
+            "status": "open",
+            "statusCopy": "",
+            "tick": false
+          },
+          {
+            "pairId": "c3",
+            "text": "S9 says NAV of EUR 421 million at quarter end. The source supports EUR 412 million at 30 September.",
+            "screenText": "This says EUR 412 million at 30 September. S9 says NAV of EUR 421 million at quarter end.",
+            "status": "open",
+            "statusCopy": "",
+            "tick": false
+          }
+        ],
+        "mixedRows": [],
+        "wordingRows": [],
+        "editorialRows": [],
+        "cautionRows": []
+      },
+      {
+        "sNumber": "S4",
+        "statement": "The fund completed two new investments, Haldor Wind and Brennmoor Fibre.",
+        "evidenceStatus": "Nothing raised",
+        "reason": "The source says the Fund completed two new investments in the quarter, Haldor Wind and Brennmoor Fibre, in line with the sentence.",
+        "sourcePassages": [
+          {
+            "heading": "Source",
+            "passage": "The Fund completed two new investments during the quarter. In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders. In September it acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.",
+            "sourceLabel": "Pasted source 1",
+            "sourceNumber": 1,
+            "lineIds": [],
+            "pieces": [],
+            "role": "primary"
+          }
+        ],
+        "proposedChange": {
+          "text": "",
+          "state": ""
+        },
+        "consistencyRows": [
+          {
+            "pairId": "c2",
+            "text": "S5 says Haldor Energy.",
+            "screenText": "This says Haldor Wind. S5 says Haldor Energy.",
+            "status": "open",
+            "statusCopy": "",
+            "tick": false
+          }
+        ],
+        "mixedRows": [],
+        "wordingRows": [],
+        "editorialRows": [],
+        "cautionRows": []
+      },
+      {
+        "sNumber": "S5",
+        "statement": "Haldor Energy, acquired from its founders in July, operates in Denmark.",
+        "evidenceStatus": "Conflicts with the source",
+        "reason": "The source names the acquired company Haldor Wind, not Haldor Energy, though it agrees the company was acquired from its founders in July and operates in Denmark.",
+        "sourcePassages": [
+          {
+            "heading": "Source",
+            "passage": "In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its founders.",
+            "sourceLabel": "Pasted source 1",
+            "sourceNumber": 1,
+            "lineIds": [],
+            "pieces": [],
+            "role": "primary"
+          }
+        ],
+        "proposedChange": {
+          "text": "",
+          "state": ""
+        },
+        "consistencyRows": [],
+        "mixedRows": [],
+        "wordingRows": [],
+        "editorialRows": [],
+        "cautionRows": []
+      },
+      {
+        "sNumber": "S6",
+        "statement": "Distributions to investors totalled EUR 22 million.",
+        "evidenceStatus": "Nothing raised",
+        "reason": "The source states distributions to investors totalled EUR 22 million in the quarter, in line with the sentence.",
+        "sourcePassages": [
+          {
+            "heading": "Source",
+            "passage": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid's debt facilities.",
+            "sourceLabel": "Pasted source 1",
+            "sourceNumber": 1,
+            "lineIds": [],
+            "pieces": [],
+            "role": "primary"
+          }
+        ],
+        "proposedChange": {
+          "text": "",
+          "state": ""
+        },
+        "consistencyRows": [],
+        "mixedRows": [],
+        "wordingRows": [],
+        "editorialRows": [],
+        "cautionRows": []
+      },
+      {
+        "sNumber": "S7",
+        "statement": "The EUR 22 million distributed in the quarter was in line with plan.",
+        "evidenceStatus": "Goes beyond the source",
+        "reason": "The source states distributions totalled EUR 22 million in the quarter following the refinancing of Ostlund Grid's debt facilities, but says nothing about whether this was in line with plan.",
+        "sourcePassages": [
+          {
+            "heading": "Source",
+            "passage": "Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of Ostlund Grid's debt facilities.",
+            "sourceLabel": "Pasted source 1",
+            "sourceNumber": 1,
+            "lineIds": [],
+            "pieces": [],
+            "role": "primary"
+          }
+        ],
+        "proposedChange": {
+          "text": "",
+          "state": ""
+        },
+        "consistencyRows": [],
+        "mixedRows": [],
+        "wordingRows": [],
+        "editorialRows": [],
+        "cautionRows": []
+      },
+      {
+        "sNumber": "S8",
+        "statement": "Net IRR stood at 11.6% at 30 September 2026.",
+        "evidenceStatus": "Nothing raised",
+        "reason": "The source states net IRR since inception was 11.6% at 30 September 2026, in line with the sentence.",
+        "sourcePassages": [
+          {
+            "heading": "Source",
+            "passage": "Net IRR since inception was 11.6% at 30 September 2026.",
+            "sourceLabel": "Pasted source 1",
+            "sourceNumber": 1,
+            "lineIds": [],
+            "pieces": [],
+            "role": "primary"
+          }
+        ],
+        "proposedChange": {
+          "text": "",
+          "state": ""
+        },
+        "consistencyRows": [],
+        "mixedRows": [],
+        "wordingRows": [],
+        "editorialRows": [],
+        "cautionRows": []
+      },
+      {
+        "sNumber": "S9",
+        "statement": "With NAV of EUR 421 million at quarter end, the fund is on track.",
+        "evidenceStatus": "Conflicts with the source",
+        "reason": "The source gives net asset value of EUR 412 million at 30 September 2026, not the EUR 421 million the sentence states for quarter end.",
+        "sourcePassages": [
+          {
+            "heading": "Source",
+            "passage": "The Fund's net asset value was EUR 412 million at 30 September 2026, compared with EUR 380 million at 30 June 2026.",
+            "sourceLabel": "Pasted source 1",
+            "sourceNumber": 1,
+            "lineIds": [],
+            "pieces": [],
+            "role": "primary"
+          }
+        ],
+        "proposedChange": {
+          "text": "With NAV of EUR 412 million at quarter end, the fund is on track.",
+          "state": "open"
+        },
+        "consistencyRows": [],
+        "mixedRows": [],
+        "wordingRows": [],
+        "editorialRows": [],
+        "cautionRows": []
+      },
+      {
+        "sNumber": "S10",
+        "statement": "It was a difficult quarter for the fund.",
+        "evidenceStatus": "Goes beyond the source",
+        "reason": "The sentence calls the quarter difficult for the fund. The source describes NAV rising, two new investments completed, EUR 22 million distributed, and a positive outlook, none of which supports a difficult quarter. Nothing in the source addresses this.",
+        "sourcePassages": [],
+        "proposedChange": {
+          "text": "",
+          "state": ""
+        },
+        "consistencyRows": [],
+        "mixedRows": [
+          {
+            "pairId": "c4",
+            "text": "S2 says a strong quarter for the fund.",
+            "screenText": "This says a difficult quarter for the fund. S2 says a strong quarter for the fund.",
+            "status": "open",
+            "statusCopy": "",
+            "tick": false
+          }
+        ],
+        "wordingRows": [],
+        "editorialRows": [],
+        "cautionRows": []
+      }
+    ],
+    "summary": {
+      "matchCountLine": "14 of 21 figures, dates and names match the source.",
+      "conflictCount": 3,
+      "beyondCount": 3,
+      "consistency": {
+        "openCount": 3,
+        "totalCount": 3,
+        "label": "3 inconsistencies",
+        "open": [
+          {
+            "id": "c1",
+            "kind": "fact",
+            "leftId": "L1",
+            "rightId": "L3",
+            "leftName": "S1",
+            "rightName": "S3",
+            "leftQuote": "NAV up 12% in the third quarter",
+            "rightQuote": "NAV rose 8.4% in the quarter",
+            "leftText": "Calloway NAV up 12% in the third quarter",
+            "rightText": "NAV rose 8.4% in the quarter, from EUR 380 million at 30 June to EUR 412 million at 30 September.",
+            "status": "open",
+            "statusCopy": "",
+            "tick": false,
+            "open": true,
+            "text": "S1 says \"NAV up 12% in the third quarter\". S3 says \"NAV rose 8.4% in the quarter\"."
+          },
+          {
+            "id": "c2",
+            "kind": "fact",
+            "leftId": "L5",
+            "rightId": "L4",
+            "leftName": "S5",
+            "rightName": "S4",
+            "leftQuote": "Haldor Energy",
+            "rightQuote": "Haldor Wind",
+            "leftText": "Haldor Energy, acquired from its founders in July, operates in Denmark.",
+            "rightText": "The fund completed two new investments, Haldor Wind and Brennmoor Fibre.",
+            "status": "open",
+            "statusCopy": "",
+            "tick": false,
+            "open": true,
+            "text": "S5 says \"Haldor Energy\". S4 says \"Haldor Wind\"."
+          },
+          {
+            "id": "c3",
+            "kind": "fact",
+            "leftId": "L9",
+            "rightId": "L3",
+            "leftName": "S9",
+            "rightName": "S3",
+            "leftQuote": "NAV of EUR 421 million at quarter end",
+            "rightQuote": "EUR 412 million at 30 September",
+            "leftText": "With NAV of EUR 421 million at quarter end, the fund is on track.",
+            "rightText": "NAV rose 8.4% in the quarter, from EUR 380 million at 30 June to EUR 412 million at 30 September.",
+            "status": "open",
+            "statusCopy": "",
+            "tick": false,
+            "open": true,
+            "text": "S9 says \"NAV of EUR 421 million at quarter end\". S3 says \"EUR 412 million at 30 September\"."
+          }
+        ],
+        "resolved": [],
+        "all": [
+          {
+            "id": "c1",
+            "kind": "fact",
+            "leftId": "L1",
+            "rightId": "L3",
+            "leftName": "S1",
+            "rightName": "S3",
+            "leftQuote": "NAV up 12% in the third quarter",
+            "rightQuote": "NAV rose 8.4% in the quarter",
+            "leftText": "Calloway NAV up 12% in the third quarter",
+            "rightText": "NAV rose 8.4% in the quarter, from EUR 380 million at 30 June to EUR 412 million at 30 September.",
+            "status": "open",
+            "statusCopy": "",
+            "tick": false,
+            "open": true,
+            "text": "S1 says \"NAV up 12% in the third quarter\". S3 says \"NAV rose 8.4% in the quarter\"."
+          },
+          {
+            "id": "c2",
+            "kind": "fact",
+            "leftId": "L5",
+            "rightId": "L4",
+            "leftName": "S5",
+            "rightName": "S4",
+            "leftQuote": "Haldor Energy",
+            "rightQuote": "Haldor Wind",
+            "leftText": "Haldor Energy, acquired from its founders in July, operates in Denmark.",
+            "rightText": "The fund completed two new investments, Haldor Wind and Brennmoor Fibre.",
+            "status": "open",
+            "statusCopy": "",
+            "tick": false,
+            "open": true,
+            "text": "S5 says \"Haldor Energy\". S4 says \"Haldor Wind\"."
+          },
+          {
+            "id": "c3",
+            "kind": "fact",
+            "leftId": "L9",
+            "rightId": "L3",
+            "leftName": "S9",
+            "rightName": "S3",
+            "leftQuote": "NAV of EUR 421 million at quarter end",
+            "rightQuote": "EUR 412 million at 30 September",
+            "leftText": "With NAV of EUR 421 million at quarter end, the fund is on track.",
+            "rightText": "NAV rose 8.4% in the quarter, from EUR 380 million at 30 June to EUR 412 million at 30 September.",
+            "status": "open",
+            "statusCopy": "",
+            "tick": false,
+            "open": true,
+            "text": "S9 says \"NAV of EUR 421 million at quarter end\". S3 says \"EUR 412 million at 30 September\"."
+          }
+        ]
+      },
+      "mixed": {
+        "openCount": 1,
+        "totalCount": 1,
+        "label": "1 mixed message",
+        "open": [
+          {
+            "id": "c4",
+            "kind": "judgement",
+            "leftId": "L2",
+            "rightId": "L10",
+            "leftName": "S2",
+            "rightName": "S10",
+            "leftQuote": "a strong quarter for the fund",
+            "rightQuote": "a difficult quarter for the fund",
+            "leftText": "It was a strong quarter for the fund.",
+            "rightText": "It was a difficult quarter for the fund.",
+            "status": "open",
+            "statusCopy": "",
+            "tick": false,
+            "open": true,
+            "text": "S2 says \"a strong quarter for the fund\". S10 says \"a difficult quarter for the fund\"."
+          }
+        ],
+        "resolved": [],
+        "all": [
+          {
+            "id": "c4",
+            "kind": "judgement",
+            "leftId": "L2",
+            "rightId": "L10",
+            "leftName": "S2",
+            "rightName": "S10",
+            "leftQuote": "a strong quarter for the fund",
+            "rightQuote": "a difficult quarter for the fund",
+            "leftText": "It was a strong quarter for the fund.",
+            "rightText": "It was a difficult quarter for the fund.",
+            "status": "open",
+            "statusCopy": "",
+            "tick": false,
+            "open": true,
+            "text": "S2 says \"a strong quarter for the fund\". S10 says \"a difficult quarter for the fund\"."
+          }
+        ]
+      },
+      "wordingNotes": {
+        "openCount": 0,
+        "notes": [],
+        "open": [],
+        "label": ""
+      },
+      "editorialNotes": {
+        "openCount": 0,
+        "notes": [],
+        "open": [],
+        "label": ""
+      },
+      "cautionNotes": {
+        "openCount": 0,
+        "notes": [],
+        "open": [],
+        "label": ""
+      },
+      "noteCount": 0,
+      "reviewerNote": "Your draft needs substantial rework before it can go out. The numbers, the company name, and the overall characterization of the quarter all need to be corrected before this is usable. The headline figure is wrong: the move from EUR 380 million to EUR 412 million is 8.4%, not 12%, and the body of the text already gives the correct figure. The closing line then introduces a third NAV figure of EUR 421 million, which does not match the source and should be removed so a single quarter-end NAV stands. The July acquisition is named Haldor Wind in the source, so the reference to Haldor Energy should be corrected to match the earlier mention. The opening and closing sentences contradict each other, one calling the quarter strong and the other calling it difficult, and neither judgment is in the source. Both should go, and in their place the text can note what the source actually attributes the NAV rise to, namely higher valuations at the renewable energy holdings and the two acquisitions completed in the quarter. The claim that the EUR 22 million distribution was in line with plan is not in the source and should be cut or replaced with the source's point that it followed the refinancing of Ostlund Grid's debt facilities. There are 3 consistency issues in the draft. There is 1 mixed message in the draft."
+    }
+  },
+  "disclaimer": "Evidence flags compare this draft with the sources you provided; they do not check facts beyond those sources. Editorial flags apply your house style and ordinary writing practice. Caution flags mark wording that may overpromise or create risk; they are common-sense prompts, not legal advice for any jurisdiction. Confirm every flag before you publish.",
+  "header": "Reporting commentary: review · v1 · R-8FEA",
+  "properties": {
+    "title": "Reporting commentary: review v1",
+    "subject": "Reporting commentary review R-8FEA",
+    "author": "Snapshot",
+    "keywords": "Brightline Content Engine, R-8FEA, v1",
+    "creator": "Brightline Content Engine snapshot"
+  }
+}

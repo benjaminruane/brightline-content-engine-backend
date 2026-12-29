@@ -120,7 +120,7 @@ test("house style appears once; how-to-read lines; verdict in header; draft para
   assert.equal(lines.includes("Assessment: Needs significant work"), true);
   assert.equal(lines.indexOf("Assessment: Needs significant work") < lines.indexOf("Draft"), true);
   assert.equal(lines.includes("Harbourline memo"), true);
-  assert.equal(lines.includes("Board pack for Q2."), true);
+  assert.equal(lines.includes("Description: Board pack for Q2."), true);
   assert.equal(lines.includes("Untitled source"), false);
   assert.equal(lines.filter((line) => line === "House style: 2 notes").length, 1);
   for (const label of HOW_TO_READ_LABELS) {
@@ -133,8 +133,9 @@ test("house style appears once; how-to-read lines; verdict in header; draft para
   const blocks = exportBlocks(document, { draft: true, cards: true });
   const draft = blocks.find((block) => block.kind === "draft");
   assert.match(draft.sentences[0].text, /\n\n/);
-  const passage = blocks.find((block) => block.kind === "passage");
-  assert.equal(String(passage.inline || passage.text).includes("(line"), false);
+  const card = blocks.find((block) => block.kind === "card");
+  const passage = card?.passages?.[0];
+  assert.ok(passage);
   assert.equal(String(passage.text).includes("(line"), false);
 });
 

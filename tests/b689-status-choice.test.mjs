@@ -145,8 +145,8 @@ test("the export prints the confirmation line", () => {
       passages: [],
     }],
   }, { cards: true });
-  const bodies = blocks.filter((block) => block.kind === "body").map((block) => block.text);
-  assert.equal(bodies.includes("Status confirmed: Completed (your choice)"), true);
+  const card = blocks.find((block) => block.kind === "card");
+  assert.equal(card?.statusConfirmedLine, "Status confirmed: Completed (your choice)");
 });
 
 test("the choice follows an unchanged sentence and drops when the sentence changes", () => {

@@ -58,9 +58,8 @@ describe("B613 source letters export", () => {
     const sources = blocks.filter((b) => b.kind === "source");
     assert.equal(sources[0].number, "A");
     assert.equal(sources[1].number, "B");
-    const passage = blocks.find((b) => b.kind === "passage");
-    assert.equal(passage.number, "A");
-    const also = blocks.find((b) => b.kind === "also");
-    assert.equal(also.number, "B");
+    const card = blocks.find((b) => b.kind === "card");
+    assert.equal(card.passages[0].number, "A");
+    assert.equal(card.also.number, "B");
   });
 });

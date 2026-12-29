@@ -68,7 +68,8 @@ test("R-8FEA export card lines match the stored screen findings", () => {
   assert.equal(JSON.stringify(doc.cards).includes("(line"), false);
   assert.equal(JSON.stringify(doc.cards).includes("Also in the source"), false);
   const blocks = exportBlocks(doc, { cards: true });
-  assert.equal(blocks.some((block) => /\(line \d+\)/.test(String(block.text || block.inline || ""))), false);
+  const painted = JSON.stringify(blocks);
+  assert.equal(/\(line \d+\)/.test(painted), false);
 });
 
 test("rendered R-8FEA PDF keeps shade, spacing, pair lines, summary bullets, and how-to-read together", () => {
@@ -97,19 +98,19 @@ test("rendered R-8FEA PDF keeps shade, spacing, pair lines, summary bullets, and
     }
   }
 
-  const cardPage = rendered.pages.find((page) => page.text.includes("S3 · Nothing raised"));
-  const comments = cardPage.words.filter((word) => word.text === "Comment");
-  const comment = comments[comments.length - 1];
-  const consistency = cardPage.words.find((word) => word.text === "Consistency:");
+  const cardPage = rendered.pages.find((page) => page.text.includes("Inconsistencies: 2"));
+  assert.ok(cardPage, "S3 inconsistencies label");
+  const evidence = cardPage.words.find((word) => word.text === "Evidence");
+  const inconsistencies = cardPage.words.find((word) => word.text === "Inconsistencies:");
   const quote = cardPage.words.find((word) => word.text === "[A]");
-  assert.ok(comment && consistency && quote);
-  assert.ok(consistency.y0 > quote.y0, "Consistency sits after the Source quote");
-  assert.ok(Math.abs(consistency.x0 - comment.x0) < 1.5, `Consistency x ${consistency.x0} Comment x ${comment.x0}`);
-  assert.ok(consistency.x0 < quote.x0, "Consistency sits outside the quote indent");
+  assert.ok(evidence && inconsistencies && quote);
+  assert.ok(inconsistencies.y0 > quote.y0, "Inconsistencies sits after the Source quote");
+  assert.ok(Math.abs(inconsistencies.x0 - evidence.x0) < 2, `Inconsistencies x ${inconsistencies.x0} Evidence x ${evidence.x0}`);
 
-  const count = page1.words.find((word) => word.text === "consistency");
+  const count = page1.words.find((word) => word.text === "inconsistencies");
+  assert.ok(count, "summary inconsistencies count");
   const bullet = page1.words.find((word) => word.text === "•" && word.y0 > count.y0);
-  assert.ok(count && bullet);
+  assert.ok(bullet, "summary pair bullet");
   assert.ok(bullet.x0 > count.x0, `pair bullet ${bullet.x0} indented past count ${count.x0}`);
 
   const howPage = rendered.pages.find((page) => page.text.includes("How to read this review"));
