@@ -19,11 +19,11 @@ test("Needs work: no reason under the pill or in the summary rows", () => {
   assert.doesNotMatch(lines, /2 points to confirm/);
   assert.doesNotMatch(lines, /"kind":"titleLine","text":"Needs work"/);
   const summary = blocks.find((block) => block.kind === "summary");
-  assert.deepEqual(summary.rows.slice(0, 3), [
-    "Needs work",
+  assert.deepEqual(summary.rows.slice(0, 2), [
     "35 of 36 figures, dates and names match the source",
     "2 sentences need a look",
   ]);
+  assert.equal(summary.rows.includes("Needs work"), false);
   const metaAt = blocks.findIndex((block) => block.kind === "titleLine");
   const pillAt = blocks.findIndex((block) => block.kind === "assessmentPill");
   assert.ok(metaAt > 0 && pillAt > metaAt);
@@ -44,8 +44,8 @@ test("Needs significant work: no readiness reason under the pill or in the summa
   assert.equal(blocks[metaAt].text, "reporting commentary · v1");
   assert.equal(blocks.some((block) => block.kind === "titleLine" && block.text === reason), false);
   const summary = blocks.find((block) => block.kind === "summary");
-  assert.deepEqual(summary.rows.slice(0, 2), [
-    "Needs significant work",
+  assert.deepEqual(summary.rows.slice(0, 1), [
     "8 of 10 figures, dates and names match the sources.",
   ]);
+  assert.equal(summary.rows.includes("Needs significant work"), false);
 });

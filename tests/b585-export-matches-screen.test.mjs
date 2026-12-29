@@ -96,10 +96,10 @@ test("pdf prints the shared sections from the shared style", async () => {
   const document = sampleDocument();
   const lines = exportLines(document, ALL);
   const pdf = pdfText(await renderPdf(document, ALL));
-  for (const heading of ["Reporting commentary review", "Review summary", "Needs work", "Draft", "Sentence review", "S1", "Needs a look", "S2", "Nothing raised", "Reviewer's note", "Sources", "Half-year report", "How to read this review"]) {
+  for (const heading of ["Reporting commentary review", "Assessment", "Needs work", "Draft", "Sentence review", "S1", "Needs a look", "S2", "Nothing raised", "Reviewer's note", "Sources", "Half-year report", "How to read this review"]) {
     assert.equal(pdf.includes(heading), true, heading);
   }
-  const order = ["Draft", "Sources", "Review summary", "Reviewer's note", "Sentence review", "How to read this review"];
+  const order = ["Draft", "Sources", "Assessment", "Reviewer's note", "Sentence review", "How to read this review"];
   let cursor = -1;
   for (const heading of order) {
     const at = lines.indexOf(heading);

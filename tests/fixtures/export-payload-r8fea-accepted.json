@@ -9,6 +9,8 @@
     "metaLine": "Reporting commentary · Complete · v1 · 109 words · Ref R-8FEA · Reviewed 17/12/2026, 11:26 GMT+8",
     "writingFor": "",
     "reviewed": "Reviewed 17/12/2026, 11:26 GMT+8 · Ref R-8FEA",
+    "changesSinceReview": 2,
+    "changesSinceReviewLine": "2 changes since the review",
     "sourceNames": [
       "Pasted source 1"
     ],
@@ -1211,7 +1213,7 @@
       "name": "Pasted source 1",
       "publication": "Restricted",
       "fileType": "",
-      "description": ""
+      "description": "Calloway Partners quarterly report for the third quarter."
     }
   ],
   "howToRead": {
@@ -1545,6 +1547,7 @@
       }
     ],
     "summary": {
+      "changesSinceReview": 2,
       "matchCountLine": "17 of 21 figures, dates and names match the source.",
       "conflictCount": 1,
       "beyondCount": 3,

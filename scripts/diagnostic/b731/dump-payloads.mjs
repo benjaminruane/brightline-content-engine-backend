@@ -54,6 +54,10 @@ const draft = fixture.draft
   .replace("Calloway NAV up 12% in the third quarter", s1)
   .replace("With NAV of EUR 421 million at quarter end, the fund is on track.", s9);
 const accepted = buildExportDocument(packOf(result, draft));
+if (!Array.isArray(accepted.sources) || !accepted.sources[0]) {
+  throw new Error("B733: the accepted payload is missing its source");
+}
+accepted.sources[0].description = "Calloway Partners quarterly report for the third quarter.";
 writeFileSync(path.join(ROOT, "tests/fixtures/export-payload-r8fea-accepted.json"), `${JSON.stringify(accepted, null, 2)}\n`);
 
 process.stdout.write(`open cards ${open.cards.length}\n`);

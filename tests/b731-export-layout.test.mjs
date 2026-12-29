@@ -115,7 +115,7 @@ test("Description label, shared indent, how-to-read shade, and sample PDFs", asy
   const countStart = page1.words.find((word) => word.text === "3" && Math.abs(word.y0 - count.y0) < 2);
   const pairText = page1.words.find((word) => word.y0 > count.y0 && word.x0 > bullet.x0);
   assert.ok(countStart && pairText);
-  assert.ok(Math.abs(pairText.x0 - countStart.x0) < 2, "summary count text lines up with pair text");
+  assert.ok(pairText.x0 > countStart.x0, "summary pair text indents past the count line");
   assert.ok(howBullet.x0 > howTitle.x0, "how-to-read bullets indent");
   assert.equal(EXPORT_STYLE.layout.indentPt, 14);
   assert.equal(EXPORT_STYLE.card.radiusPt, 4);

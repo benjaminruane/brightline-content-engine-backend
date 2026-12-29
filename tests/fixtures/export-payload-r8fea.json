@@ -9,6 +9,8 @@
     "metaLine": "Reporting commentary · Complete · v1 · 109 words · Ref R-8FEA · Reviewed 17/12/2026, 11:26 GMT+8",
     "writingFor": "",
     "reviewed": "Reviewed 17/12/2026, 11:26 GMT+8 · Ref R-8FEA",
+    "changesSinceReview": 0,
+    "changesSinceReviewLine": "",
     "sourceNames": [
       "Pasted source 1"
     ],
@@ -1461,6 +1463,7 @@
       }
     ],
     "summary": {
+      "changesSinceReview": 0,
       "matchCountLine": "14 of 21 figures, dates and names match the source.",
       "conflictCount": 3,
       "beyondCount": 3,

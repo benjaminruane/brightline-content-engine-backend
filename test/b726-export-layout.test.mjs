@@ -114,7 +114,7 @@ test("rendered R-8FEA PDF keeps shade, spacing, pair lines, summary bullets, and
   const countStart = page1.words.find((word) => word.text === "3" && Math.abs(word.y0 - count.y0) < 2);
   const pairText = page1.words.find((word) => word.y0 > count.y0 && word.x0 > bullet.x0);
   assert.ok(countStart && pairText);
-  assert.ok(Math.abs(pairText.x0 - countStart.x0) < 2, `count text ${countStart.x0} lines up with pair text ${pairText.x0}`);
+  assert.ok(pairText.x0 > countStart.x0, `pair text ${pairText.x0} indents past count ${countStart.x0}`);
 
   const howPage = rendered.pages.find((page) => page.text.includes("How to read this review"));
   assert.ok(howPage);

@@ -119,7 +119,7 @@ test("house style appears once; how-to-read lines; verdict in header; draft para
   // Needs significant work when verdictReason is set.
   assert.equal(lines.includes("Assessment: Needs significant work"), true);
   assert.equal(lines.indexOf("Assessment: Needs significant work") < lines.indexOf("Draft"), true);
-  assert.equal(lines.includes("Harbourline memo"), true);
+  assert.equal(lines.some((line) => line.includes("Harbourline memo")), true);
   assert.equal(lines.includes("Description: Board pack for Q2."), true);
   assert.equal(lines.includes("Untitled source"), false);
   assert.equal(lines.filter((line) => line === "House style: 2 notes").length, 1);

@@ -95,5 +95,6 @@ test("the export shows the reason under the pill and in the summary box for Need
   assert.equal(blocks.some((block) => block.kind === "titleLine" && block.text === "The sources disagree on 1 sentence."), false);
   const summary = blocks.find((block) => block.kind === "summary");
   assert.equal(summary.rows.includes("The sources disagree on 1 sentence."), false);
-  assert.deepEqual(summary.rows.slice(0, 2), ["Needs significant work", "9 of 10"]);
+  assert.deepEqual(summary.rows.slice(0, 1), ["9 of 10"]);
+  assert.equal(summary.rows.includes("Needs significant work"), false);
 });

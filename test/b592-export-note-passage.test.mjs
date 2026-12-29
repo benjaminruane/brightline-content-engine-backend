@@ -144,7 +144,7 @@ test("export block order, card order, headings, line refs, cut ellipsis, house s
     note: true,
     cards: true,
   });
-  const order = ["Draft", "Sources", "Review summary", "Reviewer's note", "Sentence review", HOW_TO_READ_TITLE];
+  const order = ["Draft", "Sources", "Assessment", "Reviewer's note", "Sentence review", HOW_TO_READ_TITLE];
   let cursor = -1;
   for (const heading of order) {
     const at = lines.indexOf(heading);
@@ -159,7 +159,7 @@ test("export block order, card order, headings, line refs, cut ellipsis, house s
   assert.ok(lines.some((line) => /3\.1% \(31 …/.test(line)));
   assert.ok(lines.some((line) => /5\.5% \(31 …/.test(line)));
   assert.equal(lines.includes("House style: 1 note"), true);
-  assert.equal(lines.includes("PPET-half-year.pdf"), true);
+  assert.equal(lines.some((line) => line.includes("PPET-half-year.pdf")), true);
   assert.equal(lines.includes("Untitled source"), false);
   assert.equal(lines.some((line) => /\bcompliance\b/i.test(line)), false);
   assert.equal(lines.indexOf("S1") < lines.indexOf("S2"), true);
