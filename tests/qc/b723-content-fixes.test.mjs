@@ -160,8 +160,9 @@ describe("B723 reviewer's note fallback", () => {
     assert.match(shown.writerFeedback, /Consistency: S4 and S5 \('Haldor Wind' and 'Haldor Energy'\)/);
     assert.match(shown.writerFeedback, /Consistency: S3 and S9 \('EUR 412 million' and 'EUR 421 million'\)/);
     assert.match(shown.writerFeedback, /Mixed message: S2 and S10 \('a strong quarter' and 'a difficult quarter'\)/);
-    assert.match(shown.writerFeedback, /There are 3 consistency issues in the draft/);
-    assert.match(shown.writerFeedback, /There is 1 mixed message in the draft/);
+    assert.equal(/consistency issue/.test(shown.writerFeedback), false);
+    assert.equal(/There are 3 inconsistencies in the draft/.test(shown.writerFeedback), false);
+    assert.equal(/There is 1 mixed message in the draft/.test(shown.writerFeedback), false);
     assert.equal(/the source supports/i.test(shown.writerFeedback), false);
     assert.equal(/the source supports/i.test(consistencyFindingsText(pairs)), false);
     assert.equal(consistencyFallbackNote([]), "");

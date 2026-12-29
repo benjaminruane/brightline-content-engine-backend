@@ -170,13 +170,19 @@ describe("B713 consistency", () => {
     assert.equal(/\bdeal\b/i.test(CONSISTENCY_INSTRUCTION), false);
     assert.match(READING_NOTE_PROMPT, /The first words of the note are the claim the source does not support/);
     assert.match(WRITER_FEEDBACK_PROMPT, /When the findings include a consistency issue, mention it in one sentence/);
-    assert.match(withConsistencySentence("The text needs a pass.", 2), /There are 2 consistency issues in the draft/);
+    assert.match(withConsistencySentence("The text needs a pass.", 2), /There are 2 inconsistencies in the draft/);
     const shown = applyConsistencyToNote({
       writerFeedback: null,
       writerFeedbackStatus: "withheld",
     }, [{ id: "c1" }, { id: "c2" }]);
     assert.equal(shown.writerFeedbackStatus, "shown");
-    assert.equal(shown.writerFeedback, "There are 2 consistency issues in the draft.");
+    assert.equal(shown.writerFeedback, "");
+    assert.equal(/consistency issue/.test(shown.writerFeedback || ""), false);
+    const kept = applyConsistencyToNote({
+      writerFeedback: "The text needs a pass.",
+      writerFeedbackStatus: "shown",
+    }, [{ id: "c1" }, { id: "c2" }]);
+    assert.equal(kept.writerFeedback, "The text needs a pass.");
     const source = readFileSync(new URL("../../lib/qc/consistency.mjs", import.meta.url), "utf8");
     assert.equal(source.includes("getLlmCache"), false);
     assert.equal(source.includes("buildCacheKey"), false);

@@ -43,8 +43,8 @@ quarter strong and the other calling it difficult, and neither judgment is in th
 and in their place the text can note what the source actually attributes the NAV rise to, namely higher
 valuations at the renewable energy holdings and the two acquisitions completed in the quarter. The
 claim that the EUR 22 million distribution was in line with plan is not in the source and should be cut or
-replaced with the source's point that it followed the refinancing of Ostlund Grid's debt facilities. There
-are 3 consistency issues in the draft. There is 1 mixed message in the draft.
+replaced with the source's point that it followed the refinancing of Ostlund Grid's debt facilities. There is
+1 inconsistency in the draft. There is 1 mixed message in the draft.
 Sentence review
 S1
 Calloway NAV up 8.4% in the third quarter
@@ -55,6 +55,7 @@ Source
 EUR 380 million at 30 June 2026.
 Inconsistencies: Resolved
 Clash with S3 resolved by the accepted change.
+Clean: Editorial, Caution and Framing.
 S2
 It was a strong quarter for the fund.
 Evidence  Goes beyond the source
@@ -64,6 +65,7 @@ inception, but it does not characterise the quarter as strong. Nothing in the so
 this.
 Mixed message: 1
 • This says a strong quarter for the fund. S10 says a difficult quarter for the fund.
+Clean: Editorial, Caution and Framing.
 Reporting commentary: review · v1 · R-8FEA
 Page 2 of 5
 
@@ -79,6 +81,7 @@ EUR 380 million at 30 June 2026.
 Inconsistencies: Resolved
 Clash with S1 resolved by the accepted change.
 Clash with S9 resolved by the accepted change.
+Clean: Editorial, Caution and Framing.
 S4
 The fund completed two new investments, Haldor Wind and Brennmoor Fibre.
 Evidence  Nothing raised
@@ -90,6 +93,7 @@ Wind, an onshore wind operator with sites in Denmark, from its founders. In Sept
 acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.
 Inconsistencies: 1
 • This says Haldor Wind. S5 says Haldor Energy.
+Clean: Editorial, Caution and Framing.
 S5
 Haldor Energy, acquired from its founders in July, operates in Denmark.
 Evidence  Conflicts with the source
@@ -98,6 +102,7 @@ company was acquired from its founders in July and operates in Denmark.
 Source
 [A] In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its
 founders.
+Clean: Editorial, Caution and Framing.
 Reporting commentary: review · v1 · R-8FEA
 Page 3 of 5
 
@@ -109,6 +114,7 @@ sentence.
 Source
 [A] Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of
 Ostlund Grid's debt facilities.
+Clean: Editorial, Caution and Framing.
 S7
 The EUR 22 million distributed in the quarter was in line with plan.
 Evidence  Goes beyond the source
@@ -117,6 +123,7 @@ Ostlund Grid's debt facilities, but says nothing about whether this was in line 
 Source
 [A] Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of
 Ostlund Grid's debt facilities.
+Clean: Editorial, Caution and Framing.
 S8
 Net IRR stood at 11.6% at 30 September 2026.
 Evidence  Nothing raised
@@ -124,6 +131,10 @@ The source states net IRR since inception was 11.6% at 30 September 2026, in lin
 sentence.
 Source
 [A] Net IRR since inception was 11.6% at 30 September 2026.
+Clean: Editorial, Caution and Framing.
+Reporting commentary: review · v1 · R-8FEA
+Page 4 of 5
+
 S9
 With NAV of EUR 412 million at quarter end, the fund is on track.
 Evidence  Nothing raised
@@ -133,9 +144,7 @@ Source
 EUR 380 million at 30 June 2026.
 Inconsistencies: Resolved
 Clash with S3 resolved by the accepted change.
-Reporting commentary: review · v1 · R-8FEA
-Page 4 of 5
-
+Clean: Editorial, Caution and Framing.
 S10
 It was a difficult quarter for the fund.
 Evidence  Goes beyond the source
@@ -144,6 +153,7 @@ investments completed, EUR 22 million distributed, and a positive outlook, none 
 supports a difficult quarter. Nothing in the source addresses this.
 Mixed message: 1
 • This says a difficult quarter for the fund. S2 says a strong quarter for the fund.
+Clean: Editorial, Caution and Framing.
 How to read this review
 • Conflicts with the source: a figure, date or claim differs from what the source says.
 • Goes beyond the source: the draft adds a claim the source does not make.

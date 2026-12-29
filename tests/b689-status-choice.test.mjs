@@ -43,7 +43,7 @@ function row(extra) {
 }
 
 test("pipeline stamp is unchanged", () => {
-  assert.equal(reviewContentStamp(), "5cd4867e8527ce85");
+  assert.equal(reviewContentStamp(), "a6a4ec90f65206f5");
 });
 
 test("a matching choice clears a status-only card to green", () => {
