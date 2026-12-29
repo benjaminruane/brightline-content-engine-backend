@@ -138,7 +138,7 @@
       "concerns": [],
       "consistencyLines": [],
       "mixedLines": [
-        "S10 says a difficult quarter for the fund."
+        "S10 says \"a difficult quarter for the fund\"."
       ],
       "proposedChange": "",
       "attention": true,
@@ -146,8 +146,8 @@
       "mixedRows": [
         {
           "pairId": "c4",
-          "text": "S10 says a difficult quarter for the fund.",
-          "screenText": "This says a strong quarter for the fund. S10 says a difficult quarter for the fund.",
+          "text": "S10 says \"a difficult quarter for the fund\".",
+          "screenText": "This says \"a strong quarter for the fund\". S10 says \"a difficult quarter for the fund\".",
           "status": "open",
           "statusCopy": "",
           "tick": false
@@ -230,7 +230,7 @@
       "also": null,
       "concerns": [],
       "consistencyLines": [
-        "S5 says Haldor Energy."
+        "S5 says \"Haldor Energy\"."
       ],
       "mixedLines": [],
       "proposedChange": "",
@@ -238,8 +238,8 @@
       "consistencyRows": [
         {
           "pairId": "c2",
-          "text": "S5 says Haldor Energy.",
-          "screenText": "This says Haldor Wind. S5 says Haldor Energy.",
+          "text": "S5 says \"Haldor Energy\".",
+          "screenText": "This says \"Haldor Wind\". S5 says \"Haldor Energy\".",
           "status": "open",
           "statusCopy": "",
           "tick": false
@@ -433,7 +433,7 @@
       "concerns": [],
       "consistencyLines": [],
       "mixedLines": [
-        "S2 says a strong quarter for the fund."
+        "S2 says \"a strong quarter for the fund\"."
       ],
       "proposedChange": "",
       "attention": true,
@@ -441,8 +441,8 @@
       "mixedRows": [
         {
           "pairId": "c4",
-          "text": "S2 says a strong quarter for the fund.",
-          "screenText": "This says a difficult quarter for the fund. S2 says a strong quarter for the fund.",
+          "text": "S2 says \"a strong quarter for the fund\".",
+          "screenText": "This says \"a difficult quarter for the fund\". S2 says \"a strong quarter for the fund\".",
           "status": "open",
           "statusCopy": "",
           "tick": false
@@ -513,7 +513,7 @@
       "concerns": [],
       "consistencyLines": [],
       "mixedLines": [
-        "S10 says a difficult quarter for the fund."
+        "S10 says \"a difficult quarter for the fund\"."
       ],
       "proposedChange": "",
       "attention": true,
@@ -521,8 +521,8 @@
       "mixedRows": [
         {
           "pairId": "c4",
-          "text": "S10 says a difficult quarter for the fund.",
-          "screenText": "This says a strong quarter for the fund. S10 says a difficult quarter for the fund.",
+          "text": "S10 says \"a difficult quarter for the fund\".",
+          "screenText": "This says \"a strong quarter for the fund\". S10 says \"a difficult quarter for the fund\".",
           "status": "open",
           "statusCopy": "",
           "tick": false
@@ -605,7 +605,7 @@
       "also": null,
       "concerns": [],
       "consistencyLines": [
-        "S5 says Haldor Energy."
+        "S5 says \"Haldor Energy\"."
       ],
       "mixedLines": [],
       "proposedChange": "",
@@ -613,8 +613,8 @@
       "consistencyRows": [
         {
           "pairId": "c2",
-          "text": "S5 says Haldor Energy.",
-          "screenText": "This says Haldor Wind. S5 says Haldor Energy.",
+          "text": "S5 says \"Haldor Energy\".",
+          "screenText": "This says \"Haldor Wind\". S5 says \"Haldor Energy\".",
           "status": "open",
           "statusCopy": "",
           "tick": false
@@ -808,7 +808,7 @@
       "concerns": [],
       "consistencyLines": [],
       "mixedLines": [
-        "S2 says a strong quarter for the fund."
+        "S2 says \"a strong quarter for the fund\"."
       ],
       "proposedChange": "",
       "attention": true,
@@ -816,8 +816,8 @@
       "mixedRows": [
         {
           "pairId": "c4",
-          "text": "S2 says a strong quarter for the fund.",
-          "screenText": "This says a difficult quarter for the fund. S2 says a strong quarter for the fund.",
+          "text": "S2 says \"a strong quarter for the fund\".",
+          "screenText": "This says \"a difficult quarter for the fund\". S2 says \"a strong quarter for the fund\".",
           "status": "open",
           "statusCopy": "",
           "tick": false
@@ -878,7 +878,7 @@
       "concerns": [],
       "consistencyLines": [],
       "mixedLines": [
-        "S10 says a difficult quarter for the fund."
+        "S10 says \"a difficult quarter for the fund\"."
       ],
       "proposedChange": "",
       "attention": true,
@@ -886,8 +886,8 @@
       "mixedRows": [
         {
           "pairId": "c4",
-          "text": "S10 says a difficult quarter for the fund.",
-          "screenText": "This says a strong quarter for the fund. S10 says a difficult quarter for the fund.",
+          "text": "S10 says \"a difficult quarter for the fund\".",
+          "screenText": "This says \"a strong quarter for the fund\". S10 says \"a difficult quarter for the fund\".",
           "status": "open",
           "statusCopy": "",
           "tick": false
@@ -945,7 +945,7 @@
       "concerns": [],
       "consistencyLines": [],
       "mixedLines": [
-        "S2 says a strong quarter for the fund."
+        "S2 says \"a strong quarter for the fund\"."
       ],
       "proposedChange": "",
       "attention": true,
@@ -953,8 +953,8 @@
       "mixedRows": [
         {
           "pairId": "c4",
-          "text": "S2 says a strong quarter for the fund.",
-          "screenText": "This says a difficult quarter for the fund. S2 says a strong quarter for the fund.",
+          "text": "S2 says \"a strong quarter for the fund\".",
+          "screenText": "This says \"a difficult quarter for the fund\". S2 says \"a strong quarter for the fund\".",
           "status": "open",
           "statusCopy": "",
           "tick": false
@@ -1081,7 +1081,7 @@
       "also": null,
       "concerns": [],
       "consistencyLines": [
-        "S5 says Haldor Energy."
+        "S5 says \"Haldor Energy\"."
       ],
       "mixedLines": [],
       "proposedChange": "",
@@ -1089,8 +1089,8 @@
       "consistencyRows": [
         {
           "pairId": "c2",
-          "text": "S5 says Haldor Energy.",
-          "screenText": "This says Haldor Wind. S5 says Haldor Energy.",
+          "text": "S5 says \"Haldor Energy\".",
+          "screenText": "This says \"Haldor Wind\". S5 says \"Haldor Energy\".",
           "status": "open",
           "statusCopy": "",
           "tick": false
@@ -1283,8 +1283,8 @@
         "mixedRows": [
           {
             "pairId": "c4",
-            "text": "S10 says a difficult quarter for the fund.",
-            "screenText": "This says a strong quarter for the fund. S10 says a difficult quarter for the fund.",
+            "text": "S10 says \"a difficult quarter for the fund\".",
+            "screenText": "This says \"a strong quarter for the fund\". S10 says \"a difficult quarter for the fund\".",
             "status": "open",
             "statusCopy": "",
             "tick": false
@@ -1362,8 +1362,8 @@
         "consistencyRows": [
           {
             "pairId": "c2",
-            "text": "S5 says Haldor Energy.",
-            "screenText": "This says Haldor Wind. S5 says Haldor Energy.",
+            "text": "S5 says \"Haldor Energy\".",
+            "screenText": "This says \"Haldor Wind\". S5 says \"Haldor Energy\".",
             "status": "open",
             "statusCopy": "",
             "tick": false
@@ -1533,8 +1533,8 @@
         "mixedRows": [
           {
             "pairId": "c4",
-            "text": "S2 says a strong quarter for the fund.",
-            "screenText": "This says a difficult quarter for the fund. S2 says a strong quarter for the fund.",
+            "text": "S2 says \"a strong quarter for the fund\".",
+            "screenText": "This says \"a difficult quarter for the fund\". S2 says \"a strong quarter for the fund\".",
             "status": "open",
             "statusCopy": "",
             "tick": false

@@ -97,7 +97,7 @@ test("Description label, shared indent, how-to-read shade, and sample PDFs", asy
   const accepted = inspectPdf(acceptedFile);
   const openText = open.pages.map((page) => page.text).join("\n");
   const acceptedText = accepted.pages.map((page) => page.text).join("\n");
-  assert.equal(openText.includes("This says NAV rose 8.4% in the quarter."), true);
+  assert.equal(openText.includes('This says "NAV rose 8.4% in the quarter".'), true);
   assert.equal(openText.includes("The source supports EUR 412 million"), false);
   assert.equal(openText.includes("Inconsistencies: 2"), true);
   assert.equal(acceptedText.includes("Clash with S3 resolved by the accepted change."), true);

@@ -32,7 +32,7 @@ Your draft needs substantial rework before it can go out. The numbers, the compa
 overall characterization of the quarter all need to be corrected before this is usable. The headline figure
 is wrong: the move from EUR 380 million to EUR 412 million is 8.4%, not 12%, and the body of the text
 already gives the correct figure. The closing line then introduces a third NAV figure of EUR 421 million,
-Page 1 of 5
+Page 1 of 6
 
 which does not match the source and should be removed so a single quarter-end NAV stands. The July
 acquisition is named Haldor Wind in the source, so the reference to Haldor Energy should be corrected
@@ -62,10 +62,10 @@ asset value, two new investments, distributions of EUR 22 million, and an 11.6% 
 inception, but it does not characterise the quarter as strong. Nothing in the source addresses
 this.
 Mixed message: 1
-• This says a strong quarter for the fund. S10 says a difficult quarter for the fund.
+• This says "a strong quarter for the fund". S10 says "a difficult quarter for the fund".
 Clean: Editorial, Caution and Framing.
 Reporting commentary: review · v1 · R-8FEA
-Page 2 of 5
+Page 2 of 6
 
 S3
 NAV rose 8.4% in the quarter, from EUR 380 million at 30 June to EUR 412 million at 30
@@ -77,8 +77,9 @@ Source
 [A] The Fund's net asset value was EUR 412 million at 30 September 2026, compared with
 EUR 380 million at 30 June 2026.
 Inconsistencies: 2
-• This says NAV rose 8.4% in the quarter. S1 says NAV up 12% in the third quarter.
-• This says EUR 412 million at 30 September. S9 says NAV of EUR 421 million at quarter end.
+• This says "NAV rose 8.4% in the quarter". S1 says "NAV up 12% in the third quarter".
+• This says "EUR 412 million at 30 September". S9 says "NAV of EUR 421 million at quarter
+end".
 Clean: Editorial, Caution and Framing.
 S4
 The fund completed two new investments, Haldor Wind and Brennmoor Fibre.
@@ -90,8 +91,11 @@ Source
 Wind, an onshore wind operator with sites in Denmark, from its founders. In September it
 acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.
 Inconsistencies: 1
-• This says Haldor Wind. S5 says Haldor Energy.
+• This says "Haldor Wind". S5 says "Haldor Energy".
 Clean: Editorial, Caution and Framing.
+Reporting commentary: review · v1 · R-8FEA
+Page 3 of 6
+
 S5
 Haldor Energy, acquired from its founders in July, operates in Denmark.
 Evidence  Conflicts with the source
@@ -101,9 +105,6 @@ Source
 [A] In July it acquired Haldor Wind, an onshore wind operator with sites in Denmark, from its
 founders.
 Clean: Editorial, Caution and Framing.
-Reporting commentary: review · v1 · R-8FEA
-Page 3 of 5
-
 S6
 Distributions to investors totalled EUR 22 million.
 Evidence  Nothing raised
@@ -122,6 +123,9 @@ Source
 [A] Distributions to investors totalled EUR 22 million in the quarter, following the refinancing of
 Ostlund Grid's debt facilities.
 Clean: Editorial, Caution and Framing.
+Reporting commentary: review · v1 · R-8FEA
+Page 4 of 6
+
 S8
 Net IRR stood at 11.6% at 30 September 2026.
 Evidence  Nothing raised
@@ -130,9 +134,6 @@ sentence.
 Source
 [A] Net IRR since inception was 11.6% at 30 September 2026.
 Clean: Editorial, Caution and Framing.
-Reporting commentary: review · v1 · R-8FEA
-Page 4 of 5
-
 S9
 With NAV of EUR 421 million at quarter end, the fund is on track.
 Evidence  Conflicts with the source
@@ -151,8 +152,11 @@ The sentence calls the quarter difficult for the fund. The source describes NAV 
 investments completed, EUR 22 million distributed, and a positive outlook, none of which
 supports a difficult quarter. Nothing in the source addresses this.
 Mixed message: 1
-• This says a difficult quarter for the fund. S2 says a strong quarter for the fund.
+• This says "a difficult quarter for the fund". S2 says "a strong quarter for the fund".
 Clean: Editorial, Caution and Framing.
+Reporting commentary: review · v1 · R-8FEA
+Page 5 of 6
+
 How to read this review
 • Conflicts with the source: a figure, date or claim differs from what the source says.
 • Goes beyond the source: the draft adds a claim the source does not make.
@@ -165,4 +169,4 @@ Evidence flags compare this draft with the sources you provided; they do not che
 house style and ordinary writing practice. Caution flags mark wording that may overpromise or create risk; they are common-sense prompts,
 not legal advice for any jurisdiction. Confirm every flag before you publish.
 Reporting commentary: review · v1 · R-8FEA
-Page 5 of 5
+Page 6 of 6

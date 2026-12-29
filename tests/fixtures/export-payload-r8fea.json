@@ -127,7 +127,7 @@
       "concerns": [],
       "consistencyLines": [],
       "mixedLines": [
-        "S10 says a difficult quarter for the fund."
+        "S10 says \"a difficult quarter for the fund\"."
       ],
       "proposedChange": "",
       "attention": true,
@@ -135,8 +135,8 @@
       "mixedRows": [
         {
           "pairId": "c4",
-          "text": "S10 says a difficult quarter for the fund.",
-          "screenText": "This says a strong quarter for the fund. S10 says a difficult quarter for the fund.",
+          "text": "S10 says \"a difficult quarter for the fund\".",
+          "screenText": "This says \"a strong quarter for the fund\". S10 says \"a difficult quarter for the fund\".",
           "status": "open",
           "statusCopy": "",
           "tick": false
@@ -168,8 +168,8 @@
       "also": null,
       "concerns": [],
       "consistencyLines": [
-        "S1 says NAV up 12% in the third quarter.",
-        "S9 says NAV of EUR 421 million at quarter end. The source supports EUR 412 million at 30 September."
+        "S1 says \"NAV up 12% in the third quarter\".",
+        "S9 says \"NAV of EUR 421 million at quarter end\". The source supports EUR 412 million at 30 September."
       ],
       "mixedLines": [],
       "proposedChange": "",
@@ -177,16 +177,16 @@
       "consistencyRows": [
         {
           "pairId": "c1",
-          "text": "S1 says NAV up 12% in the third quarter.",
-          "screenText": "This says NAV rose 8.4% in the quarter. S1 says NAV up 12% in the third quarter.",
+          "text": "S1 says \"NAV up 12% in the third quarter\".",
+          "screenText": "This says \"NAV rose 8.4% in the quarter\". S1 says \"NAV up 12% in the third quarter\".",
           "status": "open",
           "statusCopy": "",
           "tick": false
         },
         {
           "pairId": "c3",
-          "text": "S9 says NAV of EUR 421 million at quarter end. The source supports EUR 412 million at 30 September.",
-          "screenText": "This says EUR 412 million at 30 September. S9 says NAV of EUR 421 million at quarter end.",
+          "text": "S9 says \"NAV of EUR 421 million at quarter end\". The source supports EUR 412 million at 30 September.",
+          "screenText": "This says \"EUR 412 million at 30 September\". S9 says \"NAV of EUR 421 million at quarter end\".",
           "status": "open",
           "statusCopy": "",
           "tick": false
@@ -219,7 +219,7 @@
       "also": null,
       "concerns": [],
       "consistencyLines": [
-        "S5 says Haldor Energy."
+        "S5 says \"Haldor Energy\"."
       ],
       "mixedLines": [],
       "proposedChange": "",
@@ -227,8 +227,8 @@
       "consistencyRows": [
         {
           "pairId": "c2",
-          "text": "S5 says Haldor Energy.",
-          "screenText": "This says Haldor Wind. S5 says Haldor Energy.",
+          "text": "S5 says \"Haldor Energy\".",
+          "screenText": "This says \"Haldor Wind\". S5 says \"Haldor Energy\".",
           "status": "open",
           "statusCopy": "",
           "tick": false
@@ -411,7 +411,7 @@
       "concerns": [],
       "consistencyLines": [],
       "mixedLines": [
-        "S2 says a strong quarter for the fund."
+        "S2 says \"a strong quarter for the fund\"."
       ],
       "proposedChange": "",
       "attention": true,
@@ -419,8 +419,8 @@
       "mixedRows": [
         {
           "pairId": "c4",
-          "text": "S2 says a strong quarter for the fund.",
-          "screenText": "This says a difficult quarter for the fund. S2 says a strong quarter for the fund.",
+          "text": "S2 says \"a strong quarter for the fund\".",
+          "screenText": "This says \"a difficult quarter for the fund\". S2 says \"a strong quarter for the fund\".",
           "status": "open",
           "statusCopy": "",
           "tick": false
@@ -480,7 +480,7 @@
       "concerns": [],
       "consistencyLines": [],
       "mixedLines": [
-        "S10 says a difficult quarter for the fund."
+        "S10 says \"a difficult quarter for the fund\"."
       ],
       "proposedChange": "",
       "attention": true,
@@ -488,8 +488,8 @@
       "mixedRows": [
         {
           "pairId": "c4",
-          "text": "S10 says a difficult quarter for the fund.",
-          "screenText": "This says a strong quarter for the fund. S10 says a difficult quarter for the fund.",
+          "text": "S10 says \"a difficult quarter for the fund\".",
+          "screenText": "This says \"a strong quarter for the fund\". S10 says \"a difficult quarter for the fund\".",
           "status": "open",
           "statusCopy": "",
           "tick": false
@@ -521,8 +521,8 @@
       "also": null,
       "concerns": [],
       "consistencyLines": [
-        "S1 says NAV up 12% in the third quarter.",
-        "S9 says NAV of EUR 421 million at quarter end. The source supports EUR 412 million at 30 September."
+        "S1 says \"NAV up 12% in the third quarter\".",
+        "S9 says \"NAV of EUR 421 million at quarter end\". The source supports EUR 412 million at 30 September."
       ],
       "mixedLines": [],
       "proposedChange": "",
@@ -530,16 +530,16 @@
       "consistencyRows": [
         {
           "pairId": "c1",
-          "text": "S1 says NAV up 12% in the third quarter.",
-          "screenText": "This says NAV rose 8.4% in the quarter. S1 says NAV up 12% in the third quarter.",
+          "text": "S1 says \"NAV up 12% in the third quarter\".",
+          "screenText": "This says \"NAV rose 8.4% in the quarter\". S1 says \"NAV up 12% in the third quarter\".",
           "status": "open",
           "statusCopy": "",
           "tick": false
         },
         {
           "pairId": "c3",
-          "text": "S9 says NAV of EUR 421 million at quarter end. The source supports EUR 412 million at 30 September.",
-          "screenText": "This says EUR 412 million at 30 September. S9 says NAV of EUR 421 million at quarter end.",
+          "text": "S9 says \"NAV of EUR 421 million at quarter end\". The source supports EUR 412 million at 30 September.",
+          "screenText": "This says \"EUR 412 million at 30 September\". S9 says \"NAV of EUR 421 million at quarter end\".",
           "status": "open",
           "statusCopy": "",
           "tick": false
@@ -572,7 +572,7 @@
       "also": null,
       "concerns": [],
       "consistencyLines": [
-        "S5 says Haldor Energy."
+        "S5 says \"Haldor Energy\"."
       ],
       "mixedLines": [],
       "proposedChange": "",
@@ -580,8 +580,8 @@
       "consistencyRows": [
         {
           "pairId": "c2",
-          "text": "S5 says Haldor Energy.",
-          "screenText": "This says Haldor Wind. S5 says Haldor Energy.",
+          "text": "S5 says \"Haldor Energy\".",
+          "screenText": "This says \"Haldor Wind\". S5 says \"Haldor Energy\".",
           "status": "open",
           "statusCopy": "",
           "tick": false
@@ -764,7 +764,7 @@
       "concerns": [],
       "consistencyLines": [],
       "mixedLines": [
-        "S2 says a strong quarter for the fund."
+        "S2 says \"a strong quarter for the fund\"."
       ],
       "proposedChange": "",
       "attention": true,
@@ -772,8 +772,8 @@
       "mixedRows": [
         {
           "pairId": "c4",
-          "text": "S2 says a strong quarter for the fund.",
-          "screenText": "This says a difficult quarter for the fund. S2 says a strong quarter for the fund.",
+          "text": "S2 says \"a strong quarter for the fund\".",
+          "screenText": "This says \"a difficult quarter for the fund\". S2 says \"a strong quarter for the fund\".",
           "status": "open",
           "statusCopy": "",
           "tick": false
@@ -896,7 +896,7 @@
       "concerns": [],
       "consistencyLines": [],
       "mixedLines": [
-        "S10 says a difficult quarter for the fund."
+        "S10 says \"a difficult quarter for the fund\"."
       ],
       "proposedChange": "",
       "attention": true,
@@ -904,8 +904,8 @@
       "mixedRows": [
         {
           "pairId": "c4",
-          "text": "S10 says a difficult quarter for the fund.",
-          "screenText": "This says a strong quarter for the fund. S10 says a difficult quarter for the fund.",
+          "text": "S10 says \"a difficult quarter for the fund\".",
+          "screenText": "This says \"a strong quarter for the fund\". S10 says \"a difficult quarter for the fund\".",
           "status": "open",
           "statusCopy": "",
           "tick": false
@@ -963,7 +963,7 @@
       "concerns": [],
       "consistencyLines": [],
       "mixedLines": [
-        "S2 says a strong quarter for the fund."
+        "S2 says \"a strong quarter for the fund\"."
       ],
       "proposedChange": "",
       "attention": true,
@@ -971,8 +971,8 @@
       "mixedRows": [
         {
           "pairId": "c4",
-          "text": "S2 says a strong quarter for the fund.",
-          "screenText": "This says a difficult quarter for the fund. S2 says a strong quarter for the fund.",
+          "text": "S2 says \"a strong quarter for the fund\".",
+          "screenText": "This says \"a difficult quarter for the fund\". S2 says \"a strong quarter for the fund\".",
           "status": "open",
           "statusCopy": "",
           "tick": false
@@ -1006,8 +1006,8 @@
       "also": null,
       "concerns": [],
       "consistencyLines": [
-        "S1 says NAV up 12% in the third quarter.",
-        "S9 says NAV of EUR 421 million at quarter end. The source supports EUR 412 million at 30 September."
+        "S1 says \"NAV up 12% in the third quarter\".",
+        "S9 says \"NAV of EUR 421 million at quarter end\". The source supports EUR 412 million at 30 September."
       ],
       "mixedLines": [],
       "proposedChange": "",
@@ -1015,16 +1015,16 @@
       "consistencyRows": [
         {
           "pairId": "c1",
-          "text": "S1 says NAV up 12% in the third quarter.",
-          "screenText": "This says NAV rose 8.4% in the quarter. S1 says NAV up 12% in the third quarter.",
+          "text": "S1 says \"NAV up 12% in the third quarter\".",
+          "screenText": "This says \"NAV rose 8.4% in the quarter\". S1 says \"NAV up 12% in the third quarter\".",
           "status": "open",
           "statusCopy": "",
           "tick": false
         },
         {
           "pairId": "c3",
-          "text": "S9 says NAV of EUR 421 million at quarter end. The source supports EUR 412 million at 30 September.",
-          "screenText": "This says EUR 412 million at 30 September. S9 says NAV of EUR 421 million at quarter end.",
+          "text": "S9 says \"NAV of EUR 421 million at quarter end\". The source supports EUR 412 million at 30 September.",
+          "screenText": "This says \"EUR 412 million at 30 September\". S9 says \"NAV of EUR 421 million at quarter end\".",
           "status": "open",
           "statusCopy": "",
           "tick": false
@@ -1057,7 +1057,7 @@
       "also": null,
       "concerns": [],
       "consistencyLines": [
-        "S5 says Haldor Energy."
+        "S5 says \"Haldor Energy\"."
       ],
       "mixedLines": [],
       "proposedChange": "",
@@ -1065,8 +1065,8 @@
       "consistencyRows": [
         {
           "pairId": "c2",
-          "text": "S5 says Haldor Energy.",
-          "screenText": "This says Haldor Wind. S5 says Haldor Energy.",
+          "text": "S5 says \"Haldor Energy\".",
+          "screenText": "This says \"Haldor Wind\". S5 says \"Haldor Energy\".",
           "status": "open",
           "statusCopy": "",
           "tick": false
@@ -1208,8 +1208,8 @@
         "mixedRows": [
           {
             "pairId": "c4",
-            "text": "S10 says a difficult quarter for the fund.",
-            "screenText": "This says a strong quarter for the fund. S10 says a difficult quarter for the fund.",
+            "text": "S10 says \"a difficult quarter for the fund\".",
+            "screenText": "This says \"a strong quarter for the fund\". S10 says \"a difficult quarter for the fund\".",
             "status": "open",
             "statusCopy": "",
             "tick": false
@@ -1243,16 +1243,16 @@
         "consistencyRows": [
           {
             "pairId": "c1",
-            "text": "S1 says NAV up 12% in the third quarter.",
-            "screenText": "This says NAV rose 8.4% in the quarter. S1 says NAV up 12% in the third quarter.",
+            "text": "S1 says \"NAV up 12% in the third quarter\".",
+            "screenText": "This says \"NAV rose 8.4% in the quarter\". S1 says \"NAV up 12% in the third quarter\".",
             "status": "open",
             "statusCopy": "",
             "tick": false
           },
           {
             "pairId": "c3",
-            "text": "S9 says NAV of EUR 421 million at quarter end. The source supports EUR 412 million at 30 September.",
-            "screenText": "This says EUR 412 million at 30 September. S9 says NAV of EUR 421 million at quarter end.",
+            "text": "S9 says \"NAV of EUR 421 million at quarter end\". The source supports EUR 412 million at 30 September.",
+            "screenText": "This says \"EUR 412 million at 30 September\". S9 says \"NAV of EUR 421 million at quarter end\".",
             "status": "open",
             "statusCopy": "",
             "tick": false
@@ -1287,8 +1287,8 @@
         "consistencyRows": [
           {
             "pairId": "c2",
-            "text": "S5 says Haldor Energy.",
-            "screenText": "This says Haldor Wind. S5 says Haldor Energy.",
+            "text": "S5 says \"Haldor Energy\".",
+            "screenText": "This says \"Haldor Wind\". S5 says \"Haldor Energy\".",
             "status": "open",
             "statusCopy": "",
             "tick": false
@@ -1449,8 +1449,8 @@
         "mixedRows": [
           {
             "pairId": "c4",
-            "text": "S2 says a strong quarter for the fund.",
-            "screenText": "This says a difficult quarter for the fund. S2 says a strong quarter for the fund.",
+            "text": "S2 says \"a strong quarter for the fund\".",
+            "screenText": "This says \"a difficult quarter for the fund\". S2 says \"a strong quarter for the fund\".",
             "status": "open",
             "statusCopy": "",
             "tick": false

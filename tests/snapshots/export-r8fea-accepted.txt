@@ -64,7 +64,7 @@ asset value, two new investments, distributions of EUR 22 million, and an 11.6% 
 inception, but it does not characterise the quarter as strong. Nothing in the source addresses
 this.
 Mixed message: 1
-• This says a strong quarter for the fund. S10 says a difficult quarter for the fund.
+• This says "a strong quarter for the fund". S10 says "a difficult quarter for the fund".
 Clean: Editorial, Caution and Framing.
 Reporting commentary: review · v1 · R-8FEA
 Page 2 of 5
@@ -92,7 +92,7 @@ Source
 Wind, an onshore wind operator with sites in Denmark, from its founders. In September it
 acquired Brennmoor Fibre, a regional fibre broadband network in Ireland.
 Inconsistencies: 1
-• This says Haldor Wind. S5 says Haldor Energy.
+• This says "Haldor Wind". S5 says "Haldor Energy".
 Clean: Editorial, Caution and Framing.
 S5
 Haldor Energy, acquired from its founders in July, operates in Denmark.
@@ -152,7 +152,7 @@ The sentence calls the quarter difficult for the fund. The source describes NAV 
 investments completed, EUR 22 million distributed, and a positive outlook, none of which
 supports a difficult quarter. Nothing in the source addresses this.
 Mixed message: 1
-• This says a difficult quarter for the fund. S2 says a strong quarter for the fund.
+• This says "a difficult quarter for the fund". S2 says "a strong quarter for the fund".
 Clean: Editorial, Caution and Framing.
 How to read this review
 • Conflicts with the source: a figure, date or claim differs from what the source says.
