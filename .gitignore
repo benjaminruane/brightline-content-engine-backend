@@ -1,4 +1,5 @@
 .vercel
+tests/snapshots/diff-*.txt
 .env*.local
 node_modules/
 Claude outputs/

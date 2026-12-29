@@ -227,6 +227,10 @@ PDF text is read by pdfjs (`lib/extract-pdf-direct.mjs`, **B321**). On each page
 
 ---
 
+## Review snapshots (B728)
+
+A spec that changes what a writer sees on the review screen or in the export must run `npm run snapshots:update` in the frontend, and in this repo when the PDF text of R-8FEA is in the check, and paste the plain diff in its report. `verify:ship` never runs that command. The approved PDF text lives in `tests/snapshots/export-r8fea.txt`. A mismatch fails `test/b728-export-snapshot.test.mjs` and writes `tests/snapshots/diff-export-r8fea.txt`.
+
 ## Related documents
 
 | Document | Role |

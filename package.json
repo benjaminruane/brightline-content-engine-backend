@@ -10,6 +10,7 @@
   "main": "api/generate.js",
   "scripts": {
     "test": "vitest run",
+    "snapshots:update": "node tests/snapshots/update.mjs",
     "verify:ship": "node scripts/verify-ship.mjs",
     "check:bundles": "node scripts/check-function-bundles.mjs",
     "smoke:preview": "node scripts/smoke-preview-endpoints.mjs",
