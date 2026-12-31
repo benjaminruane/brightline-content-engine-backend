@@ -76,7 +76,7 @@ test("R-8FEA fixtures render and card rows match the payload screen text", async
     assert.equal(pdf.subarray(0, 4).toString(), "%PDF");
   }
   const acceptedLines = exportLines(ACCEPTED, SECTIONS).join("\n");
-  assert.equal(acceptedLines.includes("Clash with S3 resolved by the accepted change."), true);
+  assert.equal(acceptedLines.includes("Clash with S3 resolved. This said \"NAV up 12% in the third quarter\"; S3 says \"NAV rose 8.4% in the quarter\"."), true);
   assert.equal(acceptedLines.includes("Inconsistencies: Resolved"), true);
 });
 
@@ -100,7 +100,7 @@ test("Description label, shared indent, how-to-read shade, and sample PDFs", asy
   assert.equal(openText.includes('This says "NAV rose 8.4% in the quarter".'), true);
   assert.equal(openText.includes("The source supports EUR 412 million"), false);
   assert.equal(openText.includes("Inconsistencies: 2"), true);
-  assert.equal(acceptedText.includes("Clash with S3 resolved by the accepted change."), true);
+  assert.equal(acceptedText.includes("Clash with S3 resolved."), true);
   assert.equal(openText.includes("How to read this review"), true);
   assert.equal(/[\u2013\u2014]/.test(openText + acceptedText), false);
 
