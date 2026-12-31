@@ -12,7 +12,8 @@ import {
 /**
  * Load KEY=VALUE lines from .env.local / .env (no dependency). Does not override existing env.
  * Diagnostic scripts then pick up the disk LLM cache unless liveMeasurement is set.
- * B670. After load, point DATABASE_URL at preview unless USE_PRODUCTION_DB=1, and print the target.
+ * B670 / B740. After load, point DATABASE_URL at preview unless USE_PRODUCTION_DB=1, and print the target.
+ * VERCEL_ENV in .env.local does not select production.
  *
  * @param {{ liveMeasurement?: boolean, scriptDb?: boolean }} [options]
  */

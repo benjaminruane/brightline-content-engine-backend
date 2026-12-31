@@ -53,7 +53,7 @@ Neon Postgres 18 (Frankfurt). Connection strings live in the Vercel backend proj
 - `DATABASE_URL_UNPOOLED`: direct connection to production.
 - `PREVIEW_DATABASE_URL` (optional) or `PREVIEW_DATABASE_URL_UNPOOLED`: preview branch. **Local default (B670).**
 
-Local backend, diagnostics, live measures, backfills, and `npm run db:migrate` use the **preview** branch by default and print `[database] using preview` at start. Point them at production only with `USE_PRODUCTION_DB=1` (or an explicit `production` argv on backfills). Deployed Vercel production and preview keep the environment's own `DATABASE_URL`.
+Local backend, diagnostics, live measures, backfills, and `npm run db:migrate` use the **preview** branch by default and print `Database: preview` at start. Point them at production only with `USE_PRODUCTION_DB=1` (or an explicit `production` argv on backfills). `VERCEL_ENV` in `.env.local` does not select production. Deployed Vercel production and preview keep the environment's own `DATABASE_URL`.
 
 ```bash
 npx vercel env pull .env.local

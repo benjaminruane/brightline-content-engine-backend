@@ -1,0 +1,19 @@
+{
+  "stamp": "a6a4ec90f65206f5",
+  "estimates": [
+    {
+      "id": "northwharf-update",
+      "usd": 0.11
+    }
+  ],
+  "spend": [
+    {
+      "id": "northwharf-update",
+      "status": 200,
+      "ok": true,
+      "costUsd": 0.155037,
+      "statements": 2
+    }
+  ],
+  "totalUsd": 0.155037
+}

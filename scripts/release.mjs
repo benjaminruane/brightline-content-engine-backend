@@ -1,13 +1,15 @@
 #!/usr/bin/env node
 /**
  * Fast-forward the release branch to main and tag v<version>.
- * Refuses a dirty tree, unpushed main, a non-fast-forward, or a VERSION file
- * that is not that number.
+ * Writes VERSION, updates version pins, refreshes snapshots, then refuses a
+ * dirty tree, unpushed main, a non-fast-forward, or a VERSION file that is
+ * not that number.
  */
 import { spawnSync } from "node:child_process";
-import { readFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { rewriteVersionPins } from "../lib/release-pins.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -43,6 +45,19 @@ function git(args) {
   return String(result.stdout || "").trim();
 }
 
+function runNpm(script) {
+  const result = spawnSync("npm", ["run", script], { cwd: ROOT, stdio: "inherit" });
+  if (result.status !== 0) process.exit(result.status || 1);
+}
+
+function commitAndPushIfDirty(version) {
+  const porcelain = git(["status", "--porcelain"]);
+  if (!porcelain) return;
+  git(["add", "-A"]);
+  git(["commit", "-m", `Release ${version}: pin tests and refresh snapshots`]);
+  git(["push", "origin", "main"]);
+}
+
 function main() {
   const version = String(process.argv[2] || "").trim();
   if (!/^\d+\.\d+\.\d+$/.test(version)) fail("pass a version like 0.9.0");
@@ -62,12 +77,37 @@ function main() {
   const releaseIsAncestor = releaseExists
     ? spawnSync("git", ["merge-base", "--is-ancestor", "origin/release", "HEAD"], { cwd: ROOT }).status === 0
     : true;
-  const versionFile = readFileSync(path.join(ROOT, "VERSION"), "utf8").trim();
-  const reasons = releaseRefusals({
+  const startReasons = releaseRefusals({
     dirty: porcelain.length > 0,
     onMain: branch === "main",
     head,
     originMain,
+    releaseExists,
+    releaseIsAncestor,
+    versionFileMatches: true,
+  });
+  if (startReasons.length > 0) fail(startReasons.join("; "));
+
+  const versionPath = path.join(ROOT, "VERSION");
+  const previousVersion = readFileSync(versionPath, "utf8").trim();
+  writeFileSync(versionPath, `${version}\n`);
+  rewriteVersionPins({
+    root: ROOT,
+    fromVersion: previousVersion,
+    toVersion: version,
+  });
+  runNpm("snapshots:update");
+  commitAndPushIfDirty(version);
+
+  const versionFile = readFileSync(versionPath, "utf8").trim();
+  const afterHead = git(["rev-parse", "HEAD"]);
+  const afterOrigin = git(["rev-parse", "origin/main"]);
+  const afterPorcelain = git(["status", "--porcelain"]);
+  const reasons = releaseRefusals({
+    dirty: afterPorcelain.length > 0,
+    onMain: branch === "main",
+    head: afterHead,
+    originMain: afterOrigin,
     releaseExists,
     releaseIsAncestor,
     versionFileMatches: versionFile === version,

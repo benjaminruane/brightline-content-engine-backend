@@ -108,7 +108,7 @@ const which = arg === "production"
   : arg === "preview"
     ? "preview"
     : (process.env.USE_PRODUCTION_DB === "1" ? "production" : "preview");
-console.log(`[database] using ${which}`);
+console.log(which === "production" ? "Database: PRODUCTION" : "Database: preview");
 const url = which === "preview" ? envValue("PREVIEW_DATABASE_URL_UNPOOLED") : envValue("DATABASE_URL_UNPOOLED");
 if (!url) throw new Error(`${which} database url is missing`);
 const sql = neon(url);

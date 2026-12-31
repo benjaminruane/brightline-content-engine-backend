@@ -195,7 +195,7 @@ async function previewSql() {
   const { neon } = await import("@neondatabase/serverless");
   const url = process.env.PREVIEW_DATABASE_URL_UNPOOLED || process.env.PREVIEW_DATABASE_URL || process.env.DATABASE_URL;
   if (!url) throw new Error("preview database url is missing");
-  console.log(`[database] using preview ${(url.match(/@([^/]+)/) || [])[1] || ""}`);
+  console.log("Database: preview");
   return neon(url);
 }
 

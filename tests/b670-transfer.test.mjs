@@ -147,7 +147,9 @@ describe("B670 autosave one state read", () => {
 
 describe("B670 local database default", () => {
   test("local routes prefer preview unless USE_PRODUCTION_DB=1", () => {
-    assert.equal(isDeployedVercel({ VERCEL_ENV: "production" }), true);
+    assert.equal(isDeployedVercel({ VERCEL_ENV: "production" }), false);
+    assert.equal(isDeployedVercel({ VERCEL_ENV: "production", VERCEL: "1" }), false);
+    assert.equal(isDeployedVercel({ VERCEL_ENV: "production", VERCEL_REGION: "fra1" }), true);
     assert.equal(isDeployedVercel({ VERCEL_ENV: "development", VERCEL: "1" }), false);
     assert.equal(wantsProductionDb({ USE_PRODUCTION_DB: "1" }), true);
     const preview = resolveRouteDatabaseUrl({
@@ -165,6 +167,7 @@ describe("B670 local database default", () => {
     assert.equal(forced.url, "postgres://production");
     const vercel = resolveRouteDatabaseUrl({
       VERCEL_ENV: "preview",
+      VERCEL_REGION: "fra1",
       DATABASE_URL: "postgres://vercel-preview",
       PREVIEW_DATABASE_URL_UNPOOLED: "postgres://other",
     });

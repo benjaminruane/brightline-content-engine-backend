@@ -1,0 +1,23 @@
+{
+  "id": "northwharf-update",
+  "stamp": "a6a4ec90f65206f5",
+  "database": "PRODUCTION",
+  "retried": false,
+  "status": 200,
+  "statements": 2,
+  "s2Editorial": "clean",
+  "s2EditorialReason": null,
+  "notChecked": 0,
+  "routeUsd": 0.15503699999999998,
+  "listUsd": 0.18954,
+  "calls": 16,
+  "unpricedCalls": 0,
+  "inputTokens": 48694,
+  "cachedInputTokens": 15710,
+  "outputTokens": 1930,
+  "durationMs": 29443,
+  "startedAt": "2026-12-31T17:34:27Z",
+  "finishedAt": "2026-12-31T17:35:00Z",
+  "capUsd": 0.5,
+  "estimateUsd": 0.11
+}
