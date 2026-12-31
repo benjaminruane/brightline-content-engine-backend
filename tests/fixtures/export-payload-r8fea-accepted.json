@@ -212,7 +212,7 @@
     {
       "number": "S4",
       "label": "Nothing raised",
-      "tone": "green",
+      "tone": "grey",
       "heading": "S4 · Nothing raised",
       "statementHeading": "Statement",
       "commentHeading": "Comment",
@@ -587,7 +587,7 @@
     {
       "number": "S4",
       "label": "Nothing raised",
-      "tone": "green",
+      "tone": "grey",
       "heading": "S4 · Nothing raised",
       "statementHeading": "Statement",
       "commentHeading": "Comment",
@@ -1063,7 +1063,7 @@
     {
       "number": "S4",
       "label": "Nothing raised",
-      "tone": "green",
+      "tone": "grey",
       "heading": "S4 · Nothing raised",
       "statementHeading": "Statement",
       "commentHeading": "Comment",
@@ -1267,7 +1267,8 @@
         "wordingRows": [],
         "editorialRows": [],
         "cautionRows": [],
-        "cleanLine": "Clean: Editorial, Caution and Framing."
+        "cleanLine": "Clean: Editorial, Caution and Framing.",
+        "edgeColour": "green"
       },
       {
         "sNumber": "S2",
@@ -1293,7 +1294,8 @@
         "wordingRows": [],
         "editorialRows": [],
         "cautionRows": [],
-        "cleanLine": "Clean: Editorial, Caution and Framing."
+        "cleanLine": "Clean: Editorial, Caution and Framing.",
+        "edgeColour": "amber"
       },
       {
         "sNumber": "S3",
@@ -1337,7 +1339,8 @@
         "wordingRows": [],
         "editorialRows": [],
         "cautionRows": [],
-        "cleanLine": "Clean: Editorial, Caution and Framing."
+        "cleanLine": "Clean: Editorial, Caution and Framing.",
+        "edgeColour": "green"
       },
       {
         "sNumber": "S4",
@@ -1373,7 +1376,8 @@
         "wordingRows": [],
         "editorialRows": [],
         "cautionRows": [],
-        "cleanLine": "Clean: Editorial, Caution and Framing."
+        "cleanLine": "Clean: Editorial, Caution and Framing.",
+        "edgeColour": "grey"
       },
       {
         "sNumber": "S5",
@@ -1400,7 +1404,8 @@
         "wordingRows": [],
         "editorialRows": [],
         "cautionRows": [],
-        "cleanLine": "Clean: Editorial, Caution and Framing."
+        "cleanLine": "Clean: Editorial, Caution and Framing.",
+        "edgeColour": "red"
       },
       {
         "sNumber": "S6",
@@ -1427,7 +1432,8 @@
         "wordingRows": [],
         "editorialRows": [],
         "cautionRows": [],
-        "cleanLine": "Clean: Editorial, Caution and Framing."
+        "cleanLine": "Clean: Editorial, Caution and Framing.",
+        "edgeColour": "green"
       },
       {
         "sNumber": "S7",
@@ -1454,7 +1460,8 @@
         "wordingRows": [],
         "editorialRows": [],
         "cautionRows": [],
-        "cleanLine": "Clean: Editorial, Caution and Framing."
+        "cleanLine": "Clean: Editorial, Caution and Framing.",
+        "edgeColour": "amber"
       },
       {
         "sNumber": "S8",
@@ -1481,7 +1488,8 @@
         "wordingRows": [],
         "editorialRows": [],
         "cautionRows": [],
-        "cleanLine": "Clean: Editorial, Caution and Framing."
+        "cleanLine": "Clean: Editorial, Caution and Framing.",
+        "edgeColour": "green"
       },
       {
         "sNumber": "S9",
@@ -1517,7 +1525,8 @@
         "wordingRows": [],
         "editorialRows": [],
         "cautionRows": [],
-        "cleanLine": "Clean: Editorial, Caution and Framing."
+        "cleanLine": "Clean: Editorial, Caution and Framing.",
+        "edgeColour": "green"
       },
       {
         "sNumber": "S10",
@@ -1543,7 +1552,8 @@
         "wordingRows": [],
         "editorialRows": [],
         "cautionRows": [],
-        "cleanLine": "Clean: Editorial, Caution and Framing."
+        "cleanLine": "Clean: Editorial, Caution and Framing.",
+        "edgeColour": "amber"
       }
     ],
     "summary": {
