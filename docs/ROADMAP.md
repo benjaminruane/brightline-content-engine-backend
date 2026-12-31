@@ -172,7 +172,7 @@ Still open from the superseded paragraph and not part of that closed front: **B1
 
 ### Release 0.9.18 (2026-12-31)
 
-- **B739.** Production release. Mechanism is the 0.9.17 one: `npm run release` fast-forwards `release`, tags `v0.9.18`, and production builds that branch. No new migration after 021. Saved examples regenerated for pipeline stamp `a6a4ec90f65206f5`. List USD 2.952414. Discounted USD 1.897327. 229 calls, 0 unpriced. Contents since 0.9.17: B717 through B738.
+- **B739.** Production release. Backend tag `v0.9.18` (`0ad28e70`). Frontend tag `v0.9.18` (`8282cb5`). Mechanism is the 0.9.17 one: `npm run release` fast-forwards `release`, tags `v0.9.18`, and production builds that branch. No new migration after 021. Saved examples regenerated for pipeline stamp `a6a4ec90f65206f5`. List USD 2.952414. Discounted USD 1.897327. 229 calls, 0 unpriced. Release pass USD 0. Production health reports version 0.9.18 and commit 0ad28e7. Production frontend bundle SHA 8282cb5. Contents since 0.9.17: B717 through B738.
 
 ### Release 0.9.17 (2026-12-13)
 
