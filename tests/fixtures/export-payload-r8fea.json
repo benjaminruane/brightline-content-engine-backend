@@ -139,7 +139,8 @@
           "screenText": "This says \"a strong quarter for the fund\". S10 says \"a difficult quarter for the fund\".",
           "status": "open",
           "statusCopy": "",
-          "tick": false
+          "tick": false,
+          "spans": []
         }
       ],
       "wordingRows": [],
@@ -181,7 +182,8 @@
           "screenText": "This says \"NAV rose 8.4% in the quarter\". S1 says \"NAV up 12% in the third quarter\".",
           "status": "open",
           "statusCopy": "",
-          "tick": false
+          "tick": false,
+          "spans": []
         },
         {
           "pairId": "c3",
@@ -189,7 +191,8 @@
           "screenText": "This says \"EUR 412 million at 30 September\". S9 says \"NAV of EUR 421 million at quarter end\".",
           "status": "open",
           "statusCopy": "",
-          "tick": false
+          "tick": false,
+          "spans": []
         }
       ],
       "mixedRows": [],
@@ -231,7 +234,8 @@
           "screenText": "This says \"Haldor Wind\". S5 says \"Haldor Energy\".",
           "status": "open",
           "statusCopy": "",
-          "tick": false
+          "tick": false,
+          "spans": []
         }
       ],
       "mixedRows": [],
@@ -423,7 +427,8 @@
           "screenText": "This says \"a difficult quarter for the fund\". S2 says \"a strong quarter for the fund\".",
           "status": "open",
           "statusCopy": "",
-          "tick": false
+          "tick": false,
+          "spans": []
         }
       ],
       "wordingRows": [],
@@ -492,7 +497,8 @@
           "screenText": "This says \"a strong quarter for the fund\". S10 says \"a difficult quarter for the fund\".",
           "status": "open",
           "statusCopy": "",
-          "tick": false
+          "tick": false,
+          "spans": []
         }
       ],
       "wordingRows": [],
@@ -534,7 +540,8 @@
           "screenText": "This says \"NAV rose 8.4% in the quarter\". S1 says \"NAV up 12% in the third quarter\".",
           "status": "open",
           "statusCopy": "",
-          "tick": false
+          "tick": false,
+          "spans": []
         },
         {
           "pairId": "c3",
@@ -542,7 +549,8 @@
           "screenText": "This says \"EUR 412 million at 30 September\". S9 says \"NAV of EUR 421 million at quarter end\".",
           "status": "open",
           "statusCopy": "",
-          "tick": false
+          "tick": false,
+          "spans": []
         }
       ],
       "mixedRows": [],
@@ -584,7 +592,8 @@
           "screenText": "This says \"Haldor Wind\". S5 says \"Haldor Energy\".",
           "status": "open",
           "statusCopy": "",
-          "tick": false
+          "tick": false,
+          "spans": []
         }
       ],
       "mixedRows": [],
@@ -776,7 +785,8 @@
           "screenText": "This says \"a difficult quarter for the fund\". S2 says \"a strong quarter for the fund\".",
           "status": "open",
           "statusCopy": "",
-          "tick": false
+          "tick": false,
+          "spans": []
         }
       ],
       "wordingRows": [],
@@ -908,7 +918,8 @@
           "screenText": "This says \"a strong quarter for the fund\". S10 says \"a difficult quarter for the fund\".",
           "status": "open",
           "statusCopy": "",
-          "tick": false
+          "tick": false,
+          "spans": []
         }
       ],
       "wordingRows": [],
@@ -975,7 +986,8 @@
           "screenText": "This says \"a difficult quarter for the fund\". S2 says \"a strong quarter for the fund\".",
           "status": "open",
           "statusCopy": "",
-          "tick": false
+          "tick": false,
+          "spans": []
         }
       ],
       "wordingRows": [],
@@ -1019,7 +1031,8 @@
           "screenText": "This says \"NAV rose 8.4% in the quarter\". S1 says \"NAV up 12% in the third quarter\".",
           "status": "open",
           "statusCopy": "",
-          "tick": false
+          "tick": false,
+          "spans": []
         },
         {
           "pairId": "c3",
@@ -1027,7 +1040,8 @@
           "screenText": "This says \"EUR 412 million at 30 September\". S9 says \"NAV of EUR 421 million at quarter end\".",
           "status": "open",
           "statusCopy": "",
-          "tick": false
+          "tick": false,
+          "spans": []
         }
       ],
       "mixedRows": [],
@@ -1069,7 +1083,8 @@
           "screenText": "This says \"Haldor Wind\". S5 says \"Haldor Energy\".",
           "status": "open",
           "statusCopy": "",
-          "tick": false
+          "tick": false,
+          "spans": []
         }
       ],
       "mixedRows": [],
@@ -1213,7 +1228,8 @@
             "screenText": "This says \"a strong quarter for the fund\". S10 says \"a difficult quarter for the fund\".",
             "status": "open",
             "statusCopy": "",
-            "tick": false
+            "tick": false,
+            "spans": []
           }
         ],
         "wordingRows": [],
@@ -1249,7 +1265,8 @@
             "screenText": "This says \"NAV rose 8.4% in the quarter\". S1 says \"NAV up 12% in the third quarter\".",
             "status": "open",
             "statusCopy": "",
-            "tick": false
+            "tick": false,
+            "spans": []
           },
           {
             "pairId": "c3",
@@ -1257,7 +1274,8 @@
             "screenText": "This says \"EUR 412 million at 30 September\". S9 says \"NAV of EUR 421 million at quarter end\".",
             "status": "open",
             "statusCopy": "",
-            "tick": false
+            "tick": false,
+            "spans": []
           }
         ],
         "mixedRows": [],
@@ -1294,7 +1312,8 @@
             "screenText": "This says \"Haldor Wind\". S5 says \"Haldor Energy\".",
             "status": "open",
             "statusCopy": "",
-            "tick": false
+            "tick": false,
+            "spans": []
           }
         ],
         "mixedRows": [],
@@ -1462,7 +1481,8 @@
             "screenText": "This says \"a difficult quarter for the fund\". S2 says \"a strong quarter for the fund\".",
             "status": "open",
             "statusCopy": "",
-            "tick": false
+            "tick": false,
+            "spans": []
           }
         ],
         "wordingRows": [],
@@ -1499,6 +1519,7 @@
             "statusCopy": "",
             "tick": false,
             "open": true,
+            "spans": [],
             "text": "S1 says \"NAV up 12% in the third quarter\". S3 says \"NAV rose 8.4% in the quarter\"."
           },
           {
@@ -1518,6 +1539,7 @@
             "statusCopy": "",
             "tick": false,
             "open": true,
+            "spans": [],
             "text": "S5 says \"Haldor Energy\". S4 says \"Haldor Wind\"."
           },
           {
@@ -1537,6 +1559,7 @@
             "statusCopy": "",
             "tick": false,
             "open": true,
+            "spans": [],
             "text": "S9 says \"NAV of EUR 421 million at quarter end\". S3 says \"EUR 412 million at 30 September\"."
           }
         ],
@@ -1559,6 +1582,7 @@
             "statusCopy": "",
             "tick": false,
             "open": true,
+            "spans": [],
             "text": "S1 says \"NAV up 12% in the third quarter\". S3 says \"NAV rose 8.4% in the quarter\"."
           },
           {
@@ -1578,6 +1602,7 @@
             "statusCopy": "",
             "tick": false,
             "open": true,
+            "spans": [],
             "text": "S5 says \"Haldor Energy\". S4 says \"Haldor Wind\"."
           },
           {
@@ -1597,6 +1622,7 @@
             "statusCopy": "",
             "tick": false,
             "open": true,
+            "spans": [],
             "text": "S9 says \"NAV of EUR 421 million at quarter end\". S3 says \"EUR 412 million at 30 September\"."
           }
         ]
@@ -1623,6 +1649,7 @@
             "statusCopy": "",
             "tick": false,
             "open": true,
+            "spans": [],
             "text": "S2 says \"a strong quarter for the fund\". S10 says \"a difficult quarter for the fund\"."
           }
         ],
@@ -1645,6 +1672,7 @@
             "statusCopy": "",
             "tick": false,
             "open": true,
+            "spans": [],
             "text": "S2 says \"a strong quarter for the fund\". S10 says \"a difficult quarter for the fund\"."
           }
         ]

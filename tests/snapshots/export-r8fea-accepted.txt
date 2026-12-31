@@ -24,9 +24,9 @@ Assessment
 3 sentences go beyond the source
 1 inconsistency
 • S5 says "Haldor Energy". S4 says "Haldor Wind".
-S1 and S3: resolved. S1 said "NAV up 12% in the third quarter"; S3 says "NAV rose 8.4% in the
+S1 and S3: resolved. S1 was: "NAV up 12% in the third quarter". S3 says "NAV rose 8.4% in the
 quarter".
-S9 and S3: resolved. S9 said "NAV of EUR 421 million at quarter end"; S3 says "EUR 412 million
+S9 and S3: resolved. S9 was: "NAV of EUR 421 million at quarter end". S3 says "EUR 412 million
 at 30 September".
 1 mixed message
 • S2 says "a strong quarter for the fund". S10 says "a difficult quarter for the fund".
@@ -56,8 +56,8 @@ Source
 [A] The Fund's net asset value was EUR 412 million at 30 September 2026, compared with
 EUR 380 million at 30 June 2026.
 Inconsistencies: Resolved
-Clash with S3 resolved. This said "NAV up 12% in the third quarter"; S3 says "NAV rose 8.4%
-in the quarter".
+Clash with S3 resolved. Was: "NAV up 12% in the third quarter". S3 says "NAV rose 8.4% in
+the quarter".
 Clean: Editorial, Caution and Framing.
 Reporting commentary: review · v1 · R-8FEA
 Page 2 of 6
@@ -82,9 +82,9 @@ Source
 [A] The Fund's net asset value was EUR 412 million at 30 September 2026, compared with
 EUR 380 million at 30 June 2026.
 Inconsistencies: Resolved
-Clash with S1 resolved. This says "NAV rose 8.4% in the quarter"; S1 said "NAV up 12% in
+Clash with S1 resolved. This says "NAV rose 8.4% in the quarter". S1 was: "NAV up 12% in
 the third quarter".
-Clash with S9 resolved. This says "EUR 412 million at 30 September"; S9 said "NAV of EUR
+Clash with S9 resolved. This says "EUR 412 million at 30 September". S9 was: "NAV of EUR
 421 million at quarter end".
 Clean: Editorial, Caution and Framing.
 Reporting commentary: review · v1 · R-8FEA
@@ -148,7 +148,7 @@ Source
 [A] The Fund's net asset value was EUR 412 million at 30 September 2026, compared with
 EUR 380 million at 30 June 2026.
 Inconsistencies: Resolved
-Clash with S3 resolved. This said "NAV of EUR 421 million at quarter end"; S3 says "EUR 412
+Clash with S3 resolved. Was: "NAV of EUR 421 million at quarter end". S3 says "EUR 412
 million at 30 September".
 Clean: Editorial, Caution and Framing.
 Reporting commentary: review · v1 · R-8FEA

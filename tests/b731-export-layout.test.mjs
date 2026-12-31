@@ -76,7 +76,7 @@ test("R-8FEA fixtures render and card rows match the payload screen text", async
     assert.equal(pdf.subarray(0, 4).toString(), "%PDF");
   }
   const acceptedLines = exportLines(ACCEPTED, SECTIONS).join("\n");
-  assert.equal(acceptedLines.includes("Clash with S3 resolved. This said \"NAV up 12% in the third quarter\"; S3 says \"NAV rose 8.4% in the quarter\"."), true);
+  assert.equal(acceptedLines.includes("Clash with S3 resolved. Was: ~~\"NAV up 12% in the third quarter\"~~. S3 says \"NAV rose 8.4% in the quarter\"."), true);
   assert.equal(acceptedLines.includes("Inconsistencies: Resolved"), true);
 });
 

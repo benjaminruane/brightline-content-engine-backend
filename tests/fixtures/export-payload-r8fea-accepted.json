@@ -25,8 +25,8 @@
       "3 sentences go beyond the source",
       "1 inconsistency",
       "• S5 says \"Haldor Energy\". S4 says \"Haldor Wind\".",
-      "• S1 and S3: resolved. S1 said \"NAV up 12% in the third quarter\"; S3 says \"NAV rose 8.4% in the quarter\".",
-      "• S9 and S3: resolved. S9 said \"NAV of EUR 421 million at quarter end\"; S3 says \"EUR 412 million at 30 September\".",
+      "• S1 and S3: resolved. S1 was: ~~\"NAV up 12% in the third quarter\"~~. S3 says \"NAV rose 8.4% in the quarter\".",
+      "• S9 and S3: resolved. S9 was: ~~\"NAV of EUR 421 million at quarter end\"~~. S3 says \"EUR 412 million at 30 September\".",
       "1 mixed message",
       "• S2 says \"a strong quarter for the fund\". S10 says \"a difficult quarter for the fund\"."
     ],
@@ -101,7 +101,7 @@
       "also": null,
       "concerns": [],
       "consistencyLines": [
-        "Clash with S3 resolved. This said \"NAV up 12% in the third quarter\"; S3 says \"NAV rose 8.4% in the quarter\"."
+        "Clash with S3 resolved. Was: ~~\"NAV up 12% in the third quarter\"~~. S3 says \"NAV rose 8.4% in the quarter\"."
       ],
       "mixedLines": [],
       "proposedChange": "",
@@ -109,11 +109,37 @@
       "consistencyRows": [
         {
           "pairId": "c1",
-          "text": "Clash with S3 resolved. This said \"NAV up 12% in the third quarter\"; S3 says \"NAV rose 8.4% in the quarter\".",
-          "screenText": "Clash with S3 resolved. This said \"NAV up 12% in the third quarter\"; S3 says \"NAV rose 8.4% in the quarter\".",
+          "text": "Clash with S3 resolved. Was: ~~\"NAV up 12% in the third quarter\"~~. S3 says \"NAV rose 8.4% in the quarter\".",
+          "screenText": "Clash with S3 resolved. Was: ~~\"NAV up 12% in the third quarter\"~~. S3 says \"NAV rose 8.4% in the quarter\".",
           "status": "resolved",
           "statusCopy": "Resolved by the accepted change.",
-          "tick": true
+          "tick": true,
+          "spans": [
+            {
+              "text": "Clash with S3 resolved. ",
+              "struck": false
+            },
+            {
+              "text": "Was: ",
+              "struck": false
+            },
+            {
+              "text": "\"NAV up 12% in the third quarter\"",
+              "struck": true
+            },
+            {
+              "text": ". ",
+              "struck": false
+            },
+            {
+              "text": "S3 says \"NAV rose 8.4% in the quarter\"",
+              "struck": false
+            },
+            {
+              "text": ".",
+              "struck": false
+            }
+          ]
         }
       ],
       "mixedRows": [],
@@ -150,7 +176,8 @@
           "screenText": "This says \"a strong quarter for the fund\". S10 says \"a difficult quarter for the fund\".",
           "status": "open",
           "statusCopy": "",
-          "tick": false
+          "tick": false,
+          "spans": []
         }
       ],
       "wordingRows": [],
@@ -179,8 +206,8 @@
       "also": null,
       "concerns": [],
       "consistencyLines": [
-        "Clash with S1 resolved. This says \"NAV rose 8.4% in the quarter\"; S1 said \"NAV up 12% in the third quarter\".",
-        "Clash with S9 resolved. This says \"EUR 412 million at 30 September\"; S9 said \"NAV of EUR 421 million at quarter end\"."
+        "Clash with S1 resolved. This says \"NAV rose 8.4% in the quarter\". S1 was: ~~\"NAV up 12% in the third quarter\"~~.",
+        "Clash with S9 resolved. This says \"EUR 412 million at 30 September\". S9 was: ~~\"NAV of EUR 421 million at quarter end\"~~."
       ],
       "mixedLines": [],
       "proposedChange": "",
@@ -188,19 +215,71 @@
       "consistencyRows": [
         {
           "pairId": "c1",
-          "text": "Clash with S1 resolved. This says \"NAV rose 8.4% in the quarter\"; S1 said \"NAV up 12% in the third quarter\".",
-          "screenText": "Clash with S1 resolved. This says \"NAV rose 8.4% in the quarter\"; S1 said \"NAV up 12% in the third quarter\".",
+          "text": "Clash with S1 resolved. This says \"NAV rose 8.4% in the quarter\". S1 was: ~~\"NAV up 12% in the third quarter\"~~.",
+          "screenText": "Clash with S1 resolved. This says \"NAV rose 8.4% in the quarter\". S1 was: ~~\"NAV up 12% in the third quarter\"~~.",
           "status": "resolved",
           "statusCopy": "Resolved by the accepted change.",
-          "tick": true
+          "tick": true,
+          "spans": [
+            {
+              "text": "Clash with S1 resolved. ",
+              "struck": false
+            },
+            {
+              "text": "This says \"NAV rose 8.4% in the quarter\"",
+              "struck": false
+            },
+            {
+              "text": ". ",
+              "struck": false
+            },
+            {
+              "text": "S1 was: ",
+              "struck": false
+            },
+            {
+              "text": "\"NAV up 12% in the third quarter\"",
+              "struck": true
+            },
+            {
+              "text": ".",
+              "struck": false
+            }
+          ]
         },
         {
           "pairId": "c3",
-          "text": "Clash with S9 resolved. This says \"EUR 412 million at 30 September\"; S9 said \"NAV of EUR 421 million at quarter end\".",
-          "screenText": "Clash with S9 resolved. This says \"EUR 412 million at 30 September\"; S9 said \"NAV of EUR 421 million at quarter end\".",
+          "text": "Clash with S9 resolved. This says \"EUR 412 million at 30 September\". S9 was: ~~\"NAV of EUR 421 million at quarter end\"~~.",
+          "screenText": "Clash with S9 resolved. This says \"EUR 412 million at 30 September\". S9 was: ~~\"NAV of EUR 421 million at quarter end\"~~.",
           "status": "resolved",
           "statusCopy": "Resolved by the accepted change.",
-          "tick": true
+          "tick": true,
+          "spans": [
+            {
+              "text": "Clash with S9 resolved. ",
+              "struck": false
+            },
+            {
+              "text": "This says \"EUR 412 million at 30 September\"",
+              "struck": false
+            },
+            {
+              "text": ". ",
+              "struck": false
+            },
+            {
+              "text": "S9 was: ",
+              "struck": false
+            },
+            {
+              "text": "\"NAV of EUR 421 million at quarter end\"",
+              "struck": true
+            },
+            {
+              "text": ".",
+              "struck": false
+            }
+          ]
         }
       ],
       "mixedRows": [],
@@ -242,7 +321,8 @@
           "screenText": "This says \"Haldor Wind\". S5 says \"Haldor Energy\".",
           "status": "open",
           "statusCopy": "",
-          "tick": false
+          "tick": false,
+          "spans": []
         }
       ],
       "mixedRows": [],
@@ -396,7 +476,7 @@
       "also": null,
       "concerns": [],
       "consistencyLines": [
-        "Clash with S3 resolved. This said \"NAV of EUR 421 million at quarter end\"; S3 says \"EUR 412 million at 30 September\"."
+        "Clash with S3 resolved. Was: ~~\"NAV of EUR 421 million at quarter end\"~~. S3 says \"EUR 412 million at 30 September\"."
       ],
       "mixedLines": [],
       "proposedChange": "",
@@ -404,11 +484,37 @@
       "consistencyRows": [
         {
           "pairId": "c3",
-          "text": "Clash with S3 resolved. This said \"NAV of EUR 421 million at quarter end\"; S3 says \"EUR 412 million at 30 September\".",
-          "screenText": "Clash with S3 resolved. This said \"NAV of EUR 421 million at quarter end\"; S3 says \"EUR 412 million at 30 September\".",
+          "text": "Clash with S3 resolved. Was: ~~\"NAV of EUR 421 million at quarter end\"~~. S3 says \"EUR 412 million at 30 September\".",
+          "screenText": "Clash with S3 resolved. Was: ~~\"NAV of EUR 421 million at quarter end\"~~. S3 says \"EUR 412 million at 30 September\".",
           "status": "resolved",
           "statusCopy": "Resolved by the accepted change.",
-          "tick": true
+          "tick": true,
+          "spans": [
+            {
+              "text": "Clash with S3 resolved. ",
+              "struck": false
+            },
+            {
+              "text": "Was: ",
+              "struck": false
+            },
+            {
+              "text": "\"NAV of EUR 421 million at quarter end\"",
+              "struck": true
+            },
+            {
+              "text": ". ",
+              "struck": false
+            },
+            {
+              "text": "S3 says \"EUR 412 million at 30 September\"",
+              "struck": false
+            },
+            {
+              "text": ".",
+              "struck": false
+            }
+          ]
         }
       ],
       "mixedRows": [],
@@ -445,7 +551,8 @@
           "screenText": "This says \"a difficult quarter for the fund\". S2 says \"a strong quarter for the fund\".",
           "status": "open",
           "statusCopy": "",
-          "tick": false
+          "tick": false,
+          "spans": []
         }
       ],
       "wordingRows": [],
@@ -476,7 +583,7 @@
       "also": null,
       "concerns": [],
       "consistencyLines": [
-        "Clash with S3 resolved. This said \"NAV up 12% in the third quarter\"; S3 says \"NAV rose 8.4% in the quarter\"."
+        "Clash with S3 resolved. Was: ~~\"NAV up 12% in the third quarter\"~~. S3 says \"NAV rose 8.4% in the quarter\"."
       ],
       "mixedLines": [],
       "proposedChange": "",
@@ -484,11 +591,37 @@
       "consistencyRows": [
         {
           "pairId": "c1",
-          "text": "Clash with S3 resolved. This said \"NAV up 12% in the third quarter\"; S3 says \"NAV rose 8.4% in the quarter\".",
-          "screenText": "Clash with S3 resolved. This said \"NAV up 12% in the third quarter\"; S3 says \"NAV rose 8.4% in the quarter\".",
+          "text": "Clash with S3 resolved. Was: ~~\"NAV up 12% in the third quarter\"~~. S3 says \"NAV rose 8.4% in the quarter\".",
+          "screenText": "Clash with S3 resolved. Was: ~~\"NAV up 12% in the third quarter\"~~. S3 says \"NAV rose 8.4% in the quarter\".",
           "status": "resolved",
           "statusCopy": "Resolved by the accepted change.",
-          "tick": true
+          "tick": true,
+          "spans": [
+            {
+              "text": "Clash with S3 resolved. ",
+              "struck": false
+            },
+            {
+              "text": "Was: ",
+              "struck": false
+            },
+            {
+              "text": "\"NAV up 12% in the third quarter\"",
+              "struck": true
+            },
+            {
+              "text": ". ",
+              "struck": false
+            },
+            {
+              "text": "S3 says \"NAV rose 8.4% in the quarter\"",
+              "struck": false
+            },
+            {
+              "text": ".",
+              "struck": false
+            }
+          ]
         }
       ],
       "mixedRows": [],
@@ -525,7 +658,8 @@
           "screenText": "This says \"a strong quarter for the fund\". S10 says \"a difficult quarter for the fund\".",
           "status": "open",
           "statusCopy": "",
-          "tick": false
+          "tick": false,
+          "spans": []
         }
       ],
       "wordingRows": [],
@@ -554,8 +688,8 @@
       "also": null,
       "concerns": [],
       "consistencyLines": [
-        "Clash with S1 resolved. This says \"NAV rose 8.4% in the quarter\"; S1 said \"NAV up 12% in the third quarter\".",
-        "Clash with S9 resolved. This says \"EUR 412 million at 30 September\"; S9 said \"NAV of EUR 421 million at quarter end\"."
+        "Clash with S1 resolved. This says \"NAV rose 8.4% in the quarter\". S1 was: ~~\"NAV up 12% in the third quarter\"~~.",
+        "Clash with S9 resolved. This says \"EUR 412 million at 30 September\". S9 was: ~~\"NAV of EUR 421 million at quarter end\"~~."
       ],
       "mixedLines": [],
       "proposedChange": "",
@@ -563,19 +697,71 @@
       "consistencyRows": [
         {
           "pairId": "c1",
-          "text": "Clash with S1 resolved. This says \"NAV rose 8.4% in the quarter\"; S1 said \"NAV up 12% in the third quarter\".",
-          "screenText": "Clash with S1 resolved. This says \"NAV rose 8.4% in the quarter\"; S1 said \"NAV up 12% in the third quarter\".",
+          "text": "Clash with S1 resolved. This says \"NAV rose 8.4% in the quarter\". S1 was: ~~\"NAV up 12% in the third quarter\"~~.",
+          "screenText": "Clash with S1 resolved. This says \"NAV rose 8.4% in the quarter\". S1 was: ~~\"NAV up 12% in the third quarter\"~~.",
           "status": "resolved",
           "statusCopy": "Resolved by the accepted change.",
-          "tick": true
+          "tick": true,
+          "spans": [
+            {
+              "text": "Clash with S1 resolved. ",
+              "struck": false
+            },
+            {
+              "text": "This says \"NAV rose 8.4% in the quarter\"",
+              "struck": false
+            },
+            {
+              "text": ". ",
+              "struck": false
+            },
+            {
+              "text": "S1 was: ",
+              "struck": false
+            },
+            {
+              "text": "\"NAV up 12% in the third quarter\"",
+              "struck": true
+            },
+            {
+              "text": ".",
+              "struck": false
+            }
+          ]
         },
         {
           "pairId": "c3",
-          "text": "Clash with S9 resolved. This says \"EUR 412 million at 30 September\"; S9 said \"NAV of EUR 421 million at quarter end\".",
-          "screenText": "Clash with S9 resolved. This says \"EUR 412 million at 30 September\"; S9 said \"NAV of EUR 421 million at quarter end\".",
+          "text": "Clash with S9 resolved. This says \"EUR 412 million at 30 September\". S9 was: ~~\"NAV of EUR 421 million at quarter end\"~~.",
+          "screenText": "Clash with S9 resolved. This says \"EUR 412 million at 30 September\". S9 was: ~~\"NAV of EUR 421 million at quarter end\"~~.",
           "status": "resolved",
           "statusCopy": "Resolved by the accepted change.",
-          "tick": true
+          "tick": true,
+          "spans": [
+            {
+              "text": "Clash with S9 resolved. ",
+              "struck": false
+            },
+            {
+              "text": "This says \"EUR 412 million at 30 September\"",
+              "struck": false
+            },
+            {
+              "text": ". ",
+              "struck": false
+            },
+            {
+              "text": "S9 was: ",
+              "struck": false
+            },
+            {
+              "text": "\"NAV of EUR 421 million at quarter end\"",
+              "struck": true
+            },
+            {
+              "text": ".",
+              "struck": false
+            }
+          ]
         }
       ],
       "mixedRows": [],
@@ -617,7 +803,8 @@
           "screenText": "This says \"Haldor Wind\". S5 says \"Haldor Energy\".",
           "status": "open",
           "statusCopy": "",
-          "tick": false
+          "tick": false,
+          "spans": []
         }
       ],
       "mixedRows": [],
@@ -771,7 +958,7 @@
       "also": null,
       "concerns": [],
       "consistencyLines": [
-        "Clash with S3 resolved. This said \"NAV of EUR 421 million at quarter end\"; S3 says \"EUR 412 million at 30 September\"."
+        "Clash with S3 resolved. Was: ~~\"NAV of EUR 421 million at quarter end\"~~. S3 says \"EUR 412 million at 30 September\"."
       ],
       "mixedLines": [],
       "proposedChange": "",
@@ -779,11 +966,37 @@
       "consistencyRows": [
         {
           "pairId": "c3",
-          "text": "Clash with S3 resolved. This said \"NAV of EUR 421 million at quarter end\"; S3 says \"EUR 412 million at 30 September\".",
-          "screenText": "Clash with S3 resolved. This said \"NAV of EUR 421 million at quarter end\"; S3 says \"EUR 412 million at 30 September\".",
+          "text": "Clash with S3 resolved. Was: ~~\"NAV of EUR 421 million at quarter end\"~~. S3 says \"EUR 412 million at 30 September\".",
+          "screenText": "Clash with S3 resolved. Was: ~~\"NAV of EUR 421 million at quarter end\"~~. S3 says \"EUR 412 million at 30 September\".",
           "status": "resolved",
           "statusCopy": "Resolved by the accepted change.",
-          "tick": true
+          "tick": true,
+          "spans": [
+            {
+              "text": "Clash with S3 resolved. ",
+              "struck": false
+            },
+            {
+              "text": "Was: ",
+              "struck": false
+            },
+            {
+              "text": "\"NAV of EUR 421 million at quarter end\"",
+              "struck": true
+            },
+            {
+              "text": ". ",
+              "struck": false
+            },
+            {
+              "text": "S3 says \"EUR 412 million at 30 September\"",
+              "struck": false
+            },
+            {
+              "text": ".",
+              "struck": false
+            }
+          ]
         }
       ],
       "mixedRows": [],
@@ -820,7 +1033,8 @@
           "screenText": "This says \"a difficult quarter for the fund\". S2 says \"a strong quarter for the fund\".",
           "status": "open",
           "statusCopy": "",
-          "tick": false
+          "tick": false,
+          "spans": []
         }
       ],
       "wordingRows": [],
@@ -890,7 +1104,8 @@
           "screenText": "This says \"a strong quarter for the fund\". S10 says \"a difficult quarter for the fund\".",
           "status": "open",
           "statusCopy": "",
-          "tick": false
+          "tick": false,
+          "spans": []
         }
       ],
       "wordingRows": [],
@@ -957,7 +1172,8 @@
           "screenText": "This says \"a difficult quarter for the fund\". S2 says \"a strong quarter for the fund\".",
           "status": "open",
           "statusCopy": "",
-          "tick": false
+          "tick": false,
+          "spans": []
         }
       ],
       "wordingRows": [],
@@ -988,7 +1204,7 @@
       "also": null,
       "concerns": [],
       "consistencyLines": [
-        "Clash with S3 resolved. This said \"NAV up 12% in the third quarter\"; S3 says \"NAV rose 8.4% in the quarter\"."
+        "Clash with S3 resolved. Was: ~~\"NAV up 12% in the third quarter\"~~. S3 says \"NAV rose 8.4% in the quarter\"."
       ],
       "mixedLines": [],
       "proposedChange": "",
@@ -996,11 +1212,37 @@
       "consistencyRows": [
         {
           "pairId": "c1",
-          "text": "Clash with S3 resolved. This said \"NAV up 12% in the third quarter\"; S3 says \"NAV rose 8.4% in the quarter\".",
-          "screenText": "Clash with S3 resolved. This said \"NAV up 12% in the third quarter\"; S3 says \"NAV rose 8.4% in the quarter\".",
+          "text": "Clash with S3 resolved. Was: ~~\"NAV up 12% in the third quarter\"~~. S3 says \"NAV rose 8.4% in the quarter\".",
+          "screenText": "Clash with S3 resolved. Was: ~~\"NAV up 12% in the third quarter\"~~. S3 says \"NAV rose 8.4% in the quarter\".",
           "status": "resolved",
           "statusCopy": "Resolved by the accepted change.",
-          "tick": true
+          "tick": true,
+          "spans": [
+            {
+              "text": "Clash with S3 resolved. ",
+              "struck": false
+            },
+            {
+              "text": "Was: ",
+              "struck": false
+            },
+            {
+              "text": "\"NAV up 12% in the third quarter\"",
+              "struck": true
+            },
+            {
+              "text": ". ",
+              "struck": false
+            },
+            {
+              "text": "S3 says \"NAV rose 8.4% in the quarter\"",
+              "struck": false
+            },
+            {
+              "text": ".",
+              "struck": false
+            }
+          ]
         }
       ],
       "mixedRows": [],
@@ -1030,8 +1272,8 @@
       "also": null,
       "concerns": [],
       "consistencyLines": [
-        "Clash with S1 resolved. This says \"NAV rose 8.4% in the quarter\"; S1 said \"NAV up 12% in the third quarter\".",
-        "Clash with S9 resolved. This says \"EUR 412 million at 30 September\"; S9 said \"NAV of EUR 421 million at quarter end\"."
+        "Clash with S1 resolved. This says \"NAV rose 8.4% in the quarter\". S1 was: ~~\"NAV up 12% in the third quarter\"~~.",
+        "Clash with S9 resolved. This says \"EUR 412 million at 30 September\". S9 was: ~~\"NAV of EUR 421 million at quarter end\"~~."
       ],
       "mixedLines": [],
       "proposedChange": "",
@@ -1039,19 +1281,71 @@
       "consistencyRows": [
         {
           "pairId": "c1",
-          "text": "Clash with S1 resolved. This says \"NAV rose 8.4% in the quarter\"; S1 said \"NAV up 12% in the third quarter\".",
-          "screenText": "Clash with S1 resolved. This says \"NAV rose 8.4% in the quarter\"; S1 said \"NAV up 12% in the third quarter\".",
+          "text": "Clash with S1 resolved. This says \"NAV rose 8.4% in the quarter\". S1 was: ~~\"NAV up 12% in the third quarter\"~~.",
+          "screenText": "Clash with S1 resolved. This says \"NAV rose 8.4% in the quarter\". S1 was: ~~\"NAV up 12% in the third quarter\"~~.",
           "status": "resolved",
           "statusCopy": "Resolved by the accepted change.",
-          "tick": true
+          "tick": true,
+          "spans": [
+            {
+              "text": "Clash with S1 resolved. ",
+              "struck": false
+            },
+            {
+              "text": "This says \"NAV rose 8.4% in the quarter\"",
+              "struck": false
+            },
+            {
+              "text": ". ",
+              "struck": false
+            },
+            {
+              "text": "S1 was: ",
+              "struck": false
+            },
+            {
+              "text": "\"NAV up 12% in the third quarter\"",
+              "struck": true
+            },
+            {
+              "text": ".",
+              "struck": false
+            }
+          ]
         },
         {
           "pairId": "c3",
-          "text": "Clash with S9 resolved. This says \"EUR 412 million at 30 September\"; S9 said \"NAV of EUR 421 million at quarter end\".",
-          "screenText": "Clash with S9 resolved. This says \"EUR 412 million at 30 September\"; S9 said \"NAV of EUR 421 million at quarter end\".",
+          "text": "Clash with S9 resolved. This says \"EUR 412 million at 30 September\". S9 was: ~~\"NAV of EUR 421 million at quarter end\"~~.",
+          "screenText": "Clash with S9 resolved. This says \"EUR 412 million at 30 September\". S9 was: ~~\"NAV of EUR 421 million at quarter end\"~~.",
           "status": "resolved",
           "statusCopy": "Resolved by the accepted change.",
-          "tick": true
+          "tick": true,
+          "spans": [
+            {
+              "text": "Clash with S9 resolved. ",
+              "struck": false
+            },
+            {
+              "text": "This says \"EUR 412 million at 30 September\"",
+              "struck": false
+            },
+            {
+              "text": ". ",
+              "struck": false
+            },
+            {
+              "text": "S9 was: ",
+              "struck": false
+            },
+            {
+              "text": "\"NAV of EUR 421 million at quarter end\"",
+              "struck": true
+            },
+            {
+              "text": ".",
+              "struck": false
+            }
+          ]
         }
       ],
       "mixedRows": [],
@@ -1093,7 +1387,8 @@
           "screenText": "This says \"Haldor Wind\". S5 says \"Haldor Energy\".",
           "status": "open",
           "statusCopy": "",
-          "tick": false
+          "tick": false,
+          "spans": []
         }
       ],
       "mixedRows": [],
@@ -1185,7 +1480,7 @@
       "also": null,
       "concerns": [],
       "consistencyLines": [
-        "Clash with S3 resolved. This said \"NAV of EUR 421 million at quarter end\"; S3 says \"EUR 412 million at 30 September\"."
+        "Clash with S3 resolved. Was: ~~\"NAV of EUR 421 million at quarter end\"~~. S3 says \"EUR 412 million at 30 September\"."
       ],
       "mixedLines": [],
       "proposedChange": "",
@@ -1193,11 +1488,37 @@
       "consistencyRows": [
         {
           "pairId": "c3",
-          "text": "Clash with S3 resolved. This said \"NAV of EUR 421 million at quarter end\"; S3 says \"EUR 412 million at 30 September\".",
-          "screenText": "Clash with S3 resolved. This said \"NAV of EUR 421 million at quarter end\"; S3 says \"EUR 412 million at 30 September\".",
+          "text": "Clash with S3 resolved. Was: ~~\"NAV of EUR 421 million at quarter end\"~~. S3 says \"EUR 412 million at 30 September\".",
+          "screenText": "Clash with S3 resolved. Was: ~~\"NAV of EUR 421 million at quarter end\"~~. S3 says \"EUR 412 million at 30 September\".",
           "status": "resolved",
           "statusCopy": "Resolved by the accepted change.",
-          "tick": true
+          "tick": true,
+          "spans": [
+            {
+              "text": "Clash with S3 resolved. ",
+              "struck": false
+            },
+            {
+              "text": "Was: ",
+              "struck": false
+            },
+            {
+              "text": "\"NAV of EUR 421 million at quarter end\"",
+              "struck": true
+            },
+            {
+              "text": ". ",
+              "struck": false
+            },
+            {
+              "text": "S3 says \"EUR 412 million at 30 September\"",
+              "struck": false
+            },
+            {
+              "text": ".",
+              "struck": false
+            }
+          ]
         }
       ],
       "mixedRows": [],
@@ -1256,11 +1577,37 @@
         "consistencyRows": [
           {
             "pairId": "c1",
-            "text": "Clash with S3 resolved. This said \"NAV up 12% in the third quarter\"; S3 says \"NAV rose 8.4% in the quarter\".",
-            "screenText": "Clash with S3 resolved. This said \"NAV up 12% in the third quarter\"; S3 says \"NAV rose 8.4% in the quarter\".",
+            "text": "Clash with S3 resolved. Was: ~~\"NAV up 12% in the third quarter\"~~. S3 says \"NAV rose 8.4% in the quarter\".",
+            "screenText": "Clash with S3 resolved. Was: ~~\"NAV up 12% in the third quarter\"~~. S3 says \"NAV rose 8.4% in the quarter\".",
             "status": "resolved",
             "statusCopy": "Resolved by the accepted change.",
-            "tick": true
+            "tick": true,
+            "spans": [
+              {
+                "text": "Clash with S3 resolved. ",
+                "struck": false
+              },
+              {
+                "text": "Was: ",
+                "struck": false
+              },
+              {
+                "text": "\"NAV up 12% in the third quarter\"",
+                "struck": true
+              },
+              {
+                "text": ". ",
+                "struck": false
+              },
+              {
+                "text": "S3 says \"NAV rose 8.4% in the quarter\"",
+                "struck": false
+              },
+              {
+                "text": ".",
+                "struck": false
+              }
+            ]
           }
         ],
         "mixedRows": [],
@@ -1288,7 +1635,8 @@
             "screenText": "This says \"a strong quarter for the fund\". S10 says \"a difficult quarter for the fund\".",
             "status": "open",
             "statusCopy": "",
-            "tick": false
+            "tick": false,
+            "spans": []
           }
         ],
         "wordingRows": [],
@@ -1320,19 +1668,71 @@
         "consistencyRows": [
           {
             "pairId": "c1",
-            "text": "Clash with S1 resolved. This says \"NAV rose 8.4% in the quarter\"; S1 said \"NAV up 12% in the third quarter\".",
-            "screenText": "Clash with S1 resolved. This says \"NAV rose 8.4% in the quarter\"; S1 said \"NAV up 12% in the third quarter\".",
+            "text": "Clash with S1 resolved. This says \"NAV rose 8.4% in the quarter\". S1 was: ~~\"NAV up 12% in the third quarter\"~~.",
+            "screenText": "Clash with S1 resolved. This says \"NAV rose 8.4% in the quarter\". S1 was: ~~\"NAV up 12% in the third quarter\"~~.",
             "status": "resolved",
             "statusCopy": "Resolved by the accepted change.",
-            "tick": true
+            "tick": true,
+            "spans": [
+              {
+                "text": "Clash with S1 resolved. ",
+                "struck": false
+              },
+              {
+                "text": "This says \"NAV rose 8.4% in the quarter\"",
+                "struck": false
+              },
+              {
+                "text": ". ",
+                "struck": false
+              },
+              {
+                "text": "S1 was: ",
+                "struck": false
+              },
+              {
+                "text": "\"NAV up 12% in the third quarter\"",
+                "struck": true
+              },
+              {
+                "text": ".",
+                "struck": false
+              }
+            ]
           },
           {
             "pairId": "c3",
-            "text": "Clash with S9 resolved. This says \"EUR 412 million at 30 September\"; S9 said \"NAV of EUR 421 million at quarter end\".",
-            "screenText": "Clash with S9 resolved. This says \"EUR 412 million at 30 September\"; S9 said \"NAV of EUR 421 million at quarter end\".",
+            "text": "Clash with S9 resolved. This says \"EUR 412 million at 30 September\". S9 was: ~~\"NAV of EUR 421 million at quarter end\"~~.",
+            "screenText": "Clash with S9 resolved. This says \"EUR 412 million at 30 September\". S9 was: ~~\"NAV of EUR 421 million at quarter end\"~~.",
             "status": "resolved",
             "statusCopy": "Resolved by the accepted change.",
-            "tick": true
+            "tick": true,
+            "spans": [
+              {
+                "text": "Clash with S9 resolved. ",
+                "struck": false
+              },
+              {
+                "text": "This says \"EUR 412 million at 30 September\"",
+                "struck": false
+              },
+              {
+                "text": ". ",
+                "struck": false
+              },
+              {
+                "text": "S9 was: ",
+                "struck": false
+              },
+              {
+                "text": "\"NAV of EUR 421 million at quarter end\"",
+                "struck": true
+              },
+              {
+                "text": ".",
+                "struck": false
+              }
+            ]
           }
         ],
         "mixedRows": [],
@@ -1369,7 +1769,8 @@
             "screenText": "This says \"Haldor Wind\". S5 says \"Haldor Energy\".",
             "status": "open",
             "statusCopy": "",
-            "tick": false
+            "tick": false,
+            "spans": []
           }
         ],
         "mixedRows": [],
@@ -1514,11 +1915,37 @@
         "consistencyRows": [
           {
             "pairId": "c3",
-            "text": "Clash with S3 resolved. This said \"NAV of EUR 421 million at quarter end\"; S3 says \"EUR 412 million at 30 September\".",
-            "screenText": "Clash with S3 resolved. This said \"NAV of EUR 421 million at quarter end\"; S3 says \"EUR 412 million at 30 September\".",
+            "text": "Clash with S3 resolved. Was: ~~\"NAV of EUR 421 million at quarter end\"~~. S3 says \"EUR 412 million at 30 September\".",
+            "screenText": "Clash with S3 resolved. Was: ~~\"NAV of EUR 421 million at quarter end\"~~. S3 says \"EUR 412 million at 30 September\".",
             "status": "resolved",
             "statusCopy": "Resolved by the accepted change.",
-            "tick": true
+            "tick": true,
+            "spans": [
+              {
+                "text": "Clash with S3 resolved. ",
+                "struck": false
+              },
+              {
+                "text": "Was: ",
+                "struck": false
+              },
+              {
+                "text": "\"NAV of EUR 421 million at quarter end\"",
+                "struck": true
+              },
+              {
+                "text": ". ",
+                "struck": false
+              },
+              {
+                "text": "S3 says \"EUR 412 million at 30 September\"",
+                "struck": false
+              },
+              {
+                "text": ".",
+                "struck": false
+              }
+            ]
           }
         ],
         "mixedRows": [],
@@ -1546,7 +1973,8 @@
             "screenText": "This says \"a difficult quarter for the fund\". S2 says \"a strong quarter for the fund\".",
             "status": "open",
             "statusCopy": "",
-            "tick": false
+            "tick": false,
+            "spans": []
           }
         ],
         "wordingRows": [],
@@ -1583,6 +2011,7 @@
             "statusCopy": "",
             "tick": false,
             "open": true,
+            "spans": [],
             "text": "S5 says \"Haldor Energy\". S4 says \"Haldor Wind\"."
           }
         ],
@@ -1604,7 +2033,33 @@
             "statusCopy": "Resolved by the accepted change.",
             "tick": true,
             "open": false,
-            "text": "S1 and S3: resolved. S1 said \"NAV up 12% in the third quarter\"; S3 says \"NAV rose 8.4% in the quarter\"."
+            "spans": [
+              {
+                "text": "S1 and S3: resolved. ",
+                "struck": false
+              },
+              {
+                "text": "S1 was: ",
+                "struck": false
+              },
+              {
+                "text": "\"NAV up 12% in the third quarter\"",
+                "struck": true
+              },
+              {
+                "text": ". ",
+                "struck": false
+              },
+              {
+                "text": "S3 says \"NAV rose 8.4% in the quarter\"",
+                "struck": false
+              },
+              {
+                "text": ".",
+                "struck": false
+              }
+            ],
+            "text": "S1 and S3: resolved. S1 was: ~~\"NAV up 12% in the third quarter\"~~. S3 says \"NAV rose 8.4% in the quarter\"."
           },
           {
             "id": "c3",
@@ -1623,7 +2078,33 @@
             "statusCopy": "Resolved by the accepted change.",
             "tick": true,
             "open": false,
-            "text": "S9 and S3: resolved. S9 said \"NAV of EUR 421 million at quarter end\"; S3 says \"EUR 412 million at 30 September\"."
+            "spans": [
+              {
+                "text": "S9 and S3: resolved. ",
+                "struck": false
+              },
+              {
+                "text": "S9 was: ",
+                "struck": false
+              },
+              {
+                "text": "\"NAV of EUR 421 million at quarter end\"",
+                "struck": true
+              },
+              {
+                "text": ". ",
+                "struck": false
+              },
+              {
+                "text": "S3 says \"EUR 412 million at 30 September\"",
+                "struck": false
+              },
+              {
+                "text": ".",
+                "struck": false
+              }
+            ],
+            "text": "S9 and S3: resolved. S9 was: ~~\"NAV of EUR 421 million at quarter end\"~~. S3 says \"EUR 412 million at 30 September\"."
           }
         ],
         "all": [
@@ -1644,6 +2125,7 @@
             "statusCopy": "",
             "tick": false,
             "open": true,
+            "spans": [],
             "text": "S5 says \"Haldor Energy\". S4 says \"Haldor Wind\"."
           },
           {
@@ -1663,7 +2145,33 @@
             "statusCopy": "Resolved by the accepted change.",
             "tick": true,
             "open": false,
-            "text": "S1 and S3: resolved. S1 said \"NAV up 12% in the third quarter\"; S3 says \"NAV rose 8.4% in the quarter\"."
+            "spans": [
+              {
+                "text": "S1 and S3: resolved. ",
+                "struck": false
+              },
+              {
+                "text": "S1 was: ",
+                "struck": false
+              },
+              {
+                "text": "\"NAV up 12% in the third quarter\"",
+                "struck": true
+              },
+              {
+                "text": ". ",
+                "struck": false
+              },
+              {
+                "text": "S3 says \"NAV rose 8.4% in the quarter\"",
+                "struck": false
+              },
+              {
+                "text": ".",
+                "struck": false
+              }
+            ],
+            "text": "S1 and S3: resolved. S1 was: ~~\"NAV up 12% in the third quarter\"~~. S3 says \"NAV rose 8.4% in the quarter\"."
           },
           {
             "id": "c3",
@@ -1682,7 +2190,33 @@
             "statusCopy": "Resolved by the accepted change.",
             "tick": true,
             "open": false,
-            "text": "S9 and S3: resolved. S9 said \"NAV of EUR 421 million at quarter end\"; S3 says \"EUR 412 million at 30 September\"."
+            "spans": [
+              {
+                "text": "S9 and S3: resolved. ",
+                "struck": false
+              },
+              {
+                "text": "S9 was: ",
+                "struck": false
+              },
+              {
+                "text": "\"NAV of EUR 421 million at quarter end\"",
+                "struck": true
+              },
+              {
+                "text": ". ",
+                "struck": false
+              },
+              {
+                "text": "S3 says \"EUR 412 million at 30 September\"",
+                "struck": false
+              },
+              {
+                "text": ".",
+                "struck": false
+              }
+            ],
+            "text": "S9 and S3: resolved. S9 was: ~~\"NAV of EUR 421 million at quarter end\"~~. S3 says \"EUR 412 million at 30 September\"."
           }
         ]
       },
@@ -1708,6 +2242,7 @@
             "statusCopy": "",
             "tick": false,
             "open": true,
+            "spans": [],
             "text": "S2 says \"a strong quarter for the fund\". S10 says \"a difficult quarter for the fund\"."
           }
         ],
@@ -1730,6 +2265,7 @@
             "statusCopy": "",
             "tick": false,
             "open": true,
+            "spans": [],
             "text": "S2 says \"a strong quarter for the fund\". S10 says \"a difficult quarter for the fund\"."
           }
         ]
