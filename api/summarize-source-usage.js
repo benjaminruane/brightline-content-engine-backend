@@ -3,7 +3,7 @@ import { applyCors } from "../lib/http/frontend-origins.mjs";
 import { rememberAccount, requireAccount } from "../lib/auth/require-account.mjs";
 import { beginBillableRequest, endBillableRequest, enterRequestSpend } from "../lib/spend/ledger.mjs";
 import { callLLM, flushObservability, getLlmSpend, hasProviderApiKey } from "../lib/observability.js";
-import { STAGE_MODELS } from "../lib/qc/model-config.mjs";
+import { STAGE_MODELS, llmArgsForStage } from "../lib/qc/model-config.mjs";
 import { beginRequestBudget, FUNCTION_MAX_DURATION_MS } from "../lib/qc/request-budget.mjs";
 
 
@@ -54,8 +54,7 @@ async function handler(req, res) {
 
   try {
     const completion = await callLLM({
-      provider: modelConfig.provider,
-      model: modelConfig.model,
+      ...llmArgsForStage("summarize-source-usage"),
       temperature: 0,
       messages: [
         {

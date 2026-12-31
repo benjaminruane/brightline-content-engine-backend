@@ -8,7 +8,7 @@ High-level flow: uploaded sources plus draft text go through pipeline stages to 
 
 ## 1. Pipeline stages (v4)
 
-The v4 route (`lib/qc/pipeline-v4/`) runs seven logical stages. QC LLM stages use the pinned snapshot in `lib/qc/model-config.mjs` (`gpt-4o-2024-08-06`) at temperature 0. Do not spec a floating `gpt-4o` alias.
+The v4 route (`lib/qc/pipeline-v4/`) runs seven logical stages. QC LLM stages use the pin in `lib/qc/model-config.mjs` (`gpt-6-luna` with `reasoning_effort` none) at temperature 0. OpenAI lists `gpt-6-luna` with no dated snapshot. Do not spec a floating `gpt-4o` alias.
 
 | Stage | Purpose | LLM or deterministic | Frequency | Output shape |
 |-------|---------|----------------------|-----------|--------------|
@@ -107,7 +107,7 @@ Partial results are not shown, not cached and not exported.
 | Evaluates | Whether each statement is supported, partially supported, contradicted, or not addressed by uploaded sources. |
 | Does not evaluate | Writing quality, regulatory framing, or marketing register. |
 | qcCard fields | `supportState`, `displayVerdict`, `factualBadge` (boolean; absent or true keeps the evidence badge; false shows the note with an outline and no badge word, **B400**), `concernLevel`, `hasConflict`, `statement`, `charStart` / `charEnd`, `draftSpan`, `primaryExcerpt` (string or null), `conflictExcerpt` (object or null; second shown passage when distinct) (**B360**, **B362**), `conflictExcerptEmptyReason` (`no_distinct_passage` when a conflict face has no distinct second passage), `evidenceSummary`, `reasoningParagraph`, `commentaryNotReviewed`, `commentaryUnaddressed` (diagnostic; not rendered), `supportRefIds`, `supportRefTitles`, `hasRealExcerpt`, `excerptNotLocatable`, `evidenceNotReviewedReason`, `supportSpans`. When claim spans ran: additive `decomposed`, `claimUpgrade`, `claims[]` (frontend does not read these; verdict still flows through `displayVerdict` / `supportState`). |
-| Interaction | R6.3 (v4 only): when evidence verdict is `conflicting`, one gpt-4o-mini judgment (`lib/qc/editorial-duplication-judge.mjs`) reads the Editorial notes and the Caution notes for that statement. A note that restates the conflict (wrong figure, date, name, or period) is dropped. The judge runs only on `conflicting`. Errs toward keeping. Canaries: `editorial_concern_suppressed_by_judgment`, `caution_concern_suppressed_by_judgment`. Schema failure keeps every note (`editorial_duplication_judge_failed`). Editorial and Caution on the same promotional phrase may both appear. Intentional. Framing and source recency are not sent to the judge. |
+| Interaction | R6.3 (v4 only): when evidence verdict is `conflicting`, one gpt-6-luna judgment (`lib/qc/editorial-duplication-judge.mjs`) reads the Editorial notes and the Caution notes for that statement. A note that restates the conflict (wrong figure, date, name, or period) is dropped. The judge runs only on `conflicting`. Errs toward keeping. Canaries: `editorial_concern_suppressed_by_judgment`, `caution_concern_suppressed_by_judgment`. Schema failure keeps every note (`editorial_duplication_judge_failed`). Editorial and Caution on the same promotional phrase may both appear. Intentional. Framing and source recency are not sent to the judge. |
 
 ### Editorial+Style (Stage 6, combined on v4)
 

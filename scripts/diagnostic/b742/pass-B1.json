@@ -1,0 +1,2704 @@
+{
+  "pass": "B1",
+  "config": "B",
+  "label": "B742",
+  "gitSha": "9eb7e41e",
+  "cache": "on",
+  "cachePath": "/Users/benjaminruane/CE DEV (local)/GitHub/brightline-content-engine-backend/scripts/diagnostic/.llm-cache.json",
+  "pipelineStamp": "50ceb9ee98a44aa4",
+  "flags": {
+    "evidenceEnabled": true,
+    "editorialEnabled": true,
+    "complianceEnabled": true,
+    "skipCommentary": false,
+    "readingView": "on"
+  },
+  "startedAt": "2026-12-31T19:36:08.290Z",
+  "fixtures": [
+    {
+      "fixtureId": "19",
+      "ok": true,
+      "statementCount": 14,
+      "outputType": "reporting_commentary",
+      "stage1Source": "frozen",
+      "wallMs": 105947,
+      "sample": true,
+      "spendRoute": 0.6401262600000006,
+      "spendList": 1.4362031000000002,
+      "consistency": {
+        "status": "reviewed",
+        "count": 0,
+        "pairs": []
+      },
+      "writerFeedback": "Your draft needs substantial rework before it can go out, because two figures and an attribution do not match the sources and a third claim invents detail the sources do not carry. The NorTech exit sentence states SEK 18.4 billion, where the source gives gross proceeds of SEK 12.8 billion to Fund IV on invested capital of SEK 3.6 billion; reconcile the headline figure to what the source supports. In the Eltex passage, the strong growth is tied to the order backlog rising from EUR 285 million to EUR 480 million, but the source attributes performance to European power infrastructure investment; either re-attribute the driver or drop the causal link. The last sentence names first and third quarter launches for Brightway and Eltex, which the source does not specify; remove the quarters or soften to progressing during 2026. Once those points are corrected the remainder, including the ESG metrics, the Continental Plastics response, and the Drift Logistics numbers, sits cleanly against the sources.",
+      "writerFeedbackStatus": "shown"
+    }
+  ],
+  "cards": [
+    {
+      "fixtureId": "19",
+      "outputType": "reporting_commentary",
+      "statement": "Meridian European Industrials Fund IV continues to perform strongly.",
+      "index": 0,
+      "occurrence": 0,
+      "displayVerdict": "supported_full",
+      "sentenceState": "nothing_raised",
+      "sentenceLabel": "Nothing raised",
+      "tier": "quiet",
+      "faceLabel": "Nothing raised",
+      "faceState": "nothing_raised",
+      "faceReason": "",
+      "combinedLabel": "Nothing raised",
+      "combinedTone": "none",
+      "hasConflict": false,
+      "supportState": "supported",
+      "evidenceSummary": "The source describes 2025 as an exceptional year with strong portfolio performance and reports a net IRR of 19.7% and net MOIC of 2.13x, in line with the sentence.",
+      "shownReason": "The source describes 2025 as an exceptional year with strong portfolio performance and reports a net IRR of 19.7% and net MOIC of 2.13x, in line with the sentence.",
+      "primaryExcerpt": "The Fund's net IRR as of 31 December 2025 stands at 19.7%, with a net MOIC of 2.13x and net DPI of 0.94x.",
+      "conflictExcerpt": "This has been an exceptional year for the Fund, characterised by strong portfolio\nperformance across the substantial majority of our investments, the successful realisation of\nNorTech Industries at outstanding economics, and meaningful progress on operational\nimprovement initiatives at our remaining portfolio companies.",
+      "editorialVerdict": "clean",
+      "editorialConcerns": [],
+      "complianceVerdict": "clean",
+      "complianceConcerns": [],
+      "framingFidelityConcerns": [],
+      "sourceRecencyConcerns": [],
+      "readingNote": {
+        "bucket": "none",
+        "text": "The source describes 2025 as an exceptional year with strong portfolio performance and reports a net IRR of 19.7% and net MOIC of 2.13x, in line with the sentence.",
+        "completion": "none",
+        "statementPeriod": null,
+        "sourcePeriod": "FY2025"
+      },
+      "readingFacts": [
+        {
+          "kind": "name",
+          "status": "matched",
+          "surface": "Meridian European Industrials Fund IV"
+        }
+      ],
+      "evidenceCheckReading": {
+        "stance": "none",
+        "why": ""
+      },
+      "setBy": {
+        "branch": "reader",
+        "source": "judge",
+        "prior": null,
+        "exception": null,
+        "draftUsesLatest": false,
+        "laterSurface": null,
+        "laterDate": null,
+        "earlierSurface": null,
+        "earlierDate": null
+      },
+      "secondValueLine": "",
+      "matchExplanations": [
+        {
+          "classification": "confirmed",
+          "writtenFor": null,
+          "explanation": "The source describes an exceptional year for the Fund, with strong performance across the substantial majority of its investments. This supports the sentence’s general characterization of the Fund’s performance."
+        }
+      ],
+      "silences": [],
+      "statusNeedsConfirm": false,
+      "partialGround": null,
+      "wordingNoteWithheld": null
+    },
+    {
+      "fixtureId": "19",
+      "outputType": "reporting_commentary",
+      "statement": "As of 31 December 2025, the Fund's net IRR stands at 19.7 percent, with net MOIC of 2.13x and net DPI of 0.94x.",
+      "index": 1,
+      "occurrence": 0,
+      "displayVerdict": "supported_full",
+      "sentenceState": "nothing_raised",
+      "sentenceLabel": "Craft notes or cautions",
+      "tier": "quiet",
+      "faceLabel": "Nothing raised",
+      "faceState": "nothing_raised",
+      "faceReason": "",
+      "combinedLabel": "Craft notes or cautions",
+      "combinedTone": "grey",
+      "hasConflict": false,
+      "supportState": "supported",
+      "evidenceSummary": "The source states net IRR of 19.7%, net MOIC of 2.13x and net DPI of 0.94x as of 31 December 2025, in line with the sentence.",
+      "shownReason": "The source states net IRR of 19.7%, net MOIC of 2.13x and net DPI of 0.94x as of 31 December 2025, in line with the sentence.",
+      "primaryExcerpt": "The Fund's net IRR as of 31 December 2025 stands at 19.7%, with a net MOIC of 2.13x and net DPI of 0.94x.",
+      "conflictExcerpt": "",
+      "editorialVerdict": "concern",
+      "editorialConcerns": [
+        {
+          "concernCode": "jargon",
+          "text": "'net IRR', 'net MOIC' and 'net DPI' introduce three unexplained performance acronyms. Spell out each term on first use and retain the acronyms in parentheses for later references.",
+          "quote": "",
+          "span": [
+            {
+              "startChar": 35,
+              "endChar": 42
+            },
+            {
+              "startChar": 72,
+              "endChar": 80
+            },
+            {
+              "startChar": 94,
+              "endChar": 101
+            }
+          ]
+        }
+      ],
+      "complianceVerdict": "clean",
+      "complianceConcerns": [],
+      "framingFidelityConcerns": [],
+      "sourceRecencyConcerns": [],
+      "readingNote": {
+        "bucket": "none",
+        "text": "The source states net IRR of 19.7%, net MOIC of 2.13x and net DPI of 0.94x as of 31 December 2025, in line with the sentence.",
+        "completion": "none",
+        "statementPeriod": "FY2025",
+        "sourcePeriod": "FY2025"
+      },
+      "readingFacts": [
+        {
+          "kind": "name",
+          "status": "matched",
+          "surface": "As"
+        },
+        {
+          "kind": "date",
+          "status": "matched",
+          "surface": "31 December 2025"
+        },
+        {
+          "kind": "name",
+          "status": "matched",
+          "surface": "Fund"
+        },
+        {
+          "kind": "name",
+          "status": "matched",
+          "surface": "IRR"
+        },
+        {
+          "kind": "figure",
+          "status": "matched",
+          "surface": "19.7 percent"
+        },
+        {
+          "kind": "name",
+          "status": "matched",
+          "surface": "MOIC"
+        },
+        {
+          "kind": "figure",
+          "status": "matched",
+          "surface": "2.13x"
+        },
+        {
+          "kind": "name",
+          "status": "matched",
+          "surface": "DPI"
+        },
+        {
+          "kind": "figure",
+          "status": "matched",
+          "surface": "0.94x"
+        }
+      ],
+      "evidenceCheckReading": {
+        "stance": "none",
+        "why": ""
+      },
+      "setBy": {
+        "branch": "reader",
+        "source": "judge",
+        "prior": null,
+        "exception": null,
+        "draftUsesLatest": false,
+        "laterSurface": null,
+        "laterDate": null,
+        "earlierSurface": null,
+        "earlierDate": null
+      },
+      "secondValueLine": "",
+      "matchExplanations": [
+        {
+          "classification": "confirmed",
+          "writtenFor": null,
+          "explanation": "The source reports all three net metrics at the same values and as of the same date as the sentence."
+        }
+      ],
+      "silences": [],
+      "statusNeedsConfirm": false,
+      "partialGround": null,
+      "wordingNoteWithheld": null
+    },
+    {
+      "fixtureId": "19",
+      "outputType": "reporting_commentary",
+      "statement": "The exit of NorTech Industries — which closed in January 2026 at SEK 18.4 billion and generated a 3.56x gross MOIC / 31.4 percent gross IRR — is the largest realisation in the Fund's history and the principal driver of the Fund's current returns trajectory.",
+      "index": 2,
+      "occurrence": 0,
+      "displayVerdict": "conflict",
+      "sentenceState": "conflicts",
+      "sentenceLabel": "Conflicts with the source",
+      "tier": "demands",
+      "faceLabel": "Conflicts with the source",
+      "faceState": "conflicts",
+      "faceReason": "The source states gross proceeds of SEK 12.8 billion to Fund IV from the NorTech exit, while the sentence states SEK 18.4 billion. The source also says NorTech is the largest single realisation in Fund IV's history, in line with that part of the sentence. Not found in the source: SEK 18.4 billion.",
+      "combinedLabel": "Conflicts with the source",
+      "combinedTone": "red",
+      "hasConflict": true,
+      "supportState": "conflicting",
+      "evidenceSummary": "The source states gross proceeds of SEK 12.8 billion to Fund IV from the NorTech exit, while the sentence states SEK 18.4 billion. The source also says NorTech is the largest single realisation in Fund IV's history, in line with that part of the sentence. Not found in the source: SEK 18.4 billion.",
+      "shownReason": "The source states gross proceeds of SEK 12.8 billion to Fund IV from the NorTech exit, while the sentence states SEK 18.4 billion. The source also says NorTech is the largest single realisation in Fund IV's history, in line with that part of the sentence. Not found in the source: SEK 18.4 billion.",
+      "primaryExcerpt": "The exit generated gross proceeds of SEK 12.8 billion to Fund IV on invested capital of SEK 3.6 billion, representing a 3.56x gross MOIC and 31.4% gross IRR.",
+      "conflictExcerpt": "This has been an exceptional year for the Fund, characterised by strong portfolio\nperformance across the substantial majority of our investments, the successful realisation of\nNorTech Industries at outstanding economics, and meaningful progress on operational\nimprovement initiatives at our remaining portfolio companies.",
+      "editorialVerdict": "concern",
+      "editorialConcerns": [
+        {
+          "concernCode": "jargon",
+          "text": "'3.56x gross MOIC / 31.4 percent gross IRR' relies on unexplained acronyms and a slash. Spell out both metrics so readers can distinguish the investment multiple from the rate of return.",
+          "quote": "",
+          "span": [
+            {
+              "startChar": 98,
+              "endChar": 139
+            }
+          ]
+        }
+      ],
+      "complianceVerdict": "clean",
+      "complianceConcerns": [],
+      "framingFidelityConcerns": [],
+      "sourceRecencyConcerns": [],
+      "readingNote": {
+        "bucket": "conflicts",
+        "text": "The source states gross proceeds of SEK 12.8 billion to Fund IV from the NorTech exit, while the sentence states SEK 18.4 billion. The source also says NorTech is the largest single realisation in Fund IV's history, in line with that part of the sentence.",
+        "completion": "none",
+        "statementPeriod": "January 2026",
+        "sourcePeriod": "January 2026"
+      },
+      "readingFacts": [
+        {
+          "kind": "name",
+          "status": "matched",
+          "surface": "NorTech Industries"
+        },
+        {
+          "kind": "date",
+          "status": "matched",
+          "surface": "January 2026"
+        },
+        {
+          "kind": "figure",
+          "status": "not_found",
+          "surface": "SEK 18.4 billion"
+        },
+        {
+          "kind": "figure",
+          "status": "matched",
+          "surface": "3.56x"
+        },
+        {
+          "kind": "name",
+          "status": "matched",
+          "surface": "MOIC"
+        },
+        {
+          "kind": "figure",
+          "status": "matched",
+          "surface": "31.4 percent"
+        },
+        {
+          "kind": "name",
+          "status": "matched",
+          "surface": "IRR"
+        },
+        {
+          "kind": "name",
+          "status": "matched",
+          "surface": "Fund"
+        },
+        {
+          "kind": "name",
+          "status": "matched",
+          "surface": "Fund"
+        }
+      ],
+      "evidenceCheckReading": {
+        "stance": "mistaken",
+        "why": "The check treats the SEK figure as not establishing an exit valuation, but the sentence states SEK 18.4 billion which directly conflicts with the source's SEK 12.8 billion gross proceeds figure."
+      },
+      "setBy": {
+        "branch": "reader",
+        "source": "judge",
+        "prior": null,
+        "exception": null,
+        "draftUsesLatest": false,
+        "laterSurface": null,
+        "laterDate": null,
+        "earlierSurface": null,
+        "earlierDate": null
+      },
+      "secondValueLine": "",
+      "matchExplanations": [
+        {
+          "classification": "conflicting",
+          "writtenFor": "partially_confirmed",
+          "explanation": "The source confirms the January 2026 close, gross MOIC, gross IRR and largest-realisation ranking. The source reports SEK 12.8 billion in gross proceeds to Fund IV, not an overall exit valuation, and does not establish the sentence’s claim "
+        }
+      ],
+      "silences": [
+        {
+          "id": "editorial_duplication",
+          "reason": "the duplication judge removed it",
+          "count": 1,
+          "content": [
+            "'which closed in January 2026' opens a long aside that separates the subject from the main claim. Put the closing date, transaction value and deal returns in the first sentence, then explain the exit's significance to the Fund in a second. Rewrite the sentence containing 'which closed in January 2026' as 'The sale of NorTech Industries closed in January 2026 at SEK 18.4 billion and generated a gross multiple of 3.56 times invested capital and a gross internal rate of return of 31.4 percent. It is the largest realisation in the Fund’s history and the main driver of its current returns.'"
+          ]
+        }
+      ],
+      "statusNeedsConfirm": false,
+      "partialGround": null,
+      "wordingNoteWithheld": null
+    },
+    {
+      "fixtureId": "19",
+      "outputType": "reporting_commentary",
+      "statement": "Across the remaining eight active portfolio companies, performance has been broadly positive with two notable challenges.",
+      "index": 3,
+      "occurrence": 0,
+      "displayVerdict": "supported_partial",
+      "sentenceState": "beyond",
+      "sentenceLabel": "Goes beyond the source",
+      "tier": "light",
+      "faceLabel": "Goes beyond the source",
+      "faceState": "beyond",
+      "faceReason": "The source describes eight active portfolio companies and strong performance across the substantial majority, which supports the broadly positive characterisation. The claim of \"two notable challenges\" is not in the source: Continental Plastics and Drift Logistics both had difficult years, but HPC also flags two emerging issues, so the source does not single out two challenges across the eight.",
+      "combinedLabel": "Goes beyond the source",
+      "combinedTone": "amber",
+      "hasConflict": false,
+      "supportState": "partial",
+      "evidenceSummary": "The source describes eight active portfolio companies and strong performance across the substantial majority, which supports the broadly positive characterisation. The claim of \"two notable challenges\" is not in the source: Continental Plastics and Drift Logistics both had difficult years, but HPC also flags two emerging issues, so the source does not single out two challenges across the eight.",
+      "shownReason": "The source describes eight active portfolio companies and strong performance across the substantial majority, which supports the broadly positive characterisation. The claim of \"two notable challenges\" is not in the source: Continental Plastics and Drift Logistics both had difficult years, but HPC also flags two emerging issues, so the source does not single out two challenges across the eight.",
+      "primaryExcerpt": "strong portfolio performance across the substantial majority of our investments",
+      "conflictExcerpt": "Revenue grew 4% year-on-year (against\nan underwriting of 9%) and EBITDA was broadly flat.",
+      "editorialVerdict": "clean",
+      "editorialConcerns": [],
+      "complianceVerdict": "clean",
+      "complianceConcerns": [],
+      "framingFidelityConcerns": [],
+      "sourceRecencyConcerns": [],
+      "readingNote": {
+        "bucket": "beyond",
+        "text": "The source describes eight active portfolio companies and strong performance across the substantial majority, which supports the broadly positive characterisation. The claim of \"two notable challenges\" is not in the source: Continental Plastics and Drift Logistics both had difficult years, but HPC also flags two emerging issues, so the source does not single out two challenges across the eight.",
+        "completion": "none",
+        "statementPeriod": "FY2025",
+        "sourcePeriod": "FY2025"
+      },
+      "readingFacts": [
+        {
+          "kind": "figure",
+          "status": "matched",
+          "surface": "eight"
+        },
+        {
+          "kind": "figure",
+          "status": "matched_disputed",
+          "surface": "two"
+        }
+      ],
+      "evidenceCheckReading": {
+        "stance": "agrees",
+        "why": "The check correctly notes that the source supports eight active companies and broadly positive performance but does not identify two notable challenges."
+      },
+      "setBy": {
+        "branch": "reader",
+        "source": "judge",
+        "prior": null,
+        "exception": null,
+        "draftUsesLatest": false,
+        "laterSurface": null,
+        "laterDate": null,
+        "earlierSurface": null,
+        "earlierDate": null
+      },
+      "secondValueLine": "",
+      "matchExplanations": [
+        {
+          "classification": "partially_confirmed",
+          "writtenFor": null,
+          "explanation": "The source supports broadly positive performance and confirms that eight portfolio companies remain active. The source describes challenges in individual company updates but does not single out two notable challenges across the eight compan"
+        }
+      ],
+      "silences": [],
+      "statusNeedsConfirm": false,
+      "partialGround": {
+        "recorded": true,
+        "source": "stage2_explanation",
+        "text": "The source supports broadly positive performance and confirms that eight portfolio companies remain active. The source describes challenges in individual company updates but does not single out two notable challenges across the eight companies, as the sentence does."
+      },
+      "wordingNoteWithheld": null
+    },
+    {
+      "fixtureId": "19",
+      "outputType": "reporting_commentary",
+      "statement": "Helvetia Precision Components, acquired in June 2025, is six months into the hold and tracking modestly ahead of underwriting; the recently-acquired Lumen Specialty Chemicals is on track with its 100-day plan; Brightway Industrial Coatings has had a strong 2025 with revenue and EBITDA growing 14 percent and 21 percent respectively; Eltex Power Systems has performed exceptionally, with revenue growing 23 percent and EBITDA growing 31 percent year-on-year supported by an order backlog that has grown from EUR 285 million at acquisition to EUR 480 million today.",
+      "index": 4,
+      "occurrence": 0,
+      "displayVerdict": "conflict",
+      "sentenceState": "beyond",
+      "sentenceLabel": "Goes beyond the source",
+      "tier": "light",
+      "faceLabel": "Goes beyond the source",
+      "faceState": "beyond",
+      "faceReason": "The source attributes the strong performance to substantial increases in European power infrastructure investment, not to the backlog growth.",
+      "combinedLabel": "Goes beyond the source",
+      "combinedTone": "amber",
+      "hasConflict": true,
+      "supportState": "conflicting",
+      "evidenceSummary": "The sentence says Eltex's 23% revenue and 31% EBITDA growth was supported by the order backlog's rise from EUR 285 million to EUR 480 million. The source attributes the strong performance to substantial increases in European power infrastructure investment, not to the backlog growth.",
+      "shownReason": "The sentence says Eltex's 23% revenue and 31% EBITDA growth was supported by the order backlog's rise from EUR 285 million to EUR 480 million. The source attributes the strong performance to substantial increases in European power infrastructure investment, not to the backlog growth.",
+      "primaryExcerpt": "Revenue grew 23% year-on-year and EBITDA grew 31%.",
+      "conflictExcerpt": "Revenue grew 23% year-on-year and EBITDA grew 31%.",
+      "editorialVerdict": "concern",
+      "editorialConcerns": [
+        {
+          "concernCode": "sentence_structure_clarity",
+          "text": "The transition '; the recently-acquired Lumen Specialty Chemicals' is the first of three semicolons linking four separate company updates. Give each company its own sentence so readers can scan the operating results.",
+          "quote": "",
+          "span": [
+            {
+              "startChar": 125,
+              "endChar": 174
+            }
+          ]
+        },
+        {
+          "concernCode": "hyperbole_vs_qualitative",
+          "text": "'Has performed exceptionally' adds praise without adding information to the reported growth figures. Make those figures the main clause.",
+          "quote": "",
+          "span": [
+            {
+              "startChar": 354,
+              "endChar": 381
+            },
+            {
+              "startChar": 354,
+              "endChar": 403
+            },
+            {
+              "startChar": 334,
+              "endChar": 353
+            }
+          ]
+        },
+        {
+          "concernCode": "jargon",
+          "text": "'Into the hold' and 'ahead of underwriting' use deal-team shorthand for time under ownership and performance against the forecasts made at acquisition. State both in plain language.",
+          "quote": "",
+          "span": [
+            {
+              "startChar": 68,
+              "endChar": 81
+            },
+            {
+              "startChar": 104,
+              "endChar": 125
+            },
+            {
+              "startChar": 57,
+              "endChar": 125
+            }
+          ]
+        }
+      ],
+      "complianceVerdict": "clean",
+      "complianceConcerns": [],
+      "framingFidelityConcerns": [],
+      "sourceRecencyConcerns": [],
+      "readingNote": {
+        "bucket": "beyond",
+        "text": "The sentence says Eltex's 23% revenue and 31% EBITDA growth was supported by the order backlog's rise from EUR 285 million to EUR 480 million. The source attributes the strong performance to substantial increases in European power infrastructure investment, not to the backlog growth.",
+        "completion": "none",
+        "statementPeriod": "FY2025",
+        "sourcePeriod": "FY2025"
+      },
+      "readingFacts": [
+        {
+          "kind": "name",
+          "status": "matched",
+          "surface": "Helvetia Precision Components"
+        },
+        {
+          "kind": "date",
+          "status": "matched",
+          "surface": "June 2025"
+        },
+        {
+          "kind": "figure",
+          "status": "matched",
+          "surface": "six"
+        },
+        {
+          "kind": "name",
+          "status": "matched",
+          "surface": "Lumen Specialty Chemicals"
+        },
+        {
+          "kind": "figure",
+          "status": "matched",
+          "surface": "100"
+        },
+        {
+          "kind": "name",
+          "status": "matched",
+          "surface": "Brightway Industrial Coatings"
+        },
+        {
+          "kind": "date",
+          "status": "matched",
+          "surface": "2025"
+        },
+        {
+          "kind": "name",
+          "status": "matched",
+          "surface": "EBITDA"
+        },
+        {
+          "kind": "figure",
+          "status": "matched",
+          "surface": "14 percent"
+        },
+        {
+          "kind": "figure",
+          "status": "matched",
+          "surface": "21 percent"
+        },
+        {
+          "kind": "name",
+          "status": "matched",
+          "surface": "Eltex Power Systems"
+        },
+        {
+          "kind": "figure",
+          "status": "matched_disputed",
+          "surface": "23 percent"
+        },
+        {
+          "kind": "name",
+          "status": "matched",
+          "surface": "EBITDA"
+        },
+        {
+          "kind": "figure",
+          "status": "matched_disputed",
+          "surface": "31 percent"
+        },
+        {
+          "kind": "figure",
+          "status": "matched_disputed",
+          "surface": "EUR 285 million"
+        },
+        {
+          "kind": "figure",
+          "status": "matched_disputed",
+          "surface": "EUR 480 million"
+        }
+      ],
+      "evidenceCheckReading": {
+        "stance": "agrees",
+        "why": "The check correctly identifies that the source names European power infrastructure investment as the driver, not the backlog growth."
+      },
+      "setBy": {
+        "branch": "reader",
+        "source": "judge",
+        "prior": null,
+        "exception": null,
+        "draftUsesLatest": false,
+        "laterSurface": null,
+        "laterDate": null,
+        "earlierSurface": null,
+        "earlierDate": null
+      },
+      "secondValueLine": "",
+      "matchExplanations": [
+        {
+          "classification": "partially_confirmed",
+          "writtenFor": null,
+          "explanation": "The source supports the portfolio updates, including Helvetia’s June 2025 acquisition vintage, and matches Eltex’s growth rates and backlog figures. The source attributes Eltex’s strong performance to increased European power infrastructure"
+        }
+      ],
+      "silences": [],
+      "statusNeedsConfirm": false,
+      "partialGround": null,
+      "wordingNoteWithheld": null
+    },
+    {
+      "fixtureId": "19",
+      "outputType": "reporting_commentary",
+      "statement": "Continental Plastics, acquired in March 2023, has had a more difficult 2025 with revenue growth of only 4 percent against an underwriting of 9 percent and broadly flat EBITDA.",
+      "index": 5,
+      "occurrence": 0,
+      "displayVerdict": "supported_full",
+      "sentenceState": "nothing_raised",
+      "sentenceLabel": "Craft notes or cautions",
+      "tier": "quiet",
+      "faceLabel": "Nothing raised",
+      "faceState": "nothing_raised",
+      "faceReason": "",
+      "combinedLabel": "Craft notes or cautions",
+      "combinedTone": "grey",
+      "hasConflict": false,
+      "supportState": "supported",
+      "evidenceSummary": "The source says Continental Plastics was acquired in March 2023, had a more challenging 2025, with revenue growth of 4% against an underwriting of 9% and EBITDA broadly flat, in line with the sentence.",
+      "shownReason": "The source says Continental Plastics was acquired in March 2023, had a more challenging 2025, with revenue growth of 4% against an underwriting of 9% and EBITDA broadly flat, in line with the sentence.",
+      "primaryExcerpt": "Revenue grew 4% year-on-year (against an underwriting of 9%) and EBITDA was broadly flat.",
+      "conflictExcerpt": "",
+      "editorialVerdict": "concern",
+      "editorialConcerns": [
+        {
+          "concernCode": "jargon",
+          "text": "'Against an underwriting of 9 percent' uses deal jargon to describe the revenue growth projected at acquisition. Replace with 'versus the 9 percent projected at acquisition'.",
+          "quote": "",
+          "span": [
+            {
+              "startChar": 114,
+              "endChar": 150
+            }
+          ]
+        }
+      ],
+      "complianceVerdict": "clean",
+      "complianceConcerns": [],
+      "framingFidelityConcerns": [],
+      "sourceRecencyConcerns": [],
+      "readingNote": {
+        "bucket": "none",
+        "text": "The source says Continental Plastics was acquired in March 2023, had a more challenging 2025, with revenue growth of 4% against an underwriting of 9% and EBITDA broadly flat, in line with the sentence.",
+        "completion": "none",
+        "statementPeriod": "FY2025",
+        "sourcePeriod": "FY2025"
+      },
+      "readingFacts": [
+        {
+          "kind": "name",
+          "status": "matched",
+          "surface": "Continental Plastics"
+        },
+        {
+          "kind": "date",
+          "status": "matched",
+          "surface": "March 2023"
+        },
+        {
+          "kind": "date",
+          "status": "matched",
+          "surface": "2025"
+        },
+        {
+          "kind": "figure",
+          "status": "matched",
+          "surface": "4 percent"
+        },
+        {
+          "kind": "figure",
+          "status": "matched",
+          "surface": "9 percent"
+        },
+        {
+          "kind": "name",
+          "status": "matched",
+          "surface": "EBITDA"
+        }
+      ],
+      "evidenceCheckReading": {
+        "stance": "mistaken",
+        "why": "The 19.7% figure is the Fund's net IRR, not Continental Plastics' EBITDA; the source states Continental's EBITDA was broadly flat, which matches the sentence."
+      },
+      "setBy": {
+        "branch": "reader",
+        "source": "judge",
+        "prior": null,
+        "exception": null,
+        "draftUsesLatest": false,
+        "laterSurface": null,
+        "laterDate": null,
+        "earlierSurface": null,
+        "earlierDate": null
+      },
+      "secondValueLine": "",
+      "matchExplanations": [
+        {
+          "classification": "confirmed",
+          "writtenFor": null,
+          "explanation": "The source confirms the March 2023 investment date and describes a challenging 2025, with revenue growth of 4% versus 9% underwritten and broadly flat EBITDA."
+        }
+      ],
+      "silences": [],
+      "statusNeedsConfirm": false,
+      "partialGround": null,
+      "wordingNoteWithheld": null
+    },
+    {
+      "fixtureId": "19",
+      "outputType": "reporting_commentary",
+      "statement": "We have responded with operational changes including a new Chief Operating Officer and a structured cost reduction programme targeting EUR 22 million of annualised savings; early progress is encouraging but the realisation timeline has lengthened by approximately 12 months.",
+      "index": 6,
+      "occurrence": 0,
+      "displayVerdict": "supported_full",
+      "sentenceState": "nothing_raised",
+      "sentenceLabel": "Craft notes or cautions",
+      "tier": "quiet",
+      "faceLabel": "Nothing raised",
+      "faceState": "nothing_raised",
+      "faceReason": "",
+      "combinedLabel": "Craft notes or cautions",
+      "combinedTone": "grey",
+      "hasConflict": false,
+      "supportState": "supported",
+      "evidenceSummary": "The source on Continental Plastics names the replacement of the Chief Operating Officer, a cost reduction programme targeting EUR 22 million of annualised savings, encouraging early progress, and a realisation timeline lengthened by approximately 12 months, in line with the sentence.",
+      "shownReason": "The source on Continental Plastics names the replacement of the Chief Operating Officer, a cost reduction programme targeting EUR 22 million of annualised savings, encouraging early progress, and a realisation timeline lengthened by approximately 12 months, in line with the sentence.",
+      "primaryExcerpt": "We have introduced operational changes during the year, including the replacement of the Chief Operating Officer and the launch of a structured cost reduction programme targeting EUR 22 million of annualised savings.",
+      "conflictExcerpt": "The Company remains a long-term high-quality asset but the realisation timeline has lengthened\nby approximately 12 months from our original underwriting.",
+      "editorialVerdict": "concern",
+      "editorialConcerns": [
+        {
+          "concernCode": "job_titles",
+          "text": "'Chief Operating Officer' is a generic job title here. Lowercase it to 'chief operating officer'.",
+          "quote": "",
+          "span": [
+            {
+              "startChar": 59,
+              "endChar": 82
+            }
+          ]
+        },
+        {
+          "concernCode": "jargon",
+          "text": "'The realisation timeline has lengthened' leaves the reader to infer that the delay concerns the targeted savings. State directly that achieving the targeted savings will take longer.",
+          "quote": "",
+          "span": [
+            {
+              "startChar": 207,
+              "endChar": 246
+            },
+            {
+              "startChar": 207,
+              "endChar": 273
+            }
+          ]
+        }
+      ],
+      "complianceVerdict": "clean",
+      "complianceConcerns": [],
+      "framingFidelityConcerns": [],
+      "sourceRecencyConcerns": [],
+      "readingNote": {
+        "bucket": "none",
+        "text": "The source on Continental Plastics names the replacement of the Chief Operating Officer, a cost reduction programme targeting EUR 22 million of annualised savings, encouraging early progress, and a realisation timeline lengthened by approximately 12 months, in line with the sentence.",
+        "completion": "none",
+        "statementPeriod": "FY2025",
+        "sourcePeriod": "FY2025"
+      },
+      "readingFacts": [
+        {
+          "kind": "name",
+          "status": "matched",
+          "surface": "We"
+        },
+        {
+          "kind": "name",
+          "status": "matched",
+          "surface": "Chief Operating Officer"
+        },
+        {
+          "kind": "figure",
+          "status": "matched",
+          "surface": "EUR 22 million"
+        },
+        {
+          "kind": "figure",
+          "status": "matched",
+          "surface": "12"
+        }
+      ],
+      "evidenceCheckReading": {
+        "stance": "none",
+        "why": ""
+      },
+      "setBy": {
+        "branch": "reader",
+        "source": "judge",
+        "prior": null,
+        "exception": null,
+        "draftUsesLatest": false,
+        "laterSurface": null,
+        "laterDate": null,
+        "earlierSurface": null,
+        "earlierDate": null
+      },
+      "secondValueLine": "",
+      "matchExplanations": [
+        {
+          "classification": "confirmed",
+          "writtenFor": null,
+          "explanation": "The source confirms the Chief Operating Officer replacement, the EUR 22 million annualised savings target, and encouraging early progress. The source also confirms that the realisation timeline has lengthened by approximately 12 months rela"
+        }
+      ],
+      "silences": [],
+      "statusNeedsConfirm": false,
+      "partialGround": null,
+      "wordingNoteWithheld": null
+    },
+    {
+      "fixtureId": "19",
+      "outputType": "reporting_commentary",
+      "statement": "Drift Logistics, our 2024 third-party logistics investment, faces a softer parcel volume environment (European parcel volumes down 3 percent year-on-year); the Company has nevertheless gained share, with revenue up 6 percent, but EBITDA margins have compressed from 14 to 12 percent.",
+      "index": 7,
+      "occurrence": 0,
+      "displayVerdict": "supported_full",
+      "sentenceState": "nothing_raised",
+      "sentenceLabel": "Craft notes or cautions",
+      "tier": "quiet",
+      "faceLabel": "Nothing raised",
+      "faceState": "nothing_raised",
+      "faceReason": "",
+      "combinedLabel": "Craft notes or cautions",
+      "combinedTone": "grey",
+      "hasConflict": false,
+      "supportState": "supported",
+      "evidenceSummary": "The source states Drift Logistics was invested in April 2024, parcel volumes down approximately 3% year-on-year, revenue growing 6%, and EBITDA margins compressed from 14% to 12%, in line with the sentence.",
+      "shownReason": "The source states Drift Logistics was invested in April 2024, parcel volumes down approximately 3% year-on-year, revenue growing 6%, and EBITDA margins compressed from 14% to 12%, in line with the sentence.",
+      "primaryExcerpt": "The European parcel volume environment has been softer than expected, with overall European parcel volumes down approximately 3% year-on-year.",
+      "conflictExcerpt": "EBITDA margins have been pressured by overcapacity in the market and have\ncompressed from 14% to 12% year-on-year.",
+      "editorialVerdict": "concern",
+      "editorialConcerns": [
+        {
+          "concernCode": "growth_period",
+          "text": "'Revenue up 6 percent' does not specify the comparison period. State the applicable period explicitly rather than relying on the year-on-year comparison for parcel volumes.",
+          "quote": "",
+          "span": [
+            {
+              "startChar": 204,
+              "endChar": 224
+            }
+          ]
+        },
+        {
+          "concernCode": "jargon",
+          "text": "'EBITDA margins have compressed' uses financial shorthand for a decline. Replace with 'EBITDA margins fell'.",
+          "quote": "",
+          "span": [
+            {
+              "startChar": 230,
+              "endChar": 260
+            }
+          ]
+        }
+      ],
+      "complianceVerdict": "clean",
+      "complianceConcerns": [],
+      "framingFidelityConcerns": [],
+      "sourceRecencyConcerns": [],
+      "readingNote": {
+        "bucket": "none",
+        "text": "The source states Drift Logistics was invested in April 2024, parcel volumes down approximately 3% year-on-year, revenue growing 6%, and EBITDA margins compressed from 14% to 12%, in line with the sentence.",
+        "completion": "none",
+        "statementPeriod": "FY2025",
+        "sourcePeriod": "FY2025"
+      },
+      "readingFacts": [
+        {
+          "kind": "name",
+          "status": "matched",
+          "surface": "Drift Logistics"
+        },
+        {
+          "kind": "date",
+          "status": "matched",
+          "surface": "2024"
+        },
+        {
+          "kind": "name",
+          "status": "matched",
+          "surface": "European"
+        },
+        {
+          "kind": "figure",
+          "status": "matched",
+          "surface": "3 percent"
+        },
+        {
+          "kind": "name",
+          "status": "matched",
+          "surface": "Company"
+        },
+        {
+          "kind": "figure",
+          "status": "matched",
+          "surface": "6 percent"
+        },
+        {
+          "kind": "name",
+          "status": "matched",
+          "surface": "EBITDA"
+        },
+        {
+          "kind": "figure",
+          "status": "matched",
+          "surface": "14"
+        },
+        {
+          "kind": "figure",
+          "status": "matched",
+          "surface": "12 percent"
+        }
+      ],
+      "evidenceCheckReading": {
+        "stance": "none",
+        "why": ""
+      },
+      "setBy": {
+        "branch": "reader",
+        "source": "judge",
+        "prior": null,
+        "exception": null,
+        "draftUsesLatest": false,
+        "laterSurface": null,
+        "laterDate": null,
+        "earlierSurface": null,
+        "earlierDate": null
+      },
+      "secondValueLine": "",
+      "matchExplanations": [
+        {
+          "classification": "confirmed",
+          "writtenFor": null,
+          "explanation": "The source confirms that Drift Logistics was a 2024 third-party logistics investment and supports the sentence’s operating figures and market-share gain. The sentence uses 2024 as the investment vintage, not as the reporting year for the op"
+        }
+      ],
+      "silences": [],
+      "statusNeedsConfirm": false,
+      "partialGround": null,
+      "wordingNoteWithheld": null
+    },
+    {
+      "fixtureId": "19",
+      "outputType": "reporting_commentary",
+      "statement": "Portfolio ESG performance has continued to mature.",
+      "index": 8,
+      "occurrence": 0,
+      "displayVerdict": "supported_full",
+      "sentenceState": "nothing_raised",
+      "sentenceLabel": "Craft notes or cautions",
+      "tier": "quiet",
+      "faceLabel": "Nothing raised",
+      "faceState": "nothing_raised",
+      "faceReason": "",
+      "combinedLabel": "Craft notes or cautions",
+      "combinedTone": "grey",
+      "hasConflict": false,
+      "supportState": "supported",
+      "evidenceSummary": "The source says ESG performance across the portfolio has continued to improve through 2025, which the sentence restates as matured. The claim is the same.",
+      "shownReason": "The source says ESG performance across the portfolio has continued to improve through 2025, which the sentence restates as matured. The claim is the same.",
+      "primaryExcerpt": "ESG performance across the portfolio has continued to improve through 2025.",
+      "conflictExcerpt": "",
+      "editorialVerdict": "concern",
+      "editorialConcerns": [
+        {
+          "concernCode": "jargon",
+          "text": "'ESG' is unexplained on first use if this lead-in is retained. Spell out environmental, social and governance rather than using the acronym alone.",
+          "quote": "",
+          "span": [
+            {
+              "startChar": 0,
+              "endChar": 25
+            }
+          ]
+        }
+      ],
+      "complianceVerdict": "clean",
+      "complianceConcerns": [],
+      "framingFidelityConcerns": [],
+      "sourceRecencyConcerns": [],
+      "readingNote": {
+        "bucket": "wording",
+        "text": "The source says ESG performance across the portfolio has continued to improve through 2025, which the sentence restates as matured. The claim is the same.",
+        "completion": "none",
+        "statementPeriod": "FY2025",
+        "sourcePeriod": "FY2025"
+      },
+      "readingFacts": [
+        {
+          "kind": "name",
+          "status": "matched",
+          "surface": "Portfolio ESG"
+        }
+      ],
+      "evidenceCheckReading": {
+        "stance": "none",
+        "why": ""
+      },
+      "setBy": {
+        "branch": "reader",
+        "source": "judge",
+        "prior": null,
+        "exception": null,
+        "draftUsesLatest": false,
+        "laterSurface": null,
+        "laterDate": null,
+        "earlierSurface": null,
+        "earlierDate": null
+      },
+      "secondValueLine": "",
+      "matchExplanations": [
+        {
+          "classification": "confirmed",
+          "writtenFor": null,
+          "explanation": "The source describes continued improvement in portfolio ESG performance, which the sentence paraphrases as continued maturation."
+        }
+      ],
+      "silences": [
+        {
+          "id": "wording_note_withheld",
+          "reason": "a wording note is recorded and not shown",
+          "count": 1,
+          "content": [
+            "The source says ESG performance across the portfolio has continued to improve through 2025, which the sentence restates as matured. The claim is the same."
+          ]
+        }
+      ],
+      "statusNeedsConfirm": false,
+      "partialGround": null,
+      "wordingNoteWithheld": {
+        "count": 1,
+        "text": "The source says ESG performance across the portfolio has continued to improve through 2025, which the sentence restates as matured. The claim is the same."
+      }
+    },
+    {
+      "fixtureId": "19",
+      "outputType": "reporting_commentary",
+      "statement": "All eight active portfolio companies have completed or are in the final stages of SBTi submission.",
+      "index": 9,
+      "occurrence": 0,
+      "displayVerdict": "supported_partial",
+      "sentenceState": "nothing_raised",
+      "sentenceLabel": "Craft notes or cautions",
+      "tier": "quiet",
+      "faceLabel": "Nothing raised",
+      "faceState": "nothing_raised",
+      "faceReason": "",
+      "combinedLabel": "Craft notes or cautions",
+      "combinedTone": "grey",
+      "hasConflict": false,
+      "supportState": "partial",
+      "evidenceSummary": "The source says all eight portfolio companies have completed SBTi submissions or are in the final stages, and names the eight remaining companies as active, in line with the sentence.",
+      "shownReason": "The source says all eight portfolio companies have completed SBTi submissions or are in the final stages, and names the eight remaining companies as active, in line with the sentence.",
+      "primaryExcerpt": "All eight portfolio companies have now completed Science-Based Targets initiative submissions or are in the final stages of doing so.",
+      "conflictExcerpt": "The Fund is now fully deployed across nine investments, of which one (NorTech)\nhas been fully realised and the remaining eight continue to be held actively.",
+      "editorialVerdict": "concern",
+      "editorialConcerns": [
+        {
+          "concernCode": "jargon",
+          "text": "'SBTi submission' leaves the initiative and the purpose of the submission unexplained. Describe it as submitting emissions reduction targets to the Science Based Targets initiative.",
+          "quote": "",
+          "span": [
+            {
+              "startChar": 82,
+              "endChar": 97
+            },
+            {
+              "startChar": 37,
+              "endChar": 97
+            }
+          ]
+        }
+      ],
+      "complianceVerdict": "clean",
+      "complianceConcerns": [],
+      "framingFidelityConcerns": [],
+      "sourceRecencyConcerns": [],
+      "readingNote": {
+        "bucket": "none",
+        "text": "The source says all eight portfolio companies have completed SBTi submissions or are in the final stages, and names the eight remaining companies as active, in line with the sentence.",
+        "completion": "none",
+        "statementPeriod": "FY2025",
+        "sourcePeriod": "FY2025"
+      },
+      "readingFacts": [
+        {
+          "kind": "figure",
+          "status": "matched",
+          "surface": "eight"
+        },
+        {
+          "kind": "name",
+          "status": "matched",
+          "surface": "SBTi"
+        }
+      ],
+      "evidenceCheckReading": {
+        "stance": "mistaken",
+        "why": "The source states the Fund is fully deployed across nine investments, one realised (NorTech) and the remaining eight held actively, so the eight portfolio companies referenced are the active ones."
+      },
+      "setBy": {
+        "branch": "judgeOverEvidenceCheck",
+        "source": "judge",
+        "prior": null,
+        "exception": "hiddenExplanation",
+        "draftUsesLatest": false,
+        "laterSurface": null,
+        "laterDate": null,
+        "earlierSurface": null,
+        "earlierDate": null
+      },
+      "secondValueLine": "",
+      "matchExplanations": [
+        {
+          "classification": "confirmed",
+          "writtenFor": null,
+          "explanation": "The source identifies eight active portfolio companies and confirms that all eight have either completed their Science-Based Targets initiative submissions or are in the final stages of doing so."
+        }
+      ],
+      "silences": [
+        {
+          "id": "label_override",
+          "rule": "applyReaderDecides",
+          "from": "Goes beyond the source",
+          "to": "Nothing raised"
+        }
+      ],
+      "statusNeedsConfirm": false,
+      "partialGround": {
+        "recorded": true,
+        "source": "evidence_summary",
+        "text": "The source says, “All eight portfolio companies have now completed Science-Based Targets initiative submissions or are in the final stages of doing so.” It does not specify that these eight are the active portfolio companies."
+      },
+      "wordingNoteWithheld": null
+    },
+    {
+      "fixtureId": "19",
+      "outputType": "reporting_commentary",
+      "statement": "Absolute Scope 1 and Scope 2 emissions reduced 8 percent during 2025 despite portfolio revenue growth of approximately 12 percent.",
+      "index": 10,
+      "occurrence": 0,
+      "displayVerdict": "supported_full",
+      "sentenceState": "nothing_raised",
+      "sentenceLabel": "Craft notes or cautions",
+      "tier": "quiet",
+      "faceLabel": "Nothing raised",
+      "faceState": "nothing_raised",
+      "faceReason": "",
+      "combinedLabel": "Craft notes or cautions",
+      "combinedTone": "grey",
+      "hasConflict": false,
+      "supportState": "supported",
+      "evidenceSummary": "The source states Scope 1 and Scope 2 emissions reduced by 8% on an absolute basis during 2025 despite portfolio revenue growth of approximately 12%, in line with the sentence.",
+      "shownReason": "The source states Scope 1 and Scope 2 emissions reduced by 8% on an absolute basis during 2025 despite portfolio revenue growth of approximately 12%, in line with the sentence.",
+      "primaryExcerpt": "Scope 1 and Scope 2 emissions across the portfolio reduced by 8% on an absolute basis during 2025, despite revenue growth across the portfolio of approximately 12%.",
+      "conflictExcerpt": "",
+      "editorialVerdict": "concern",
+      "editorialConcerns": [
+        {
+          "concernCode": "structural_integrity",
+          "text": "In 'emissions reduced 8 percent', the emissions are what fell, not what did the reducing. Change to 'emissions fell by 8 percent'.",
+          "quote": "",
+          "span": [
+            {
+              "startChar": 29,
+              "endChar": 56
+            }
+          ]
+        },
+        {
+          "concernCode": "jargon",
+          "text": "'Scope 1 and Scope 2 emissions' uses technical categories without explaining them. Add a short gloss identifying direct emissions and indirect emissions from purchased energy.",
+          "quote": "",
+          "span": [
+            {
+              "startChar": 9,
+              "endChar": 38
+            }
+          ]
+        }
+      ],
+      "complianceVerdict": "clean",
+      "complianceConcerns": [],
+      "framingFidelityConcerns": [],
+      "sourceRecencyConcerns": [],
+      "readingNote": {
+        "bucket": "none",
+        "text": "The source states Scope 1 and Scope 2 emissions reduced by 8% on an absolute basis during 2025 despite portfolio revenue growth of approximately 12%, in line with the sentence.",
+        "completion": "none",
+        "statementPeriod": "FY2025",
+        "sourcePeriod": "FY2025"
+      },
+      "readingFacts": [
+        {
+          "kind": "name",
+          "status": "matched",
+          "surface": "Scope"
+        },
+        {
+          "kind": "figure",
+          "status": "matched",
+          "surface": "1"
+        },
+        {
+          "kind": "name",
+          "status": "matched",
+          "surface": "Scope"
+        },
+        {
+          "kind": "figure",
+          "status": "matched",
+          "surface": "2"
+        },
+        {
+          "kind": "figure",
+          "status": "matched",
+          "surface": "8 percent"
+        },
+        {
+          "kind": "date",
+          "status": "matched",
+          "surface": "2025"
+        },
+        {
+          "kind": "figure",
+          "status": "matched",
+          "surface": "12 percent"
+        }
+      ],
+      "evidenceCheckReading": {
+        "stance": "none",
+        "why": ""
+      },
+      "setBy": {
+        "branch": "reader",
+        "source": "judge",
+        "prior": null,
+        "exception": null,
+        "draftUsesLatest": false,
+        "laterSurface": null,
+        "laterDate": null,
+        "earlierSurface": null,
+        "earlierDate": null
+      },
+      "secondValueLine": "",
+      "matchExplanations": [
+        {
+          "classification": "confirmed",
+          "writtenFor": null,
+          "explanation": "The source confirms both figures in the sentence for FY2025: an 8% absolute reduction in Scope 1 and Scope 2 emissions and approximately 12% portfolio revenue growth."
+        }
+      ],
+      "silences": [],
+      "statusNeedsConfirm": false,
+      "partialGround": null,
+      "wordingNoteWithheld": null
+    },
+    {
+      "fixtureId": "19",
+      "outputType": "reporting_commentary",
+      "statement": "Female representation in senior leadership across the portfolio reached 34 percent by year-end, up from 28 percent at the start of the year and 22 percent at fund inception, against a 40 percent target by 2027.",
+      "index": 11,
+      "occurrence": 0,
+      "displayVerdict": "supported_full",
+      "sentenceState": "nothing_raised",
+      "sentenceLabel": "Nothing raised",
+      "tier": "quiet",
+      "faceLabel": "Nothing raised",
+      "faceState": "nothing_raised",
+      "faceReason": "",
+      "combinedLabel": "Nothing raised",
+      "combinedTone": "none",
+      "hasConflict": false,
+      "supportState": "supported",
+      "evidenceSummary": "The source states female representation in senior leadership reached 34% by end of 2025, up from 28% at the start of the year and 22% at Fund inception, against a Fund-wide target of 40% by 2027, in line with the sentence.",
+      "shownReason": "The source states female representation in senior leadership reached 34% by end of 2025, up from 28% at the start of the year and 22% at Fund inception, against a Fund-wide target of 40% by 2027, in line with the sentence.",
+      "primaryExcerpt": "Female representation in senior leadership across the portfolio reached 34% by the end of 2025, up from 28% at the start of the year and from 22% at Fund inception.",
+      "conflictExcerpt": "",
+      "editorialVerdict": "clean",
+      "editorialConcerns": [],
+      "complianceVerdict": "clean",
+      "complianceConcerns": [],
+      "framingFidelityConcerns": [],
+      "sourceRecencyConcerns": [],
+      "readingNote": {
+        "bucket": "none",
+        "text": "The source states female representation in senior leadership reached 34% by end of 2025, up from 28% at the start of the year and 22% at Fund inception, against a Fund-wide target of 40% by 2027, in line with the sentence.",
+        "completion": "none",
+        "statementPeriod": "FY2025",
+        "sourcePeriod": "FY2025"
+      },
+      "readingFacts": [
+        {
+          "kind": "figure",
+          "status": "matched",
+          "surface": "34 percent"
+        },
+        {
+          "kind": "figure",
+          "status": "matched",
+          "surface": "28 percent"
+        },
+        {
+          "kind": "figure",
+          "status": "matched",
+          "surface": "22 percent"
+        },
+        {
+          "kind": "figure",
+          "status": "matched",
+          "surface": "40 percent"
+        },
+        {
+          "kind": "benchmark",
+          "status": "matched",
+          "surface": "target"
+        },
+        {
+          "kind": "date",
+          "status": "matched",
+          "surface": "2027"
+        }
+      ],
+      "evidenceCheckReading": {
+        "stance": "none",
+        "why": ""
+      },
+      "setBy": {
+        "branch": "reader",
+        "source": "judge",
+        "prior": null,
+        "exception": null,
+        "draftUsesLatest": false,
+        "laterSurface": null,
+        "laterDate": null,
+        "earlierSurface": null,
+        "earlierDate": null
+      },
+      "secondValueLine": "",
+      "matchExplanations": [
+        {
+          "classification": "confirmed",
+          "writtenFor": null,
+          "explanation": "The source confirms the sentence’s 34% year-end figure, both comparison figures, and the 40% target by 2027."
+        }
+      ],
+      "silences": [],
+      "statusNeedsConfirm": false,
+      "partialGround": null,
+      "wordingNoteWithheld": null
+    },
+    {
+      "fixtureId": "19",
+      "outputType": "reporting_commentary",
+      "statement": "We expect two further realisations during 2026.",
+      "index": 12,
+      "occurrence": 0,
+      "displayVerdict": "supported_full",
+      "sentenceState": "nothing_raised",
+      "sentenceLabel": "Craft notes or cautions",
+      "tier": "quiet",
+      "faceLabel": "Nothing raised",
+      "faceState": "nothing_raised",
+      "faceReason": "",
+      "combinedLabel": "Craft notes or cautions",
+      "combinedTone": "grey",
+      "hasConflict": false,
+      "supportState": "supported",
+      "evidenceSummary": "The source matches the sentence’s expectation of two further realisations in 2026.",
+      "shownReason": "The source matches the sentence’s expectation of two further realisations in 2026.",
+      "primaryExcerpt": "We anticipate two further realisations during 2026.",
+      "conflictExcerpt": "",
+      "editorialVerdict": "concern",
+      "editorialConcerns": [
+        {
+          "concernCode": "jargon",
+          "text": "'Realisations' is investment jargon for exits in this context. Use 'exits' to make the forecast clearer.",
+          "quote": "",
+          "span": [
+            {
+              "startChar": 22,
+              "endChar": 34
+            }
+          ]
+        }
+      ],
+      "complianceVerdict": "clean",
+      "complianceConcerns": [],
+      "framingFidelityConcerns": [],
+      "sourceRecencyConcerns": [],
+      "readingNote": {
+        "bucket": "none",
+        "text": "The source states \"We anticipate two further realisations during 2026,\" in line with the sentence.",
+        "completion": "none",
+        "statementPeriod": "FY2026",
+        "sourcePeriod": "FY2026"
+      },
+      "readingFacts": [
+        {
+          "kind": "name",
+          "status": "matched",
+          "surface": "We"
+        },
+        {
+          "kind": "figure",
+          "status": "matched",
+          "surface": "two"
+        },
+        {
+          "kind": "date",
+          "status": "matched",
+          "surface": "2026"
+        }
+      ],
+      "evidenceCheckReading": {
+        "stance": "none",
+        "why": ""
+      },
+      "setBy": {
+        "branch": "reader",
+        "source": "judge",
+        "prior": null,
+        "exception": null,
+        "draftUsesLatest": false,
+        "laterSurface": null,
+        "laterDate": null,
+        "earlierSurface": null,
+        "earlierDate": null
+      },
+      "secondValueLine": "",
+      "matchExplanations": [
+        {
+          "classification": "confirmed",
+          "writtenFor": null,
+          "explanation": "The source matches the sentence’s expectation of two further realisations in 2026."
+        }
+      ],
+      "silences": [],
+      "statusNeedsConfirm": false,
+      "partialGround": null,
+      "wordingNoteWithheld": null
+    },
+    {
+      "fixtureId": "19",
+      "outputType": "reporting_commentary",
+      "statement": "Brightway Industrial Coatings and Eltex Power Systems are both progressing toward exit-readiness, with formal processes likely to launch in the first and third quarters respectively.",
+      "index": 13,
+      "occurrence": 0,
+      "displayVerdict": "supported_partial",
+      "sentenceState": "beyond",
+      "sentenceLabel": "Goes beyond the source",
+      "tier": "light",
+      "faceLabel": "Goes beyond the source",
+      "faceState": "beyond",
+      "faceReason": "The specific timing of formal process launches in the first and third quarters is not in the source. The source says Brightway and Eltex are progressing toward exit-readiness during 2026 without naming quarters.",
+      "combinedLabel": "Goes beyond the source",
+      "combinedTone": "amber",
+      "hasConflict": false,
+      "supportState": "partial",
+      "evidenceSummary": "The specific timing of formal process launches in the first and third quarters is not in the source. The source says Brightway and Eltex are progressing toward exit-readiness during 2026 without naming quarters.",
+      "shownReason": "The specific timing of formal process launches in the first and third quarters is not in the source. The source says Brightway and Eltex are progressing toward exit-readiness during 2026 without naming quarters.",
+      "primaryExcerpt": "We have begun preliminary conversations regarding a potential exit in late 2026 or early 2027, although no formal process has been launched.",
+      "conflictExcerpt": "We have begun preliminary conversations\nregarding a potential exit in late 2026 or early 2027, although no formal process has been\nlaunched.",
+      "editorialVerdict": "concern",
+      "editorialConcerns": [
+        {
+          "concernCode": "jargon",
+          "text": "'exit-readiness' and 'formal processes' obscure what is being prepared and what will launch. Use 'preparing for sale' and 'sale processes' to make both points explicit.",
+          "quote": "",
+          "span": [
+            {
+              "startChar": 82,
+              "endChar": 96
+            },
+            {
+              "startChar": 103,
+              "endChar": 119
+            },
+            {
+              "startChar": 63,
+              "endChar": 136
+            }
+          ]
+        }
+      ],
+      "complianceVerdict": "clean",
+      "complianceConcerns": [],
+      "framingFidelityConcerns": [],
+      "sourceRecencyConcerns": [],
+      "readingNote": {
+        "bucket": "beyond",
+        "text": "The specific timing of formal process launches in the first and third quarters is not in the source. The source says Brightway and Eltex are progressing toward exit-readiness during 2026 without naming quarters.",
+        "completion": "none",
+        "statementPeriod": "2026",
+        "sourcePeriod": "2026"
+      },
+      "readingFacts": [
+        {
+          "kind": "name",
+          "status": "matched",
+          "surface": "Brightway Industrial Coatings"
+        },
+        {
+          "kind": "name",
+          "status": "matched",
+          "surface": "Eltex Power Systems"
+        }
+      ],
+      "evidenceCheckReading": {
+        "stance": "agrees",
+        "why": "The check correctly identifies that the quarter-specific launch timing is not supported by the source."
+      },
+      "setBy": {
+        "branch": "reader",
+        "source": "judge",
+        "prior": null,
+        "exception": null,
+        "draftUsesLatest": false,
+        "laterSurface": null,
+        "laterDate": null,
+        "earlierSurface": null,
+        "earlierDate": null
+      },
+      "secondValueLine": "",
+      "matchExplanations": [
+        {
+          "classification": "partially_confirmed",
+          "writtenFor": null,
+          "explanation": "The source confirms that both companies are progressing toward exit-readiness and anticipates two realisations in 2026. The source does not specify when formal processes are likely to launch, so it does not support the sentence’s first- and"
+        }
+      ],
+      "silences": [
+        {
+          "id": "reader_prose_withheld",
+          "field": "partialSentence",
+          "reason": "confirms that",
+          "count": 1,
+          "content": [
+            "The source confirms that both companies are progressing toward exit-readiness and anticipates two realisations in 2026. The source does not specify when formal processes are likely to launch, so it does not support the sentence’s first- and third-quarter timing."
+          ]
+        },
+        {
+          "id": "note_rejections",
+          "reason": "disputes were dropped",
+          "count": 2,
+          "content": [
+            "Brightway Industrial Coatings (not_named)",
+            "Eltex Power Systems (not_named)"
+          ]
+        }
+      ],
+      "statusNeedsConfirm": false,
+      "partialGround": {
+        "recorded": true,
+        "source": "stage2_explanation",
+        "text": "The source confirms that both companies are progressing toward exit-readiness and anticipates two realisations in 2026. The source does not specify when formal processes are likely to launch, so it does not support the sentence’s first- and third-quarter timing."
+      },
+      "wordingNoteWithheld": null
+    }
+  ],
+  "cleanText": {
+    "ok": true,
+    "id": "clearpoint-q1-2026",
+    "wallMs": 88415,
+    "statementCount": 10,
+    "cards": [
+      {
+        "fixtureId": "clearpoint",
+        "outputType": "reporting_commentary",
+        "statement": "In May 2026, ClearPoint Neuro reported its financial results for the first quarter of 2026.",
+        "index": 0,
+        "occurrence": 0,
+        "displayVerdict": "supported_partial",
+        "sentenceState": "nothing_raised",
+        "sentenceLabel": "Nothing raised",
+        "tier": "quiet",
+        "faceLabel": "Nothing raised",
+        "faceState": "nothing_raised",
+        "faceReason": "",
+        "combinedLabel": "Nothing raised",
+        "combinedTone": "none",
+        "hasConflict": false,
+        "supportState": "partial",
+        "evidenceSummary": "The source, dated May 13, 2026, announces ClearPoint Neuro's financial results for the first quarter ended March 31, 2026, in line with the sentence.",
+        "shownReason": "The source, dated May 13, 2026, announces ClearPoint Neuro's financial results for the first quarter ended March 31, 2026, in line with the sentence.",
+        "primaryExcerpt": "",
+        "conflictExcerpt": "SOLANA BEACH, Calif., May 13, 2026 (Newswire.com) - ClearPoint Neuro, Inc.\n(Nasdaq:CLPT) (the \"Company\"), a global device, cell, and gene therapy-enabling company\noffering precise navigation to the brain and spine, today announced financial results for its\nfirst quarter ended March 31, 2026.",
+        "editorialVerdict": "clean",
+        "editorialConcerns": [],
+        "complianceVerdict": "clean",
+        "complianceConcerns": [],
+        "framingFidelityConcerns": [],
+        "sourceRecencyConcerns": [],
+        "readingNote": {
+          "bucket": "none",
+          "text": "The source, dated May 13, 2026, announces ClearPoint Neuro's financial results for the first quarter ended March 31, 2026, in line with the sentence.",
+          "completion": "none",
+          "statementPeriod": "Q1 2026",
+          "sourcePeriod": "Q1 2026"
+        },
+        "readingFacts": [
+          {
+            "kind": "date",
+            "status": "matched",
+            "surface": "May 2026"
+          },
+          {
+            "kind": "name",
+            "status": "matched",
+            "surface": "ClearPoint Neuro"
+          },
+          {
+            "kind": "date",
+            "status": "matched",
+            "surface": "first quarter of 2026"
+          }
+        ],
+        "evidenceCheckReading": {
+          "stance": "mistaken",
+          "why": "The source body explicitly states the company \"announced financial results for its first quarter ended March 31, 2026,\" so the results are identified as financial results."
+        },
+        "setBy": {
+          "branch": "judgeOverEvidenceCheck",
+          "source": "judge",
+          "prior": null,
+          "exception": "hiddenExplanation",
+          "draftUsesLatest": false,
+          "laterSurface": null,
+          "laterDate": null,
+          "earlierSurface": null,
+          "earlierDate": null
+        },
+        "secondValueLine": "",
+        "matchExplanations": [
+          {
+            "classification": "confirmed",
+            "writtenFor": null,
+            "explanation": "The source confirms both dates in the sentence: ClearPoint Neuro announced its Q1 2026 financial results on May 13, 2026."
+          }
+        ],
+        "silences": [
+          {
+            "id": "label_override",
+            "rule": "applyReaderDecides",
+            "from": "Goes beyond the source",
+            "to": "Nothing raised"
+          }
+        ],
+        "statusNeedsConfirm": false,
+        "partialGround": {
+          "recorded": true,
+          "source": "evidence_summary",
+          "text": "The source headline says “ClearPoint Neuro Reports First Quarter 2026 Results,” and the release is dated “MAY 13, 2026.” It does not specify in the headline that the reported results are financial results."
+        },
+        "wordingNoteWithheld": null
+      },
+      {
+        "fixtureId": "clearpoint",
+        "outputType": "reporting_commentary",
+        "statement": "The company delivered 43% year-on-year growth in revenue to USD 12.1 million, driven by an expansion of the activated installed base to more than 175 global centers and ongoing integration of the recently-acquired IRRAflow product portfolio.",
+        "index": 1,
+        "occurrence": 0,
+        "displayVerdict": "supported_partial",
+        "sentenceState": "beyond",
+        "sentenceLabel": "Goes beyond the source",
+        "tier": "light",
+        "faceLabel": "Goes beyond the source",
+        "faceState": "beyond",
+        "faceReason": "The sentence attributes the 43% revenue growth to expansion of the installed base to over 175 centers and the IRRAflow integration. The source names IRRAflow revenue and the 3.0 operating room navigation software as drivers, and does not give the installed-base expansion as a cause of the revenue growth.",
+        "combinedLabel": "Goes beyond the source",
+        "combinedTone": "amber",
+        "hasConflict": false,
+        "supportState": "partial",
+        "evidenceSummary": "The sentence attributes the 43% revenue growth to expansion of the installed base to over 175 centers and the IRRAflow integration. The source names IRRAflow revenue and the 3.0 operating room navigation software as drivers, and does not give the installed-base expansion as a cause of the revenue growth.",
+        "shownReason": "The sentence attributes the 43% revenue growth to expansion of the installed base to over 175 centers and the IRRAflow integration. The source names IRRAflow revenue and the 3.0 operating room navigation software as drivers, and does not give the installed-base expansion as a cause of the revenue growth.",
+        "primaryExcerpt": "Record Revenue Achieved Including 25% Organic Growth in Devices and 43% Overall Growth",
+        "conflictExcerpt": "Achievement of measurable revenue and cost synergies through the continuing\nintegration of the IRRAflow product portfolio and team;",
+        "editorialVerdict": "concern",
+        "editorialConcerns": [
+          {
+            "concernCode": "jargon",
+            "text": "'Activated installed base' obscures what the center count measures. Replace it with plain language that identifies the centers using the company’s products.",
+            "quote": "",
+            "span": [
+              {
+                "startChar": 108,
+                "endChar": 132
+              },
+              {
+                "startChar": 88,
+                "endChar": 164
+              }
+            ]
+          }
+        ],
+        "complianceVerdict": "clean",
+        "complianceConcerns": [],
+        "framingFidelityConcerns": [],
+        "sourceRecencyConcerns": [],
+        "readingNote": {
+          "bucket": "beyond",
+          "text": "The sentence attributes the 43% revenue growth to expansion of the installed base to over 175 centers and the IRRAflow integration. The source names IRRAflow revenue and the 3.0 operating room navigation software as drivers, and does not give the installed-base expansion as a cause of the revenue growth.",
+          "completion": "none",
+          "statementPeriod": "Q1 2026",
+          "sourcePeriod": "Q1 2026"
+        },
+        "readingFacts": [
+          {
+            "kind": "name",
+            "status": "matched",
+            "surface": "The"
+          },
+          {
+            "kind": "figure",
+            "status": "matched_disputed",
+            "surface": "43%"
+          },
+          {
+            "kind": "figure",
+            "status": "matched",
+            "surface": "USD 12.1 million"
+          },
+          {
+            "kind": "figure",
+            "status": "matched_disputed",
+            "surface": "175"
+          },
+          {
+            "kind": "name",
+            "status": "matched",
+            "surface": "IRRAflow"
+          }
+        ],
+        "evidenceCheckReading": {
+          "stance": "agrees",
+          "why": "The check correctly identifies that the source does not tie the installed-base expansion to the revenue growth."
+        },
+        "setBy": {
+          "branch": "reader",
+          "source": "judge",
+          "prior": null,
+          "exception": null,
+          "draftUsesLatest": false,
+          "laterSurface": null,
+          "laterDate": null,
+          "earlierSurface": null,
+          "earlierDate": null
+        },
+        "secondValueLine": "",
+        "matchExplanations": [
+          {
+            "classification": "partially_confirmed",
+            "writtenFor": null,
+            "explanation": "The source confirms the revenue, year-on-year growth, installed-base size, and ongoing integration. The sentence also attributes revenue growth to installed-base expansion, a causal link the source does not state."
+          }
+        ],
+        "silences": [
+          {
+            "id": "reader_prose_withheld",
+            "field": "partialSentence",
+            "reason": "source confirms",
+            "count": 1,
+            "content": [
+              "The source confirms the revenue, year-on-year growth, installed-base size, and ongoing integration. The sentence also attributes revenue growth to installed-base expansion, a causal link the source does not state."
+            ]
+          },
+          {
+            "id": "note_rejections",
+            "reason": "disputes were dropped",
+            "count": 1,
+            "content": [
+              "USD 12.1 million (not_named)"
+            ]
+          }
+        ],
+        "statusNeedsConfirm": false,
+        "partialGround": {
+          "recorded": true,
+          "source": "stage2_explanation",
+          "text": "The source confirms the revenue, year-on-year growth, installed-base size, and ongoing integration. The sentence also attributes revenue growth to installed-base expansion, a causal link the source does not state."
+        },
+        "wordingNoteWithheld": null
+      },
+      {
+        "fixtureId": "clearpoint",
+        "outputType": "reporting_commentary",
+        "statement": "Organic growth amounted to 16% year on year (25% for devices), while the gross margin expanded to 64% over the period on account of lower allowances for excess and obsolete inventory.",
+        "index": 2,
+        "occurrence": 0,
+        "displayVerdict": "supported_full",
+        "sentenceState": "nothing_raised",
+        "sentenceLabel": "Craft notes or cautions",
+        "tier": "quiet",
+        "faceLabel": "Nothing raised",
+        "faceState": "nothing_raised",
+        "faceReason": "",
+        "combinedLabel": "Craft notes or cautions",
+        "combinedTone": "grey",
+        "hasConflict": false,
+        "supportState": "supported",
+        "evidenceSummary": "The source states 16% total organic growth, 25% organic devices growth, gross margin of 64%, and attributes the margin increase to lower excess and obsolete inventory, in line with the sentence.",
+        "shownReason": "The source states 16% total organic growth, 25% organic devices growth, gross margin of 64%, and attributes the margin increase to lower excess and obsolete inventory, in line with the sentence.",
+        "primaryExcerpt": "Reported first quarter revenue of $12.1 million, including $2.3 million of IRRAflow revenue, representing 43% overall growth and 16% year-over-year total organic growth compared with the first quarter of 2025;",
+        "conflictExcerpt": "While\nrecord revenue achievement and 25% organic devices growth made the headline, there is\nno shortage of meaningful strategic progress across the entire organization.",
+        "editorialVerdict": "concern",
+        "editorialConcerns": [
+          {
+            "concernCode": "jargon",
+            "text": "'Allowances for excess and obsolete inventory' is accounting jargon that obscures why gross margin improved. Use 'provisions for stock the company held in excess or could no longer sell'.",
+            "quote": "",
+            "span": [
+              {
+                "startChar": 138,
+                "endChar": 182
+              }
+            ]
+          }
+        ],
+        "complianceVerdict": "clean",
+        "complianceConcerns": [],
+        "framingFidelityConcerns": [],
+        "sourceRecencyConcerns": [],
+        "readingNote": {
+          "bucket": "none",
+          "text": "The source states 16% total organic growth, 25% organic devices growth, gross margin of 64%, and attributes the margin increase to lower excess and obsolete inventory, in line with the sentence.",
+          "completion": "none",
+          "statementPeriod": "Q1 2026",
+          "sourcePeriod": "Q1 2026"
+        },
+        "readingFacts": [
+          {
+            "kind": "name",
+            "status": "matched",
+            "surface": "Organic"
+          },
+          {
+            "kind": "figure",
+            "status": "matched",
+            "surface": "16%"
+          },
+          {
+            "kind": "figure",
+            "status": "matched",
+            "surface": "25%"
+          },
+          {
+            "kind": "figure",
+            "status": "matched",
+            "surface": "64%"
+          }
+        ],
+        "evidenceCheckReading": {
+          "stance": "mistaken",
+          "why": "\"Allowances for excess and obsolete inventory\" does not change the claim versus the source's \"excess and obsolete inventory\"; it is the same assertion."
+        },
+        "setBy": {
+          "branch": "reader",
+          "source": "judge",
+          "prior": null,
+          "exception": null,
+          "draftUsesLatest": false,
+          "laterSurface": null,
+          "laterDate": null,
+          "earlierSurface": null,
+          "earlierDate": null
+        },
+        "secondValueLine": "",
+        "matchExplanations": [
+          {
+            "classification": "conflicting",
+            "writtenFor": "partially_confirmed",
+            "explanation": "The source confirms 16% year-over-year organic growth, 25% organic devices growth, and gross margin expansion to 64%. The source attributes the margin increase primarily to lower excess and obsolete inventory, but does not specify lower acc"
+          }
+        ],
+        "silences": [],
+        "statusNeedsConfirm": false,
+        "partialGround": null,
+        "wordingNoteWithheld": null
+      },
+      {
+        "fixtureId": "clearpoint",
+        "outputType": "reporting_commentary",
+        "statement": "Topline growth was driven by the neurosurgery navigation, therapy and access division, which achieved an 80% increase in revenue to USD 5.9 million, benefitting from contributions from the IRRAflow product line and the 3.0 operating room navigation software.",
+        "index": 3,
+        "occurrence": 0,
+        "displayVerdict": "supported_partial",
+        "sentenceState": "beyond",
+        "sentenceLabel": "Goes beyond the source",
+        "tier": "light",
+        "faceLabel": "Goes beyond the source",
+        "faceState": "beyond",
+        "faceReason": "The source states that neurosurgery navigation, therapy and access revenue rose 80% to $5.9 million, driven by IRRAflow sales and the 3.0 operating room navigation software, in line with those parts of the sentence. The source does not identify this division as the driver of overall topline growth.",
+        "combinedLabel": "Goes beyond the source",
+        "combinedTone": "amber",
+        "hasConflict": false,
+        "supportState": "partial",
+        "evidenceSummary": "The source states that neurosurgery navigation, therapy and access revenue rose 80% to $5.9 million, driven by IRRAflow sales and the 3.0 operating room navigation software, in line with those parts of the sentence. The source does not identify this division as the driver of overall topline growth.",
+        "shownReason": "The source states that neurosurgery navigation, therapy and access revenue rose 80% to $5.9 million, driven by IRRAflow sales and the 3.0 operating room navigation software, in line with those parts of the sentence. The source does not identify this division as the driver of overall topline growth.",
+        "primaryExcerpt": "Neurosurgery navigation, therapy and access revenue, which primarily consists of disposable product commercial sales related to cases utilizing the ClearPoint and IRRAflow systems, increased 80% to $5.9 million for the three months ended March 31, 2026, from $3.3 million for the same period in 2025.",
+        "conflictExcerpt": "The increase is driven by additional revenues from sales of the\nIRRAflow product of as well as the introduction of our 3.0 operating room navigation\nsoftware, which has positively impacted procedural volumes in the operating room during\nthe three months ended March 31, 2026, compared to the same period in 2025.",
+        "editorialVerdict": "concern",
+        "editorialConcerns": [
+          {
+            "concernCode": "growth_period",
+            "text": "'80% increase in revenue' does not name the comparison period. State the period alongside the percentage.",
+            "quote": "",
+            "span": [
+              {
+                "startChar": 105,
+                "endChar": 128
+              }
+            ]
+          },
+          {
+            "concernCode": "sentence_structure_clarity",
+            "text": "'which achieved' introduces a clause that combines the division’s revenue result with its product drivers. Split the sentence so the division’s contribution and the factors behind its growth are easier to follow.",
+            "quote": "",
+            "span": [
+              {
+                "startChar": 87,
+                "endChar": 101
+              }
+            ]
+          },
+          {
+            "concernCode": "jargon",
+            "text": "'Topline growth' is financial shorthand. Use 'Revenue growth' to name the measure directly.",
+            "quote": "",
+            "span": [
+              {
+                "startChar": 0,
+                "endChar": 14
+              }
+            ]
+          }
+        ],
+        "complianceVerdict": "clean",
+        "complianceConcerns": [],
+        "framingFidelityConcerns": [],
+        "sourceRecencyConcerns": [],
+        "readingNote": {
+          "bucket": "beyond",
+          "text": "The source states that neurosurgery navigation, therapy and access revenue rose 80% to $5.9 million, driven by IRRAflow sales and the 3.0 operating room navigation software, in line with those parts of the sentence. The source does not identify this division as the driver of overall topline growth.",
+          "completion": "none",
+          "statementPeriod": "Q1 2026",
+          "sourcePeriod": "Q1 2026"
+        },
+        "readingFacts": [
+          {
+            "kind": "figure",
+            "status": "matched",
+            "surface": "80%"
+          },
+          {
+            "kind": "figure",
+            "status": "matched",
+            "surface": "USD 5.9 million"
+          },
+          {
+            "kind": "name",
+            "status": "matched",
+            "surface": "IRRAflow"
+          },
+          {
+            "kind": "figure",
+            "status": "matched",
+            "surface": "3.0"
+          }
+        ],
+        "evidenceCheckReading": {
+          "stance": "agrees",
+          "why": "The check correctly identifies that the source supports the figures and attribution but does not name the division as the driver of overall growth."
+        },
+        "setBy": {
+          "branch": "reader",
+          "source": "judge",
+          "prior": null,
+          "exception": null,
+          "draftUsesLatest": false,
+          "laterSurface": null,
+          "laterDate": null,
+          "earlierSurface": null,
+          "earlierDate": null
+        },
+        "secondValueLine": "",
+        "matchExplanations": [
+          {
+            "classification": "partially_confirmed",
+            "writtenFor": null,
+            "explanation": "The source confirms the division’s 80% revenue increase to $5.9 million and attributes that increase to IRRAflow sales and the 3.0 navigation software. The sentence goes further by identifying the division as the driver of company-wide reve"
+          }
+        ],
+        "silences": [
+          {
+            "id": "reader_prose_withheld",
+            "field": "partialSentence",
+            "reason": "source confirms",
+            "count": 1,
+            "content": [
+              "The source confirms the division’s 80% revenue increase to $5.9 million and attributes that increase to IRRAflow sales and the 3.0 navigation software. The sentence goes further by identifying the division as the driver of company-wide revenue growth, a link the source does not make."
+            ]
+          }
+        ],
+        "statusNeedsConfirm": false,
+        "partialGround": {
+          "recorded": true,
+          "source": "stage2_explanation",
+          "text": "The source confirms the division’s 80% revenue increase to $5.9 million and attributes that increase to IRRAflow sales and the 3.0 navigation software. The sentence goes further by identifying the division as the driver of company-wide revenue growth, a link the source does not explicitly make."
+        },
+        "wordingNoteWithheld": null
+      },
+      {
+        "fixtureId": "clearpoint",
+        "outputType": "reporting_commentary",
+        "statement": "Capital equipment and software revenue increased by 177% from a low base due to an increase in placements of ClearPoint navigation capital and software, IRRAflow control units, and Prism laser units.",
+        "index": 4,
+        "occurrence": 0,
+        "displayVerdict": "supported_full",
+        "sentenceState": "nothing_raised",
+        "sentenceLabel": "Craft notes or cautions",
+        "tier": "quiet",
+        "faceLabel": "Nothing raised",
+        "faceState": "nothing_raised",
+        "faceReason": "",
+        "combinedLabel": "Craft notes or cautions",
+        "combinedTone": "grey",
+        "hasConflict": false,
+        "supportState": "supported",
+        "evidenceSummary": "The source states capital equipment and software revenue increased 177% to $1.4 million from $0.5 million, driven by an increase in placements of ClearPoint navigation capital and software, IRRAflow control units, and Prism laser units, in line with the sentence.",
+        "shownReason": "The source states capital equipment and software revenue increased 177% to $1.4 million from $0.5 million, driven by an increase in placements of ClearPoint navigation capital and software, IRRAflow control units, and Prism laser units, in line with the sentence.",
+        "primaryExcerpt": "increased 177% to $1.4 million for the three months ended March 31, 2026, from $0.5 million for the same period in 2025 due to an increase in placements of ClearPoint navigation capital and software, IRRAflow control units, and Prism laser units.",
+        "conflictExcerpt": "",
+        "editorialVerdict": "concern",
+        "editorialConcerns": [
+          {
+            "concernCode": "jargon",
+            "text": "'Placements' and 'navigation capital' are industry shorthand. Explain what placing the products involved and use 'navigation equipment' for the hardware.",
+            "quote": "",
+            "span": [
+              {
+                "startChar": 95,
+                "endChar": 105
+              },
+              {
+                "startChar": 120,
+                "endChar": 138
+              },
+              {
+                "startChar": 95,
+                "endChar": 151
+              }
+            ]
+          }
+        ],
+        "complianceVerdict": "clean",
+        "complianceConcerns": [],
+        "framingFidelityConcerns": [],
+        "sourceRecencyConcerns": [],
+        "readingNote": {
+          "bucket": "none",
+          "text": "The source states capital equipment and software revenue increased 177% to $1.4 million from $0.5 million, driven by an increase in placements of ClearPoint navigation capital and software, IRRAflow control units, and Prism laser units, in line with the sentence.",
+          "completion": "none",
+          "statementPeriod": "Q1 2026",
+          "sourcePeriod": "Q1 2026"
+        },
+        "readingFacts": [
+          {
+            "kind": "figure",
+            "status": "matched",
+            "surface": "177%"
+          },
+          {
+            "kind": "name",
+            "status": "matched",
+            "surface": "ClearPoint"
+          },
+          {
+            "kind": "name",
+            "status": "matched",
+            "surface": "IRRAflow"
+          },
+          {
+            "kind": "name",
+            "status": "matched",
+            "surface": "Prism"
+          }
+        ],
+        "evidenceCheckReading": {
+          "stance": "none",
+          "why": ""
+        },
+        "setBy": {
+          "branch": "reader",
+          "source": "judge",
+          "prior": null,
+          "exception": null,
+          "draftUsesLatest": false,
+          "laterSurface": null,
+          "laterDate": null,
+          "earlierSurface": null,
+          "earlierDate": null
+        },
+        "secondValueLine": "",
+        "matchExplanations": [
+          {
+            "classification": "confirmed",
+            "writtenFor": null,
+            "explanation": "The source reports the same 177% increase from a $0.5 million base and attributes it to increased placements of the same products named in the sentence."
+          }
+        ],
+        "silences": [],
+        "statusNeedsConfirm": false,
+        "partialGround": null,
+        "wordingNoteWithheld": null
+      },
+      {
+        "fixtureId": "clearpoint",
+        "outputType": "reporting_commentary",
+        "statement": "Meanwhile, biologics and drug delivery revenue was broadly flat compared with the prior year.",
+        "index": 5,
+        "occurrence": 0,
+        "displayVerdict": "supported_full",
+        "sentenceState": "nothing_raised",
+        "sentenceLabel": "Nothing raised",
+        "tier": "quiet",
+        "faceLabel": "Nothing raised",
+        "faceState": "nothing_raised",
+        "faceReason": "",
+        "combinedLabel": "Nothing raised",
+        "combinedTone": "none",
+        "hasConflict": false,
+        "supportState": "supported",
+        "evidenceSummary": "The source reports biologics and drug delivery revenue of $4.8 million for Q1 2026 versus $4.7 million for Q1 2025, a slight increase, in line with the sentence describing it as broadly flat.",
+        "shownReason": "The source reports biologics and drug delivery revenue of $4.8 million for Q1 2026 versus $4.7 million for Q1 2025, a slight increase, in line with the sentence describing it as broadly flat.",
+        "primaryExcerpt": "Biologics and drug delivery revenue, which include sales of disposable products and services related to customer-sponsored preclinical and clinical trials utilizing our products, increased slightly to $4.8 million for the three months ended March 31, 2026 from $4.7 million for the three months ended March 31, 2025.",
+        "conflictExcerpt": "",
+        "editorialVerdict": "clean",
+        "editorialConcerns": [],
+        "complianceVerdict": "clean",
+        "complianceConcerns": [],
+        "framingFidelityConcerns": [],
+        "sourceRecencyConcerns": [],
+        "readingNote": {
+          "bucket": "none",
+          "text": "The source reports biologics and drug delivery revenue of $4.8 million for Q1 2026 versus $4.7 million for Q1 2025, a slight increase, in line with the sentence describing it as broadly flat.",
+          "completion": "none",
+          "statementPeriod": "Q1 2026",
+          "sourcePeriod": "Q1 2026"
+        },
+        "readingFacts": [],
+        "evidenceCheckReading": {
+          "stance": "mistaken",
+          "why": "The 25% figure refers to organic devices growth, not biologics and drug delivery revenue, which moved only from $4.7M to $4.8M, so \"broadly flat\" is fair."
+        },
+        "setBy": {
+          "branch": "reader",
+          "source": "judge",
+          "prior": null,
+          "exception": null,
+          "draftUsesLatest": false,
+          "laterSurface": null,
+          "laterDate": null,
+          "earlierSurface": null,
+          "earlierDate": null
+        },
+        "secondValueLine": "",
+        "matchExplanations": [
+          {
+            "classification": "confirmed",
+            "writtenFor": null,
+            "explanation": "The source reports a slight increase from $4.7 million in Q1 2025 to $4.8 million in Q1 2026, consistent with the sentence’s description of revenue as broadly flat year over year."
+          }
+        ],
+        "silences": [],
+        "statusNeedsConfirm": false,
+        "partialGround": null,
+        "wordingNoteWithheld": null
+      },
+      {
+        "fixtureId": "clearpoint",
+        "outputType": "reporting_commentary",
+        "statement": "Meanwhile, the company continues to progress its clinical trial program, which now covers more than 60 active biopharma partners.",
+        "index": 6,
+        "occurrence": 0,
+        "displayVerdict": "supported_full",
+        "sentenceState": "nothing_raised",
+        "sentenceLabel": "Craft notes or cautions",
+        "tier": "quiet",
+        "faceLabel": "Nothing raised",
+        "faceState": "nothing_raised",
+        "faceReason": "",
+        "combinedLabel": "Craft notes or cautions",
+        "combinedTone": "grey",
+        "hasConflict": false,
+        "supportState": "supported",
+        "evidenceSummary": "The source states continued clinical trial and regulatory progress across more than 60 active biopharma partners, in line with the sentence.",
+        "shownReason": "The source states continued clinical trial and regulatory progress across more than 60 active biopharma partners, in line with the sentence.",
+        "primaryExcerpt": "Continued clinical trial and regulatory progress across more than 60 active biopharma partners;",
+        "conflictExcerpt": "Individual\ndrug development programs of course come with inherent risk, however if you look across\nour entire portfolio of more than 60 partners and programs, every quarter we see partners\ngetting funded or acquired, we see INDs being approved, we see more patients being\nrecruited and enrolled in regulatory trials, and we see our partners getting closer and closer\nto pivotal data readouts.",
+        "editorialVerdict": "concern",
+        "editorialConcerns": [
+          {
+            "concernCode": "cliche_and_filler",
+            "text": "'Meanwhile' repeats the preceding transition without clarifying how the trial update relates to revenue. Start directly with the company’s clinical trial update.",
+            "quote": "",
+            "span": [
+              {
+                "startChar": 0,
+                "endChar": 9
+              },
+              {
+                "startChar": 0,
+                "endChar": 22
+              },
+              {
+                "startChar": 11,
+                "endChar": 22
+              }
+            ]
+          }
+        ],
+        "complianceVerdict": "clean",
+        "complianceConcerns": [],
+        "framingFidelityConcerns": [],
+        "sourceRecencyConcerns": [],
+        "readingNote": {
+          "bucket": "none",
+          "text": "The source states continued clinical trial and regulatory progress across more than 60 active biopharma partners, in line with the sentence.",
+          "completion": "none",
+          "statementPeriod": "Q1 2026",
+          "sourcePeriod": "Q1 2026"
+        },
+        "readingFacts": [
+          {
+            "kind": "figure",
+            "status": "matched",
+            "surface": "60"
+          }
+        ],
+        "evidenceCheckReading": {
+          "stance": "agrees",
+          "why": "The check that 60 is true of the source agrees with the bucket."
+        },
+        "setBy": {
+          "branch": "reader",
+          "source": "judge",
+          "prior": null,
+          "exception": null,
+          "draftUsesLatest": false,
+          "laterSurface": null,
+          "laterDate": null,
+          "earlierSurface": null,
+          "earlierDate": null
+        },
+        "secondValueLine": "",
+        "matchExplanations": [
+          {
+            "classification": "confirmed",
+            "writtenFor": null,
+            "explanation": "The source reports continued clinical trial progress across more than 60 active biopharma partners, matching the sentence."
+          }
+        ],
+        "silences": [],
+        "statusNeedsConfirm": false,
+        "partialGround": null,
+        "wordingNoteWithheld": null
+      },
+      {
+        "fixtureId": "clearpoint",
+        "outputType": "reporting_commentary",
+        "statement": "Notably, FDA clearance was received and first clinical procedures completed utilizing the company's Velocity Alpha MR High Speed Surgical Drill System.",
+        "index": 7,
+        "occurrence": 0,
+        "displayVerdict": "conflict",
+        "sentenceState": "beyond",
+        "sentenceLabel": "Goes beyond the source",
+        "tier": "light",
+        "faceLabel": "Goes beyond the source",
+        "faceState": "beyond",
+        "faceReason": "The sentence says first clinical procedures were completed, while the source states the successful completion of the first clinical procedure, a single procedure.",
+        "combinedLabel": "Goes beyond the source",
+        "combinedTone": "amber",
+        "hasConflict": true,
+        "supportState": "conflicting",
+        "evidenceSummary": "The sentence says first clinical procedures were completed, while the source states the successful completion of the first clinical procedure, a single procedure.",
+        "shownReason": "The sentence says first clinical procedures were completed, while the source states the successful completion of the first clinical procedure, a single procedure.",
+        "primaryExcerpt": "FDA clearance and successful completion of the first clinical procedure utilizing the Velocity Alpha MR High Speed Surgical Drill System;",
+        "conflictExcerpt": "FDA clearance of the Velocity Alpha MR conditional drill that has now been used\nclinically for the first time",
+        "editorialVerdict": "concern",
+        "editorialConcerns": [
+          {
+            "concernCode": "cliche_and_filler",
+            "text": "'Notably' tells readers the milestones matter without explaining why. Delete it and lead with the FDA clearance.",
+            "quote": "",
+            "span": [
+              {
+                "startChar": 0,
+                "endChar": 7
+              }
+            ]
+          }
+        ],
+        "complianceVerdict": "clean",
+        "complianceConcerns": [],
+        "framingFidelityConcerns": [],
+        "sourceRecencyConcerns": [],
+        "readingNote": {
+          "bucket": "beyond",
+          "text": "The sentence says first clinical procedures were completed, while the source states the successful completion of the first clinical procedure, a single procedure.",
+          "completion": "none",
+          "statementPeriod": "Q1 2026",
+          "sourcePeriod": "Q1 2026"
+        },
+        "readingFacts": [
+          {
+            "kind": "name",
+            "status": "matched",
+            "surface": "FDA"
+          },
+          {
+            "kind": "name",
+            "status": "matched",
+            "surface": "Velocity Alpha MR High Speed Surgical Drill System"
+          }
+        ],
+        "evidenceCheckReading": {
+          "stance": "agrees",
+          "why": "The check correctly notes that the source names only the first clinical procedure, not multiple procedures."
+        },
+        "setBy": {
+          "branch": "reader",
+          "source": "judge",
+          "prior": null,
+          "exception": null,
+          "draftUsesLatest": false,
+          "laterSurface": null,
+          "laterDate": null,
+          "earlierSurface": null,
+          "earlierDate": null
+        },
+        "secondValueLine": "",
+        "matchExplanations": [
+          {
+            "classification": "partially_confirmed",
+            "writtenFor": null,
+            "explanation": "The source confirms FDA clearance and completion of the first clinical procedure, but does not establish that multiple procedures were completed as the sentence implies."
+          }
+        ],
+        "silences": [
+          {
+            "id": "note_rejections",
+            "reason": "disputes were dropped",
+            "count": 1,
+            "content": [
+              "Velocity Alpha MR High Speed Surgical Drill System (not_named)"
+            ]
+          }
+        ],
+        "statusNeedsConfirm": false,
+        "partialGround": null,
+        "wordingNoteWithheld": null
+      },
+      {
+        "fixtureId": "clearpoint",
+        "outputType": "reporting_commentary",
+        "statement": "Elsewhere, Health Canada issued a medical device license for the ClearPoint Neuro Navigation System, which covers both MRI-guidance and iCT guidance workflows, while the first commercial drug delivery case utilizing ClearPoint technology was completed in the Asia-Pacific region.",
+        "index": 8,
+        "occurrence": 0,
+        "displayVerdict": "supported_partial",
+        "sentenceState": "note_withheld",
+        "sentenceLabel": "Needs a look",
+        "tier": "quiet",
+        "faceLabel": "Needs a look",
+        "faceState": "note_withheld",
+        "faceReason": "The source states that ClearPoint received a Medical Device License from Health Canada for the ClearPoint Neuro Navigation System covering both MRI-guidance and iCT guidance workflows, and that the first commercial drug delivery case using ClearPoint technology was completed in the Asia-Pacific region, in line with the sentence.",
+        "combinedLabel": "Needs a look",
+        "combinedTone": "amber",
+        "hasConflict": false,
+        "supportState": "partial",
+        "evidenceSummary": "The source states that ClearPoint received a Medical Device License from Health Canada for the ClearPoint Neuro Navigation System covering both MRI-guidance and iCT guidance workflows, and that the first commercial drug delivery case using ClearPoint technology was completed in the Asia-Pacific region, in line with the sentence.",
+        "shownReason": "The source states that ClearPoint received a Medical Device License from Health Canada for the ClearPoint Neuro Navigation System covering both MRI-guidance and iCT guidance workflows, and that the first commercial drug delivery case using ClearPoint technology was completed in the Asia-Pacific region, in line with the sentence.",
+        "primaryExcerpt": "Received Medical Device License (MDL) from Health Canada for the ClearPoint Neuro Navigation System, covering both MRI-guidance and iCT guidance workflows with first cases now scheduled;",
+        "conflictExcerpt": "",
+        "editorialVerdict": "concern",
+        "editorialConcerns": [
+          {
+            "concernCode": "sentence_structure_clarity",
+            "text": "The 'while' clause links two distinct milestones without explaining their relationship. Give the Canadian licence and the Asia-Pacific procedure separate sentences.",
+            "quote": "",
+            "span": [
+              {
+                "startChar": 160,
+                "endChar": 165
+              },
+              {
+                "startChar": 160,
+                "endChar": 205
+              },
+              {
+                "startChar": 166,
+                "endChar": 205
+              }
+            ]
+          },
+          {
+            "concernCode": "jargon",
+            "text": "'MRI-guidance and iCT guidance workflows' uses unexplained imaging abbreviations and adds technical shorthand. Replace it with 'procedures guided by magnetic resonance imaging or intraoperative computed tomography'.",
+            "quote": "",
+            "span": [
+              {
+                "startChar": 119,
+                "endChar": 158
+              },
+              {
+                "startChar": 114,
+                "endChar": 158
+              }
+            ]
+          }
+        ],
+        "complianceVerdict": "clean",
+        "complianceConcerns": [],
+        "framingFidelityConcerns": [],
+        "sourceRecencyConcerns": [],
+        "readingNote": {
+          "bucket": "none",
+          "text": "The source states that ClearPoint received a Medical Device License from Health Canada for the ClearPoint Neuro Navigation System covering both MRI-guidance and iCT guidance workflows, and that the first commercial drug delivery case using ClearPoint technology was completed in the Asia-Pacific region, in line with the sentence.",
+          "completion": "none",
+          "statementPeriod": "Q1 2026",
+          "sourcePeriod": "Q1 2026"
+        },
+        "readingFacts": [
+          {
+            "kind": "name",
+            "status": "matched",
+            "surface": "Health Canada"
+          },
+          {
+            "kind": "name",
+            "status": "matched",
+            "surface": "ClearPoint Neuro Navigation System"
+          },
+          {
+            "kind": "name",
+            "status": "matched",
+            "surface": "MRI"
+          },
+          {
+            "kind": "benchmark",
+            "status": "matched",
+            "surface": "guidance"
+          },
+          {
+            "kind": "name",
+            "status": "matched",
+            "surface": "ClearPoint"
+          },
+          {
+            "kind": "name",
+            "status": "matched",
+            "surface": "Asia"
+          },
+          {
+            "kind": "name",
+            "status": "matched",
+            "surface": "Pacific"
+          }
+        ],
+        "evidenceCheckReading": {
+          "stance": "agrees",
+          "why": "The evidence check correctly finds the sentence's claims about the Health Canada license and the Asia-Pacific case supported by the source."
+        },
+        "setBy": {
+          "branch": "b519Amber",
+          "source": "judge",
+          "prior": null,
+          "exception": null,
+          "draftUsesLatest": false,
+          "laterSurface": null,
+          "laterDate": null,
+          "earlierSurface": null,
+          "earlierDate": null
+        },
+        "secondValueLine": "",
+        "matchExplanations": [
+          {
+            "classification": "confirmed",
+            "writtenFor": null,
+            "explanation": "The source confirms both the Health Canada license and its coverage of MRI-guided and iCT-guided workflows, as well as completion of the first commercial drug delivery case using ClearPoint technology in the Asia-Pacific region."
+          }
+        ],
+        "silences": [
+          {
+            "id": "label_override",
+            "rule": "applyReaderDecides",
+            "from": "Goes beyond the source",
+            "to": "Needs a look"
+          }
+        ],
+        "statusNeedsConfirm": false,
+        "partialGround": {
+          "recorded": true,
+          "source": "evidence_summary",
+          "text": "The source says it “Received Medical Device License (MDL) from Health Canada for the ClearPoint Neuro Navigation System,” covering “both MRI-guidance and iCT guidance workflows,” and says the first commercial drug delivery case using ClearPoint technology was completed “in the Asia-Pacific region.” It describes the licensed system as the “ClearPoint Neuro Navigation System”; the statement’s reference to “Health Canada” and the “Neuro Navigation System” is carried in that wording."
+        },
+        "wordingNoteWithheld": null
+      },
+      {
+        "fixtureId": "clearpoint",
+        "outputType": "reporting_commentary",
+        "statement": "The company provided updated revenue guidance of USD 52-56 million for 2026.",
+        "index": 9,
+        "occurrence": 0,
+        "displayVerdict": "conflict",
+        "sentenceState": "beyond",
+        "sentenceLabel": "Goes beyond the source",
+        "tier": "demands",
+        "faceLabel": "Conflicts with the source",
+        "faceState": "conflicts",
+        "faceReason": "The source states revenue guidance of $52.0 million to $56.0 million for 2026, but does not describe this as updated or revised from a prior figure.",
+        "combinedLabel": "Conflicts with the source",
+        "combinedTone": "red",
+        "hasConflict": true,
+        "supportState": "conflicting",
+        "evidenceSummary": "The source states revenue guidance of $52.0 million to $56.0 million for 2026, but does not describe this as updated or revised from a prior figure.",
+        "shownReason": "The source states revenue guidance of $52.0 million to $56.0 million for 2026, but does not describe this as updated or revised from a prior figure.",
+        "primaryExcerpt": "The Company estimates revenue in 2026 to be between $52.0 million and $56.0 million.",
+        "conflictExcerpt": "",
+        "editorialVerdict": "clean",
+        "editorialConcerns": [],
+        "complianceVerdict": "clean",
+        "complianceConcerns": [],
+        "framingFidelityConcerns": [],
+        "sourceRecencyConcerns": [],
+        "readingNote": {
+          "bucket": "beyond",
+          "text": "The source states revenue guidance of $52.0 million to $56.0 million for 2026, but does not describe this as updated or revised from a prior figure.",
+          "completion": "none",
+          "statementPeriod": "FY2026",
+          "sourcePeriod": "FY2026"
+        },
+        "readingFacts": [
+          {
+            "kind": "name",
+            "status": "matched",
+            "surface": "The"
+          },
+          {
+            "kind": "benchmark",
+            "status": "matched_disputed",
+            "surface": "guidance"
+          },
+          {
+            "kind": "figure",
+            "status": "matched",
+            "surface": "USD 52"
+          },
+          {
+            "kind": "figure",
+            "status": "matched",
+            "surface": "56 million"
+          },
+          {
+            "kind": "date",
+            "status": "matched",
+            "surface": "2026"
+          }
+        ],
+        "evidenceCheckReading": {
+          "stance": "agrees",
+          "why": "The check correctly notes the range is in the source but that \"updated\" is not supported."
+        },
+        "setBy": {
+          "branch": "reader",
+          "source": "judge",
+          "prior": null,
+          "exception": null,
+          "draftUsesLatest": false,
+          "laterSurface": null,
+          "laterDate": null,
+          "earlierSurface": null,
+          "earlierDate": null
+        },
+        "secondValueLine": "",
+        "matchExplanations": [
+          {
+            "classification": "conflicting",
+            "writtenFor": "partially_confirmed",
+            "explanation": "The source confirms the sentence’s FY2026 revenue guidance range but does not say whether the guidance was updated."
+          }
+        ],
+        "silences": [],
+        "statusNeedsConfirm": false,
+        "partialGround": null,
+        "wordingNoteWithheld": null
+      }
+    ],
+    "spendRoute": 0.5827615300000011,
+    "spendList": 1.3600012999999995,
+    "consistency": {
+      "status": "reviewed",
+      "count": 0,
+      "pairs": []
+    },
+    "writerFeedback": "The text needs significant work before it can go out, because several causal links and small factual details do not match what the sources support. The opening revenue sentence attributes the 43% growth to the expansion of the installed base to more than 175 centers, but the source presents the installed base as a separate highlight and points to IRRAflow revenue and the 3.0 operating room navigation software as the drivers; rework the sentence so the installed base is noted alongside the growth rather than given as its cause. Similarly, the neurosurgery navigation sentence frames that division as the driver of overall topline growth, which the source does not say, so present the 80% increase to USD 5.9 million on its own terms. On the product and regulatory items, the Velocity Alpha sentence refers to 'first clinical procedures' in the plural, but the source describes a single first procedure, so make it singular. The guidance sentence calls the USD 52-56 million range 'updated', which the source does not characterize as a revision, so drop 'updated' and present it as 2026 guidance. Once these points are addressed the piece should read cleanly against the underlying results.",
+    "writerFeedbackStatus": "shown"
+  },
+  "spend": {
+    "calls": 342,
+    "inputTokens": 1850855,
+    "cachedInputTokens": 1238423,
+    "outputTokens": 55600,
+    "costUsd": 1.8778361400000017,
+    "listUsd": 4.4312811,
+    "unpricedCalls": 0,
+    "unpricedModels": [],
+    "byModel": {
+      "openai/gpt-6-luna": {
+        "calls": 196,
+        "inputTokens": 803756,
+        "cachedInputTokens": 521454,
+        "outputTokens": 17865,
+        "costUsd": 0.04237723999999998,
+        "unpricedCalls": 0
+      },
+      "anthropic/claude-opus-4-7": {
+        "calls": 52,
+        "inputTokens": 526535,
+        "cachedInputTokens": 440105,
+        "outputTokens": 19388,
+        "costUsd": 1.1369025000000001,
+        "unpricedCalls": 0
+      },
+      "openai/gpt-6.2-sol": {
+        "calls": 94,
+        "inputTokens": 520564,
+        "cachedInputTokens": 276864,
+        "outputTokens": 18347,
+        "costUsd": 0.6985563999999996,
+        "unpricedCalls": 0
+      }
+    }
+  },
+  "estimate": {
+    "config": "B",
+    "pass": 1,
+    "sampleIds": [
+      "19"
+    ],
+    "sampleCards": 14,
+    "corpusCards": 288,
+    "sampleRoute": 0.6401262600000006,
+    "sampleList": 1.4362031000000002,
+    "cleanRoute": 0.5827615300000011,
+    "projectedRoute": 13.751073164285726,
+    "projectedList": 30.904750785714292,
+    "decidedAt": "2026-12-31T19:39:22.659Z"
+  }
+}

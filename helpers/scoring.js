@@ -1,7 +1,7 @@
 // helpers/scoring.js
 
 import { callLLM } from "../lib/observability.js";
-import { STAGE_MODELS } from "../lib/qc/model-config.mjs";
+import { llmArgsForStage } from "../lib/qc/model-config.mjs";
 
 /**
  * Ask the model to score an output against a simple rubric.
@@ -60,10 +60,8 @@ Return ONLY a JSON object following the schema, with no extra text.
 `;
 
   try {
-    const modelConfig = STAGE_MODELS["output-scoring"];
     const completion = await callLLM({
-      provider: modelConfig.provider,
-      model: modelConfig.model,
+      ...llmArgsForStage("output-scoring"),
       temperature: 0,
       messages: [
         { role: "system", content: systemPrompt },

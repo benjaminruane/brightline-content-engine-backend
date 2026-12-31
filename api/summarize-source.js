@@ -4,7 +4,7 @@ import { rememberAccount, requireAccount } from "../lib/auth/require-account.mjs
 import { beginBillableRequest, endBillableRequest, enterRequestSpend } from "../lib/spend/ledger.mjs";
 import { prepareUploadedSourcesForPipeline } from "../lib/extract-text-from-source.mjs";
 import { callLLM, flushObservability, getLlmSpend, hasProviderApiKey } from "../lib/observability.js";
-import { STAGE_MODELS } from "../lib/qc/model-config.mjs";
+import { STAGE_MODELS, llmArgsForStage } from "../lib/qc/model-config.mjs";
 import { beginRequestBudget, FUNCTION_MAX_DURATION_MS } from "../lib/qc/request-budget.mjs";
 import {
   SUMMARIZE_SYSTEM_PROMPT,
@@ -78,8 +78,7 @@ async function handler(req, res) {
       console.warn("[summarize-source] text type is missing; no suggested role");
     }
     const completion = await callLLM({
-      provider: modelConfig.provider,
-      model: modelConfig.model,
+      ...llmArgsForStage("summarize-source"),
       temperature: 0,
       messages: [
         { role: "system", content: SUMMARIZE_SYSTEM_PROMPT },

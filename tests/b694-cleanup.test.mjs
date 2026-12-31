@@ -35,7 +35,7 @@ function card(extra = {}) {
 }
 
 test("pipeline stamp is unchanged", () => {
-  assert.equal(reviewContentStamp(), "a6a4ec90f65206f5");
+  assert.equal(reviewContentStamp(), "50ceb9ee98a44aa4");
 });
 
 test("a covering choice names the confirmation and the earlier stage", () => {

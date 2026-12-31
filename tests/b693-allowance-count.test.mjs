@@ -41,7 +41,7 @@ afterEach(() => {
 });
 
 test("pipeline stamp stays put", () => {
-  assert.equal(reviewContentStamp(), "a6a4ec90f65206f5");
+  assert.equal(reviewContentStamp(), "50ceb9ee98a44aa4");
 });
 
 test("unreadable spend record blocks a person with an allowance and not an admin", async () => {

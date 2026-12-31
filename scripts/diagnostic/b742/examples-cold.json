@@ -1,0 +1,84 @@
+{
+  "cache": "off",
+  "examples": {
+    "A": [
+      {
+        "id": "ostara-quarterly-check",
+        "wallMs": 45649,
+        "routeUsd": 0.11655605,
+        "listUsd": 0.31151629999999997,
+        "calls": 52,
+        "consistency": {
+          "status": "reviewed",
+          "count": 0,
+          "pairs": []
+        }
+      },
+      {
+        "id": "harbourline-investor-letter",
+        "wallMs": 74273,
+        "routeUsd": 0.25784886000000007,
+        "listUsd": 0.7017204,
+        "calls": 124,
+        "consistency": {
+          "status": "reviewed",
+          "count": 0,
+          "pairs": []
+        }
+      },
+      {
+        "id": "lumio-press-release",
+        "wallMs": 36752,
+        "routeUsd": 0.09607068999999996,
+        "listUsd": 0.24229539999999994,
+        "calls": 41,
+        "consistency": {
+          "status": "reviewed",
+          "count": 0,
+          "pairs": []
+        }
+      },
+      {
+        "id": "northwharf-update",
+        "wallMs": 23221,
+        "routeUsd": 0.04102267999999998,
+        "listUsd": 0.09768920000000003,
+        "calls": 16,
+        "consistency": {
+          "status": "reviewed",
+          "count": 0,
+          "pairs": []
+        }
+      }
+    ]
+  },
+  "spend": {
+    "calls": 233,
+    "inputTokens": 821894,
+    "cachedInputTokens": 769001,
+    "outputTokens": 27668,
+    "costUsd": 0.51149828,
+    "listUsd": 1.3532213,
+    "unpricedCalls": 0,
+    "unpricedModels": [],
+    "byModel": {
+      "openai/gpt-6-luna": {
+        "calls": 202,
+        "inputTokens": 617103,
+        "cachedInputTokens": 593828,
+        "outputTokens": 17312,
+        "costUsd": 0.016921779999999987,
+        "unpricedCalls": 0
+      },
+      "anthropic/claude-opus-4-7": {
+        "calls": 31,
+        "inputTokens": 204791,
+        "cachedInputTokens": 175173,
+        "outputTokens": 10356,
+        "costUsd": 0.4945764999999999,
+        "unpricedCalls": 0
+      }
+    }
+  },
+  "wallMs": 179906
+}

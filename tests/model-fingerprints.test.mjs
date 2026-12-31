@@ -51,6 +51,8 @@ describe("STAGE_MODELS is pinned", () => {
     expect(hasDateSuffix("gpt-4o")).toBe(false);
     expect(hasDateSuffix("gpt-5.1")).toBe(false);
     expect(hasDateSuffix("gpt-4o-mini")).toBe(false);
+    expect(hasDateSuffix("gpt-6-luna")).toBe(true);
+    expect(hasDateSuffix("gpt-6.2-sol")).toBe(true);
   });
 });
 
@@ -77,7 +79,8 @@ describe("collectStageModels", () => {
     const models = collectStageModels(REVIEW_STAGE_KEYS);
     expect(models["stage2-matching"]).toEqual({
       provider: "openai",
-      model: "gpt-4o-2024-08-06",
+      model: "gpt-6-luna",
+      reasoningEffort: "none",
     });
   });
 
@@ -94,7 +97,7 @@ describe("buildModelConfigRecord", () => {
     });
     expect(record.ranAt).toBe("2026-08-28T00:00:00.000Z");
     expect(record.stage2Fingerprints).toEqual(["fp_a"]);
-    expect(record.stageModels["stage2-matching"].model).toBe("gpt-4o-2024-08-06");
+    expect(record.stageModels["stage2-matching"].model).toBe("gpt-6-luna");
   });
 });
 

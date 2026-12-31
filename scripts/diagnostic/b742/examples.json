@@ -1,0 +1,124 @@
+{
+  "examples": {
+    "A": [
+      {
+        "id": "ostara-quarterly-check",
+        "wallMs": 48211,
+        "routeUsd": 0.16699388999999998,
+        "listUsd": 0.3155982,
+        "calls": 41,
+        "consistency": {
+          "status": "reviewed",
+          "count": 0,
+          "pairs": []
+        }
+      },
+      {
+        "id": "harbourline-investor-letter",
+        "wallMs": 72292,
+        "routeUsd": 0.29154257,
+        "listUsd": 0.6993692,
+        "calls": 125,
+        "consistency": {
+          "status": "reviewed",
+          "count": 0,
+          "pairs": []
+        }
+      },
+      {
+        "id": "lumio-press-release",
+        "wallMs": 35193,
+        "routeUsd": 0.13163675999999985,
+        "listUsd": 0.24140399999999995,
+        "calls": 41,
+        "consistency": {
+          "status": "reviewed",
+          "count": 0,
+          "pairs": []
+        }
+      },
+      {
+        "id": "northwharf-update",
+        "wallMs": 23153,
+        "routeUsd": 0.07410801000000011,
+        "listUsd": 0.0966575999999999,
+        "calls": 16,
+        "consistency": {
+          "status": "reviewed",
+          "count": 0,
+          "pairs": []
+        }
+      }
+    ]
+  },
+  "calloway": {
+    "A": {
+      "wallMs": 57000,
+      "consistency": {
+        "status": "reviewed",
+        "count": 3,
+        "pairs": [
+          {
+            "leftId": "L1",
+            "rightId": "L2",
+            "leftName": "S1",
+            "rightName": "S2",
+            "leftQuote": "NAV up 12% in the third quarter",
+            "rightQuote": "NAV rose 8.4% in the quarter",
+            "note": "This says NAV was up 12%; the other line says it rose 8.4%.",
+            "kind": "fact"
+          },
+          {
+            "leftId": "L3",
+            "rightId": "L4",
+            "leftName": "S3",
+            "rightName": "S4",
+            "leftQuote": "Haldor Wind",
+            "rightQuote": "Haldor Energy",
+            "note": "This names the acquired company Haldor Wind; the other line names it Haldor Energy.",
+            "kind": "fact"
+          },
+          {
+            "leftId": "L2",
+            "rightId": "L8",
+            "leftName": "S2",
+            "rightName": "S8",
+            "leftQuote": "EUR 412 million at 30 September",
+            "rightQuote": "EUR 421 million at quarter end",
+            "note": "This says quarter-end NAV was EUR 412 million; the other line says it was EUR 421 million.",
+            "kind": "fact"
+          }
+        ]
+      }
+    }
+  },
+  "spend": {
+    "calls": 278,
+    "inputTokens": 965601,
+    "cachedInputTokens": 786070,
+    "outputTokens": 32980,
+    "costUsd": 0.85716351,
+    "listUsd": 1.7104157999999998,
+    "unpricedCalls": 0,
+    "unpricedModels": [],
+    "byModel": {
+      "openai/gpt-6-luna": {
+        "calls": 234,
+        "inputTokens": 709398,
+        "cachedInputTokens": 608631,
+        "outputTokens": 19022,
+        "costUsd": 0.025674009999999987,
+        "unpricedCalls": 0
+      },
+      "anthropic/claude-opus-4-7": {
+        "calls": 44,
+        "inputTokens": 256203,
+        "cachedInputTokens": 177439,
+        "outputTokens": 13958,
+        "costUsd": 0.8314895000000003,
+        "unpricedCalls": 0
+      }
+    }
+  },
+  "wallMs": 235887
+}
