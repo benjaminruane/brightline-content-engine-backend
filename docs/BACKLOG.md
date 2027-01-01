@@ -370,6 +370,7 @@ Process lessons. Do not schedule. P5, P6, P7 and other actual work stay in Open 
 
 | ID  | Item | Resolved by |
 |-----|------|-------------|
+| B754 | Checked by you mutes the draft highlight; sentences with other open points stay open in Simple; review panel fits at phone width. The sentence wash now follows the same muted amber as the card edge. A sentence folds in Simple only when nothing on it is still open. New tests: none. Extended b752-simple-review-view and b751-checked-by-you. No model call. USD 0. | B754 |
 | B753 | Simple view round 2: top toggle, summary in Assessment box, tidy folds, card layout parity, Checked by you placement and style, note staleness line, proposal parity fix. Simple and Full share one proposal decision. New tests: none. Extended b752-simple-review-view and b751-checked-by-you. No model call. USD 0. | B753 |
 | B752 | Simple review view with a remembered Simple / Full switch. Simple reads cardState. Open cards stay visible. Craft and house style notes, sentences with nothing raised, and sentences dealt with or checked by the writer fold. Review cost is sent to an admin account only. The Assessment checked by you line has a marker matching its neighbours. New tests: b752-simple-review-view, b752-cost-admin-only. No model call. USD 0. | B752 |
 | B751 | Amber cards can be marked Checked by you. The finding stays visible. The mark is saved with the text and shown on export. Red cards never offer it. A Final text cannot add or undo the mark. New tests: b751-checked-by-you. No model call. USD 0. | B751 |
