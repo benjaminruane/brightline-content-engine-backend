@@ -1,0 +1,47 @@
+{
+  "C1": {
+    "config": "C1",
+    "pass": 1,
+    "sampleIds": [
+      "19"
+    ],
+    "sampleCards": 14,
+    "corpusCards": 288,
+    "sampleRoute": 0.34421870000000004,
+    "sampleList": 0.8197688000000001,
+    "cleanRoute": 0.3109746100000001,
+    "projectedRoute": 7.39204501,
+    "projectedList": 17.679467714285718,
+    "decidedAt": "2026-12-31T23:50:32.261Z"
+  },
+  "C2": {
+    "config": "C2",
+    "pass": 1,
+    "sampleIds": [
+      "19"
+    ],
+    "sampleCards": 14,
+    "corpusCards": 288,
+    "sampleRoute": 0.5739185799999991,
+    "sampleList": 1.300917799999997,
+    "cleanRoute": 0.49717959999999195,
+    "projectedRoute": 12.303504674285687,
+    "projectedList": 27.958824199999942,
+    "decidedAt": "2027-01-01T00:27:51.086Z"
+  },
+  "C3": {
+    "config": "C3",
+    "pass": 1,
+    "sampleIds": [
+      "19"
+    ],
+    "sampleCards": 14,
+    "corpusCards": 288,
+    "sampleRoute": 0.5631169800000073,
+    "sampleList": 1.2790910999999952,
+    "cleanRoute": 0.4416866500000012,
+    "projectedRoute": 12.025807381428724,
+    "projectedList": 27.524671149999897,
+    "decidedAt": "2027-01-01T01:05:48.631Z"
+  }
+}

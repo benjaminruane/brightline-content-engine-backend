@@ -1,0 +1,41 @@
+{
+  "shipped": "C3",
+  "decision": "No option passed every gate. Pin C3 with the fewest failed gates. Failures: catch is 11 of 13. group A is 10 of 11. correct cards flagged are 9, above 6. ClearPoint S8 was quiet. Do not release.",
+  "gates": {
+    "C1": {
+      "pass": false,
+      "why": [
+        "catch is 10 of 13",
+        "group A is 10 of 11",
+        "clean-text false flags are 3",
+        "correct cards flagged are 15, above 6",
+        "ClearPoint S8 was quiet"
+      ]
+    },
+    "C2": {
+      "pass": false,
+      "why": [
+        "catch is 11 of 13",
+        "group A is 10 of 11",
+        "clean-text false flags are 2",
+        "correct cards flagged are 26, above 6"
+      ]
+    },
+    "C3": {
+      "pass": false,
+      "why": [
+        "catch is 11 of 13",
+        "group A is 10 of 11",
+        "correct cards flagged are 9, above 6",
+        "ClearPoint S8 was quiet"
+      ]
+    }
+  },
+  "calloway": {
+    "C1": 3,
+    "C2": 3,
+    "C3": 3
+  },
+  "stampBefore": "50ceb9ee98a44aa4",
+  "stampAfter": "d15e17380564b4e8"
+}

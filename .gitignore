@@ -37,6 +37,13 @@ scripts/diagnostic/b712/pass-1.json
 scripts/diagnostic/b716/pass-1.json
 scripts/diagnostic/b742/pass-A1.json
 scripts/diagnostic/b742/pass-A2.json
+# B743 full passes are over 1 MB. The score files are the committed evidence.
+scripts/diagnostic/b743/pass-C11.json
+scripts/diagnostic/b743/pass-C12.json
+scripts/diagnostic/b743/pass-C21.json
+scripts/diagnostic/b743/pass-C22.json
+scripts/diagnostic/b743/pass-C31.json
+scripts/diagnostic/b743/pass-C32.json
 scripts/diagnostic/review/b154-exhibit/.run-cache.json
 scripts/diagnostic/review/b154-exhibit/.run-cache.json.tmp
 node_modules/

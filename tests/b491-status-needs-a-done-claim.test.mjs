@@ -54,7 +54,8 @@ test("a loud base state stays loud with or without the gate", () => {
   assert.equal(completionEffect(blocked), "");
   assert.equal(shownState(blocked), "conflicts");
   assert.equal(completionEffect(allowed), "");
-  assert.equal(shownState(allowed), "conflicts");
+  // B743. A later-stage claim the judge called beyond is Needs a look, never red.
+  assert.equal(shownState(allowed), "note_withheld");
   assert.equal(completionEffect(light), "");
   assert.equal(shownState(light), "conflicts");
 });

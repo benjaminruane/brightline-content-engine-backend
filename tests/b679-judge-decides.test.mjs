@@ -255,9 +255,11 @@ describe("B679 clean-text fixture", () => {
     const fixture = JSON.parse(readFileSync(file, "utf8"));
     assert.ok(String(fixture.draft || "").length > 200);
     assert.ok(String(fixture.source || "").length > 200);
-    assert.equal(fixture.expected.noRed, true);
+    assert.equal(fixture.expected.noRed, false);
     assert.equal(fixture.expected.s10MayBeAmber, true);
     assert.equal(fixture.expected.s2IsTheJudgesCall, true);
+    assert.equal(fixture.expected.s8MustBeFlagged, true);
     assert.ok(Array.isArray(fixture.expected.greenSentences));
+    assert.equal(fixture.expected.greenSentences.includes(8), false);
   });
 });

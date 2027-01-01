@@ -1,0 +1,121 @@
+2026-12-31T23:47:39.198Z STAMP before switch 50ceb9ee98a44aa4. Cap USD 45. Cache on.
+2026-12-31T23:47:39.199Z CAUSE 13:4 quiet: Stage 2 confirmed the 11.1 percent figure on both B712 and B742. The reading judge (claude-opus-4-7) wrote bucket none and missed the memo's approximately 13 percent. That step sits outside the five sensitive steps. It is not a retiring luna step, so it was not added.
+2026-12-31T23:47:39.199Z CAUSE ClearPoint S5 amber: the reading judge called "from a low base" beyond. Stage 2 was partially_confirmed. The cause is the reading judge, outside the five sensitive steps, and it was not added.
+2026-12-31T23:47:39.199Z CAUSE 04:7: Stage 2 partially_confirmed and the reading judge said beyond, the same as B712. The source gives two respects. Cause sits on Stage 2 matching, a sensitive step, and the reading judge.
+2026-12-31T23:47:39.199Z CAUSE 07:5: Stage 2 moved from confirmed on B712 to partially_confirmed on B742, then the judge said beyond. Cause is Stage 2 matching, a sensitive step.
+2026-12-31T23:47:39.199Z CAUSE 02:0: evidence stayed Nothing raised. Caution flagged "leading", which the source itself says. Cause is compliance, a sensitive step.
+2026-12-31T23:47:39.200Z CAUSE 13:12: the dated-figure form kept the evidence face quiet. Caution flagged "We project" as unhedged. Cause is compliance, a sensitive step.
+2026-12-31T23:49:18.527Z C11 F19 cards=14 wallMs=99263 route=0.3442 list=0.8198 calls=99 delta=0.3442 shared=0.0000
+2026-12-31T23:50:32.259Z C11 clean-text cards=10 wallMs=73731 route=0.6552 list=1.6354
+2026-12-31T23:50:32.262Z ESTIMATE C11 projected route=7.3920 list=17.6795 shared=0.6552
+2026-12-31T23:50:32.264Z ESTIMATE C1 pass 7.3920 running 0.0000 cap 45
+2026-12-31T23:50:32.283Z ESTIMATE C11 projected route=7.3920 list=17.6795 shared=0.6552
+2026-12-31T23:50:32.283Z BATCHES C11 3 for 23 fixtures.
+2026-12-31T23:50:32.283Z BATCH C11 01,02,03,04,05,06,07,08,09,10,11,12 expected route=3.00 running route=0.66
+2026-12-31T23:51:42.664Z C11 F01 cards=12 wallMs=70380 route=0.9733 list=2.5415 calls=249 delta=0.3181 shared=0.6552
+2026-12-31T23:52:44.990Z C11 F02 cards=9 wallMs=62324 route=1.1898 list=2.9925 calls=307 delta=0.2165 shared=0.9733
+2026-12-31T23:53:47.376Z C11 F03 cards=9 wallMs=62385 route=1.4067 list=3.4505 calls=368 delta=0.2169 shared=1.1898
+2026-12-31T23:55:35.422Z C11 F04 cards=21 wallMs=108043 route=1.8178 list=4.4787 calls=506 delta=0.4111 shared=1.4067
+2026-12-31T23:56:31.980Z C11 F05 cards=8 wallMs=56555 route=2.0146 list=4.8658 calls=559 delta=0.1968 shared=1.8178
+2026-12-31T23:57:45.251Z C11 F06 cards=12 wallMs=73268 route=2.2754 list=5.4593 calls=641 delta=0.2609 shared=2.0146
+2026-12-31T23:58:33.411Z C11 F07 cards=7 wallMs=48159 route=2.4506 list=5.8071 calls=689 delta=0.1752 shared=2.2754
+2027-01-01T00:00:20.075Z C11 F08 cards=18 wallMs=106662 route=2.8613 list=6.8749 calls=808 delta=0.4107 shared=2.4506
+2027-01-01T00:01:44.112Z C11 F09 cards=15 wallMs=84035 route=3.1782 list=7.6455 calls=909 delta=0.3169 shared=2.8613
+2027-01-01T00:02:37.354Z C11 F10 cards=7 wallMs=53239 route=3.3533 list=7.9797 calls=955 delta=0.1750 shared=3.1782
+2027-01-01T00:04:04.110Z C11 F11 cards=14 wallMs=86753 route=3.6664 list=8.7227 calls=1050 delta=0.3131 shared=3.3533
+2027-01-01T00:05:10.999Z C11 F12 cards=10 wallMs=66887 route=3.8860 list=9.1537 calls=1113 delta=0.2196 shared=3.6664
+2027-01-01T00:05:11.000Z BATCH C11 13,14,15,16,17,18,20,22 expected route=2.93 running route=3.89
+2027-01-01T00:06:49.383Z C11 F13 cards=16 wallMs=98383 route=4.2417 list=10.0202 calls=1219 delta=0.3557 shared=3.8860
+2027-01-01T00:08:05.382Z C11 F14 cards=13 wallMs=75997 route=4.5200 list=10.6570 calls=1303 delta=0.2783 shared=4.2417
+2027-01-01T00:10:46.901Z C11 F15 cards=33 wallMs=161518 route=5.3784 list=13.7236 calls=1521 delta=0.8585 shared=4.5200
+2027-01-01T00:12:09.700Z C11 F16 cards=13 wallMs=82798 route=5.6740 list=14.4117 calls=1613 delta=0.2955 shared=5.3784
+2027-01-01T00:13:28.076Z C11 F17 cards=11 wallMs=78375 route=5.9576 list=15.0888 calls=1690 delta=0.2836 shared=5.6740
+2027-01-01T00:15:07.334Z C11 F18 cards=10 wallMs=99257 route=6.2400 list=15.6739 calls=1790 delta=0.2824 shared=5.9576
+2027-01-01T00:16:09.118Z C11 F20 cards=9 wallMs=61783 route=6.4367 list=16.0758 calls=1856 delta=0.1967 shared=6.2400
+2027-01-01T00:17:00.077Z C11 F22 cards=5 wallMs=50956 route=6.5733 list=16.3127 calls=1895 delta=0.1367 shared=6.4367
+2027-01-01T00:17:00.077Z BATCH C11 23,24,25 expected route=0.47 running route=6.57
+2027-01-01T00:17:47.604Z C11 F23 cards=5 wallMs=47526 route=6.7178 list=16.5579 calls=1938 delta=0.1445 shared=6.5733
+2027-01-01T00:18:39.608Z C11 F24 cards=7 wallMs=52002 route=6.8976 list=16.9190 calls=1997 delta=0.1798 shared=6.7178
+2027-01-01T00:20:19.754Z C11 F25 cards=10 wallMs=100145 route=7.1779 list=17.5017 calls=2080 delta=0.2803 shared=6.8976
+2027-01-01T00:21:24.859Z C1 first pass failed: catch is 10 of 13. group A is 10 of 11. clean-text false flags are 3. correct cards flagged are 15, above 6. lost consistency pairs: 1
+2027-01-01T00:22:17.596Z EXAMPLE C1 ostara-quarterly-check route=0.1599 wallMs=52734
+2027-01-01T00:23:51.512Z EXAMPLE C1 harbourline-investor-letter route=0.3076 wallMs=93914
+2027-01-01T00:24:39.898Z EXAMPLE C1 lumio-press-release route=0.1361 wallMs=48382
+2027-01-01T00:25:05.702Z EXAMPLE C1 northwharf-update route=0.0743 wallMs=25801
+2027-01-01T00:26:38.603Z C21 F19 cards=14 wallMs=92842 route=8.6241 list=20.5333 calls=2454 delta=0.5739 shared=7.1779
+2027-01-01T00:27:51.085Z C21 clean-text cards=10 wallMs=72480 route=9.1212 list=21.7303
+2027-01-01T00:27:51.087Z ESTIMATE C21 projected route=12.3035 list=27.9588 shared=9.1212
+2027-01-01T00:27:51.089Z ESTIMATE C2 pass 12.3035 running 8.0501 cap 45
+2027-01-01T00:27:51.108Z ESTIMATE C21 projected route=12.3035 list=27.9588 shared=9.1212
+2027-01-01T00:27:51.108Z BATCHES C21 4 for 23 fixtures.
+2027-01-01T00:27:51.108Z BATCH C21 01,02,03,04,05,06,07 expected route=2.85 running route=9.12
+2027-01-01T00:29:14.876Z C21 F01 cards=12 wallMs=83767 route=9.7882 list=23.2733 calls=2589 delta=0.6669 shared=9.1212
+2027-01-01T00:30:16.611Z C21 F02 cards=9 wallMs=61733 route=10.1351 list=24.0707 calls=2647 delta=0.3470 shared=9.7882
+2027-01-01T00:31:20.941Z C21 F03 cards=9 wallMs=64329 route=10.4744 list=24.9000 calls=2710 delta=0.3393 shared=10.1351
+2027-01-01T00:33:24.800Z C21 F04 cards=21 wallMs=123856 route=11.2126 list=26.7887 calls=2850 delta=0.7382 shared=10.4744
+2027-01-01T00:34:26.087Z C21 F05 cards=8 wallMs=61285 route=11.4933 list=27.4665 calls=2904 delta=0.2807 shared=11.2126
+2027-01-01T00:35:39.947Z C21 F06 cards=12 wallMs=73859 route=11.9150 list=28.5518 calls=2987 delta=0.4217 shared=11.4933
+2027-01-01T00:36:32.775Z C21 F07 cards=7 wallMs=52825 route=12.1846 list=29.1576 calls=3035 delta=0.2696 shared=11.9150
+2027-01-01T00:36:32.775Z BATCH C21 08,09,10,11,12,13 expected route=2.68 running route=12.18
+2027-01-01T00:38:33.320Z C21 F08 cards=18 wallMs=120544 route=12.9851 list=31.0951 calls=3158 delta=0.8005 shared=12.1846
+2027-01-01T00:40:02.947Z C21 F09 cards=15 wallMs=89624 route=13.5365 list=32.5093 calls=3260 delta=0.5514 shared=12.9851
+2027-01-01T00:40:56.749Z C21 F10 cards=7 wallMs=53801 route=13.7802 list=33.1059 calls=3308 delta=0.2437 shared=13.5365
+2027-01-01T00:42:27.216Z C21 F11 cards=14 wallMs=90465 route=14.3235 list=34.4641 calls=3402 delta=0.5433 shared=13.7802
+2027-01-01T00:43:31.622Z C21 F12 cards=10 wallMs=64403 route=14.6163 list=35.2205 calls=3466 delta=0.2927 shared=14.3235
+2027-01-01T00:45:14.021Z C21 F13 cards=16 wallMs=102398 route=15.2219 list=36.7473 calls=3572 delta=0.6056 shared=14.6163
+2027-01-01T00:45:14.021Z BATCH C21 14,15 expected route=2.67 running route=15.22
+2027-01-01T00:46:29.519Z C21 F14 cards=13 wallMs=75497 route=15.6396 list=37.8517 calls=3657 delta=0.4177 shared=15.2219
+2027-01-01T00:49:23.753Z C21 F15 cards=33 wallMs=174233 route=17.8100 list=43.1068 calls=3877 delta=2.1705 shared=15.6396
+2027-01-01T00:49:23.754Z BATCH C21 16,17,18,20,22,23,24,25 expected route=2.46 running route=17.81
+2027-01-01T00:50:51.659Z C21 F16 cards=13 wallMs=87904 route=18.3283 list=44.3893 calls=3970 delta=0.5183 shared=17.8100
+2027-01-01T00:52:13.807Z C21 F17 cards=11 wallMs=82147 route=18.8382 list=45.6005 calls=4048 delta=0.5099 shared=18.3283
+2027-01-01T00:53:45.788Z C21 F18 cards=10 wallMs=91979 route=19.3194 list=46.7764 calls=4146 delta=0.4812 shared=18.8382
+2027-01-01T00:54:46.831Z C21 F20 cards=9 wallMs=61042 route=19.6170 list=47.5355 calls=4212 delta=0.2976 shared=19.3194
+2027-01-01T00:55:31.188Z C21 F22 cards=5 wallMs=44353 route=19.7930 list=47.9687 calls=4252 delta=0.1759 shared=19.6170
+2027-01-01T00:56:16.654Z C21 F23 cards=5 wallMs=45464 route=19.9817 list=48.4281 calls=4296 delta=0.1888 shared=19.7930
+2027-01-01T00:57:08.195Z C21 F24 cards=7 wallMs=51538 route=20.2458 list=49.1140 calls=4356 delta=0.2641 shared=19.9817
+2027-01-01T00:58:37.379Z C21 F25 cards=10 wallMs=89182 route=20.6490 list=50.1599 calls=4440 delta=0.4031 shared=20.2458
+2027-01-01T00:59:44.069Z C2 first pass failed: catch is 11 of 13. group A is 10 of 11. clean-text false flags are 2. correct cards flagged are 26, above 6. lost consistency pairs: 2
+2027-01-01T01:00:37.079Z EXAMPLE C2 ostara-quarterly-check route=0.2081 wallMs=53004
+2027-01-01T01:02:03.462Z EXAMPLE C2 harbourline-investor-letter route=0.5414 wallMs=86381
+2027-01-01T01:02:42.159Z EXAMPLE C2 lumio-press-release route=0.1859 wallMs=38696
+2027-01-01T01:03:09.900Z EXAMPLE C2 northwharf-update route=0.1028 wallMs=27741
+2027-01-01T01:04:34.728Z C31 F19 cards=14 wallMs=84775 route=22.5121 list=54.6787 calls=4833 delta=0.5631 shared=20.6490
+2027-01-01T01:05:48.628Z C31 clean-text cards=10 wallMs=73897 route=22.9538 list=55.8906
+2027-01-01T01:05:48.631Z ESTIMATE C31 projected route=12.0258 list=27.5247 shared=22.9538
+2027-01-01T01:05:48.633Z ESTIMATE C3 pass 12.0258 running 21.9490 cap 45
+2027-01-01T01:05:48.654Z ESTIMATE C31 projected route=12.0258 list=27.5247 shared=22.9538
+2027-01-01T01:05:48.654Z BATCHES C31 4 for 23 fixtures.
+2027-01-01T01:05:48.654Z BATCH C31 01,02,03,04,05,06,07 expected route=2.80 running route=22.95
+2027-01-01T01:06:54.055Z C31 F01 cards=12 wallMs=65401 route=23.3826 list=57.1822 calls=4985 delta=0.4288 shared=22.9538
+2027-01-01T01:07:50.318Z C31 F02 cards=9 wallMs=56260 route=23.7055 list=57.8490 calls=5043 delta=0.3229 shared=23.3826
+2027-01-01T01:08:49.425Z C31 F03 cards=9 wallMs=59105 route=24.0059 list=58.5412 calls=5105 delta=0.3004 shared=23.7055
+2027-01-01T01:10:42.276Z C31 F04 cards=21 wallMs=112848 route=24.6773 list=60.1143 calls=5245 delta=0.6714 shared=24.0059
+2027-01-01T01:11:40.135Z C31 F05 cards=8 wallMs=57857 route=24.9423 list=60.6891 calls=5296 delta=0.2650 shared=24.6773
+2027-01-01T01:12:48.316Z C31 F06 cards=12 wallMs=68179 route=25.3152 list=61.5956 calls=5378 delta=0.3729 shared=24.9423
+2027-01-01T01:13:31.559Z C31 F07 cards=7 wallMs=43241 route=25.5709 list=62.1009 calls=5426 delta=0.2557 shared=25.3152
+2027-01-01T01:13:31.560Z BATCH C31 08,09,10,11,12,13 expected route=2.63 running route=25.57
+2027-01-01T01:15:26.412Z C31 F08 cards=18 wallMs=114852 route=26.1796 list=63.6928 calls=5540 delta=0.6087 shared=25.5709
+2027-01-01T01:16:47.888Z C31 F09 cards=15 wallMs=81476 route=26.6363 list=64.8646 calls=5639 delta=0.4567 shared=26.1796
+2027-01-01T01:17:35.804Z C31 F10 cards=7 wallMs=47914 route=26.8695 list=65.3588 calls=5687 delta=0.2332 shared=26.6363
+2027-01-01T01:18:52.122Z C31 F11 cards=14 wallMs=76315 route=27.3052 list=66.4824 calls=5782 delta=0.4357 shared=26.8695
+2027-01-01T01:19:59.026Z C31 F12 cards=10 wallMs=66902 route=27.6044 list=67.1297 calls=5845 delta=0.2991 shared=27.3052
+2027-01-01T01:21:44.058Z C31 F13 cards=16 wallMs=105031 route=28.1203 list=68.4173 calls=5949 delta=0.5160 shared=27.6044
+2027-01-01T01:21:44.058Z BATCH C31 14,15 expected route=2.62 running route=28.12
+2027-01-01T01:22:57.758Z C31 F14 cards=13 wallMs=73699 route=28.4988 list=69.3518 calls=6032 delta=0.3785 shared=28.1203
+2027-01-01T01:25:37.537Z C31 F15 cards=33 wallMs=159779 route=29.8343 list=73.7644 calls=6248 delta=1.3355 shared=28.4988
+2027-01-01T01:25:37.537Z BATCH C31 16,17,18,20,22,23,24,25 expected route=2.41 running route=29.83
+2027-01-01T01:26:53.608Z C31 F16 cards=13 wallMs=76071 route=30.2436 list=74.8014 calls=6339 delta=0.4092 shared=29.8343
+2027-01-01T01:28:10.856Z C31 F17 cards=11 wallMs=77246 route=30.6511 list=75.8087 calls=6416 delta=0.4075 shared=30.2436
+2027-01-01T01:29:40.114Z C31 F18 cards=10 wallMs=89257 route=31.0773 list=76.7669 calls=6511 delta=0.4262 shared=30.6511
+2027-01-01T01:30:33.026Z C31 F20 cards=9 wallMs=52910 route=31.3537 list=77.4002 calls=6577 delta=0.2764 shared=31.0773
+2027-01-01T01:31:14.703Z C31 F22 cards=5 wallMs=41676 route=31.5351 list=77.7634 calls=6616 delta=0.1814 shared=31.3537
+2027-01-01T01:32:01.575Z C31 F23 cards=5 wallMs=46868 route=31.7341 list=78.1515 calls=6658 delta=0.1990 shared=31.5351
+2027-01-01T01:33:01.590Z C31 F24 cards=7 wallMs=60014 route=31.9919 list=78.7209 calls=6714 delta=0.2579 shared=31.7341
+2027-01-01T01:34:42.759Z C31 F25 cards=10 wallMs=101168 route=32.3932 list=79.6112 calls=6796 delta=0.4013 shared=31.9919
+2027-01-01T01:35:53.443Z C3 first pass failed: catch is 11 of 13. group A is 10 of 11. correct cards flagged are 9, above 6. lost consistency pairs: 3
+2027-01-01T01:36:47.950Z EXAMPLE C3 ostara-quarterly-check route=0.2274 wallMs=54502
+2027-01-01T01:38:19.828Z EXAMPLE C3 harbourline-investor-letter route=0.4893 wallMs=91876
+2027-01-01T01:39:00.227Z EXAMPLE C3 lumio-press-release route=0.1787 wallMs=40396
+2027-01-01T01:39:26.708Z EXAMPLE C3 northwharf-update route=0.1069 wallMs=26481
+2027-01-01T01:39:27.995Z DONE shipped=C3 stamp=ff3093a2f4e8e250 route=33.6696 decision=No option passed every gate. Pin C3 with the fewest failed gates. Failures: catch is 11 of 13. group A is 10 of 11. correct cards flagged are 9, above 6. lost consistency pairs: 3. Do not release.

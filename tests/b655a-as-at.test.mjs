@@ -12,7 +12,7 @@ import {
   rowIsFinal,
 } from "../lib/text-tags.mjs";
 
-const STAMP = "50ceb9ee98a44aa4";
+const STAMP = "d15e17380564b4e8";
 
 const KPI = [
   "Sheet: Fund KPIs",

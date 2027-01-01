@@ -1,0 +1,23 @@
+{
+  "cache": "off",
+  "examples": {
+    "C1": [
+      { "id": "ostara-quarterly-check", "wallMs": 52734, "routeUsd": 0.1599, "listUsd": 0.3122, "calls": 52 },
+      { "id": "harbourline-investor-letter", "wallMs": 93914, "routeUsd": 0.3076, "listUsd": 0.7173, "calls": 133 },
+      { "id": "lumio-press-release", "wallMs": 48382, "routeUsd": 0.1361, "listUsd": 0.2457, "calls": 41 },
+      { "id": "northwharf-update", "wallMs": 25801, "routeUsd": 0.0743, "listUsd": 0.0966, "calls": 16 }
+    ],
+    "C2": [
+      { "id": "ostara-quarterly-check", "wallMs": 53004, "routeUsd": 0.2081, "listUsd": 0.5928, "calls": 53 },
+      { "id": "harbourline-investor-letter", "wallMs": 86381, "routeUsd": 0.5414, "listUsd": 1.5095, "calls": 132 },
+      { "id": "lumio-press-release", "wallMs": 38696, "routeUsd": 0.1859, "listUsd": 0.3524, "calls": 35 },
+      { "id": "northwharf-update", "wallMs": 27741, "routeUsd": 0.1028, "listUsd": 0.1565, "calls": 16 }
+    ],
+    "C3": [
+      { "id": "ostara-quarterly-check", "wallMs": 54502, "routeUsd": 0.2274, "listUsd": 0.4994, "calls": 51 },
+      { "id": "harbourline-investor-letter", "wallMs": 91876, "routeUsd": 0.4893, "listUsd": 1.1923, "calls": 121 },
+      { "id": "lumio-press-release", "wallMs": 40396, "routeUsd": 0.1787, "listUsd": 0.3579, "calls": 41 },
+      { "id": "northwharf-update", "wallMs": 26481, "routeUsd": 0.1069, "listUsd": 0.1460, "calls": 16 }
+    ]
+  }
+}

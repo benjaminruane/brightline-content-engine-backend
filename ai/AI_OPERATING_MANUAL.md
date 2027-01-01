@@ -46,7 +46,7 @@ Ids come from `docs/BACKLOG.md`. Next free number in that prefix. Gaps are fine.
 Full contract: `docs/ARCHITECTURE.md`. Do not cite it for sprint status.
 
 - There is one pipeline. The request handler calls `runPipelineV4`. There is no second route and no flag that chooses one.
-- Models are pinned in `lib/qc/model-config.mjs` (`gpt-6-luna` with reasoning effort none for QC stages). Never write a floating alias into a spec.
+- Models are pinned in `lib/qc/model-config.mjs`. Most QC stages use `gpt-6-luna` with reasoning effort none. The five sensitive steps (claim spans, Stage 2 matching, combined editorial-style, consistency find, Caution) use `gpt-5.1-2025-11-13` with today's call shape until a later spec replaces them. Never write a floating alias into a spec.
 - Temperature 0 on QC LLM stages when reasoning effort is none. `seed=1` on Stage 2. That does not pin `hasConflict` (**B61**).
 - One sentence, one card. Claim spans never add cards. They may upgrade a partial to confirmed. They may never downgrade, never flip `hasConflict`, never override a sentence-level conflict.
 - Stage 3 is conflict-wins, in code. Commentary cannot change a verdict.

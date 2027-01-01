@@ -8,7 +8,7 @@ High-level flow: uploaded sources plus draft text go through pipeline stages to 
 
 ## 1. Pipeline stages (v4)
 
-The v4 route (`lib/qc/pipeline-v4/`) runs seven logical stages. QC LLM stages use the pin in `lib/qc/model-config.mjs` (`gpt-6-luna` with `reasoning_effort` none) at temperature 0. OpenAI lists `gpt-6-luna` with no dated snapshot. Do not spec a floating `gpt-4o` alias.
+The v4 route (`lib/qc/pipeline-v4/`) runs seven logical stages. QC LLM stages use the pin in `lib/qc/model-config.mjs`. Most of those stages use `gpt-6-luna` with `reasoning_effort` none at temperature 0. The five sensitive steps use `gpt-5.1-2025-11-13` with today's call shape. OpenAI lists `gpt-6-luna` with no dated snapshot. Do not spec a floating `gpt-4o` alias.
 
 | Stage | Purpose | LLM or deterministic | Frequency | Output shape |
 |-------|---------|----------------------|-----------|--------------|

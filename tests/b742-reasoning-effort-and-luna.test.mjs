@@ -59,11 +59,23 @@ describe("B742 reasoning effort and luna pins", () => {
       useOpenAIClientForTests(previous);
       previous = null;
     }
-    applyModelConfiguration("A");
+    applyModelConfiguration("C3");
   });
 
-  test("every retiring step is pinned to gpt-6-luna with reasoning effort none", () => {
+  test("retiring steps stay on gpt-6-luna except the five sensitive C3 pins", () => {
+    const sensitive = new Set([
+      "stage1b-claim-spans",
+      "stage2-matching",
+      "editorial-style-review",
+      "document-level-review",
+      "compliance-review",
+    ]);
     for (const key of RETIRING) {
+      if (sensitive.has(key)) {
+        assert.equal(STAGE_MODELS[key].model, "gpt-5.1-2025-11-13", key);
+        assert.equal(STAGE_MODELS[key].reasoningEffort, undefined, key);
+        continue;
+      }
       assert.equal(STAGE_MODELS[key].model, "gpt-6-luna", key);
       assert.equal(STAGE_MODELS[key].reasoningEffort, "none", key);
     }
@@ -80,6 +92,10 @@ describe("B742 reasoning effort and luna pins", () => {
 
   test("llmArgsForStage sends reasoning_effort for a luna step", () => {
     assert.deepEqual(llmArgsForStage("stage2-matching"), {
+      provider: "openai",
+      model: "gpt-5.1-2025-11-13",
+    });
+    assert.deepEqual(llmArgsForStage("stage1-splitting"), {
       provider: "openai",
       model: "gpt-6-luna",
       reasoning_effort: "none",
@@ -151,8 +167,9 @@ describe("B742 reasoning effort and luna pins", () => {
     assert.equal(STAGE_MODELS["editorial-style-review"].model, "gpt-6.2-sol");
     assert.equal(STAGE_MODELS["document-level-review"].model, "gpt-6.2-sol");
     assert.equal(STAGE_MODELS["stage1-splitting"].model, "gpt-6-luna");
-    assert.equal(STAGE_MODELS["compliance-review"].model, "gpt-6-luna");
-    applyModelConfiguration("A");
-    assert.equal(STAGE_MODELS["stage2-matching"].model, "gpt-6-luna");
+    assert.equal(STAGE_MODELS["compliance-review"].model, "gpt-6.2-sol");
+    applyModelConfiguration("C3");
+    assert.equal(STAGE_MODELS["stage2-matching"].model, "gpt-5.1-2025-11-13");
+    assert.equal(STAGE_MODELS["compliance-review"].model, "gpt-5.1-2025-11-13");
   });
 });

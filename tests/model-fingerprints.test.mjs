@@ -79,8 +79,7 @@ describe("collectStageModels", () => {
     const models = collectStageModels(REVIEW_STAGE_KEYS);
     expect(models["stage2-matching"]).toEqual({
       provider: "openai",
-      model: "gpt-6-luna",
-      reasoningEffort: "none",
+      model: "gpt-5.1-2025-11-13",
     });
   });
 
@@ -97,7 +96,7 @@ describe("buildModelConfigRecord", () => {
     });
     expect(record.ranAt).toBe("2026-08-28T00:00:00.000Z");
     expect(record.stage2Fingerprints).toEqual(["fp_a"]);
-    expect(record.stageModels["stage2-matching"].model).toBe("gpt-6-luna");
+    expect(record.stageModels["stage2-matching"].model).toBe("gpt-5.1-2025-11-13");
   });
 });
 
