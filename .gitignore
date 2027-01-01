@@ -46,6 +46,9 @@ scripts/diagnostic/b743/pass-C31.json
 scripts/diagnostic/b743/pass-C32.json
 # B744 full pass is over 1 MB. The score file is the committed evidence.
 scripts/diagnostic/b744/pass-C31.json
+# B746 full passes are over 1 MB. The score files are the committed evidence.
+scripts/diagnostic/b746/pass-C31.json
+scripts/diagnostic/b746/pass-C32.json
 scripts/diagnostic/review/b154-exhibit/.run-cache.json
 scripts/diagnostic/review/b154-exhibit/.run-cache.json.tmp
 node_modules/

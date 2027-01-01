@@ -1,0 +1,32 @@
+{
+  "shipped": "C3",
+  "decision": "Gates failed. Failures: catch is 11 of 12, with 14:12 excluded (raw 11 of 13). evidence flags on confirmed cards are 7, above 6. Stop rule reverts item 1 because it is worse than B743 C3. Release-ready: no. Do not release.",
+  "gates": {
+    "C3": {
+      "pass": false,
+      "why": [
+        "catch is 11 of 12, with 14:12 excluded (raw 11 of 13)",
+        "evidence flags on confirmed cards are 7, above 6"
+      ]
+    }
+  },
+  "estimates": {
+    "C3": {
+      "config": "C3",
+      "pass": 1,
+      "sampleIds": [
+        "19"
+      ],
+      "sampleCards": 14,
+      "corpusCards": 288,
+      "sampleRoute": 0.5229483799999999,
+      "sampleList": 1.0747625,
+      "cleanRoute": 0.40460240000000036,
+      "projectedRoute": 11.162397645714284,
+      "projectedList": 23.139535700000003,
+      "decidedAt": "2027-01-01T02:51:36.521Z"
+    }
+  },
+  "stopRule": "Revert item 1. Worse than B743 C3 on evidence flags on confirmed cards.",
+  "reverted": true
+}

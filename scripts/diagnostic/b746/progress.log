@@ -1,0 +1,43 @@
+2027-01-01T02:49:16.574Z STAMP before switch d15e17380564b4e8. Cap USD 20. Cache on.
+2027-01-01T02:49:16.575Z CAUSE 13:4: B712, B716, B742 and B743 sent the reading judge the same statement, the same fact list, and the same full memo, including the approximately 13 percent line. Nothing was removed from that input. After B742 the judge named only the 11.1 percent line. The pipeline already finds the other margin sentence and did not send it to the judge. B746 puts that other passage in the judge's user message.
+2027-01-01T02:49:16.575Z CAUSE Caution: unchanged. The compliance step does not receive the source documents, and its prompt is the B743 C3 prompt.
+2027-01-01T02:50:35.764Z C31 F19 cards=14 wallMs=79165 route=0.5229 list=1.0748 calls=75 delta=0.5229 shared=0.0000
+2027-01-01T02:51:36.520Z C31 clean-text cards=10 wallMs=60755 route=0.9276 list=2.1049
+2027-01-01T02:51:36.522Z ESTIMATE C31 projected route=11.1624 list=23.1395 shared=0.9276
+2027-01-01T02:51:36.523Z ESTIMATE C3 pass 11.1624 running 0.0000 cap 20
+2027-01-01T02:51:36.540Z ESTIMATE C31 projected route=11.1624 list=23.1395 shared=0.9276
+2027-01-01T02:51:36.540Z BATCHES C31 4 for 23 fixtures.
+2027-01-01T02:51:36.540Z BATCH C31 01,02,03,04,05,06,07 expected route=2.60 running route=0.93
+2027-01-01T02:52:37.421Z C31 F01 cards=12 wallMs=60881 route=1.3070 list=3.2567 calls=196 delta=0.3794 shared=0.9276
+2027-01-01T02:53:28.008Z C31 F02 cards=9 wallMs=50585 route=1.5837 list=3.8596 calls=245 delta=0.2768 shared=1.3070
+2027-01-01T02:54:16.455Z C31 F03 cards=9 wallMs=48445 route=1.8382 list=4.4625 calls=294 delta=0.2544 shared=1.5837
+2027-01-01T02:55:57.393Z C31 F04 cards=21 wallMs=100936 route=2.4557 list=5.8580 calls=408 delta=0.6176 shared=1.8382
+2027-01-01T02:56:49.501Z C31 F05 cards=8 wallMs=52107 route=2.6986 list=6.3790 calls=451 delta=0.2429 shared=2.4557
+2027-01-01T02:57:48.697Z C31 F06 cards=12 wallMs=59193 route=3.0225 list=7.1657 calls=515 delta=0.3239 shared=2.6986
+2027-01-01T02:58:27.897Z C31 F07 cards=7 wallMs=39197 route=3.2569 list=7.6235 calls=556 delta=0.2344 shared=3.0225
+2027-01-01T02:58:27.897Z BATCH C31 08,09,10,11,12,13,14 expected route=2.80 running route=3.26
+2027-01-01T03:00:15.232Z C31 F08 cards=18 wallMs=107334 route=3.8092 list=9.0419 calls=649 delta=0.5523 shared=3.2569
+2027-01-01T03:01:29.715Z C31 F09 cards=15 wallMs=74482 route=4.2034 list=10.0718 calls=728 delta=0.3942 shared=3.8092
+2027-01-01T03:02:06.828Z C31 F10 cards=7 wallMs=37112 route=4.3969 list=10.5055 calls=766 delta=0.1935 shared=4.2034
+2027-01-01T03:03:16.911Z C31 F11 cards=14 wallMs=70082 route=4.7848 list=11.4913 calls=841 delta=0.3879 shared=4.3969
+2027-01-01T03:04:23.403Z C31 F12 cards=10 wallMs=66491 route=5.0703 list=12.0918 calls=894 delta=0.2855 shared=4.7848
+2027-01-01T03:05:53.711Z C31 F13 cards=16 wallMs=90307 route=5.5248 list=13.2490 calls=979 delta=0.4545 shared=5.0703
+2027-01-01T03:07:03.475Z C31 F14 cards=13 wallMs=69761 route=5.8696 list=14.0996 calls=1049 delta=0.3448 shared=5.5248
+2027-01-01T03:07:03.475Z BATCH C31 15,16,17 expected route=2.87 running route=5.87
+2027-01-01T03:09:29.262Z C31 F15 cards=33 wallMs=145786 route=7.0290 list=17.9673 calls=1224 delta=1.1594 shared=5.8696
+2027-01-01T03:10:31.583Z C31 F16 cards=13 wallMs=62321 route=7.3839 list=18.8675 calls=1296 delta=0.3549 shared=7.0290
+2027-01-01T03:11:33.645Z C31 F17 cards=11 wallMs=62061 route=7.7262 list=19.7422 calls=1356 delta=0.3423 shared=7.3839
+2027-01-01T03:11:33.645Z BATCH C31 18,20,22,23,24,25 expected route=1.46 running route=7.73
+2027-01-01T03:12:48.799Z C31 F18 cards=10 wallMs=75152 route=8.0670 list=20.5063 calls=1420 delta=0.3408 shared=7.7262
+2027-01-01T03:13:35.973Z C31 F20 cards=9 wallMs=47173 route=8.3159 list=21.0545 calls=1469 delta=0.2489 shared=8.0670
+2027-01-01T03:14:13.393Z C31 F22 cards=5 wallMs=37417 route=8.4707 list=21.3609 calls=1498 delta=0.1548 shared=8.3159
+2027-01-01T03:14:54.167Z C31 F23 cards=5 wallMs=40773 route=8.6437 list=21.6903 calls=1530 delta=0.1730 shared=8.4707
+2027-01-01T03:15:44.289Z C31 F24 cards=7 wallMs=50120 route=8.8655 list=22.1728 calls=1572 delta=0.2219 shared=8.6437
+2027-01-01T03:17:08.798Z C31 F25 cards=10 wallMs=84508 route=9.2203 list=22.9642 calls=1639 delta=0.3547 shared=8.8655
+2027-01-01T03:18:12.188Z Stop rule vs B743 C3: Revert item 1. Worse than B743 C3 on evidence flags on confirmed cards.
+2027-01-01T03:18:12.188Z C3 first pass failed: catch is 11 of 12, with 14:12 excluded (raw 11 of 13). evidence flags on confirmed cards are 7, above 6
+2027-01-01T03:19:00.705Z EXAMPLE C3 ostara-quarterly-check route=0.2323 wallMs=48513
+2027-01-01T03:20:28.766Z EXAMPLE C3 harbourline-investor-letter route=0.4977 wallMs=88058
+2027-01-01T03:21:03.100Z EXAMPLE C3 lumio-press-release route=0.1638 wallMs=34331
+2027-01-01T03:21:26.185Z EXAMPLE C3 northwharf-update route=0.1009 wallMs=23082
+2027-01-01T03:21:27.210Z DONE shipped=C3 stamp=67b896a3accd2fcb route=10.4621 decision=Gates failed. Failures: catch is 11 of 12, with 14:12 excluded (raw 11 of 13). evidence flags on confirmed cards are 7, above 6. Stop rule reverts item 1 because it is worse than B743 C3. Release-ready: no. Do not release.
