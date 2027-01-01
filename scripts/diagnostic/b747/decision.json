@@ -1,0 +1,73 @@
+{
+  "shipped": "C3, unchanged from B743",
+  "decision": "Release-ready: no. Failing conditions: pass 1 evidence flag 14:1 is above B743 C3's 5, is not flagged today (B712), and is not among the run-to-run differences. pass 1 miss 14:11 is not 13:4 and is not among the run-to-run differences. pass 2 evidence flag 14:1 is above B743 C3's 5, is not flagged today (B712), and is not among the run-to-run differences. pass 2 miss 14:11 is not 13:4 and is not among the run-to-run differences. Revert the 13:4 judge input. Do not release.",
+  "gates": {
+    "C3": {
+      "pass": false,
+      "why": [
+        "pass 1 evidence flag 14:1 is above B743 C3's 5, is not flagged today (B712), and is not among the run-to-run differences",
+        "pass 1 miss 14:11 is not 13:4 and is not among the run-to-run differences",
+        "pass 2 evidence flag 14:1 is above B743 C3's 5, is not flagged today (B712), and is not among the run-to-run differences",
+        "pass 2 miss 14:11 is not 13:4 and is not among the run-to-run differences"
+      ]
+    }
+  },
+  "estimates": {
+    "C3": {
+      "config": "C3",
+      "pass": 2,
+      "sampleIds": [
+        "19"
+      ],
+      "sampleCards": 14,
+      "corpusCards": 288,
+      "sampleRoute": 0.44752710999999995,
+      "sampleList": 1.0748389,
+      "cleanRoute": 0.3624313999999999,
+      "projectedRoute": 9.568703377142857,
+      "projectedList": 23.146744357142854,
+      "decidedAt": "2027-01-01T03:59:00.457Z"
+    }
+  },
+  "stopRule": "Revert the 13:4 judge input. Failing conditions: pass 1 evidence flag 14:1 is above B743 C3's 5, is not flagged today (B712), and is not among the run-to-run differences. pass 1 miss 14:11 is not 13:4 and is not among the run-to-run differences. pass 2 evidence flag 14:1 is above B743 C3's 5, is not flagged today (B712), and is not among the run-to-run differences. pass 2 miss 14:11 is not 13:4 and is not among the run-to-run differences.",
+  "reverted": true,
+  "spend": {
+    "calls": 1909,
+    "inputTokens": 8435405,
+    "cachedInputTokens": 6601879,
+    "outputTokens": 265519,
+    "costUsd": 10.553243349999999,
+    "listUsd": 25.595621050000002,
+    "unpricedCalls": 0,
+    "unpricedModels": [],
+    "byModel": {
+      "openai/gpt-5.1-2025-11-13": {
+        "calls": 1129,
+        "inputTokens": 4924951,
+        "cachedInputTokens": 3853440,
+        "outputTokens": 113053,
+        "costUsd": 2.9515987499999983,
+        "unpricedCalls": 0
+      },
+      "openai/gpt-6-luna": {
+        "calls": 409,
+        "inputTokens": 488973,
+        "cachedInputTokens": 376580,
+        "outputTokens": 26900,
+        "costUsd": 0.028455099999999976,
+        "unpricedCalls": 0
+      },
+      "anthropic/claude-opus-4-7": {
+        "calls": 371,
+        "inputTokens": 3021481,
+        "cachedInputTokens": 2371859,
+        "outputTokens": 125566,
+        "costUsd": 7.5731895,
+        "unpricedCalls": 0
+      }
+    }
+  },
+  "wallMs": 1969936,
+  "stampMeasured": "67b896a3accd2fcb",
+  "stampAfter": "d15e17380564b4e8"
+}

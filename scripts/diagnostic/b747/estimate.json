@@ -1,0 +1,17 @@
+{
+  "C3": {
+    "config": "C3",
+    "pass": 2,
+    "sampleIds": [
+      "19"
+    ],
+    "sampleCards": 14,
+    "corpusCards": 288,
+    "sampleRoute": 0.44752710999999995,
+    "sampleList": 1.0748389,
+    "cleanRoute": 0.3624313999999999,
+    "projectedRoute": 9.568703377142857,
+    "projectedList": 23.146744357142854,
+    "decidedAt": "2027-01-01T03:59:00.457Z"
+  }
+}

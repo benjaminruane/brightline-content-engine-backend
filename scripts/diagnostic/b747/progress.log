@@ -1,0 +1,42 @@
+2027-01-01T03:56:40.890Z STAMP 67b896a3accd2fcb. Cap USD 15. Cache on. Pass 1 is the stored B746 pass.
+2027-01-01T03:56:40.891Z CAUSE 13:4: B712, B716, B742 and B743 sent the reading judge the same statement, the same fact list, and the same full memo, including the approximately 13 percent line. Nothing was removed from that input. After B742 the judge named only the 11.1 percent line. The pipeline already finds the other margin sentence and did not send it to the judge. B747 reapplies the B746 change that puts that other passage in the judge's user message.
+2027-01-01T03:56:40.891Z CAUSE Caution: unchanged. The compliance step does not receive the source documents, and its prompt is the B743 C3 prompt.
+2027-01-01T03:56:40.968Z PASS1 stored B746 catch=11/12 groupA=11 evidence=7 13:4=caught
+2027-01-01T03:57:59.691Z C32 F19 cards=14 wallMs=78700 route=0.4475 list=1.0748 calls=75 delta=0.4475 shared=0.0000
+2027-01-01T03:59:00.455Z C32 clean-text cards=10 wallMs=60763 route=0.8100 list=2.1106
+2027-01-01T03:59:00.458Z ESTIMATE C32 projected route=9.5687 list=23.1467 shared=0.8100
+2027-01-01T03:59:00.459Z ESTIMATE C3 pass 2 9.5687 running 0.0000 cap 15
+2027-01-01T03:59:00.476Z ESTIMATE C32 projected route=9.5687 list=23.1467 shared=0.8100
+2027-01-01T03:59:00.476Z BATCHES C32 4 for 23 fixtures.
+2027-01-01T03:59:00.476Z BATCH C32 01,02,03,04,05,06,07,08 expected route=2.78 running route=0.81
+2027-01-01T04:00:01.492Z C32 F01 cards=12 wallMs=61015 route=1.1908 list=3.2628 calls=197 delta=0.3808 shared=0.8100
+2027-01-01T04:00:53.667Z C32 F02 cards=9 wallMs=52173 route=1.4665 list=3.8676 calls=246 delta=0.2757 shared=1.1908
+2027-01-01T04:01:43.996Z C32 F03 cards=9 wallMs=50327 route=1.7315 list=4.4736 calls=295 delta=0.2650 shared=1.4665
+2027-01-01T04:03:30.987Z C32 F04 cards=21 wallMs=106990 route=2.3975 list=5.8822 calls=409 delta=0.6660 shared=1.7315
+2027-01-01T04:04:24.047Z C32 F05 cards=8 wallMs=53058 route=2.6374 list=6.4023 calls=452 delta=0.2400 shared=2.3975
+2027-01-01T04:05:23.973Z C32 F06 cards=12 wallMs=59925 route=2.9659 list=7.1909 calls=517 delta=0.3284 shared=2.6374
+2027-01-01T04:06:01.583Z C32 F07 cards=7 wallMs=37607 route=3.1808 list=7.6463 calls=558 delta=0.2150 shared=2.9659
+2027-01-01T04:07:47.524Z C32 F08 cards=18 wallMs=105938 route=3.7180 list=9.0652 calls=651 delta=0.5371 shared=3.1808
+2027-01-01T04:07:47.524Z BATCH C32 09,10,11,12,13,14 expected route=1.84 running route=3.72
+2027-01-01T04:08:59.471Z C32 F09 cards=15 wallMs=71946 route=4.1256 list=10.0983 calls=730 delta=0.4076 shared=3.7180
+2027-01-01T04:09:37.917Z C32 F10 cards=7 wallMs=38445 route=4.3264 list=10.5358 calls=768 delta=0.2008 shared=4.1256
+2027-01-01T04:10:48.756Z C32 F11 cards=14 wallMs=70838 route=4.7130 list=11.5204 calls=843 delta=0.3866 shared=4.3264
+2027-01-01T04:11:47.750Z C32 F12 cards=10 wallMs=58992 route=4.9852 list=12.1062 calls=896 delta=0.2722 shared=4.7130
+2027-01-01T04:13:21.067Z C32 F13 cards=16 wallMs=93316 route=5.4468 list=13.2522 calls=982 delta=0.4616 shared=4.9852
+2027-01-01T04:14:33.789Z C32 F14 cards=13 wallMs=72721 route=5.7929 list=14.1014 calls=1052 delta=0.3461 shared=5.4468
+2027-01-01T04:14:33.789Z BATCH C32 15,16,17,18,20 expected route=2.98 running route=5.79
+2027-01-01T04:16:59.618Z C32 F15 cards=33 wallMs=145828 route=7.1114 list=17.9847 calls=1227 delta=1.3185 shared=5.7929
+2027-01-01T04:18:02.016Z C32 F16 cards=13 wallMs=62397 route=7.4670 list=18.8838 calls=1298 delta=0.3556 shared=7.1114
+2027-01-01T04:19:03.967Z C32 F17 cards=11 wallMs=61950 route=7.8069 list=19.7585 calls=1358 delta=0.3399 shared=7.4670
+2027-01-01T04:20:26.626Z C32 F18 cards=10 wallMs=82657 route=8.1463 list=20.5202 calls=1422 delta=0.3394 shared=7.8069
+2027-01-01T04:21:12.011Z C32 F20 cards=9 wallMs=45385 route=8.3865 list=21.0596 calls=1471 delta=0.2402 shared=8.1463
+2027-01-01T04:21:12.013Z BATCH C32 22,23,24,25 expected route=0.72 running route=8.39
+2027-01-01T04:21:50.917Z C32 F22 cards=5 wallMs=38904 route=8.5488 list=21.3678 calls=1500 delta=0.1623 shared=8.3865
+2027-01-01T04:22:36.758Z C32 F23 cards=5 wallMs=45840 route=8.7257 list=21.7008 calls=1532 delta=0.1769 shared=8.5488
+2027-01-01T04:23:30.439Z C32 F24 cards=7 wallMs=53680 route=8.9495 list=22.1851 calls=1574 delta=0.2238 shared=8.7257
+2027-01-01T04:25:02.032Z C32 F25 cards=10 wallMs=91590 route=9.2943 list=22.9704 calls=1640 delta=0.3448 shared=8.9495
+2027-01-01T04:27:00.107Z EXAMPLE C3 ostara-quarterly-check route=0.2305 wallMs=54112
+2027-01-01T04:28:23.769Z EXAMPLE C3 harbourline-investor-letter route=0.5108 wallMs=83662
+2027-01-01T04:29:02.870Z EXAMPLE C3 lumio-press-release route=0.1628 wallMs=39099
+2027-01-01T04:29:30.809Z EXAMPLE C3 northwharf-update route=0.1058 wallMs=27936
+2027-01-01T04:29:31.922Z DONE shipped=C3, unchanged from B743 stamp=67b896a3accd2fcb route=10.5532 decision=Release-ready: no. Failing conditions: pass 1 evidence flag 14:1 is above B743 C3's 5, is not flagged today (B712), and is not among the run-to-run differences. pass 1 miss 14:11 is not 13:4 and is not among the run-to-run differences. pass 2 evidence flag 14:1 is above B743 C3's 5, is not flagged today (B712), and is not among the run-to-run differences. pass 2 miss 14:11 is not 13:4 and is not among the run-to-run differences. Revert the 13:4 judge input. Do not release.

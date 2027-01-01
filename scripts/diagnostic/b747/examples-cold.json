@@ -1,0 +1,66 @@
+{
+  "cache": "off",
+  "examples": {
+    "C3": [
+      {
+        "id": "ostara-quarterly-check",
+        "wallMs": 54112,
+        "routeUsd": 0.23054507000000157,
+        "listUsd": 0.4965285500000043,
+        "calls": 51,
+        "consistency": {
+          "status": "reviewed",
+          "count": 0,
+          "pairs": []
+        }
+      },
+      {
+        "id": "harbourline-investor-letter",
+        "wallMs": 83661,
+        "routeUsd": 0.5107554100000087,
+        "listUsd": 1.1872296999999996,
+        "calls": 122,
+        "consistency": {
+          "status": "reviewed",
+          "count": 1,
+          "pairs": [
+            {
+              "leftId": "L2",
+              "rightId": "L17",
+              "leftName": "S1",
+              "rightName": "Halden Group",
+              "leftQuote": "Halden Group is a limited partner in Kestrel Partners Fund IV.",
+              "rightQuote": "Halden Group",
+              "note": "This says the investor is \"Halden Group\"; the signature line names the sender as \"Halden Group\", which conflicts with the fund name \"Kestrel Partners Fund IV\" implied as the author of the letter.",
+              "kind": "fact"
+            }
+          ]
+        }
+      },
+      {
+        "id": "lumio-press-release",
+        "wallMs": 39099,
+        "routeUsd": 0.1627572500000003,
+        "listUsd": 0.3066748999999973,
+        "calls": 35,
+        "consistency": {
+          "status": "reviewed",
+          "count": 0,
+          "pairs": []
+        }
+      },
+      {
+        "id": "northwharf-update",
+        "wallMs": 27936,
+        "routeUsd": 0.10581353999999799,
+        "listUsd": 0.13794120000000376,
+        "calls": 15,
+        "consistency": {
+          "status": "reviewed",
+          "count": 0,
+          "pairs": []
+        }
+      }
+    ]
+  }
+}
