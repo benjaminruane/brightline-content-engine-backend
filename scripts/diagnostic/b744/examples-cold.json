@@ -1,0 +1,11 @@
+{
+  "cache": "off",
+  "examples": {
+    "C3": [
+      { "id": "ostara-quarterly-check", "wallMs": 50608, "routeUsd": 0.2376, "listUsd": 0.5080, "calls": 51 },
+      { "id": "harbourline-investor-letter", "wallMs": 76370, "routeUsd": 0.5076, "listUsd": 1.1973, "calls": 120 },
+      { "id": "lumio-press-release", "wallMs": 38830, "routeUsd": 0.2053, "listUsd": 0.3605, "calls": 40 },
+      { "id": "northwharf-update", "wallMs": 28664, "routeUsd": 0.1095, "listUsd": 0.1486, "calls": 16 }
+    ]
+  }
+}
