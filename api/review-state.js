@@ -18,6 +18,7 @@ import { prepareIncomingSave, textStatusView } from "../lib/text-status.mjs";
 import { recordTextList } from "../lib/text-list-meta.mjs";
 import { syncTextTags, tagsFromState } from "../lib/text-tags.mjs";
 import { textCostUsd, textCreatedAt } from "../lib/spend/admin-costs.mjs";
+import { reviewStateForAccount } from "../lib/spend/browser-spend.mjs";
 
 function readJsonBody(req) {
   if (req.body && typeof req.body === "object") return req.body;
@@ -112,7 +113,7 @@ async function handler(req, res) {
       }
       const payload = {
         reviewId: result.reviewId,
-        state: result.state,
+        state: reviewStateForAccount(account, result.state),
         updatedAt: toIso(result.updatedAt),
         textStatus: textStatusView(result.state, events),
       };

@@ -11,6 +11,7 @@ import { rememberAccount, requireAccount } from "../lib/auth/require-account.mjs
 import { reportRouteFailure } from "../lib/problem-events.mjs";
 import { styleForRequest } from "../lib/style-guide/request-style.mjs";
 import { beginBillableRequest, endBillableRequest, enterRequestSpend } from "../lib/spend/ledger.mjs";
+import { reviewPayloadForAccount } from "../lib/spend/browser-spend.mjs";
 import { runPipelineV4 } from "../lib/qc/pipeline-v4/index.mjs";
 import { createTraceId, flushObservability, getLlmSpend, resetLlmSpend, startTrace, updateTraceMetadata, REVIEW_DID_NOT_RUN } from "../lib/observability.js";
 import { getDraftHashPrefix } from "../lib/draft-hash.js";
@@ -65,7 +66,7 @@ const LONG_SOURCE_SOFT_CHAR_WARN = 60_000;
 
 export function sendReviewJson(req, res, status, body) {
   applyCors(req, res, { methods: "POST,OPTIONS" });
-  res.status(status).json(body);
+  res.status(status).json(reviewPayloadForAccount(req?.brightlineAccount, body));
 }
 
 const ROUTE = "analyse-statements";
@@ -467,7 +468,7 @@ async function handler(req, res) {
     }));
 
     const reviewStopped = reviewWasStopped();
-    return res.status(200).json({
+    return res.status(200).json(reviewPayloadForAccount(account, {
       ok: true,
       ...(reviewStopped ? { message: REVIEW_STOPPED_MESSAGE } : {}),
       statements,
@@ -503,7 +504,7 @@ async function handler(req, res) {
       }, traceId),
       bannedWordHits,
       provenanceFlags,
-    });
+    }));
   } catch (err) {
     console.error("[QC_V3_HANDLER_ERROR]", err?.message || String(err));
     await reportRouteFailure({
