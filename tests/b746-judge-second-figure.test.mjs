@@ -32,8 +32,8 @@ describe("B746 C3 pins stay", () => {
     assert.equal(STAGE_MODELS["constructive-feedback"].model, "claude-opus-4-7");
   });
 
-  test("the pipeline stamp stays at the B743 C3 stamp", () => {
-    assert.equal(reviewContentStamp(), "d15e17380564b4e8");
+  test("the pipeline stamp stays at the B746 measured stamp", () => {
+    assert.equal(reviewContentStamp(), "67b896a3accd2fcb");
   });
 });
 
@@ -43,12 +43,14 @@ describe("B746 13:4 other figure", () => {
     assert.match(String(hit?.passage || ""), /approximately 13%/);
   });
 
-  test("the shipped reading user prompt does not add a separate other-passage block", () => {
+  test("the shipped reading user prompt adds the other-passage block", () => {
     const prompt = readingUserPrompt(STATEMENT_13_4, [], null, {
       sourceText: SOURCE_13,
       visibility: "complete",
+      otherPassage: "On a trailing basis the Company generates an EBITDA margin of approximately 13%, reflecting continued investment in product and go-to-market.",
     });
-    assert.doesNotMatch(prompt, /Other source passage:/);
+    assert.match(prompt, /Other source passage:/);
+    assert.match(prompt, /approximately 13%/);
     assert.match(prompt, /11\.1%/);
   });
 });

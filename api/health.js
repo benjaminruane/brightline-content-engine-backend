@@ -8,6 +8,7 @@ import { applyMissingAdditive, readSchemaStatus } from "../lib/db/schema-status.
 import { authMode } from "../lib/auth/require-account.mjs";
 import { readBuildIdentity, readEnvironmentSummary, withDatabaseStatus } from "./_lib/env-flags.js";
 import { readReleaseVersion } from "../lib/release-version.mjs";
+import { aboutAiFromConfig } from "../lib/about-models.mjs";
 
 
 function emptySchema() {
@@ -83,6 +84,7 @@ async function handler(req, res) {
     build,
     version: readReleaseVersion(),
     authMode: authMode(),
+    aboutAi: aboutAiFromConfig(),
   });
 }
 

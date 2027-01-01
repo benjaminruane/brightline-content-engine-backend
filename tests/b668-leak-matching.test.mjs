@@ -7,7 +7,7 @@ import { elementFound, extractElements } from "../lib/qc/b394-elements.mjs";
 import { reviewContentStamp } from "../lib/examples/review-stamp.mjs";
 import { leakCheck } from "../lib/past-finals.mjs";
 
-const STAMP = "d15e17380564b4e8";
+const STAMP = "67b896a3accd2fcb";
 
 const PAST = {
   reviewId: "shopify-past",

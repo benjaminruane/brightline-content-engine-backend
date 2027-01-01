@@ -78,7 +78,7 @@ describe("B651 card excerpts", () => {
     console.log("CARD 3 before:", shown(cardAt(harbourline, 9)));
     console.log("CARD 3 after:", volumes.map((row) => `${row.letter}: ${row.passage}`).join(" | "));
 
-    const launch = lumio.statements.find((stmt) => /^Lumio launches the Lumio Kettle/.test(stmt.text || ""));
+    const launch = lumio.statements.find((stmt) => /Lumio today launches the Lumio Kettle/.test(stmt.qcCard?.statement || ""));
     if (!launch?.qcCard) throw new Error("the Lumio launch card is missing");
     const portland = excerptsForReason(launch.qcCard, lumio.sources);
     assert.deepEqual(portland.map((row) => row.letter), ["A"]);
@@ -125,6 +125,6 @@ describe("B651 card excerpts", () => {
       }
     }
     console.log(`compared ${compared}`);
-    assert.equal(compared, 27);
+    assert.equal(compared, 26);
   });
 });

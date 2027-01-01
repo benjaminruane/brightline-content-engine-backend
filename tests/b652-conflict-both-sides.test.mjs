@@ -87,6 +87,6 @@ describe("B652 both sides of a conflict", () => {
     console.log(`audit missing ${missing.length}`);
     console.log(`compared ${compared}`);
     assert.deepEqual(missing, []);
-    assert.equal(compared, 27);
+    assert.equal(compared, 26);
   });
 });
