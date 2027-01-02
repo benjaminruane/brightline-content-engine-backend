@@ -115,7 +115,7 @@ test("Mark as final names the checked count, and a Final save cannot change the 
     checkedByYou: { [checkedByYouKey(LOOK)]: true },
   };
   assert.equal(checkedByYouCountFromState(state, state.versions[0]), 1);
-  assert.equal(reviewCondition(state, "v1").sentence, "Reviewed. 1 red card open. 1 sentence checked by the writer.");
+  assert.equal(reviewCondition(state, "v1", { redCount: 1, checkedCount: 1 }).sentence, "Reviewed. 1 red card open. 1 sentence checked by the writer.");
   const locked = guardFinalSave(state, { ...state, checkedByYou: {} }, [{ action: "mark_final", versionId: "v1" }]);
   assert.equal(locked.ok, false);
   assert.equal(locked.error, "final_locked");

@@ -184,11 +184,11 @@ describe("B620 mark as final", () => {
     const plain = stateWith([version("v1", "The fund raised 12 million.")]);
     assert.equal(reviewCondition(plain, "v1").sentence, "Not reviewed.");
     const reviewed = stateWith([version("v1", "The fund raised 12 million.", reviewOf(0))]);
-    assert.equal(reviewCondition(reviewed, "v1").sentence, "Reviewed. No red cards open.");
+    assert.equal(reviewCondition(reviewed, "v1", { redCount: 0, checkedCount: 0 }).sentence, "Reviewed. No red cards open.");
     const one = stateWith([version("v1", "The fund raised 12 million.", reviewOf(1))]);
-    assert.equal(reviewCondition(one, "v1").sentence, "Reviewed. 1 red card open.");
+    assert.equal(reviewCondition(one, "v1", { redCount: 1, checkedCount: 0 }).sentence, "Reviewed. 1 red card open.");
     const two = stateWith([version("v1", "The fund raised 12 million.", reviewOf(2))]);
-    assert.equal(reviewCondition(two, "v1").sentence, "Reviewed. 2 red cards open.");
+    assert.equal(reviewCondition(two, "v1", { redCount: 2, checkedCount: 0 }).sentence, "Reviewed. 2 red cards open.");
     const edited = stateWith([
       version("v1", "The fund raised 12 million.", reviewOf(0), 1),
       version("v2", "The fund raised 14 million.", null, 2),
@@ -211,7 +211,7 @@ describe("B620 mark as final", () => {
       accountId: "user_b620",
       actorId: "user_b620",
     };
-    const marked = await markTextFinal(db, { ...args, versionId: "v1", createdAt: WHEN });
+    const marked = await markTextFinal(db, { ...args, versionId: "v1", createdAt: WHEN, redCount: 2, checkedCount: 0 });
     assert.equal(marked.ok, true);
     assert.equal(marked.textStatus.status, "Final");
     assert.equal(marked.textStatus.badge, "Final, 2 red cards open");
@@ -223,7 +223,7 @@ describe("B620 mark as final", () => {
     assert.equal(reopened.textStatus.status, "Reviewed");
     assert.equal(reopened.state.versions.length, 1);
     assert.equal(finalUntilMarker("v1", reopened.textStatus.events, (iso) => formatStatusDay(iso, UTC)), "Final until 1 Dec 2026");
-    const markedAgain = await markTextFinal(db, { ...args, versionId: "v1", createdAt: "2026-12-01T02:00:00.000Z" });
+    const markedAgain = await markTextFinal(db, { ...args, versionId: "v1", createdAt: "2026-12-01T02:00:00.000Z", redCount: 2, checkedCount: 0 });
     assert.equal(markedAgain.textStatus.final, true);
     assert.equal(JSON.stringify(db.events[0]), first);
     assert.equal(JSON.stringify(db.events[1].action ? db.events[1] : {}), JSON.stringify(db.events[1]));
@@ -401,6 +401,8 @@ describe("B620 mark as final", () => {
       actorId: "user_b620",
       versionId: "v1",
       createdAt: WHEN,
+      redCount: 0,
+      checkedCount: 0,
     });
     const stored = JSON.stringify(db.reviews.get("review_b620_text").state.versions[0].review);
     setSqlOverrideForTests(db);
@@ -429,7 +431,7 @@ describe("B620 mark as final", () => {
     ]);
     assert.equal(planMark(edited, [], "v2").error, "edited_since");
     const reds = stateWith([version("v1", "The fund raised 12 million.", reviewOf(2))]);
-    const marked = planMark(reds, [], "v1");
+    const marked = planMark(reds, [], "v1", { redCount: 2, checkedCount: 0 });
     assert.equal(marked.ok, true);
     assert.equal(marked.event.reviewCode, "reviewed_red");
     const events = appendStatusEvent([], {
@@ -454,7 +456,7 @@ describe("B620 mark as final", () => {
       accountId: "user_b620",
       actorId: "user_b620",
     };
-    await markTextFinal(db, { ...args, versionId: "v1", createdAt: WHEN });
+    await markTextFinal(db, { ...args, versionId: "v1", createdAt: WHEN, redCount: 0, checkedCount: 0 });
     const markedEvents = appendStatusEvent([], {
       action: "mark_final",
       versionId: "v1",
@@ -564,6 +566,8 @@ describe("B620 mark as final", () => {
       actorId: "user_b620",
       versionId: "v1",
       createdAt: WHEN,
+      redCount: 0,
+      checkedCount: 0,
     });
     setSqlOverrideForTests(db);
     setSessionReaderForTests(() => ({ accountId: "user_b620", email: "b@example.com", name: "Bea" }));
@@ -594,6 +598,8 @@ describe("B620 mark as final", () => {
       actorId: "user_b620",
       versionId: "v1",
       createdAt: WHEN,
+      redCount: 0,
+      checkedCount: 0,
     });
     db.flags.failEventDelete = "42P01";
     const missing = res();

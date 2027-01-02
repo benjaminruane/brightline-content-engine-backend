@@ -60,6 +60,8 @@ async function handler(req, res) {
       actorId,
       createdAt,
       versionId: typeof body.versionId === "string" ? body.versionId : "",
+      redCount: body.redCount,
+      checkedCount: body.checkedCount,
     };
     let result;
     if (body.action === "mark_final") result = await markTextFinal(sql, args);
@@ -68,7 +70,10 @@ async function handler(req, res) {
 
     if (!result.ok) {
       const status = result.error === "not_found" || result.error === "owner_mismatch" ? 404 : 409;
-      return res.status(status).json({ error: result.error || "text_status_failed" });
+      return res.status(status).json({
+        error: result.error || "text_status_failed",
+        ...(result.message ? { message: result.message } : {}),
+      });
     }
     return res.status(200).json(result);
   } catch (err) {
