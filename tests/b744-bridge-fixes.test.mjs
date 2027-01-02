@@ -32,7 +32,7 @@ describe("B744 C3 pins stay", () => {
   });
 
   test("the pipeline stamp stays at the B746 measured stamp", () => {
-    assert.equal(reviewContentStamp(), "67b896a3accd2fcb");
+    assert.equal(reviewContentStamp(), "177dcc653071fe20");
   });
 });
 

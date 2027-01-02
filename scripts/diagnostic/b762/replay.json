@@ -1,0 +1,898 @@
+{
+  "movedB747": [],
+  "packMoves": [
+    {
+      "id": "r416f.json S12",
+      "moved": true,
+      "statement": "At 30 June 2026 the fund's net asset value stood at EUR 678 million.",
+      "beforeState": "not_in_source",
+      "afterState": "nothing_raised",
+      "beforeTone": "red",
+      "afterTone": "green",
+      "beforeReason": "The Q2 2026 report gives net asset value of EUR 678 million at 30 June 2026. Not found in the source: EUR 678 million.",
+      "afterReason": "The Q2 2026 report gives net asset value of EUR 678 million at 30 June 2026.",
+      "beforeExcerpt": "",
+      "afterExcerpt": "KEY FIGURES                       30 Jun 2026     31 Mar 2026\nNet asset value (EUR m)                   678             652",
+      "excerptAbsentBefore": true,
+      "excerptAbsentAfter": false,
+      "factChanges": [
+        {
+          "kind": "figure",
+          "surface": "EUR 678 million",
+          "from": "not_found",
+          "to": "matched"
+        }
+      ],
+      "judge": "none",
+      "statementVerdictAfter": "nothing_raised"
+    },
+    {
+      "id": "example-harbourline-investor-letter.json S12",
+      "moved": true,
+      "statement": "At 30 June 2026 the fund's net asset value stood at EUR 652 million.",
+      "beforeState": "conflicts",
+      "afterState": "conflicts",
+      "beforeTone": "red",
+      "afterTone": "red",
+      "beforeReason": "The Q2 2026 report gives NAV of EUR 678 million at 30 June 2026, with EUR 652 million being the 31 March 2026 figure, so the sentence uses the wrong date for that value. Not found in the source: EUR 652 million.",
+      "afterReason": "The Q2 2026 report gives NAV of EUR 678 million at 30 June 2026, with EUR 652 million being the 31 March 2026 figure, so the sentence uses the wrong date for that value.",
+      "beforeExcerpt": "KEY FIGURES 30 Jun 2026 31 Mar 2026 Net asset value (EUR m) 678 652",
+      "afterExcerpt": "KEY FIGURES 30 Jun 2026 31 Mar 2026 Net asset value (EUR m) 678 652",
+      "excerptAbsentBefore": false,
+      "excerptAbsentAfter": false,
+      "factChanges": [
+        {
+          "kind": "figure",
+          "surface": "EUR 652 million",
+          "from": "not_found",
+          "to": "matched"
+        }
+      ],
+      "judge": "conflicts",
+      "statementVerdictAfter": "conflicts"
+    },
+    {
+      "id": "owner-R-5684.json S12",
+      "moved": true,
+      "statement": "At 30 June 2026 the fund's net asset value stood at EUR 652 million.",
+      "beforeState": "conflicts",
+      "afterState": "conflicts",
+      "beforeTone": "red",
+      "afterTone": "red",
+      "beforeReason": "The Q2 2026 quarterly report gives net asset value at 30 June 2026 as EUR 678 million, with EUR 652 million being the 31 March 2026 figure. The statement assigns the 31 March figure to 30 June. The evidence check that the source does not address NAV at 30 June 2026 is incorrect, as the report's key figures table gives that value.",
+      "afterReason": "The Q2 2026 quarterly report gives net asset value at 30 June 2026 as EUR 678 million, with EUR 652 million being the 31 March 2026 figure. The statement assigns the 31 March figure to 30 June. The evidence check that the source does not address NAV at 30 June 2026 is incorrect, as the report's key figures table gives that value.",
+      "beforeExcerpt": "KEY FIGURES                       30 Jun 2026     31 Mar 2026\nNet asset value (EUR m)                   678             652",
+      "afterExcerpt": "KEY FIGURES                       30 Jun 2026     31 Mar 2026\nNet asset value (EUR m)                   678             652",
+      "excerptAbsentBefore": false,
+      "excerptAbsentAfter": false,
+      "factChanges": [
+        {
+          "kind": "figure",
+          "surface": "EUR 652 million",
+          "from": "not_found",
+          "to": "matched"
+        }
+      ],
+      "judge": "conflicts",
+      "statementVerdictAfter": "conflicts"
+    },
+    {
+      "id": "owner-R-8C15.json S12",
+      "moved": true,
+      "statement": "At 30 June 2026 the fund's net asset value stood at EUR 652 million.",
+      "beforeState": "conflicts",
+      "afterState": "conflicts",
+      "beforeTone": "red",
+      "afterTone": "red",
+      "beforeReason": "The Q2 2026 report gives NAV at 30 June 2026 as EUR 678 million, while EUR 652 million is the 31 March 2026 figure. The sentence pairs the 30 June date with the wrong NAV.",
+      "afterReason": "The Q2 2026 report gives NAV at 30 June 2026 as EUR 678 million, while EUR 652 million is the 31 March 2026 figure. The sentence pairs the 30 June date with the wrong NAV.",
+      "beforeExcerpt": "KEY FIGURES                       30 Jun 2026     31 Mar 2026\nNet asset value (EUR m)                   678             652",
+      "afterExcerpt": "KEY FIGURES                       30 Jun 2026     31 Mar 2026\nNet asset value (EUR m)                   678             652",
+      "excerptAbsentBefore": false,
+      "excerptAbsentAfter": false,
+      "factChanges": [
+        {
+          "kind": "figure",
+          "surface": "EUR 652 million",
+          "from": "not_found",
+          "to": "matched"
+        }
+      ],
+      "judge": "conflicts",
+      "statementVerdictAfter": "conflicts"
+    },
+    {
+      "id": "owner-R-08E4.json S12",
+      "moved": true,
+      "statement": "At 30 June 2026 the fund's net asset value stood at EUR 652 million.",
+      "beforeState": "conflicts",
+      "afterState": "conflicts",
+      "beforeTone": "red",
+      "afterTone": "red",
+      "beforeReason": "The Q2 2026 quarterly report gives NAV of EUR 678 million at 30 June 2026, with EUR 652 million being the 31 March 2026 figure. The sentence pairs the 30 June date with the wrong figure.",
+      "afterReason": "The Q2 2026 quarterly report gives NAV of EUR 678 million at 30 June 2026, with EUR 652 million being the 31 March 2026 figure. The sentence pairs the 30 June date with the wrong figure.",
+      "beforeExcerpt": "KEY FIGURES                       30 Jun 2026     31 Mar 2026\nNet asset value (EUR m)                   678             652",
+      "afterExcerpt": "KEY FIGURES                       30 Jun 2026     31 Mar 2026\nNet asset value (EUR m)                   678             652",
+      "excerptAbsentBefore": false,
+      "excerptAbsentAfter": false,
+      "factChanges": [
+        {
+          "kind": "figure",
+          "surface": "EUR 652 million",
+          "from": "not_found",
+          "to": "matched"
+        }
+      ],
+      "judge": "conflicts",
+      "statementVerdictAfter": "conflicts"
+    },
+    {
+      "id": "owner-R-BA63.json S12",
+      "moved": true,
+      "statement": "At 30 June 2026 the fund's net asset value stood at EUR 652 million.",
+      "beforeState": "conflicts",
+      "afterState": "conflicts",
+      "beforeTone": "red",
+      "afterTone": "red",
+      "beforeReason": "The Q2 2026 quarterly report gives NAV at 30 June 2026 as EUR 678 million, with EUR 652 million being the 31 March 2026 figure. The sentence uses the earlier quarter's value for the 30 June date.",
+      "afterReason": "The Q2 2026 quarterly report gives NAV at 30 June 2026 as EUR 678 million, with EUR 652 million being the 31 March 2026 figure. The sentence uses the earlier quarter's value for the 30 June date.",
+      "beforeExcerpt": "KEY FIGURES                       30 Jun 2026     31 Mar 2026\nNet asset value (EUR m)                   678             652",
+      "afterExcerpt": "KEY FIGURES                       30 Jun 2026     31 Mar 2026\nNet asset value (EUR m)                   678             652",
+      "excerptAbsentBefore": false,
+      "excerptAbsentAfter": false,
+      "factChanges": [
+        {
+          "kind": "figure",
+          "surface": "EUR 652 million",
+          "from": "not_found",
+          "to": "matched"
+        }
+      ],
+      "judge": "conflicts",
+      "statementVerdictAfter": "conflicts"
+    },
+    {
+      "id": "owner-R-0AE5.json S12",
+      "moved": true,
+      "statement": "At 30 June 2026 the fund's net asset value stood at EUR 652 million.",
+      "beforeState": "conflicts",
+      "afterState": "conflicts",
+      "beforeTone": "red",
+      "afterTone": "red",
+      "beforeReason": "The Q2 2026 quarterly report gives the fund's net asset value at 30 June 2026 as EUR 678 million, with EUR 652 million being the 31 March 2026 figure. The statement assigns the 31 March figure to 30 June. The evidence check is wrong: the Q2 report does address NAV at 30 June 2026.",
+      "afterReason": "The Q2 2026 quarterly report gives the fund's net asset value at 30 June 2026 as EUR 678 million, with EUR 652 million being the 31 March 2026 figure. The statement assigns the 31 March figure to 30 June. The evidence check is wrong: the Q2 report does address NAV at 30 June 2026.",
+      "beforeExcerpt": "KEY FIGURES                       30 Jun 2026     31 Mar 2026\nNet asset value (EUR m)                   678             652",
+      "afterExcerpt": "KEY FIGURES                       30 Jun 2026     31 Mar 2026\nNet asset value (EUR m)                   678             652",
+      "excerptAbsentBefore": false,
+      "excerptAbsentAfter": false,
+      "factChanges": [
+        {
+          "kind": "figure",
+          "surface": "EUR 652 million",
+          "from": "not_found",
+          "to": "matched"
+        }
+      ],
+      "judge": "conflicts",
+      "statementVerdictAfter": "conflicts"
+    },
+    {
+      "id": "owner-R-DB65.json S12",
+      "moved": true,
+      "statement": "At 30 June 2026 the fund's net asset value stood at EUR 678 million.",
+      "beforeState": "not_in_source",
+      "afterState": "nothing_raised",
+      "beforeTone": "red",
+      "afterTone": "green",
+      "beforeReason": "The Q2 2026 report gives net asset value of EUR 678 million at 30 June 2026. Not found in the source: EUR 678 million.",
+      "afterReason": "The Q2 2026 report gives net asset value of EUR 678 million at 30 June 2026.",
+      "beforeExcerpt": "",
+      "afterExcerpt": "KEY FIGURES                       30 Jun 2026     31 Mar 2026\nNet asset value (EUR m)                   678             652",
+      "excerptAbsentBefore": true,
+      "excerptAbsentAfter": false,
+      "factChanges": [
+        {
+          "kind": "figure",
+          "surface": "EUR 678 million",
+          "from": "not_found",
+          "to": "matched"
+        }
+      ],
+      "judge": "none",
+      "statementVerdictAfter": "nothing_raised"
+    },
+    {
+      "id": "owner-R-ECA0.json S12",
+      "moved": true,
+      "statement": "At 30 June 2026 the fund's net asset value stood at EUR 652 million.",
+      "beforeState": "conflicts",
+      "afterState": "conflicts",
+      "beforeTone": "red",
+      "afterTone": "red",
+      "beforeReason": "The Q2 2026 quarterly report gives NAV of EUR 678 million at 30 June 2026 and EUR 652 million at 31 March 2026. The sentence uses the 31 March figure for the 30 June date.",
+      "afterReason": "The Q2 2026 quarterly report gives NAV of EUR 678 million at 30 June 2026 and EUR 652 million at 31 March 2026. The sentence uses the 31 March figure for the 30 June date.",
+      "beforeExcerpt": "KEY FIGURES                       30 Jun 2026     31 Mar 2026\nNet asset value (EUR m)                   678             652",
+      "afterExcerpt": "KEY FIGURES                       30 Jun 2026     31 Mar 2026\nNet asset value (EUR m)                   678             652",
+      "excerptAbsentBefore": false,
+      "excerptAbsentAfter": false,
+      "factChanges": [
+        {
+          "kind": "figure",
+          "surface": "EUR 652 million",
+          "from": "not_found",
+          "to": "matched"
+        }
+      ],
+      "judge": "conflicts",
+      "statementVerdictAfter": "conflicts"
+    }
+  ],
+  "pairReport": [
+    {
+      "id": "calloway",
+      "before": 3,
+      "after": 3,
+      "dropped": [],
+      "keptQuotes": [
+        "NAV up 12% in the third quarter || NAV rose 8.4% in the quarter, from EUR 380 million at 30 June to EUR 412 million at 30 September.",
+        "Haldor Wind || Haldor Energy, acquired from its founders in July, operates in Denmark.",
+        "EUR 412 million at 30 September || NAV of EUR 421 million at quarter end"
+      ]
+    },
+    {
+      "id": "harbourline-cold-pairs",
+      "before": 1,
+      "after": 0,
+      "dropped": [
+        {
+          "leftId": "L2",
+          "rightId": "L17",
+          "leftName": "S1",
+          "rightName": "Halden Group",
+          "leftQuote": "Halden Group is a limited partner in Kestrel Partners Fund IV.",
+          "rightQuote": "Halden Group",
+          "note": "This says the investor is \"Halden Group\"; the signature line names the sender as \"Halden Group\", which conflicts with the fund name \"Kestrel Partners Fund IV\" implied as the author of the letter.",
+          "kind": "fact"
+        }
+      ],
+      "kept": []
+    }
+  ],
+  "packPairs": [
+    {
+      "id": "r416f.json",
+      "before": 1,
+      "after": 0,
+      "dropped": [
+        {
+          "left": "Halden Group is a limited partner in Kestrel Partners Fund IV.",
+          "right": "Halden Group",
+          "leftId": "L2",
+          "rightId": "L17"
+        }
+      ],
+      "keptQuotes": []
+    },
+    {
+      "id": "rdb65.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "example-harbourline-investor-letter.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "example-ostara-quarterly-check.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "example-lumio-press-release.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "example-northwharf-update.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-00DE.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-0312.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-12AA.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-1CD9.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-2095.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-26FC.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-31DC.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-35F1.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-3E6E.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-3F56.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-4622.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-466B.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-06E7.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-4EE2.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-5558.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-5684.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-5E52.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-5FCE.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-5FCE-b.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-681A.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-68D8.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-6C86.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-8923.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-8B1D.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-8BEF.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-8C15.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-08E4.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-A7CF.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-A81D.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-A9C3.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-09C2.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-BA63.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-BB13.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-BB3B.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-C185.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-C805.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-CA10.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-D225.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-D40E.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-0AE5.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-DB65.json",
+      "before": 1,
+      "after": 0,
+      "dropped": [
+        {
+          "left": "Halden Group is a limited partner in Kestrel Partners Fund IV.",
+          "right": "Halden Group",
+          "leftId": "L2",
+          "rightId": "L17"
+        }
+      ],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-DCBE.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-DE47.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-E00B.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-E622.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-E751.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-1132.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-E957.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-EA79.json",
+      "before": 2,
+      "after": 2,
+      "dropped": [],
+      "keptQuotes": [
+        "It was a strong quarter for the fund. || It was a difficult quarter for the fund.",
+        "Haldor Wind || Haldor Energy"
+      ]
+    },
+    {
+      "id": "owner-R-ECA0.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-EE4A.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-F2A7.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    },
+    {
+      "id": "owner-R-FEA5.json",
+      "before": 0,
+      "after": 0,
+      "dropped": [],
+      "keptQuotes": []
+    }
+  ],
+  "p3": [
+    {
+      "id": "23:0",
+      "statement": "The fund holds a majority stake in a renewable-energy generation platform.",
+      "state": "note_withheld",
+      "point": "The source states that the fund is recommending an investment for a 70% stake, which would be a majority stake in a renewable-energy generation platform. The sentence asserts that the fund already holds this majority stake, which the source does not confirm, so the support is only partial due to the completed-ownership implication.",
+      "unmatched": [],
+      "statusNeedsConfirm": true,
+      "superseded": [],
+      "note": "The sentence says the fund holds the majority stake. The IC memo recommends a 70% investment, and the diligence update says the Investment Committee approved it on 9 April 2025 with completion expected in June 2025 subject to regulatory clearance, so the sources do not state that the fund already holds the stake."
+    },
+    {
+      "id": "r416f.json S5",
+      "statement": "The sale is expected to complete in the third quarter.",
+      "state": "note_withheld",
+      "point": "The source says the transaction is “expected to complete in the third quarter of 2026,” subject to customary regulatory approvals. It also states that the Fund “completed the sale” on 30 September 2026, so the expected timing is presented alongside a definite completion date.",
+      "unmatched": [],
+      "statusNeedsConfirm": false,
+      "superseded": [
+        "The current source Kestrel Partners Fund IV distribution notice dated 8 October 2026 disagrees with the statement: On 30 September 2026 the Fund completed the sale of a 60% shareholding in Harbourline Foods Limited to Northshore Consumer Partners. An earlier source Kestrel Partners Fund IV quarterly report, Q2 2026 dated 22 July 2026 agrees with the statement: On 17 June we agreed the sale of a 60% stake to Northshore Consumer Partners, valuing Harbourline at an enterprise value of GBP 420 million; completion is expected in the third quarter, subject to regulatory approvals."
+      ],
+      "note": "The press release states completion is expected in the third quarter of 2026, in line with the sentence."
+    },
+    {
+      "id": "rdb65.json S5",
+      "statement": "The sale is expected to complete in the third quarter.",
+      "state": "note_withheld",
+      "point": "The source states, \"The transaction is expected to complete in the third quarter of 2026, subject to customary regulatory approvals.\" However, another part of the source indicates that the sale was completed on 30 September 2026. This creates a conflict with the expectation of completion, as the sale was already finalized by that date.",
+      "unmatched": [],
+      "statusNeedsConfirm": false,
+      "superseded": [
+        "The current source Kestrel Partners Fund IV distribution notice dated 8 October 2026 disagrees with the statement: On 30 September 2026 the Fund completed the sale of a 60% shareholding in Harbourline Foods Limited to Northshore Consumer Partners. An earlier source Kestrel Partners Fund IV quarterly report, Q2 2026 dated 22 July 2026 agrees with the statement: On 17 June we agreed the sale of a 60% stake to Northshore Consumer Partners, valuing Harbourline at an enterprise value of GBP 420 million; completion is expected in the third quarter, subject to regulatory approvals."
+      ],
+      "note": "The press release states the transaction is expected to complete in the third quarter of 2026, which reads as the sentence says. The evidence check notes that another document (the distribution notice dated 8 October 2026) records the sale as completed on 30 September 2026, but Q3 2026 covers that date so the expected timing was met rather than contradicted."
+    },
+    {
+      "id": "example-harbourline-investor-letter.json S5",
+      "statement": "The sale is expected to complete in the third quarter.",
+      "state": "nothing_raised",
+      "point": "The source says the transaction is “expected to complete in the third quarter of 2026,” subject to customary regulatory approvals. It also states that the Fund “completed the sale” on 30 September 2026, which differs from an expectation that completion is still to come.",
+      "unmatched": [],
+      "statusNeedsConfirm": false,
+      "superseded": [
+        "The current source Kestrel Partners Fund IV distribution notice dated 8 October 2026 disagrees with the statement: On 30 September 2026 the Fund completed the sale of a 60% shareholding in Harbourline Foods Limited to Northshore Consumer Partners. An earlier source Kestrel Partners Fund IV quarterly report, Q2 2026 dated 22 July 2026 agrees with the statement: On 17 June we agreed the sale of a 60% stake to Northshore Consumer Partners, valuing Harbourline at an enterprise value of GBP 420 million; completion is expected in the third quarter, subject to regulatory approvals."
+      ],
+      "note": "The press release and the Q2 2026 report both state that completion of the sale is expected in the third quarter of 2026, in line with the sentence."
+    },
+    {
+      "id": "owner-R-5684.json S5",
+      "statement": "The sale is expected to complete in the third quarter.",
+      "state": "note_withheld",
+      "point": "The source states, 'The transaction is expected to complete in the third quarter of 2026, subject to customary regulatory approvals.' However, another part of the source indicates that the sale was completed on 30 September 2026, which is in the third quarter. This creates a contradiction between the expectation of completion and the actual completion date.",
+      "unmatched": [],
+      "statusNeedsConfirm": false,
+      "superseded": [
+        "The current source Kestrel Partners Fund IV distribution notice dated 8 October 2026 disagrees with the statement: On 30 September 2026 the Fund completed the sale of a 60% shareholding in Harbourline Foods Limited to Northshore Consumer Partners. An earlier source Kestrel Partners Fund IV quarterly report, Q2 2026 dated 22 July 2026 agrees with the statement: On 17 June we agreed the sale of a 60% stake to Northshore Consumer Partners, valuing Harbourline at an enterprise value of GBP 420 million; completion is expected in the third quarter, subject to regulatory approvals."
+      ],
+      "note": "The press release states the transaction is expected to complete in the third quarter of 2026, subject to customary regulatory approvals, and the distribution notice records completion on 30 September 2026, which falls within the third quarter, so there is no contradiction with the statement that the sale is expected to complete in the third quarter."
+    },
+    {
+      "id": "owner-R-8C15.json S5",
+      "statement": "The sale is expected to complete in the third quarter.",
+      "state": "note_withheld",
+      "point": "The source states, \"The transaction is expected to complete in the third quarter of 2026, subject to customary regulatory approvals.\" However, another part of the source indicates that the sale was completed on 30 September 2026. This creates a conflict with the statement's expectation of completion in the third quarter.",
+      "unmatched": [],
+      "statusNeedsConfirm": false,
+      "superseded": [
+        "The current source Kestrel Partners Fund IV distribution notice dated 8 October 2026 disagrees with the statement: On 30 September 2026 the Fund completed the sale of a 60% shareholding in Harbourline Foods Limited to Northshore Consumer Partners. An earlier source Kestrel Partners Fund IV quarterly report, Q2 2026 dated 22 July 2026 agrees with the statement: On 17 June we agreed the sale of a 60% stake to Northshore Consumer Partners, valuing Harbourline at an enterprise value of GBP 420 million; completion is expected in the third quarter, subject to regulatory approvals."
+      ],
+      "note": "The press release states the transaction is expected to complete in the third quarter of 2026, subject to customary regulatory approvals, which reads as the sentence says. The evidence check notes a later distribution notice reporting the sale completed on 30 September 2026, which is still within the third quarter and so does not create a conflict."
+    },
+    {
+      "id": "owner-R-08E4.json S5",
+      "statement": "The sale is expected to complete in the third quarter.",
+      "state": "note_withheld",
+      "point": "The source states, \"The transaction is expected to complete in the third quarter of 2026, subject to customary regulatory approvals.\" However, another part of the source indicates that the sale was completed on 30 September 2026. This creates a conflict with the expectation of completion, as the sale was finalized within the same quarter.",
+      "unmatched": [],
+      "statusNeedsConfirm": false,
+      "superseded": [
+        "The current source Kestrel Partners Fund IV distribution notice dated 8 October 2026 disagrees with the statement: On 30 September 2026 the Fund completed the sale of a 60% shareholding in Harbourline Foods Limited to Northshore Consumer Partners. An earlier source Kestrel Partners Fund IV quarterly report, Q2 2026 dated 22 July 2026 agrees with the statement: On 17 June we agreed the sale of a 60% stake to Northshore Consumer Partners, valuing Harbourline at an enterprise value of GBP 420 million; completion is expected in the third quarter, subject to regulatory approvals."
+      ],
+      "note": "The press release states the transaction is expected to complete in the third quarter of 2026, subject to customary regulatory approvals, which supports the sentence. The evidence check frames the later Q3 completion as a conflict, but completing on 30 September 2026 falls within the third quarter and does not contradict the expectation."
+    },
+    {
+      "id": "owner-R-BA63.json S5",
+      "statement": "The sale is expected to complete in the third quarter.",
+      "state": "note_withheld",
+      "point": "The source states, \"The transaction is expected to complete in the third quarter of 2026, subject to customary regulatory approvals.\" However, another part of the source indicates that the sale was completed on 30 September 2026. This creates a conflict between the expectation of completion and the actual completion date.",
+      "unmatched": [],
+      "statusNeedsConfirm": false,
+      "superseded": [
+        "The current source Kestrel Partners Fund IV distribution notice dated 8 October 2026 disagrees with the statement: On 30 September 2026 the Fund completed the sale of a 60% shareholding in Harbourline Foods Limited to Northshore Consumer Partners. An earlier source Kestrel Partners Fund IV quarterly report, Q2 2026 dated 22 July 2026 agrees with the statement: On 17 June we agreed the sale of a 60% stake to Northshore Consumer Partners, valuing Harbourline at an enterprise value of GBP 420 million; completion is expected in the third quarter, subject to regulatory approvals."
+      ],
+      "note": "The press release states the transaction is expected to complete in the third quarter of 2026, which reads as the sentence says. The evidence check notes the distribution notice later records completion on 30 September 2026, which still falls within the third quarter and does not conflict with the expectation."
+    },
+    {
+      "id": "owner-R-0AE5.json S5",
+      "statement": "The sale is expected to complete in the third quarter.",
+      "state": "note_withheld",
+      "point": "The source states, 'The transaction is expected to complete in the third quarter of 2026, subject to customary regulatory approvals.' However, another part of the source indicates that the sale was completed on 30 September 2026, which is in the third quarter. This creates a conflict as the statement presents the sale as an expected future event, while the source confirms it has already occurred.",
+      "unmatched": [],
+      "statusNeedsConfirm": false,
+      "superseded": [
+        "The current source Kestrel Partners Fund IV distribution notice dated 8 October 2026 disagrees with the statement: On 30 September 2026 the Fund completed the sale of a 60% shareholding in Harbourline Foods Limited to Northshore Consumer Partners. An earlier source Kestrel Partners Fund IV quarterly report, Q2 2026 dated 22 July 2026 agrees with the statement: On 17 June we agreed the sale of a 60% stake to Northshore Consumer Partners, valuing Harbourline at an enterprise value of GBP 420 million; completion is expected in the third quarter, subject to regulatory approvals."
+      ],
+      "note": "The press release states the transaction is expected to complete in the third quarter of 2026, subject to regulatory approvals, while the distribution notice dated 8 October 2026 records that the Fund completed the sale on 30 September 2026. The statement presents the sale as an expected future event, while the distribution notice records it as already completed."
+    },
+    {
+      "id": "owner-R-DB65.json S5",
+      "statement": "The sale is expected to complete in the third quarter.",
+      "state": "note_withheld",
+      "point": "The source says the transaction is “expected to complete in the third quarter of 2026,” subject to customary regulatory approvals. It also states that the Fund “completed the sale” on 30 September 2026, so the expected timing is presented alongside a definite completion date.",
+      "unmatched": [],
+      "statusNeedsConfirm": false,
+      "superseded": [
+        "The current source Kestrel Partners Fund IV distribution notice dated 8 October 2026 disagrees with the statement: On 30 September 2026 the Fund completed the sale of a 60% shareholding in Harbourline Foods Limited to Northshore Consumer Partners. An earlier source Kestrel Partners Fund IV quarterly report, Q2 2026 dated 22 July 2026 agrees with the statement: On 17 June we agreed the sale of a 60% stake to Northshore Consumer Partners, valuing Harbourline at an enterprise value of GBP 420 million; completion is expected in the third quarter, subject to regulatory approvals."
+      ],
+      "note": "The press release states completion is expected in the third quarter of 2026, in line with the sentence."
+    },
+    {
+      "id": "owner-R-ECA0.json S5",
+      "statement": "The sale is expected to complete in the third quarter.",
+      "state": "note_withheld",
+      "point": "The source states, \"The transaction is expected to complete in the third quarter of 2026, subject to customary regulatory approvals.\" However, another part of the source states that the sale was completed on 30 September 2026. This creates a conflict between the expectation of completion and the confirmation of completion.",
+      "unmatched": [],
+      "statusNeedsConfirm": false,
+      "superseded": [
+        "The current source Kestrel Partners Fund IV distribution notice dated 8 October 2026 disagrees with the statement: On 30 September 2026 the Fund completed the sale of a 60% shareholding in Harbourline Foods Limited to Northshore Consumer Partners. An earlier source Kestrel Partners Fund IV quarterly report, Q2 2026 dated 22 July 2026 agrees with the statement: On 17 June we agreed the sale of a 60% stake to Northshore Consumer Partners, valuing Harbourline at an enterprise value of GBP 420 million; completion is expected in the third quarter, subject to regulatory approvals."
+      ],
+      "note": "The press release states the transaction is expected to complete in the third quarter of 2026, which supports the sentence. The evidence check notes the distribution notice later reports completion on 30 September 2026, but the sentence describes the expectation at the time of announcement and does not conflict with the later completion, which also fell in the third quarter."
+    }
+  ],
+  "estimate": {
+    "cards": 11,
+    "oneRunUsd": 0.361595,
+    "twoRunUsd": 0.72319,
+    "rows": [
+      {
+        "id": "23:0",
+        "inputTokens": 4073,
+        "outputTokens": 250,
+        "listUsd": 0.026615
+      },
+      {
+        "id": "r416f.json S5",
+        "inputTokens": 5438,
+        "outputTokens": 250,
+        "listUsd": 0.03344
+      },
+      {
+        "id": "rdb65.json S5",
+        "inputTokens": 5453,
+        "outputTokens": 250,
+        "listUsd": 0.033515
+      },
+      {
+        "id": "example-harbourline-investor-letter.json S5",
+        "inputTokens": 5436,
+        "outputTokens": 250,
+        "listUsd": 0.03343
+      },
+      {
+        "id": "owner-R-5684.json S5",
+        "inputTokens": 5459,
+        "outputTokens": 250,
+        "listUsd": 0.033545
+      },
+      {
+        "id": "owner-R-8C15.json S5",
+        "inputTokens": 5449,
+        "outputTokens": 250,
+        "listUsd": 0.033495
+      },
+      {
+        "id": "owner-R-08E4.json S5",
+        "inputTokens": 5454,
+        "outputTokens": 250,
+        "listUsd": 0.03352
+      },
+      {
+        "id": "owner-R-BA63.json S5",
+        "inputTokens": 5450,
+        "outputTokens": 250,
+        "listUsd": 0.0335
+      },
+      {
+        "id": "owner-R-0AE5.json S5",
+        "inputTokens": 5469,
+        "outputTokens": 250,
+        "listUsd": 0.033595
+      },
+      {
+        "id": "owner-R-DB65.json S5",
+        "inputTokens": 5438,
+        "outputTokens": 250,
+        "listUsd": 0.03344
+      },
+      {
+        "id": "owner-R-ECA0.json S5",
+        "inputTokens": 5450,
+        "outputTokens": 250,
+        "listUsd": 0.0335
+      }
+    ]
+  }
+}
