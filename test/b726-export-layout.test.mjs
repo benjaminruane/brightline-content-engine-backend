@@ -1,5 +1,8 @@
 /**
  * B726. Export layout on stored R-8FEA, checked by rendering the PDF.
+ * B769. Paint once. Shade is measured on page 1 only. The 5 s default timeout
+ * is not the limit: isolated render is under 1 s, and suite load stretched
+ * two vite-node paints plus a full-page pixmap scan toward that default.
  */
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
@@ -7,7 +10,7 @@ import { mkdtempSync, readFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { test } from "vitest";
+import { beforeAll, test } from "vitest";
 import { exportBlocks } from "../lib/export/export-blocks.mjs";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -28,26 +31,29 @@ import json, sys, fitz
 SHADE = (248, 250, 252)
 doc = fitz.open(sys.argv[1])
 pages = []
-for page in doc:
-    pix = page.get_pixmap(matrix=fitz.Matrix(2, 2), alpha=False)
-    w, h = pix.width, pix.height
-    s = pix.samples
-    top = bottom = None
-    for y in range(h):
-        hit = False
-        for x in range(0, w, 4):
-            i = (y * w + x) * 3
-            if s[i] == SHADE[0] and s[i+1] == SHADE[1] and s[i+2] == SHADE[2]:
-                hit = True
-                break
-        if hit:
-            if top is None:
-                top = y
-            bottom = y
+for index, page in enumerate(doc):
+    shade = None
+    if index == 0:
+        pix = page.get_pixmap(matrix=fitz.Matrix(2, 2), alpha=False)
+        w, h = pix.width, pix.height
+        s = pix.samples
+        top = bottom = None
+        for y in range(h):
+            hit = False
+            for x in range(0, w, 4):
+                i = (y * w + x) * 3
+                if s[i] == SHADE[0] and s[i+1] == SHADE[1] and s[i+2] == SHADE[2]:
+                    hit = True
+                    break
+            if hit:
+                if top is None:
+                    top = y
+                bottom = y
+        shade = None if top is None else {"topPt": top / 2, "bottomPt": (bottom + 1) / 2}
     pages.append({
         "text": page.get_text(),
         "words": [{"x0": w[0], "y0": w[1], "x1": w[2], "y1": w[3], "text": w[4]} for w in page.get_text("words")],
-        "shade": None if top is None else {"topPt": top / 2, "bottomPt": (bottom + 1) / 2},
+        "shade": shade,
     })
 json.dump({"pageCount": doc.page_count, "pages": pages}, sys.stdout)
 `;
@@ -55,11 +61,21 @@ json.dump({"pageCount": doc.page_count, "pages": pages}, sys.stdout)
   return JSON.parse(raw);
 }
 
-test("R-8FEA export card lines match the stored screen findings", () => {
+let paintedDoc = null;
+let paintedPdf = null;
+
+beforeAll(() => {
   const dir = mkdtempSync(path.join(tmpdir(), "b726-"));
   const jsonFile = path.join(dir, "doc.json");
+  const pdfFile = path.join(dir, "R-8FEA-export.pdf");
   paint(jsonFile, true);
-  const doc = JSON.parse(readFileSync(jsonFile, "utf8"));
+  paint(pdfFile);
+  paintedDoc = JSON.parse(readFileSync(jsonFile, "utf8"));
+  paintedPdf = inspectPdf(pdfFile);
+});
+
+test("R-8FEA export card lines match the stored screen findings", () => {
+  const doc = paintedDoc;
   assert.equal(doc.cards[0].passages.length, 1);
   assert.match(doc.cards[0].passages[0].text, /EUR 412 million/);
   assert.equal(doc.cards[1].passages.length, 0);
@@ -73,10 +89,7 @@ test("R-8FEA export card lines match the stored screen findings", () => {
 });
 
 test("rendered R-8FEA PDF keeps shade, spacing, pair lines, summary bullets, and how-to-read together", () => {
-  const dir = mkdtempSync(path.join(tmpdir(), "b726-"));
-  const file = path.join(dir, "R-8FEA-export.pdf");
-  paint(file);
-  const rendered = inspectPdf(file);
+  const rendered = paintedPdf;
   const page1 = rendered.pages[0];
   assert.ok(page1.shade, "draft shade is painted");
   const sources = page1.words.filter((word) => word.text === "Sources" && word.y0 > 200);
