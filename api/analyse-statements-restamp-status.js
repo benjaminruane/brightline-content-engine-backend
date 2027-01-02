@@ -8,6 +8,7 @@ import { rememberAccount, requireAccount } from "../lib/auth/require-account.mjs
 import { dealStatusValue, DEAL_STATUS_DEFAULT, DEAL_STATUS_OPTIONS } from "../lib/deal-status.mjs";
 import { restampAnalyseResponse } from "../lib/qc/b596-stamp.mjs";
 import { restampTransactionStatus } from "../lib/qc/exit-gate.mjs";
+import { slimReviewResponse } from "../lib/saved-review-shape.mjs";
 
 function readJsonBody(req) {
   if (req.body && typeof req.body === "object") return req.body;
@@ -66,12 +67,12 @@ async function handler(req, res) {
     },
   });
   const out = restampTransactionStatus(stamped, confirmed, stamped.meta?.reviewOptions);
-  return res.status(200).json({
+  return res.status(200).json(slimReviewResponse({
     ok: true,
     analysisResult: out,
     meta: out.meta,
     historyEntry: `Transaction status set to ${confirmed}`,
-  });
+  }));
 }
 
 export default withCors(handler);

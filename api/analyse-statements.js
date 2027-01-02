@@ -34,6 +34,7 @@ import { recordIncompleteEvidenceProblem } from "../lib/qc/shown-verdict.mjs";
 import { stampReviewReference } from "../lib/export/review-reference.mjs";
 import { stampSourceDisplayNames } from "../lib/qc/b596-stamp.mjs";
 import { applyExitGateToResponse } from "../lib/qc/exit-gate.mjs";
+import { slimReviewResponse } from "../lib/saved-review-shape.mjs";
 import { resolveReviewOptionsFromBody } from "../lib/qc/review-options.mjs";
 import { resolveAuthoringOrganisationName } from "../lib/qc/first-person-actor.mjs";
 import { ingestionMetaFromPrep } from "../lib/qc/ingestion-meta.mjs";
@@ -66,7 +67,7 @@ const LONG_SOURCE_SOFT_CHAR_WARN = 60_000;
 
 export function sendReviewJson(req, res, status, body) {
   applyCors(req, res, { methods: "POST,OPTIONS" });
-  res.status(status).json(reviewPayloadForAccount(req?.brightlineAccount, body));
+  res.status(status).json(reviewPayloadForAccount(req?.brightlineAccount, slimReviewResponse(body)));
 }
 
 const ROUTE = "analyse-statements";
@@ -468,7 +469,7 @@ async function handler(req, res) {
     }));
 
     const reviewStopped = reviewWasStopped();
-    return res.status(200).json(reviewPayloadForAccount(account, {
+    return res.status(200).json(reviewPayloadForAccount(account, slimReviewResponse({
       ok: true,
       ...(reviewStopped ? { message: REVIEW_STOPPED_MESSAGE } : {}),
       statements,
@@ -504,7 +505,7 @@ async function handler(req, res) {
       }, traceId),
       bannedWordHits,
       provenanceFlags,
-    }));
+    })));
   } catch (err) {
     console.error("[QC_V3_HANDLER_ERROR]", err?.message || String(err));
     await reportRouteFailure({

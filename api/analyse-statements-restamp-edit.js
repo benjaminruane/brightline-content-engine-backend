@@ -6,6 +6,7 @@ import { withCors } from "../lib/http/with-cors.mjs";
 import { applyCors } from "../lib/http/frontend-origins.mjs";
 import { rememberAccount, requireAccount } from "../lib/auth/require-account.mjs";
 import { applyEditRestampToResponse } from "../lib/qc/edit-restamp.mjs";
+import { slimReviewResponse } from "../lib/saved-review-shape.mjs";
 
 function readJsonBody(req) {
   if (req.body && typeof req.body === "object") return req.body;
@@ -58,7 +59,7 @@ async function handler(req, res) {
     return res.status(status).json({ error: message });
   }
 
-  return res.status(200).json({
+  return res.status(200).json(slimReviewResponse({
     ok: true,
     analysisResult: out,
     meta: out.meta,
@@ -67,7 +68,7 @@ async function handler(req, res) {
       : mode === "accept"
         ? "Accepted a proposed change"
         : "Modified a sentence since the review",
-  });
+  }));
 }
 
 export default withCors(handler);
