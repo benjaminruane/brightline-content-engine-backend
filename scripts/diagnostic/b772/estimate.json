@@ -1,0 +1,47 @@
+{
+  "source": "B747 C32 actuals and B747 Harbourline cold actual. Calloway is the B747 total minus C32 minus the four cold examples. Current prices in lib/observability.js match the B747 prices, so the actuals are reused without a price scale.",
+  "pricesUnchanged": true,
+  "stopUsd": 25,
+  "stopBasis": "route, following B744 and B747 corpus measurement. List is reported and does not stop the run.",
+  "oneRun": {
+    "corpusAndClearPoint": {
+      "routeUsd": 9.29429302,
+      "listUsd": 22.9704115,
+      "clearPointRouteUsd": 0.3624314,
+      "clearPointListUsd": 1.0357727,
+      "corpusOnlyRouteUsd": 8.93186162,
+      "corpusOnlyListUsd": 21.9346388,
+      "source": "scripts/diagnostic/b747/pass-C32.json spend and cleanText"
+    },
+    "calloway": {
+      "routeUsd": 0.24907906,
+      "listUsd": 0.4968352,
+      "source": "B747 decision spend minus C32 spend minus examples-cold.json"
+    },
+    "harbourlineCold": {
+      "routeUsd": 0.51075541,
+      "listUsd": 1.1872297,
+      "source": "scripts/diagnostic/b747/examples-cold.json harbourline-investor-letter"
+    },
+    "routeUsd": 10.05412749,
+    "listUsd": 24.6544764
+  },
+  "twoRun": {
+    "corpusAndClearPoint": {
+      "routeUsd": 18.58858604,
+      "listUsd": 45.940823
+    },
+    "calloway": {
+      "routeUsd": 0.49815812,
+      "listUsd": 0.9936704
+    },
+    "harbourlineCold": {
+      "routeUsd": 1.02151082,
+      "listUsd": 2.3744594
+    },
+    "routeUsd": 20.10825498,
+    "listUsd": 49.3089528
+  },
+  "decision": "proceed",
+  "why": "Two-run route estimate USD 20.1083 is at or under USD 25. Two-run list estimate USD 49.3090 is reported and does not stop the run."
+}

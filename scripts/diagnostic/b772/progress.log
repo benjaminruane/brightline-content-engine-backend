@@ -1,0 +1,65 @@
+2027-01-02T13:53:58.675Z STAMP 177dcc653071fe20. Cap USD 25 route. Cache on. Two identical passes.
+2027-01-02T13:53:58.675Z ESTIMATE two-run route=20.1083 list=49.3090
+2027-01-02T13:55:21.990Z P1 F19 cards=14 wallMs=83293 route=0.4898 list=1.0810 calls=76 delta=0.4898 shared=0.0000
+2027-01-02T13:56:34.528Z P1 clean-text cards=10 wallMs=72537 route=0.8893 list=2.1348
+2027-01-02T13:56:34.530Z BATCHES P1 4 for 23 fixtures.
+2027-01-02T13:56:34.530Z BATCH P1 01,02,03,04,05,06,07,08 expected route=2.91 running route=0.89
+2027-01-02T13:57:47.326Z P1 F01 cards=12 wallMs=72794 route=1.2850 list=3.3054 calls=199 delta=0.3957 shared=0.8893
+2027-01-02T13:58:43.528Z P1 F02 cards=9 wallMs=56201 route=1.5940 list=3.9191 calls=248 delta=0.3090 shared=1.2850
+2027-01-02T13:59:43.824Z P1 F03 cards=9 wallMs=60294 route=1.8712 list=4.5418 calls=297 delta=0.2772 shared=1.5940
+2027-01-02T14:01:38.496Z P1 F04 cards=21 wallMs=114672 route=2.4787 list=5.9593 calls=410 delta=0.6075 shared=1.8712
+2027-01-02T14:02:42.799Z P1 F05 cards=8 wallMs=64301 route=2.7300 list=6.4915 calls=453 delta=0.2513 shared=2.4787
+2027-01-02T14:03:53.922Z P1 F06 cards=12 wallMs=71122 route=3.0605 list=7.2971 calls=518 delta=0.3305 shared=2.7300
+2027-01-02T14:04:37.936Z P1 F07 cards=7 wallMs=44012 route=3.3018 list=7.7633 calls=559 delta=0.2412 shared=3.0605
+2027-01-02T14:06:42.888Z P1 F08 cards=18 wallMs=124951 route=3.8527 list=9.1954 calls=651 delta=0.5510 shared=3.3018
+2027-01-02T14:06:42.889Z BATCH P1 09,10,11,12,13,14 expected route=2.07 running route=3.85
+2027-01-02T14:08:03.284Z P1 F09 cards=15 wallMs=80394 route=4.2539 list=10.2403 calls=730 delta=0.4012 shared=3.8527
+2027-01-02T14:08:46.016Z P1 F10 cards=7 wallMs=42729 route=4.4620 list=10.6878 calls=768 delta=0.2081 shared=4.2539
+2027-01-02T14:09:59.606Z P1 F11 cards=14 wallMs=73589 route=4.8546 list=11.6899 calls=843 delta=0.3926 shared=4.4620
+2027-01-02T14:11:21.228Z P1 F12 cards=10 wallMs=81621 route=5.1495 list=12.3016 calls=896 delta=0.2949 shared=4.8546
+2027-01-02T14:12:53.706Z P1 F13 cards=16 wallMs=92478 route=5.5884 list=13.4512 calls=980 delta=0.4389 shared=5.1495
+2027-01-02T14:14:15.098Z P1 F14 cards=13 wallMs=81390 route=5.9521 list=14.3154 calls=1050 delta=0.3637 shared=5.5884
+2027-01-02T14:14:15.099Z BATCH P1 15,16,17,18,20,22,23 expected route=2.93 running route=5.95
+2027-01-02T14:16:50.705Z P1 F15 cards=33 wallMs=155605 route=7.0644 list=18.2222 calls=1225 delta=1.1123 shared=5.9521
+2027-01-02T14:17:59.930Z P1 F16 cards=13 wallMs=69224 route=7.4340 list=19.1497 calls=1296 delta=0.3696 shared=7.0644
+2027-01-02T14:19:05.609Z P1 F17 cards=11 wallMs=65678 route=7.7809 list=20.0393 calls=1356 delta=0.3469 shared=7.4340
+2027-01-02T14:20:34.693Z P1 F18 cards=10 wallMs=89082 route=8.1203 list=20.8084 calls=1418 delta=0.3394 shared=7.7809
+2027-01-02T14:21:23.414Z P1 F20 cards=9 wallMs=48720 route=8.3674 list=21.3612 calls=1467 delta=0.2471 shared=8.1203
+2027-01-02T14:21:59.422Z P1 F22 cards=5 wallMs=36006 route=8.5225 list=21.6693 calls=1496 delta=0.1551 shared=8.3674
+2027-01-02T14:22:49.120Z P1 F23 cards=5 wallMs=49697 route=8.7037 list=22.0097 calls=1528 delta=0.1811 shared=8.5225
+2027-01-02T14:22:49.120Z BATCH P1 24,25 expected route=0.57 running route=8.70
+2027-01-02T14:23:48.787Z P1 F24 cards=7 wallMs=59664 route=8.9320 list=22.5044 calls=1570 delta=0.2283 shared=8.7037
+2027-01-02T14:25:19.560Z P1 F25 cards=10 wallMs=90772 route=9.2808 list=23.3006 calls=1635 delta=0.3488 shared=8.9320
+2027-01-02T14:27:53.904Z PASS 1 route=10.0330 list=25.0065 calloway=0.2583 harbourline=0.4939
+2027-01-02T14:29:11.563Z P2 F19 cards=14 wallMs=77616 route=10.4592 list=26.0931 calls=1876 delta=0.4262 shared=9.2808
+2027-01-02T14:30:12.923Z P2 clean-text cards=10 wallMs=61358 route=10.8570 list=27.1362
+2027-01-02T14:30:12.924Z BATCHES P2 4 for 23 fixtures.
+2027-01-02T14:30:12.924Z BATCH P2 01,02,03,04,05,06,07,08 expected route=2.91 running route=10.86
+2027-01-02T14:31:22.177Z P2 F01 cards=12 wallMs=69252 route=11.2873 list=28.3039 calls=1998 delta=0.4303 shared=10.8570
+2027-01-02T14:32:15.126Z P2 F02 cards=9 wallMs=52948 route=11.5856 list=28.9249 calls=2047 delta=0.2983 shared=11.2873
+2027-01-02T14:33:06.422Z P2 F03 cards=9 wallMs=51295 route=11.8471 list=29.5422 calls=2096 delta=0.2615 shared=11.5856
+2027-01-02T14:35:00.558Z P2 F04 cards=21 wallMs=114135 route=12.3958 list=30.9644 calls=2211 delta=0.5488 shared=11.8471
+2027-01-02T14:36:00.038Z P2 F05 cards=8 wallMs=59479 route=12.6331 list=31.4711 calls=2251 delta=0.2373 shared=12.3958
+2027-01-02T14:37:10.576Z P2 F06 cards=12 wallMs=70537 route=12.9405 list=32.2005 calls=2304 delta=0.3074 shared=12.6331
+2027-01-02T14:37:55.769Z P2 F07 cards=7 wallMs=45192 route=13.1654 list=32.6716 calls=2345 delta=0.2249 shared=12.9405
+2027-01-02T14:39:47.972Z P2 F08 cards=18 wallMs=112202 route=13.7092 list=34.1051 calls=2438 delta=0.5438 shared=13.1654
+2027-01-02T14:39:47.973Z BATCH P2 09,10,11,12,13,14 expected route=2.07 running route=13.71
+2027-01-02T14:41:09.687Z P2 F09 cards=15 wallMs=81713 route=14.1100 list=35.1548 calls=2517 delta=0.4009 shared=13.7092
+2027-01-02T14:41:51.536Z P2 F10 cards=7 wallMs=41848 route=14.3074 list=35.5985 calls=2555 delta=0.1974 shared=14.1100
+2027-01-02T14:43:11.256Z P2 F11 cards=14 wallMs=79719 route=14.6915 list=36.5999 calls=2630 delta=0.3840 shared=14.3074
+2027-01-02T14:44:28.673Z P2 F12 cards=10 wallMs=77416 route=14.9926 list=37.2247 calls=2684 delta=0.3012 shared=14.6915
+2027-01-02T14:46:09.121Z P2 F13 cards=16 wallMs=100447 route=15.4693 list=38.4138 calls=2771 delta=0.4767 shared=14.9926
+2027-01-02T14:47:31.336Z P2 F14 cards=13 wallMs=82214 route=15.8224 list=39.2823 calls=2842 delta=0.3530 shared=15.4693
+2027-01-02T14:47:31.336Z BATCH P2 15,16,17,18,20,22,23 expected route=2.93 running route=15.82
+2027-01-02T14:50:13.113Z P2 F15 cards=33 wallMs=161777 route=16.9732 list=43.2144 calls=3018 delta=1.1508 shared=15.8224
+2027-01-02T14:51:17.717Z P2 F16 cards=13 wallMs=64603 route=17.3307 list=44.1298 calls=3089 delta=0.3575 shared=16.9732
+2027-01-02T14:52:23.378Z P2 F17 cards=11 wallMs=65660 route=17.6735 list=45.0175 calls=3149 delta=0.3429 shared=17.3307
+2027-01-02T14:53:50.556Z P2 F18 cards=10 wallMs=87176 route=18.0181 list=45.7912 calls=3212 delta=0.3446 shared=17.6735
+2027-01-02T14:54:39.009Z P2 F20 cards=9 wallMs=48452 route=18.2679 list=46.3488 calls=3261 delta=0.2498 shared=18.0181
+2027-01-02T14:55:19.414Z P2 F22 cards=5 wallMs=40403 route=18.4240 list=46.6604 calls=3290 delta=0.1561 shared=18.2679
+2027-01-02T14:56:14.016Z P2 F23 cards=5 wallMs=54599 route=18.6078 list=47.0043 calls=3322 delta=0.1838 shared=18.4240
+2027-01-02T14:56:14.016Z BATCH P2 24,25 expected route=0.57 running route=18.61
+2027-01-02T14:57:12.287Z P2 F24 cards=7 wallMs=58270 route=18.8331 list=47.4967 calls=3364 delta=0.2253 shared=18.6078
+2027-01-02T14:58:54.422Z P2 F25 cards=10 wallMs=102131 route=19.1993 list=48.3064 calls=3430 delta=0.3663 shared=18.8331
+2027-01-02T15:01:49.415Z PASS 2 route=9.9174 list=25.0274 calloway=0.2566 harbourline=0.4944
+2027-01-02T15:01:50.303Z DONE stamp=177dcc653071fe20 route=19.9503 gates=FAIL
